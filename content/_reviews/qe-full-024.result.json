@@ -1,0 +1,32 @@
+{
+  "slug": "qe-full-024",
+  "revision": "96d9511f44ce2e43c96760e4a365715f343bc57ba7cb9161b5daa4a5e00e76a7",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    "Independent blind review of all 200 questions using only the supplied blind file. Every selected answer is supported by the English transcript, prompt, passage, or supplied graphic data.",
+    "Q16 has a mildly indirect response. The statement about having a truck near the workshop suggests collection, but does not explicitly state whether the truck will collect or deliver the panels. A is the only contextually relevant response. Consider making the intended direction explicit.",
+    "Q45 is uniquely resolved by all three constraints. Priority signed arrives by 10:45, includes a signature, and costs $56 within the $60 budget. Express signed exceeds the budget.",
+    "Q66 is uniquely resolved by voltage, minimum speed, and budget. MX4 is the only model meeting all three requirements.",
+    "Q93 is uniquely resolved by the timetable. Route 14 departs after the 9:35 train arrival and reaches the exhibition before 10:30.",
+    "Q159 answer B is the only detail absent from the passage. Q160 answer B places the sentence after the discontinued-colour problem and before the company remedy.",
+    "The blind input contains English text and image descriptions, but no Vietnamese translations, original photographs, or audio files. Bilingual equivalence and media fidelity therefore cannot be assessed from this input."
+  ],
+  "admin_sample": [
+    33,
+    77,
+    79,
+    97,
+    101,
+    130,
+    153,
+    196,
+    198,
+    199
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

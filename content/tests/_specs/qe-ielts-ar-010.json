@@ -1,0 +1,182 @@
+{
+  "slug": "qe-ielts-ar-010",
+  "exam_type": "ielts_academic_reading",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "difficulty": 4,
+  "source": "original",
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or keys used.",
+    "scenario_status": "Passages 1 and 2 describe fictional projects; passage 3 is an original argument with hypothetical examples.",
+    "source_key": "original",
+    "source_registry": "content/sources/sources.json#original"
+  },
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      733,
+      783,
+      887
+    ],
+    "total": 2403
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "Turning excavated clay into building blocks",
+      "blocks": [
+        {
+          "type": "tfng",
+          "first": 1,
+          "last": 7
+        },
+        {
+          "type": "gap_fill",
+          "first": 8,
+          "last": 13,
+          "max_words": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Reading the colours of historic textiles",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 14,
+          "last": 18
+        },
+        {
+          "type": "short_answer",
+          "first": 19,
+          "last": 22,
+          "max_words": 2
+        },
+        {
+          "type": "mcq",
+          "first": 23,
+          "last": 26
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Why public forecasts should preserve disagreement",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 27,
+          "last": 30
+        },
+        {
+          "type": "ynng",
+          "first": 31,
+          "last": 36
+        },
+        {
+          "type": "mcq",
+          "first": 37,
+          "last": 40
+        }
+      ]
+    }
+  ],
+  "answer_bank": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "T",
+    "6": "NG",
+    "7": "T",
+    "8": "origin",
+    "9": "wet film",
+    "10": "linen fabric",
+    "11": "wooden racks",
+    "12": "humidity meter",
+    "13": "crack",
+    "14": "C",
+    "15": "F",
+    "16": "E",
+    "17": "A",
+    "18": "B",
+    "19": "flexible magnifier",
+    "20": "tiny fibres",
+    "21": "cotton tape",
+    "22": "darkness",
+    "23": "B",
+    "24": "D",
+    "25": "A",
+    "26": "C",
+    "27": "F",
+    "28": "B",
+    "29": "G",
+    "30": "D",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "N",
+    "35": "NG",
+    "36": "Y",
+    "37": "C",
+    "38": "A",
+    "39": "D",
+    "40": "B"
+  },
+  "answer_distribution": {
+    "tfng": {
+      "F": 2,
+      "T": 3,
+      "NG": 2
+    },
+    "gap_fill": {
+      "origin": 1,
+      "wet film": 1,
+      "linen fabric": 1,
+      "wooden racks": 1,
+      "humidity meter": 1,
+      "crack": 1
+    },
+    "matching": {
+      "C": 1,
+      "F": 2,
+      "E": 1,
+      "A": 1,
+      "B": 2,
+      "G": 1,
+      "D": 1
+    },
+    "short_answer": {
+      "flexible magnifier": 1,
+      "tiny fibres": 1,
+      "cotton tape": 1,
+      "darkness": 1
+    },
+    "mcq": {
+      "B": 2,
+      "D": 2,
+      "A": 2,
+      "C": 2
+    },
+    "ynng": {
+      "Y": 2,
+      "N": 2,
+      "NG": 2
+    }
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "database_seeded": false,
+  "published": false,
+  "revision": "879fa26de8e95c66635453712dcb8b23e0e9bdd346972196f026d42f2a787a7f",
+  "hashes": {
+    "content_sha256": "d269cd867fc1f3abfbaf84e1b4250a0c28ff8c1d47011922133710595ba9389d",
+    "blind_sha256": "3ccb8410607a4770e67f49b3ceabe0d7d2ef9a2114a512b4afca314371844270"
+  },
+  "editorial_revision": {
+    "prior_revision": "d25f3ebd448c6b94c7e75251fd41efd18a5ddfa4acd8e41c3d1ef54fd7b1deed",
+    "changes": "Clarified Q3, accepted additional verbatim variants, strengthened headings and distractors, bilingual updates; fresh blind review required."
+  }
+}

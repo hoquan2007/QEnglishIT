@@ -1,0 +1,163 @@
+{
+  "slug": "qe-ielts-l-003",
+  "status": "draft_validated",
+  "exam_path": "content/tests/ielts/qe-ielts-l-003.json",
+  "exam_sha256": "1aafb0326331e8014e97f0a2f78c006661053b312b52f2253cd7f6435d535feb",
+  "spec_path": "content/tests/_specs/qe-ielts-l-003.json",
+  "spec_sha256": "dd93ecb1bdac06b51c48357337a1e2c4f78051a7023fceb9bbf8b60f63894873",
+  "blind_path": "content/_reviews/qe-ielts-l-003.blind.json",
+  "blind_sha256": "f13fdcb29ae2e6588c469d73ea6738796fa8de8c427dede253b4d356d1924b6a",
+  "blind_revision": "a73c5de980203b92822844c45d4b5bfd2d130da69d8a47378c6dbefc32aaa5d8",
+  "questions": 40,
+  "sections": 4,
+  "duration_minutes": 30,
+  "question_types": {
+    "gap_fill": 20,
+    "mcq": 10,
+    "matching": 5,
+    "short_answer": 5
+  },
+  "difficulty_distribution": {
+    "2": 3,
+    "3": 12,
+    "4": 18,
+    "5": 7
+  },
+  "mcq_distribution": {
+    "B": 3,
+    "A": 4,
+    "C": 3
+  },
+  "audio_status": "pending_generation",
+  "audio_plans": [
+    {
+      "part": 1,
+      "word_count": 526,
+      "turn_count": 22,
+      "target_wpm": 125,
+      "inter_turn_pause_seconds": 0.6,
+      "estimated_speech_seconds": 265,
+      "planned_media_path": "media/tests/qe-ielts-l-003/g1.mp3",
+      "audio_status": "pending_generation",
+      "audio_url": null,
+      "actual_duration_seconds": null,
+      "speaker_voices": {
+        "M": "us_m",
+        "W": "uk_f"
+      }
+    },
+    {
+      "part": 2,
+      "word_count": 543,
+      "turn_count": 6,
+      "target_wpm": 135,
+      "inter_turn_pause_seconds": 0.6,
+      "estimated_speech_seconds": 244,
+      "planned_media_path": "media/tests/qe-ielts-l-003/g2.mp3",
+      "audio_status": "pending_generation",
+      "audio_url": null,
+      "actual_duration_seconds": null,
+      "speaker_voices": {
+        "N": "uk_m"
+      }
+    },
+    {
+      "part": 3,
+      "word_count": 635,
+      "turn_count": 16,
+      "target_wpm": 140,
+      "inter_turn_pause_seconds": 0.6,
+      "estimated_speech_seconds": 281,
+      "planned_media_path": "media/tests/qe-ielts-l-003/g3.mp3",
+      "audio_status": "pending_generation",
+      "audio_url": null,
+      "actual_duration_seconds": null,
+      "speaker_voices": {
+        "M": "uk_m",
+        "W": "us_f"
+      }
+    },
+    {
+      "part": 4,
+      "word_count": 710,
+      "turn_count": 8,
+      "target_wpm": 145,
+      "inter_turn_pause_seconds": 0.6,
+      "estimated_speech_seconds": 298,
+      "planned_media_path": "media/tests/qe-ielts-l-003/g4.mp3",
+      "audio_status": "pending_generation",
+      "audio_url": null,
+      "actual_duration_seconds": null,
+      "speaker_voices": {
+        "N": "us_m"
+      }
+    }
+  ],
+  "estimated_speech_seconds": 1088,
+  "strict_validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "duplicate_scan": {
+    "bank_files": 287,
+    "bank_questions": 16080,
+    "bank_texts": 4030,
+    "exact_fingerprint_matches": [],
+    "jaccard_5gram_threshold": 0.7,
+    "near_duplicate_matches": [],
+    "closest": [
+      {
+        "part": 1,
+        "similarity": 0.004531722054380665,
+        "existing": "qe-reading-007",
+        "existing_part": 7,
+        "field": "passage"
+      },
+      {
+        "part": 2,
+        "similarity": 0.0030627871362940277,
+        "existing": "qe-test-02",
+        "existing_part": 3,
+        "field": "transcript"
+      },
+      {
+        "part": 3,
+        "similarity": 0.002688172043010753,
+        "existing": "qe-full-017",
+        "existing_part": 4,
+        "field": "transcript"
+      },
+      {
+        "part": 4,
+        "similarity": 0.0012706480304955528,
+        "existing": "qe-full-009",
+        "existing_part": 4,
+        "field": "transcript"
+      }
+    ]
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "seeded": false,
+  "db_writes": false,
+  "notes": [
+    "Global import manifest is reserved for completed imports.",
+    "Audio assets and measured durations remain pending."
+  ]
+}

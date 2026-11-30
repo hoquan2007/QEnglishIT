@@ -1,0 +1,79 @@
+{
+  "slug": "qe-full-043",
+  "reviewed_revision": "667dd93e3b1e9d1534997e4f2f5e2d2cbf52641a4fe6d4ff05e4a89ab2b31260",
+  "restored_input": {
+    "path": "content/tests/_specs/_full043-p7a.txt",
+    "sha256": "82c6cd0f2db63571d74fc8a5264af402319c9ff5470175c53da1c85929433698"
+  },
+  "preserved_post_manifest_input": {
+    "path": "content/tests/_specs/_full043-p7a.post-manifest.txt",
+    "sha256": "5ee8b6ca33cdde1b9155e1d285b3993a3f624ce123979e77812ca3f69d8494e1",
+    "status": "unreviewed editorial candidate"
+  },
+  "differences": [
+    {
+      "question": 152,
+      "fields": [
+        "distractors",
+        "translations",
+        "fingerprint"
+      ],
+      "reviewed": [
+        "The outbound rail fare",
+        "The return rail fare"
+      ],
+      "candidate": [
+        "The round-trip rail fare",
+        "Both transport expenses"
+      ]
+    },
+    {
+      "question": 163,
+      "fields": [
+        "correct option text",
+        "translation",
+        "fingerprint"
+      ],
+      "reviewed": "Staff can make vacant appointments available promptly.",
+      "candidate": "Staff can rebook vacant appointment slots promptly."
+    },
+    {
+      "question": 165,
+      "fields": [
+        "English explanation"
+      ],
+      "reviewed": "These exceptions refers",
+      "candidate": "The phrase These exceptions refers"
+    },
+    {
+      "question": 174,
+      "fields": [
+        "English and Vietnamese explanation"
+      ],
+      "reviewed": "Combining the purchases of three carton sizes into a single monthly order",
+      "candidate": "Consolidating purchases of the adjustable carton into a single monthly order"
+    },
+    {
+      "question": 175,
+      "fields": [
+        "English explanation"
+      ],
+      "reviewed": "These measurements refers",
+      "candidate": "The phrase These measurements refers"
+    }
+  ],
+  "replay_from_post_manifest_input": {
+    "listening_sha256": "06832615578ca48fd189ff08f15cf52c7a9579de40b3bae59a353a1018764dd7",
+    "reading_sha256": "957bd27ec56f16ba901efe1975b2e60b930352c1aef9d4943972415dca69d455",
+    "blind_pack_sha256": "04985fdd5b9ac8605a52f9b91a823028cbe5f7aa4c7e49700a9efdf3341c0728",
+    "revision": "c67419bcb2bb13ed6c7d865ffb1c444d721cc58a871f29162dc7f0707eabde24"
+  },
+  "verification": {
+    "restored_input_matches_manifest": true,
+    "all_inputs_and_outputs_match_manifest": true,
+    "restored_input_replay_byte_identical": true,
+    "reviewed_outputs_untouched": true,
+    "reviewed_manifest_untouched": true
+  },
+  "note": "The timestamp establishes a post-manifest modification, but does not establish who changed the input. The candidate changes are preserved for editorial review and require a new blind revision if adopted."
+}

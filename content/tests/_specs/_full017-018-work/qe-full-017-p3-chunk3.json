@@ -1,0 +1,89 @@
+[
+  {
+    "en": "W1: I'd like to move tomorrow's induction session to the training room. The reception area will be busy with contractors.\nM: The training room is booked until eleven, but the demonstration room is free all morning.\nW2: That room has only eight chairs. We're expecting twelve new employees.\nW1: Let's borrow four chairs from the staff lounge and use it. I'll update the invitation.",
+    "vi": "W1: Tôi muốn chuyển buổi hướng dẫn nhân viên mới ngày mai sang phòng đào tạo. Khu lễ tân sẽ đông nhà thầu.\nM: Phòng đào tạo được đặt đến mười một giờ, nhưng phòng trình diễn trống cả sáng.\nW2: Phòng đó chỉ có tám ghế. Ta dự kiến mười hai nhân viên mới.\nW1: Hãy mượn bốn ghế từ phòng nghỉ nhân viên và dùng phòng đó. Tôi sẽ cập nhật thư mời.",
+    "items": [
+      {
+        "stem": [
+          "What is scheduled for tomorrow?",
+          "Ngày mai dự kiến có gì?"
+        ],
+        "opts": [
+          [
+            "An orientation for new staff",
+            "Buổi hướng dẫn nhân viên mới"
+          ],
+          [
+            "An inspection by contractors",
+            "Buổi kiểm tra của nhà thầu"
+          ],
+          [
+            "A furniture delivery",
+            "Giao đồ nội thất"
+          ],
+          [
+            "A reception-area renovation",
+            "Cải tạo khu lễ tân"
+          ]
+        ],
+        "ex": "Đó là buổi hướng dẫn nhân viên mới.",
+        "tag": "detail",
+        "eng": "The session is an employee induction."
+      },
+      {
+        "stem": [
+          "What difficulty does the second woman mention?",
+          "Người phụ nữ thứ hai nêu khó khăn gì?"
+        ],
+        "opts": [
+          [
+            "There are too few seats.",
+            "Có quá ít chỗ ngồi."
+          ],
+          [
+            "The room has no projector.",
+            "Phòng không có máy chiếu."
+          ],
+          [
+            "The invitation was sent too late.",
+            "Thư mời được gửi quá muộn."
+          ],
+          [
+            "The session overlaps with lunch.",
+            "Buổi học trùng giờ trưa."
+          ]
+        ],
+        "ex": "Chỉ có tám ghế cho mười hai người.",
+        "tag": "detail",
+        "eng": "Only eight chairs are available for twelve people."
+      },
+      {
+        "stem": [
+          "What will the first woman change?",
+          "Người phụ nữ thứ nhất sẽ thay đổi gì?"
+        ],
+        "opts": [
+          [
+            "The information in an invitation",
+            "Thông tin trong thư mời"
+          ],
+          [
+            "The number of new employees",
+            "Số nhân viên mới"
+          ],
+          [
+            "The contractor's schedule",
+            "Lịch của nhà thầu"
+          ],
+          [
+            "The training room furniture",
+            "Nội thất phòng đào tạo"
+          ]
+        ],
+        "ex": "Cô sẽ cập nhật thư mời về việc đổi phòng.",
+        "tag": "inference",
+        "eng": "She will update the invitation with the room change."
+      }
+    ]
+  }
+]

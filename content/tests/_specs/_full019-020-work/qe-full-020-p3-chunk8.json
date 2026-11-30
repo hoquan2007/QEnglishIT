@@ -1,0 +1,93 @@
+[
+  {
+    "en": "M: I've been assigned to pick up a batch of ceramic samples at the regional testing centre on Friday. Their reception closes at four, but our morning briefing won't finish until ten thirty.\nW: The company coach timetable has changed this month. Allow fifteen minutes to walk from the terminal to the centre, and the samples will take about twenty minutes to sign out.\nM: I also need to be back at headquarters by five for a client call. Could you show me the return coach times?\nW: Certainly. You can choose a service that gets you back in time without rushing the collection.",
+    "vi": "M: Tôi được giao nhận lô mẫu gốm tại trung tâm kiểm định vùng thứ Sáu. Lễ tân đóng lúc bốn giờ, nhưng buổi phổ biến sáng kết thúc lúc 10:30.\nW: Lịch xe khách công ty đổi tháng này. Dành mười lăm phút đi bộ từ bến tới trung tâm, và ký nhận mẫu mất khoảng hai mươi phút.\nM: Tôi cũng cần về trụ sở trước năm giờ để gọi khách. Bạn cho xem giờ xe về nhé?\nW: Được. Bạn có thể chọn chuyến về kịp mà không phải vội nhận mẫu.",
+    "items": [
+      {
+        "stem": [
+          "What is the purpose of the man's trip?",
+          "Mục đích chuyến đi của người đàn ông?"
+        ],
+        "opts": [
+          [
+            "To collect tested ceramic samples",
+            "Nhận mẫu gốm đã kiểm định"
+          ],
+          [
+            "To attend a regional sales presentation",
+            "Dự thuyết trình bán hàng vùng"
+          ],
+          [
+            "To inspect a coach terminal",
+            "Kiểm tra bến xe khách"
+          ],
+          [
+            "To deliver equipment for calibration",
+            "Giao thiết bị hiệu chuẩn"
+          ]
+        ],
+        "ex": "Ông được giao nhận mẫu gốm tại trung tâm kiểm định.",
+        "tag": "detail",
+        "eng": "He is assigned to pick up ceramic samples at the testing centre."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which service allows the man to complete the collection and return before his call?",
+          "Xem bảng. Chuyến nào cho phép nhận mẫu và về trước cuộc gọi?"
+        ],
+        "opts": [
+          [
+            "Service Cedar",
+            "Chuyến Cedar"
+          ],
+          [
+            "Service Birch",
+            "Chuyến Birch"
+          ],
+          [
+            "Service Aspen",
+            "Chuyến Aspen"
+          ],
+          [
+            "Service Elm",
+            "Chuyến Elm"
+          ]
+        ],
+        "ex": "Cedar đi sau buổi phổ biến, có 100 phút tại khu bến để đi bộ và nhận mẫu, và về lúc 16:40.",
+        "tag": "graphic",
+        "eng": "Cedar leaves after the briefing, allows 100 minutes at the terminal area for walking and collection, and returns at 4:40."
+      },
+      {
+        "stem": [
+          "How long does the collection itself take?",
+          "Việc ký nhận mẫu mất bao lâu?"
+        ],
+        "opts": [
+          [
+            "About twenty minutes",
+            "Khoảng hai mươi phút"
+          ],
+          [
+            "About fifteen minutes",
+            "Khoảng mười lăm phút"
+          ],
+          [
+            "About forty minutes",
+            "Khoảng bốn mươi phút"
+          ],
+          [
+            "About an hour",
+            "Khoảng một giờ"
+          ]
+        ],
+        "ex": "Người phụ nữ nêu hai mươi phút để ký nhận.",
+        "tag": "detail",
+        "eng": "The woman specifies twenty minutes to sign out the samples."
+      }
+    ],
+    "graphic": [
+      "| Service | HQ departure | Terminal arrival | Terminal departure | HQ return |\n|---|---|---|---|---|\n| Aspen | 10:00 | 11:15 | 13:00 | 14:15 |\n| Birch | 11:00 | 12:15 | 12:55 | 14:10 |\n| Cedar | 12:30 | 13:45 | 15:25 | 16:40 |\n| Elm | 14:30 | 15:45 | 17:00 | 18:15 |",
+      "| Chuyến | Rời trụ sở | Đến bến | Rời bến | Về trụ sở |\n|---|---|---|---|---|\n| Aspen | 10:00 | 11:15 | 13:00 | 14:15 |\n| Birch | 11:00 | 12:15 | 12:55 | 14:10 |\n| Cedar | 12:30 | 13:45 | 15:25 | 16:40 |\n| Elm | 14:30 | 15:45 | 17:00 | 18:15 |"
+    ]
+  }
+]

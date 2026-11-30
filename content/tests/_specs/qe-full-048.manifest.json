@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-048",
+  "exam_type": "toeic_full",
+  "level": "850",
+  "difficulty": 4,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full048-p12.txt",
+        "sha256": "2e6be755d3ed6b115215048f81f282fe5d498d793977d6960b19b1b785301316"
+      },
+      {
+        "path": "content/tests/_specs/_full048-p3.txt",
+        "sha256": "f1339d0fde2b2274e7e02b081b37177bf15dac954f8ff3c0c8f1c3b861f35ad3"
+      },
+      {
+        "path": "content/tests/_specs/_full048-p4.txt",
+        "sha256": "605a5e4230363c062d69aa4002ee15d532f0013c038635ba5088cdcdcc5f3b73"
+      },
+      {
+        "path": "content/tests/_specs/_full048-p5.txt",
+        "sha256": "95e8b6688f65c8cb6d726083105f540ee7107bf11b360c7fa3cbb066d00125b1"
+      },
+      {
+        "path": "content/tests/_specs/_full048-p6.txt",
+        "sha256": "a253429eb23baafa56383d7d09038eea12c9f3a71fbe5f08279b2ff9395ec295"
+      },
+      {
+        "path": "content/tests/_specs/_full048-p7a.txt",
+        "sha256": "90c99ec6b8c1a044e80be30e065443980cac5c719d83bcb9cbb228d319d54326"
+      },
+      {
+        "path": "content/tests/_specs/_full048-p7b.txt",
+        "sha256": "af0eaeaf5c3845e366fac4425db63c32fa3c6d3aefaff5b6654b73b860ca0e3d"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.97,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "lanyard sorting",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "terminal queue",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "gala glassware",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "poolside loungers",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "city plaza guide",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "interpreter booth",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "keynote slides",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "delegate arrival",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "awards luncheon cover",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "shuttle cancellation",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "session choice",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "itinerary copies",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "banquet date",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "harbor cruise count",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "claim deadline",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "late checkout",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "atrium demo",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "speaker transport",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "registration opening",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "retreat hotel",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "airport transfer time",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "trade fair transport",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "ceremony finish",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "boardroom booking",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "afternoon talk",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "luggage storage",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "badge holders",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "window seats",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "locked exhibit hall",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "interpreter floor plan",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "suite upgrade",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "suite downgrade",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "keynote arrival",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "missing suitcase",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "booth crate customs hold",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "summit hotel choice",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "rail fare claim",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "banner position",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "copier lease",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "dinner reservation request",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "gala photographs license",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "workshop room allocation",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "visa invitation letters",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "outdated orientation handout",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "keynote slot reshuffle",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "convention shuttle correction",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "banquet capacity voicemail",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "airport car rental counter",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "exhibition floor plan revision",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "vineyard excursion welcome",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "linen supplier changeover",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "breakout room allocation",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "delayed baggage hotline",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "conference travel claims",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "email about summit arrival",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "memo about a trade expo stand",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "letter about a double booking",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "article about a hospitality academy",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "resort road resurfacing notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "speaker session email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "awards dinner team chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "railway station hotel article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "convention hall booking confirmation",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "retreat transfer query letter",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "walled garden venue page",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "congress staffing memo",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "harbour heritage walk guide",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "travel trade day programme",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "retreat rates and meeting enquiry",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "flight itinerary and schedule change",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "group room block terms and revision",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "expo sessions, enquiry and room update",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "highland coach tour booking",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    44,
+    62,
+    74,
+    92
+  ],
+  "photo_scenes": [
+    "A volunteer at a long table is arranging name badges in alphabetical rows. Boxes of lanyards sit open at one end of the table, and a banner stand is folded against the wall behind her.",
+    "Travelers with rolling suitcases stand in a single line in front of an airline counter. An agent behind the counter is looking at a monitor, and a luggage scale sits on the floor beside the counter.",
+    "A waiter in a black vest is placing a wine glass beside a plate on a round table covered with a white cloth. Several identical tables in the room have already been set.",
+    "Rows of lounge chairs face a swimming pool. A folded towel lies on each chair, and a large umbrella is closed beside the nearest row. Nobody is in the water.",
+    "A guide holding a small flag above her head walks across a stone plaza, and a group of visitors with cameras follows her. A fountain stands in the background.",
+    "Two people wearing headsets sit side by side in a glass-fronted booth at the back of a lecture hall. Each has a microphone and a laptop in front of them, and the rows of seats in the hall are empty."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-048-listening.json",
+      "sha256": "be7cdd3c315ce27c6fd1bc2b755cf121f2ec6e3d4a048fb3ba243179c8017549"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-048-reading.json",
+      "sha256": "223972e9d2da08372b565cfa3b5d424831e1ca948cdbaae4862c28bc1c6b6fa8"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-048.blind.json",
+  "blind_pack_sha256": "3fdf0182b8a39a783de8f6e6a4a8c8923b2eb843f7b05450de7b021c6448cdff",
+  "revision": "34d0c47701e4c65d3762d77c6829bf6d5d753143fc0e8f5a7b0cccc9ca27f904",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 25405,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

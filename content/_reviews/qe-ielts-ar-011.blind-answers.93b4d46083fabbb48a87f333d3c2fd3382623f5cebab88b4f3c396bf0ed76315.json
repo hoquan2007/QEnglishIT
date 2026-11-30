@@ -1,0 +1,110 @@
+{
+  "slug": "qe-ielts-ar-011",
+  "revision": "93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315",
+  "blind_sha256": "a53cbbd4220e8b4c08914baa8ea5380b9592fbdb56dbf1f44aab573f84098f57",
+  "reviewer": "independent blind reviewer",
+  "verdict": "PASS_WITH_RUBRIC_CHECK",
+  "answers": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "T",
+    "6": "NG",
+    "7": "T",
+    "8": "mesh",
+    "9": "slope",
+    "10": "valves",
+    "11": "coloured marks",
+    "12": "platform",
+    "13": "days",
+    "14": "D",
+    "15": "B",
+    "16": "G",
+    "17": "A",
+    "18": "E",
+    "19": "metal shutters",
+    "20": "measuring tape",
+    "21": "field notes",
+    "22": "glossary",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "B",
+    "27": "D",
+    "28": "B",
+    "29": "F",
+    "30": "C",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "NG",
+    "36": "N",
+    "37": "B",
+    "38": "D",
+    "39": "A",
+    "40": "C"
+  },
+  "accepted_variants": {
+    "11": [
+      "coloured marks",
+      "marks",
+      "colored marks"
+    ],
+    "19": [
+      "metal shutters",
+      "shutters"
+    ],
+    "20": [
+      "measuring tape",
+      "tape"
+    ],
+    "21": [
+      "field notes",
+      "notes"
+    ],
+    "22": [
+      "glossary",
+      "small glossary",
+      "a glossary"
+    ]
+  },
+  "findings": [
+    {
+      "question": 11,
+      "severity": "minor",
+      "issue": "Both marks and coloured marks fit the sentence and the two-word limit; colored marks is the standard US spelling.",
+      "evidence": "Coloured marks on a scale behind the tube indicated approximate volumes."
+    },
+    {
+      "question": 19,
+      "severity": "minor",
+      "issue": "Shutters alone and metal shutters both directly identify the objects raised.",
+      "evidence": "traders wheeled crates across the floor and raised their metal shutters."
+    },
+    {
+      "question": 20,
+      "severity": "minor",
+      "issue": "Measuring tape is the precise answer; tape is a possible contextual shorthand within the word limit. Consider accepting it rather than rejecting a correct referent.",
+      "evidence": "used a measuring tape to maintain a consistent height above the floor."
+    },
+    {
+      "question": 21,
+      "severity": "minor",
+      "issue": "Notes is a valid shorter reference to field notes; the passage also calls them the notes.",
+      "evidence": "The team introduced field notes to accompany every recording."
+    },
+    {
+      "question": 22,
+      "severity": "minor",
+      "issue": "Both glossary and small glossary answer the question within the limit; a glossary is another natural two-word answer if the article is permitted.",
+      "evidence": "The group also provided a small glossary explaining technical terms used in the catalogue."
+    }
+  ],
+  "notes": [
+    "All 40 questions solved independently from the supplied blind passage and options. Closed questions have one best answer; no material ambiguity identified.",
+    "Open-response alternatives are recommendations based on blind evidence; actual accepted-answer configuration was not inspected. For Q22, a glossary is also natural, although a small glossary would exceed the two-word limit.",
+    "No author key or source, grading or database access."
+  ]
+}

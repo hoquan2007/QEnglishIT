@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M1: The electricity contractor has confirmed that the meter replacement will take place next Friday.\nW: That's when our accounts team is running its month-end processing. Even a short interruption could cause problems.\nM2: The contractor can start at six in the evening. The accounts team should be finished by then, provided the reconciliations go as planned.\nW: I'll confirm their expected completion time before we accept the later slot.",
+    "vi": "M1: Nhà thầu điện xác nhận thay đồng hồ vào thứ Sáu tới.\nW: Đó là lúc phòng kế toán xử lý cuối tháng. Gián đoạn ngắn cũng có thể gây vấn đề.\nM2: Nhà thầu có thể bắt đầu sáu giờ tối. Kế toán nên xong lúc đó, nếu đối chiếu đúng kế hoạch.\nW: Tôi sẽ xác nhận giờ hoàn thành dự kiến trước khi chấp nhận khung muộn.",
+    "items": [
+      {
+        "stem": [
+          "What work is scheduled?",
+          "Công việc nào đã được lên lịch?"
+        ],
+        "opts": [
+          [
+            "Replacing an electricity meter",
+            "Thay đồng hồ điện"
+          ],
+          [
+            "Installing accounting software",
+            "Cài phần mềm kế toán"
+          ],
+          [
+            "Moving an accounts office",
+            "Chuyển văn phòng kế toán"
+          ],
+          [
+            "Testing a backup server",
+            "Thử máy chủ dự phòng"
+          ]
+        ],
+        "ex": "Nhà thầu xác nhận thay đồng hồ.",
+        "tag": "detail",
+        "eng": "The contractor confirmed meter replacement."
+      },
+      {
+        "stem": [
+          "What is the woman's concern?",
+          "Cô lo điều gì?"
+        ],
+        "opts": [
+          [
+            "A power interruption might disrupt financial processing.",
+            "Mất điện có thể làm gián đoạn xử lý tài chính."
+          ],
+          [
+            "The contractor will charge for evening work.",
+            "Nhà thầu tính phí làm tối."
+          ],
+          [
+            "The meter is unsuitable for the building.",
+            "Đồng hồ không phù hợp tòa nhà."
+          ],
+          [
+            "The accounts team has missed a deadline.",
+            "Kế toán đã lỡ hạn."
+          ]
+        ],
+        "ex": "Xử lý cuối tháng có thể bị gián đoạn.",
+        "tag": "inference",
+        "eng": "Month-end processing could be interrupted."
+      },
+      {
+        "stem": [
+          "What will she do before accepting the proposed time?",
+          "Cô sẽ làm gì trước khi chấp nhận giờ đề xuất?"
+        ],
+        "opts": [
+          [
+            "Check when the accounts team expects to finish.",
+            "Kiểm tra khi nào kế toán dự kiến xong."
+          ],
+          [
+            "Ask the contractor to issue a new invoice.",
+            "Yêu cầu nhà thầu cấp hóa đơn mới."
+          ],
+          [
+            "Arrange a backup meter.",
+            "Thu xếp đồng hồ dự phòng."
+          ],
+          [
+            "Move the reconciliations to another day.",
+            "Chuyển việc đối chiếu sang ngày khác."
+          ]
+        ],
+        "ex": "Cô sẽ xác nhận giờ xong của nhóm trước.",
+        "tag": "detail",
+        "eng": "She will confirm the team's completion time first."
+      }
+    ]
+  }
+]

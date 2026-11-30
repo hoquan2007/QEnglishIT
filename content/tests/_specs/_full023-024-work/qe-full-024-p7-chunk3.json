@@ -1,0 +1,284 @@
+[
+  {
+    "en": "E-MAIL\nTo: Karim Voss\nFrom: Tessa Lin, Bracken Conference Centre\nSubject: Your booking on 19 September\nYour reservation for the Linden Room is confirmed for 9 A.M. to 1 P.M. The room has fixed theatre seating for 40. A projector is included, but microphones must be rented separately. If you require refreshments, submit the attached order form by 12 September. We can provide access from 8:30 A.M. for setup.\n\nREPLY\nDear Ms. Lin,\nThank you. Our attendance has increased to 38 and we need two microphones for the panel discussion. Please add them to our booking. I have completed the refreshments form for 38 people and attached it to this message. Could we also use a table at the entrance for registration? We will arrive at 8:30 to arrange our materials. — Karim Voss",
+    "vi": "EMAIL\nGửi: Karim Voss\nTừ: Tessa Lin, Trung tâm hội nghị Bracken\nChủ đề: Đặt chỗ ngày 19/9\nXác nhận phòng Linden từ 9 giờ sáng đến 1 giờ chiều. Phòng có 40 ghế cố định kiểu rạp. Có máy chiếu, nhưng micro thuê riêng. Nếu cần đồ ăn nhẹ, nộp mẫu đính kèm trước hoặc vào 12/9. Có thể vào từ 8:30 để chuẩn bị.\n\nPHẢN HỒI\nKính gửi bà Lin,\nCảm ơn. Số người tăng lên 38 và cần hai micro cho thảo luận nhóm. Vui lòng thêm vào đặt chỗ. Tôi đã điền mẫu đồ ăn nhẹ cho 38 người và đính kèm. Chúng tôi có thể dùng bàn ở lối vào để đăng ký không? Chúng tôi đến 8:30 để sắp xếp tài liệu. — Karim Voss",
+    "items": [
+      {
+        "stem": [
+          "What is included in the original room reservation?",
+          "Đặt phòng ban đầu bao gồm gì?"
+        ],
+        "opts": [
+          [
+            "A projector",
+            "Máy chiếu"
+          ],
+          [
+            "Two microphones",
+            "Hai micro"
+          ],
+          [
+            "A registration table",
+            "Bàn đăng ký"
+          ],
+          [
+            "Refreshments for 40 guests",
+            "Đồ ăn nhẹ cho 40 khách"
+          ]
+        ],
+        "ex": "Xác nhận nêu có máy chiếu.",
+        "tag": "detail",
+        "eng": "The confirmation states that a projector is included."
+      },
+      {
+        "stem": [
+          "What is suggested about the increased attendance?",
+          "Có thể suy ra gì về số người tăng?"
+        ],
+        "opts": [
+          [
+            "It remains within the room's seating capacity.",
+            "Vẫn trong sức chứa phòng."
+          ],
+          [
+            "It requires a different seating arrangement.",
+            "Cần đổi cách xếp ghế."
+          ],
+          [
+            "It exceeds the room's capacity by two.",
+            "Vượt sức chứa hai người."
+          ],
+          [
+            "It requires an extension of the booking time.",
+            "Cần kéo dài giờ đặt."
+          ]
+        ],
+        "ex": "Phòng chứa 40, số người là 38.",
+        "tag": "cross-text",
+        "eng": "The room seats 40 and attendance is 38."
+      },
+      {
+        "stem": [
+          "What did Mr. Voss attach?",
+          "Ông Voss đính kèm gì?"
+        ],
+        "opts": [
+          [
+            "A completed refreshments order",
+            "Đơn đặt đồ ăn nhẹ đã điền"
+          ],
+          [
+            "A list of panel speakers",
+            "Danh sách diễn giả"
+          ],
+          [
+            "A map of the venue",
+            "Bản đồ địa điểm"
+          ],
+          [
+            "A revised invoice",
+            "Hóa đơn sửa đổi"
+          ]
+        ],
+        "ex": "Ông nói đính kèm mẫu đồ ăn nhẹ.",
+        "tag": "detail",
+        "eng": "He says he attached the refreshments form."
+      },
+      {
+        "stem": [
+          "Which request in the reply remains unconfirmed?",
+          "Yêu cầu nào trong thư trả lời chưa được xác nhận?"
+        ],
+        "opts": [
+          [
+            "Use of a registration table",
+            "Dùng bàn đăng ký"
+          ],
+          [
+            "Access at 8:30 A.M.",
+            "Vào lúc 8:30 sáng"
+          ],
+          [
+            "Use of the Linden Room",
+            "Dùng phòng Linden"
+          ],
+          [
+            "Use of a projector",
+            "Dùng máy chiếu"
+          ]
+        ],
+        "ex": "Trung tâm xác nhận các sắp xếp khác nhưng chưa đề cập bàn.",
+        "tag": "cross-text",
+        "eng": "The centre confirmed the other arrangements but has not addressed the table."
+      },
+      {
+        "stem": [
+          "When will the organiser arrive?",
+          "Người tổ chức đến lúc nào?"
+        ],
+        "opts": [
+          [
+            "8:30 A.M.",
+            "8:30 sáng"
+          ],
+          [
+            "9:00 A.M.",
+            "9 giờ sáng"
+          ],
+          [
+            "12:00 P.M.",
+            "12 giờ trưa"
+          ],
+          [
+            "1:00 P.M.",
+            "1 giờ chiều"
+          ]
+        ],
+        "ex": "Karim chấp nhận giờ chuẩn bị 8:30.",
+        "tag": "detail",
+        "eng": "Karim accepts the offered setup time of 8:30."
+      }
+    ]
+  },
+  {
+    "en": "CATALOGUE — Selwyn Office Fixtures\nModel Lark: width 80 cm, two drawers, $160\nModel Finch: width 100 cm, three drawers, $210\nModel Heron: width 120 cm, three drawers, $245\nAll prices exclude delivery. Orders of three or more units qualify for free delivery within the city. Assembly costs $25 per unit. Orders are usually dispatched within five business days.\n\nE-MAIL\nTo: Selwyn Office Fixtures\nFrom: Noreen Pike, Hamber Records\nWe have a 105-centimetre space beside each of our four filing stations. We need a cabinet with three drawers for each station. Please quote for four suitable cabinets including assembly. Our premises are within the city boundary. If payment is made today, could you confirm whether dispatch by next Wednesday is possible?",
+    "vi": "DANH MỤC — Selwyn Office Fixtures\nMẫu Lark: rộng 80 cm, hai ngăn, $160\nMẫu Finch: rộng 100 cm, ba ngăn, $210\nMẫu Heron: rộng 120 cm, ba ngăn, $245\nGiá chưa gồm giao. Đơn từ ba chiếc được giao miễn phí trong thành phố. Lắp ráp $25/chiếc. Thường gửi trong năm ngày làm việc.\n\nEMAIL\nGửi: Selwyn Office Fixtures\nTừ: Noreen Pike, Hamber Records\nCó khoảng trống 105 cm cạnh mỗi trong bốn trạm lưu hồ sơ. Cần tủ ba ngăn cho mỗi trạm. Báo giá bốn tủ phù hợp gồm lắp ráp. Cơ sở nằm trong thành phố. Nếu thanh toán hôm nay, xác nhận có thể gửi trước hoặc vào thứ Tư tới không?",
+    "items": [
+      {
+        "stem": [
+          "Which cabinet meets Ms. Pike's requirements?",
+          "Tủ nào đáp ứng yêu cầu bà Pike?"
+        ],
+        "opts": [
+          [
+            "Finch",
+            "Finch"
+          ],
+          [
+            "Lark",
+            "Lark"
+          ],
+          [
+            "Heron",
+            "Heron"
+          ],
+          [
+            "Either Lark or Heron",
+            "Lark hoặc Heron"
+          ]
+        ],
+        "ex": "Chỉ Finch có ba ngăn và vừa chỗ 105 cm.",
+        "tag": "cross-text",
+        "eng": "Only Finch has three drawers and fits the 105-centimetre space."
+      },
+      {
+        "stem": [
+          "How much would the four suitable cabinets cost before assembly?",
+          "Bốn tủ phù hợp giá bao nhiêu trước lắp ráp?"
+        ],
+        "opts": [
+          [
+            "$840",
+            "$840"
+          ],
+          [
+            "$640",
+            "$640"
+          ],
+          [
+            "$940",
+            "$940"
+          ],
+          [
+            "$980",
+            "$980"
+          ]
+        ],
+        "ex": "Bốn tủ Finch giá bốn lần $210.",
+        "tag": "cross-text",
+        "eng": "Four Finch cabinets cost four times $210."
+      },
+      {
+        "stem": [
+          "What is the total cost of assembly?",
+          "Tổng phí lắp là bao nhiêu?"
+        ],
+        "opts": [
+          [
+            "$100",
+            "$100"
+          ],
+          [
+            "$25",
+            "$25"
+          ],
+          [
+            "$75",
+            "$75"
+          ],
+          [
+            "$125",
+            "$125"
+          ]
+        ],
+        "ex": "Lắp $25 mỗi chiếc cho bốn chiếc.",
+        "tag": "cross-text",
+        "eng": "Assembly costs $25 per unit for four units."
+      },
+      {
+        "stem": [
+          "Why does Ms. Pike mention the city boundary?",
+          "Vì sao bà Pike đề cập ranh giới thành phố?"
+        ],
+        "opts": [
+          [
+            "To indicate eligibility for free delivery",
+            "Chỉ đủ điều kiện giao miễn phí"
+          ],
+          [
+            "To request an expedited assembly service",
+            "Yêu cầu lắp nhanh"
+          ],
+          [
+            "To ask for a local collection address",
+            "Xin địa chỉ nhận hàng địa phương"
+          ],
+          [
+            "To confirm the available cabinet dimensions",
+            "Xác nhận kích thước tủ"
+          ]
+        ],
+        "ex": "Bốn chiếc trong thành phố đủ điều kiện giao miễn phí.",
+        "tag": "inference",
+        "eng": "Four units within the city qualify for free delivery."
+      },
+      {
+        "stem": [
+          "What does Ms. Pike want the supplier to confirm?",
+          "Bà Pike muốn nhà cung cấp xác nhận gì?"
+        ],
+        "opts": [
+          [
+            "Whether the order can be dispatched by a particular day",
+            "Có thể gửi đơn trước hoặc vào ngày cụ thể không"
+          ],
+          [
+            "Whether the catalogue prices include tax",
+            "Giá danh mục gồm thuế không"
+          ],
+          [
+            "Whether cabinets can be made narrower",
+            "Có thể làm tủ hẹp hơn không"
+          ],
+          [
+            "Whether payment can be made in instalments",
+            "Có thể trả góp không"
+          ]
+        ],
+        "ex": "Bà yêu cầu xác nhận gửi trước hoặc vào thứ Tư tới.",
+        "tag": "detail",
+        "eng": "She requests confirmation of dispatch by next Wednesday."
+      }
+    ]
+  }
+]

@@ -1,0 +1,437 @@
+[
+  {
+    "en": "MORROW BIKE COURIERS — Service update\nOur weekday collection window for express deliveries has been extended from 3 P.M. to 4:30 P.M. Parcels collected after 3 P.M. will still reach addresses within the central district by 6 P.M. On the outskirts, delivery by 6 P.M. is available only for parcels collected before 3 P.M. The standard overnight service is unaffected. Customers can enter a destination postcode on our booking page to check which zone applies.",
+    "vi": "MORROW BIKE COURIERS — Cập nhật dịch vụ\nKhung lấy hàng ngày thường cho giao nhanh kéo dài từ 3 giờ đến 4:30 chiều. Gói lấy sau 3 giờ vẫn đến địa chỉ trung tâm trước 6 giờ. Ở ngoại ô, giao trước 6 giờ chỉ dành cho gói lấy trước 3 giờ. Dịch vụ qua đêm thường không thay đổi. Khách nhập mã bưu chính đích trên trang đặt để xem khu vực.",
+    "items": [
+      {
+        "stem": [
+          "What has changed for express deliveries?",
+          "Giao nhanh thay đổi điều gì?"
+        ],
+        "opts": [
+          [
+            "The collection deadline is later.",
+            "Hạn lấy hàng muộn hơn."
+          ],
+          [
+            "The maximum parcel weight is higher.",
+            "Khối lượng tối đa cao hơn."
+          ],
+          [
+            "The delivery area is larger.",
+            "Khu vực giao rộng hơn."
+          ],
+          [
+            "The overnight fee is lower.",
+            "Phí qua đêm thấp hơn."
+          ]
+        ],
+        "ex": "Khung lấy kéo dài đến 4:30 thay 3 giờ.",
+        "tag": "detail",
+        "eng": "The collection window now extends to 4:30 instead of 3."
+      },
+      {
+        "stem": [
+          "A parcel collected at 3:45 P.M. is guaranteed delivery by 6 P.M. to which area?",
+          "Gói lấy 3:45 chiều được bảo đảm giao trước 6 giờ ở khu nào?"
+        ],
+        "opts": [
+          [
+            "The central district",
+            "Khu trung tâm"
+          ],
+          [
+            "All suburban addresses",
+            "Mọi địa chỉ ngoại ô"
+          ],
+          [
+            "Any area with an overnight service",
+            "Mọi nơi có dịch vụ qua đêm"
+          ],
+          [
+            "Addresses outside the city only",
+            "Chỉ địa chỉ ngoài thành phố"
+          ]
+        ],
+        "ex": "Khung lấy muộn chỉ bảo đảm đến trong tối ở trung tâm.",
+        "tag": "inference",
+        "eng": "The later collection window guarantees same-evening arrival only centrally."
+      },
+      {
+        "stem": [
+          "How can customers determine their delivery zone?",
+          "Khách xác định khu giao bằng cách nào?"
+        ],
+        "opts": [
+          [
+            "Enter the destination postcode online.",
+            "Nhập mã bưu chính đích trực tuyến."
+          ],
+          [
+            "Ask a courier at collection.",
+            "Hỏi người giao lúc lấy."
+          ],
+          [
+            "Check the parcel's weight.",
+            "Kiểm tra cân nặng gói."
+          ],
+          [
+            "Request a printed map by post.",
+            "Xin bản đồ giấy qua thư."
+          ]
+        ],
+        "ex": "Trang đặt nhận mã bưu chính để kiểm tra khu.",
+        "tag": "detail",
+        "eng": "The booking page accepts destination postcodes for zone checks."
+      }
+    ]
+  },
+  {
+    "en": "To: Ingrid Tal, Purchasing\nFrom: Ben Obasi, Workshop Manager\nSubject: Replacement bench vices\nWe received six vices from Carrin Tools on Monday. Two have handles that cannot turn freely. The supplier's representative suggested that we lubricate them, but our technicians found that the shafts were bent during shipment. Carrin has agreed to send replacement units without charge and asked us to retain the damaged ones until its carrier collects them next week. Please cancel the separate repair order that you placed with our local machinist yesterday.",
+    "vi": "Gửi: Ingrid Tal, Mua hàng\nTừ: Ben Obasi, Quản lý xưởng\nChủ đề: Ê tô thay thế\nThứ Hai nhận sáu ê tô từ Carrin Tools. Hai chiếc có tay quay không xoay tự do. Đại diện nhà cung cấp đề nghị bôi trơn nhưng kỹ thuật viên phát hiện trục cong khi vận chuyển. Carrin đồng ý gửi hàng thay miễn phí và yêu cầu giữ hàng hỏng đến khi bên vận chuyển lấy tuần tới. Hủy đơn sửa riêng đã đặt với thợ cơ khí địa phương hôm qua.",
+    "items": [
+      {
+        "stem": [
+          "What is wrong with two of the vices?",
+          "Hai ê tô gặp lỗi gì?"
+        ],
+        "opts": [
+          [
+            "Their shafts are bent.",
+            "Trục bị cong."
+          ],
+          [
+            "Their mounting plates are missing.",
+            "Thiếu tấm lắp."
+          ],
+          [
+            "Their jaws are too narrow.",
+            "Ngàm quá hẹp."
+          ],
+          [
+            "Their labels are incorrect.",
+            "Nhãn sai."
+          ]
+        ],
+        "ex": "Kỹ thuật viên thấy trục cong khiến tay quay không xoay tự do.",
+        "tag": "detail",
+        "eng": "The technicians found bent shafts, which prevent free rotation."
+      },
+      {
+        "stem": [
+          "Why does Ben ask Ingrid to cancel an order?",
+          "Tại sao Ben yêu cầu Ingrid hủy đơn?"
+        ],
+        "opts": [
+          [
+            "The supplier will replace the defective items.",
+            "Nhà cung cấp sẽ thay hàng lỗi."
+          ],
+          [
+            "The workshop no longer needs any vices.",
+            "Xưởng không còn cần ê tô."
+          ],
+          [
+            "The machinist has increased the repair fee.",
+            "Thợ tăng phí sửa."
+          ],
+          [
+            "The shipment was delivered to another branch.",
+            "Lô giao đến chi nhánh khác."
+          ]
+        ],
+        "ex": "Hàng thay miễn phí khiến sửa riêng không cần thiết.",
+        "tag": "inference",
+        "eng": "Free replacements make the separate repair unnecessary."
+      },
+      {
+        "stem": [
+          "What should happen to the defective units until next week?",
+          "Hàng lỗi cần xử lý ra sao đến tuần tới?"
+        ],
+        "opts": [
+          [
+            "Keep them for collection.",
+            "Giữ để bên vận chuyển lấy."
+          ],
+          [
+            "Send them to the local machinist.",
+            "Gửi thợ địa phương."
+          ],
+          [
+            "Disassemble them for spare parts.",
+            "Tháo lấy linh kiện."
+          ],
+          [
+            "Return them by express post today.",
+            "Gửi trả nhanh hôm nay."
+          ]
+        ],
+        "ex": "Carrin yêu cầu xưởng giữ hàng cho bên vận chuyển.",
+        "tag": "detail",
+        "eng": "Carrin asked the workshop to retain the units for its carrier."
+      }
+    ]
+  },
+  {
+    "en": "COVE DISTRICT LIBRARY — Digital preservation sessions\nFree sessions for residents who wish to digitise family documents are offered on the first Wednesday of each month. Participants may bring up to twenty loose sheets or photographs. Bound books cannot be processed using the available scanner. A staff member will demonstrate file naming and show participants how to copy their scans to a personal storage device. The library does not keep copies. Reserve a 30-minute slot through the information desk.",
+    "vi": "THƯ VIỆN QUẬN COVE — Buổi bảo tồn số\nBuổi miễn phí cho cư dân muốn số hóa tài liệu gia đình vào thứ Tư đầu tháng. Người tham gia mang tối đa hai mươi tờ rời hoặc ảnh. Máy quét hiện có không xử lý sách đóng gáy. Nhân viên hướng dẫn đặt tên tệp và sao chép vào thiết bị lưu trữ cá nhân. Thư viện không giữ bản sao. Đặt khung 30 phút qua bàn thông tin.",
+    "items": [
+      {
+        "stem": [
+          "Who is the announcement intended for?",
+          "Thông báo dành cho ai?"
+        ],
+        "opts": [
+          [
+            "Residents wishing to digitise personal documents",
+            "Cư dân muốn số hóa tài liệu cá nhân"
+          ],
+          [
+            "Researchers applying for access to rare books",
+            "Nhà nghiên cứu xin xem sách hiếm"
+          ],
+          [
+            "Staff learning to maintain scanners",
+            "Nhân viên học bảo trì máy quét"
+          ],
+          [
+            "Publishers submitting new books",
+            "Nhà xuất bản nộp sách mới"
+          ]
+        ],
+        "ex": "Buổi học phục vụ cư dân bảo tồn tài liệu gia đình.",
+        "tag": "purpose",
+        "eng": "The sessions serve residents preserving family documents."
+      },
+      {
+        "stem": [
+          "Which item cannot be processed?",
+          "Vật nào không thể xử lý?"
+        ],
+        "opts": [
+          [
+            "A bound diary",
+            "Nhật ký đóng gáy"
+          ],
+          [
+            "A loose family photograph",
+            "Ảnh gia đình rời"
+          ],
+          [
+            "A single-page certificate",
+            "Chứng chỉ một tờ"
+          ],
+          [
+            "An individual handwritten letter",
+            "Thư viết tay rời"
+          ]
+        ],
+        "ex": "Máy quét hiện có không xử lý sách đóng gáy.",
+        "tag": "inference",
+        "eng": "Bound books cannot be handled by the available scanner."
+      },
+      {
+        "stem": [
+          "What does the library say about scanned files?",
+          "Thư viện nói gì về tệp quét?"
+        ],
+        "opts": [
+          [
+            "It does not retain copies.",
+            "Không giữ bản sao."
+          ],
+          [
+            "It stores them for thirty days.",
+            "Lưu trong ba mươi ngày."
+          ],
+          [
+            "It sends them to a printing company.",
+            "Gửi đến công ty in."
+          ],
+          [
+            "It uploads them to a public archive.",
+            "Tải lên kho công khai."
+          ]
+        ],
+        "ex": "Thông báo nêu rõ thư viện không giữ bản sao.",
+        "tag": "detail",
+        "eng": "The announcement explicitly says the library keeps no copies."
+      }
+    ]
+  },
+  {
+    "en": "REVIEW — Pelton Folding Worktable\nI purchased this table for my small jewellery studio. The assembly took about ten minutes and required no tools. The surface remains stable when I use my engraving machine, and the adjustable feet compensate for the uneven floor. My only criticism is that the folded table cannot stand upright by itself, so I have to lean it against the wall. The manufacturer offers a separate wall bracket, which I intend to order. — J. Farrow",
+    "vi": "ĐÁNH GIÁ — Bàn làm việc gấp Pelton\nTôi mua bàn cho xưởng trang sức nhỏ. Lắp mất khoảng mười phút và không cần dụng cụ. Mặt bàn ổn định khi dùng máy khắc, chân điều chỉnh bù sàn không bằng. Điểm tôi chê duy nhất là bàn gấp không tự đứng thẳng nên phải tựa tường. Nhà sản xuất bán giá đỡ tường riêng, tôi định đặt. — J. Farrow",
+    "items": [
+      {
+        "stem": [
+          "What is the reviewer's occupation most likely related to?",
+          "Nghề của người đánh giá có khả năng liên quan gì?"
+        ],
+        "opts": [
+          [
+            "Jewellery production",
+            "Chế tác trang sức"
+          ],
+          [
+            "Building inspection",
+            "Kiểm tra xây dựng"
+          ],
+          [
+            "Furniture delivery",
+            "Giao đồ nội thất"
+          ],
+          [
+            "Floor restoration",
+            "Phục hồi sàn"
+          ]
+        ],
+        "ex": "Bàn dùng trong xưởng trang sức cùng máy khắc.",
+        "tag": "inference",
+        "eng": "The table is used in a jewellery studio with an engraving machine."
+      },
+      {
+        "stem": [
+          "What does the reviewer praise?",
+          "Người đánh giá khen điều gì?"
+        ],
+        "opts": [
+          [
+            "The table's stability during engraving",
+            "Độ ổn định bàn khi khắc"
+          ],
+          [
+            "The included storage bracket",
+            "Giá đỡ lưu trữ kèm theo"
+          ],
+          [
+            "The ability to stand when folded",
+            "Khả năng tự đứng khi gấp"
+          ],
+          [
+            "The speed of home delivery",
+            "Tốc độ giao đến nhà"
+          ]
+        ],
+        "ex": "Người đánh giá nêu mặt bàn ổn định khi khắc.",
+        "tag": "detail",
+        "eng": "The reviewer says the surface remains stable during engraving."
+      },
+      {
+        "stem": [
+          "The word compensate is closest in meaning to",
+          "Từ compensate gần nghĩa nhất với"
+        ],
+        "opts": [
+          [
+            "make up",
+            "bù đắp"
+          ],
+          [
+            "charge",
+            "tính phí"
+          ],
+          [
+            "inspect",
+            "kiểm tra"
+          ],
+          [
+            "remove",
+            "loại bỏ"
+          ]
+        ],
+        "ex": "Chân điều chỉnh bù cho sàn không bằng.",
+        "tag": "vocabulary-in-context",
+        "eng": "The adjustable feet make up for the uneven floor."
+      }
+    ]
+  },
+  {
+    "en": "NEWS — Alder Fen trail improvements\nThe council has finished replacing the wooden walkways through the northern marsh. The new sections are wider, allowing two wheelchairs to pass each other. An independent accessibility inspection is scheduled for Thursday, and the route will remain closed until the inspection is complete. The southern route, which has a steep gravel path, is open as usual. A printed map identifying the accessible entrance will be available at the visitor kiosk once the northern route reopens.",
+    "vi": "TIN TỨC — Cải thiện đường mòn Alder Fen\nHội đồng đã thay xong lối gỗ qua đầm phía bắc. Đoạn mới rộng hơn cho hai xe lăn đi qua nhau. Kiểm tra tiếp cận độc lập dự kiến thứ Năm và tuyến đóng đến khi kiểm tra xong. Tuyến nam có đường sỏi dốc vẫn mở bình thường. Bản đồ giấy chỉ lối vào tiếp cận có ở quầy khách khi tuyến bắc mở lại.",
+    "items": [
+      {
+        "stem": [
+          "What was the aim of widening the walkways?",
+          "Mở rộng lối đi nhằm mục đích gì?"
+        ],
+        "opts": [
+          [
+            "To allow wheelchair users to pass one another",
+            "Cho người dùng xe lăn đi qua nhau"
+          ],
+          [
+            "To accommodate maintenance trucks",
+            "Cho xe bảo trì đi"
+          ],
+          [
+            "To create space for picnic tables",
+            "Tạo chỗ đặt bàn picnic"
+          ],
+          [
+            "To provide a route for cyclists",
+            "Tạo tuyến cho người đi xe đạp"
+          ]
+        ],
+        "ex": "Đoạn rộng cho hai xe lăn đi qua nhau.",
+        "tag": "detail",
+        "eng": "The wider sections permit two wheelchairs to pass."
+      },
+      {
+        "stem": [
+          "What must happen before the northern route opens?",
+          "Điều gì phải xảy ra trước khi tuyến bắc mở?"
+        ],
+        "opts": [
+          [
+            "An inspection must be completed.",
+            "Hoàn thành kiểm tra."
+          ],
+          [
+            "The southern route must be closed.",
+            "Đóng tuyến nam."
+          ],
+          [
+            "The maps must be mailed to residents.",
+            "Gửi bản đồ cho cư dân."
+          ],
+          [
+            "The gravel path must be resurfaced.",
+            "Lát lại đường sỏi."
+          ]
+        ],
+        "ex": "Tuyến bắc đóng đến khi kiểm tra tiếp cận xong.",
+        "tag": "detail",
+        "eng": "The northern route stays closed until the accessibility inspection ends."
+      },
+      {
+        "stem": [
+          "What is suggested about a visitor arriving before Thursday?",
+          "Khách đến trước thứ Năm có thể suy ra gì?"
+        ],
+        "opts": [
+          [
+            "They can use the southern route.",
+            "Có thể dùng tuyến nam."
+          ],
+          [
+            "They can collect the new printed map.",
+            "Có thể lấy bản đồ giấy mới."
+          ],
+          [
+            "They can join the inspection team.",
+            "Có thể tham gia đội kiểm tra."
+          ],
+          [
+            "They can use the widened northern walkway.",
+            "Có thể dùng lối bắc mở rộng."
+          ]
+        ],
+        "ex": "Tuyến nam mở trong khi tuyến bắc chờ kiểm tra.",
+        "tag": "inference",
+        "eng": "The southern route is open while the northern one awaits inspection."
+      }
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "en": "M: I bought this office chair here last week. One of the wheels has come off.\nW: I’m sorry about that. We have spare wheels in stock, so we can fit one while you wait.\nM: That would be great. How long will it take?\nW: About fifteen minutes. Please leave the chair beside the service counter.",
+    "vi": "Nam: Tôi mua ghế văn phòng này ở đây tuần trước. Một bánh xe đã rơi ra.\nNữ: Rất tiếc. Chúng tôi có bánh xe dự phòng trong kho nên có thể lắp một chiếc trong lúc anh đợi.\nNam: Tuyệt quá. Mất bao lâu?\nNữ: Khoảng mười lăm phút. Vui lòng để ghế cạnh quầy dịch vụ.",
+    "items": [
+      {
+        "stem": [
+          "What is wrong with the chair?",
+          "Ghế có vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "A wheel has fallen off.",
+            "Một bánh xe đã rơi ra."
+          ],
+          [
+            "The seat is torn.",
+            "Mặt ghế bị rách."
+          ],
+          [
+            "The height cannot be adjusted.",
+            "Không chỉnh được độ cao."
+          ],
+          [
+            "The colour is incorrect.",
+            "Màu không đúng."
+          ]
+        ],
+        "ex": "Người nam nói một bánh xe đã rơi ra.",
+        "tag": "detail",
+        "eng": "The man says a wheel has come off."
+      },
+      {
+        "stem": [
+          "What does the woman offer to do?",
+          "Người nữ đề nghị làm gì?"
+        ],
+        "opts": [
+          [
+            "Fit a replacement part",
+            "Lắp linh kiện thay thế"
+          ],
+          [
+            "Give a full refund",
+            "Hoàn tiền toàn bộ"
+          ],
+          [
+            "Order a different chair",
+            "Đặt ghế khác"
+          ],
+          [
+            "Arrange home delivery",
+            "Sắp xếp giao tận nhà"
+          ]
+        ],
+        "ex": "Cô đề nghị lắp bánh xe dự phòng.",
+        "tag": "detail",
+        "eng": "She offers to fit a spare wheel."
+      },
+      {
+        "stem": [
+          "How long will the work take?",
+          "Công việc mất bao lâu?"
+        ],
+        "opts": [
+          [
+            "About fifteen minutes",
+            "Khoảng mười lăm phút"
+          ],
+          [
+            "About thirty minutes",
+            "Khoảng ba mươi phút"
+          ],
+          [
+            "About one hour",
+            "Khoảng một giờ"
+          ],
+          [
+            "Until next week",
+            "Đến tuần tới"
+          ]
+        ],
+        "ex": "Cô ước tính mười lăm phút.",
+        "tag": "detail",
+        "eng": "She estimates fifteen minutes."
+      }
+    ]
+  },
+  {
+    "en": "W: I’ve finished the monthly report, but the figures for online sales seem unusually low.\nM: Did you include sales from the mobile app? We started using a separate report for those last month.\nW: Oh, I only used the website figures. Where can I find the app report?\nM: It’s in the marketing folder. I’ll send you the link.",
+    "vi": "Nữ: Tôi đã hoàn thành báo cáo tháng, nhưng số liệu bán hàng trực tuyến có vẻ thấp bất thường.\nNam: Chị đã gồm doanh số từ ứng dụng di động chưa? Tháng trước ta bắt đầu dùng báo cáo riêng cho phần đó.\nNữ: Ôi, tôi chỉ dùng số liệu trang web. Tôi tìm báo cáo ứng dụng ở đâu?\nNam: Nó trong thư mục marketing. Tôi sẽ gửi liên kết cho chị.",
+    "items": [
+      {
+        "stem": [
+          "What has the woman been working on?",
+          "Người nữ đang làm gì?"
+        ],
+        "opts": [
+          [
+            "A monthly report",
+            "Báo cáo tháng"
+          ],
+          [
+            "A product advertisement",
+            "Quảng cáo sản phẩm"
+          ],
+          [
+            "A mobile application",
+            "Ứng dụng di động"
+          ],
+          [
+            "A customer survey",
+            "Khảo sát khách hàng"
+          ]
+        ],
+        "ex": "Cô đã hoàn thành báo cáo doanh số tháng.",
+        "tag": "detail",
+        "eng": "She has finished a monthly sales report."
+      },
+      {
+        "stem": [
+          "Why are the figures probably too low?",
+          "Vì sao số liệu có lẽ quá thấp?"
+        ],
+        "opts": [
+          [
+            "App sales were omitted.",
+            "Doanh số ứng dụng bị bỏ sót."
+          ],
+          [
+            "Some products were returned.",
+            "Một số sản phẩm bị trả lại."
+          ],
+          [
+            "The website was closed for repairs.",
+            "Trang web đóng để sửa."
+          ],
+          [
+            "A discount was applied incorrectly.",
+            "Giảm giá được áp dụng sai."
+          ]
+        ],
+        "ex": "Cô chỉ gồm doanh số trang web và bỏ sót ứng dụng.",
+        "tag": "inference",
+        "eng": "She included only website sales and missed app sales."
+      },
+      {
+        "stem": [
+          "What will the man send?",
+          "Người nam sẽ gửi gì?"
+        ],
+        "opts": [
+          [
+            "A link to a report",
+            "Liên kết đến báo cáo"
+          ],
+          [
+            "A new sales forecast",
+            "Dự báo doanh số mới"
+          ],
+          [
+            "A password for the website",
+            "Mật khẩu trang web"
+          ],
+          [
+            "A list of mobile devices",
+            "Danh sách thiết bị di động"
+          ]
+        ],
+        "ex": "Anh sẽ gửi liên kết đến báo cáo trong thư mục marketing.",
+        "tag": "detail",
+        "eng": "He will send the link to the report in the marketing folder."
+      }
+    ]
+  }
+]

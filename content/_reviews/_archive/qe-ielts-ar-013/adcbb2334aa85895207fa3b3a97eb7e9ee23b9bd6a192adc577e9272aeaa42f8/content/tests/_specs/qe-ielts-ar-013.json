@@ -1,0 +1,219 @@
+{
+  "slug": "qe-ielts-ar-013",
+  "exam_type": "ielts_academic_reading",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "difficulty": 4,
+  "source": "original",
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or keys used.",
+    "scenario_status": "Passages 1 and 2 describe fictional and illustrative projects; passage 3 is an original argument using hypothetical examples.",
+    "source_key": "original",
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_ielts-ar013-p1.txt",
+        "sha256": "83e7ca56035b2b88de81ddfb261ad45114d238edbf8192d5701f85d636262b64"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar013-p2.txt",
+        "sha256": "4f84321d373d378946d5816c693f3b9b12089d2e5192c704581c4ec44aa37c99"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar013-p3.txt",
+        "sha256": "fa444848379f985b7b93ffb5d6905999a887bebea99c11b3ab80dc139959ef68"
+      }
+    ]
+  },
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      734,
+      776,
+      881
+    ],
+    "total": 2391
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "A community observatory learns to share the sky",
+      "blocks": [
+        {
+          "type": "tfng",
+          "first": 1,
+          "last": 7
+        },
+        {
+          "type": "gap_fill",
+          "first": 8,
+          "last": 13,
+          "max_words": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Listening beneath a restored river",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 14,
+          "last": 18
+        },
+        {
+          "type": "short_answer",
+          "first": 19,
+          "last": 22,
+          "max_words": 2
+        },
+        {
+          "type": "mcq",
+          "first": 23,
+          "last": 26
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The overlooked value of reversible decisions",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 27,
+          "last": 30
+        },
+        {
+          "type": "ynng",
+          "first": 31,
+          "last": 36
+        },
+        {
+          "type": "mcq",
+          "first": 37,
+          "last": 40
+        }
+      ]
+    }
+  ],
+  "answer_bank": {
+    "1": "F",
+    "2": "T",
+    "3": "F",
+    "4": "NG",
+    "5": "T",
+    "6": "NG",
+    "7": "F",
+    "8": "text message",
+    "9": "warm air",
+    "10": "star charts",
+    "11": "screen",
+    "12": "questionnaire",
+    "13": "waiting list",
+    "14": "D",
+    "15": "F",
+    "16": "B",
+    "17": "A",
+    "18": "E",
+    "19": "stones",
+    "20": "bubbles",
+    "21": "threshold",
+    "22": "DNA samples",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "B",
+    "27": "C",
+    "28": "E",
+    "29": "B",
+    "30": "F",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "NG",
+    "36": "N",
+    "37": "B",
+    "38": "D",
+    "39": "A",
+    "40": "C"
+  },
+  "answer_distribution": {
+    "tfng": {
+      "F": 3,
+      "T": 2,
+      "NG": 2
+    },
+    "gap_fill": {
+      "text message": 1,
+      "warm air": 1,
+      "star charts": 1,
+      "screen": 1,
+      "questionnaire": 1,
+      "waiting list": 1
+    },
+    "matching": {
+      "D": 1,
+      "F": 2,
+      "B": 2,
+      "A": 1,
+      "E": 2,
+      "C": 1
+    },
+    "short_answer": {
+      "stones": 1,
+      "bubbles": 1,
+      "threshold": 1,
+      "DNA samples": 1
+    },
+    "mcq": {
+      "C": 2,
+      "A": 2,
+      "D": 2,
+      "B": 2
+    },
+    "ynng": {
+      "Y": 2,
+      "N": 2,
+      "NG": 2
+    }
+  },
+  "local_duplicate_audit": {
+    "questions_scanned": 22495,
+    "passages_scanned": 1633,
+    "paragraphs_scanned": 8987,
+    "unique_fingerprints": 40,
+    "collisions": [],
+    "method": "Exact normalized passage/paragraph text and question fingerprints across discovered local content; not semantic similarity."
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "database_seeded": false,
+  "published": false,
+  "revision": "adcbb2334aa85895207fa3b3a97eb7e9ee23b9bd6a192adc577e9272aeaa42f8",
+  "hashes": {
+    "content_sha256": "7c1bddd0abe47ccdfab4da804a110781e23a9dabe4f3d2dbe9f5f1905c8d1150",
+    "blind_sha256": "759b34a56a3ece50bdf514ae26d2dadc3530cb6f2eb3f8e2c427ca5772df4d93"
+  }
+}

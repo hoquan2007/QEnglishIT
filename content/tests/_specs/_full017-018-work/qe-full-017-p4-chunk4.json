@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: Good afternoon, this is Elliot from Brookvale Instrument Repair. We've finished servicing your laboratory scale and completed its calibration. During testing, we noticed that the power adapter's cable was damaged, so we replaced it at no extra charge. Your scale is ready for pickup at our service counter until five thirty. Please bring the receipt from when you dropped it off, because it contains your collection reference.",
+    "vi": "M: Chào buổi chiều, tôi là Elliot từ Brookvale Instrument Repair. Chúng tôi đã bảo dưỡng cân phòng thí nghiệm và hoàn tất hiệu chuẩn. Trong lúc thử, chúng tôi nhận thấy dây bộ nguồn bị hỏng, nên đã thay miễn phí. Bạn có thể nhận cân tại quầy dịch vụ đến năm giờ rưỡi. Hãy mang biên nhận lúc gửi cân vì có mã nhận hàng.",
+    "items": [
+      {
+        "stem": [
+          "Why is Elliot calling?",
+          "Vì sao Elliot gọi điện?"
+        ],
+        "opts": [
+          [
+            "To announce that a repair is complete",
+            "Thông báo việc sửa chữa hoàn tất"
+          ],
+          [
+            "To ask for a calibration appointment",
+            "Xin lịch hiệu chuẩn"
+          ],
+          [
+            "To request payment for replacement parts",
+            "Yêu cầu trả tiền linh kiện thay thế"
+          ],
+          [
+            "To report a missing instrument",
+            "Báo thiết bị bị mất"
+          ]
+        ],
+        "ex": "Cân đã bảo dưỡng và sẵn sàng nhận.",
+        "tag": "purpose",
+        "eng": "The scale has been serviced and is ready for pickup."
+      },
+      {
+        "stem": [
+          "What was replaced?",
+          "Thứ gì đã được thay?"
+        ],
+        "opts": [
+          [
+            "A damaged power adapter cable",
+            "Dây bộ nguồn bị hỏng"
+          ],
+          [
+            "The scale's weighing platform",
+            "Mặt cân"
+          ],
+          [
+            "A laboratory workbench",
+            "Bàn làm việc phòng thí nghiệm"
+          ],
+          [
+            "A digital display",
+            "Màn hình số"
+          ]
+        ],
+        "ex": "Dây bộ nguồn hỏng được thay miễn phí.",
+        "tag": "detail",
+        "eng": "A damaged adapter cable was replaced free of charge."
+      },
+      {
+        "stem": [
+          "Why should the listener bring a receipt?",
+          "Vì sao người nghe nên mang biên nhận?"
+        ],
+        "opts": [
+          [
+            "It shows a collection reference.",
+            "Nó ghi mã nhận hàng."
+          ],
+          [
+            "It confirms a warranty extension.",
+            "Nó xác nhận gia hạn bảo hành."
+          ],
+          [
+            "It lists the new adapter model.",
+            "Nó liệt kê mẫu bộ nguồn mới."
+          ],
+          [
+            "It includes a discount coupon.",
+            "Nó chứa phiếu giảm giá."
+          ]
+        ],
+        "ex": "Biên nhận có mã cần thiết để nhận hàng.",
+        "tag": "detail",
+        "eng": "The receipt contains the reference required for collection."
+      }
+    ]
+  }
+]

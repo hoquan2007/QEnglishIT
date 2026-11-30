@@ -1,0 +1,93 @@
+[
+  {
+    "en": "M: We need a room for the quarterly stock review next Tuesday. There will be nine of us, and we'll need to join a video call with the regional office.\nW: Have a look at the room chart. The review begins at two and lasts until three.\nM: Let's take the smallest available room that meets both requirements.\nW: I'll reserve it now and ask IT to check the camera.",
+    "vi": "M: Ta cần phòng cho buổi rà soát tồn kho quý vào thứ Ba tới. Có chín người và cần gọi video với văn phòng khu vực.\nW: Hãy xem bảng phòng. Buổi rà soát bắt đầu lúc hai giờ và kết thúc lúc ba giờ.\nM: Hãy chọn phòng trống nhỏ nhất đáp ứng cả hai yêu cầu.\nW: Tôi sẽ đặt ngay và yêu cầu IT kiểm tra camera.",
+    "items": [
+      {
+        "stem": [
+          "What will the meeting concern?",
+          "Cuộc họp sẽ bàn về gì?"
+        ],
+        "opts": [
+          [
+            "Inventory",
+            "Hàng tồn kho"
+          ],
+          [
+            "Recruitment",
+            "Tuyển dụng"
+          ],
+          [
+            "Advertising",
+            "Quảng cáo"
+          ],
+          [
+            "Staff travel",
+            "Đi công tác"
+          ]
+        ],
+        "ex": "Họ đang lên lịch rà soát tồn kho quý.",
+        "tag": "detail",
+        "eng": "They are planning a quarterly stock review."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which room should the woman reserve?",
+          "Nhìn bảng. Người phụ nữ nên đặt phòng nào?"
+        ],
+        "opts": [
+          [
+            "Maple",
+            "Maple"
+          ],
+          [
+            "Birch",
+            "Birch"
+          ],
+          [
+            "Cedar",
+            "Cedar"
+          ],
+          [
+            "Oak",
+            "Oak"
+          ]
+        ],
+        "ex": "Maple là phòng trống nhỏ nhất có ít nhất chín chỗ và camera.",
+        "tag": "graphic",
+        "eng": "Maple is the smallest free room with nine or more seats and a camera."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Why is Cedar unsuitable?",
+          "Nhìn bảng. Vì sao Cedar không phù hợp?"
+        ],
+        "opts": [
+          [
+            "It lacks a video camera.",
+            "Phòng thiếu camera video."
+          ],
+          [
+            "It is booked at two.",
+            "Phòng đã được đặt lúc hai giờ."
+          ],
+          [
+            "It has fewer than nine seats.",
+            "Phòng có ít hơn chín chỗ."
+          ],
+          [
+            "It is larger than Oak.",
+            "Phòng lớn hơn Oak."
+          ]
+        ],
+        "ex": "Cedar có mười chỗ và trống nhưng không có camera.",
+        "tag": "graphic",
+        "eng": "Cedar has ten seats and is free but has no camera."
+      }
+    ],
+    "graphic": [
+      "| Room | Seats | Camera | 2–3 P.M. |\n|---|---|---|---|\n| Birch | 8 | Yes | Free |\n| Cedar | 10 | No | Free |\n| Maple | 12 | Yes | Free |\n| Oak | 20 | Yes | Free |",
+      "| Phòng | Chỗ | Camera | 14–15 giờ |\n|---|---|---|---|\n| Birch | 8 | Có | Trống |\n| Cedar | 10 | Không | Trống |\n| Maple | 12 | Có | Trống |\n| Oak | 20 | Có | Trống |"
+    ]
+  }
+]

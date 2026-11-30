@@ -1,0 +1,88 @@
+{
+  "slug": "qe-reading-007",
+  "record_kind": "retrospective_provenance_manifest",
+  "exam_type": "toeic_reading",
+  "source": "original",
+  "content_path": "content/tests/toeic_reading/qe-reading-007.json",
+  "spec_path": "content/tests/_specs/qe-reading-007.json",
+  "author_attestation": {
+    "author": "Codex, the author of the preceding exam creation turn in this chat",
+    "evidence": "Firsthand attestation based on the question and passage drafting performed in that turn.",
+    "statement": "I wrote the English passages, prompts, answer choices, Vietnamese translations and explanations for this exam from scratch for QEnglishIT. I used the repository schema, plan and neighboring exam structure as format references. I did not use external source texts or reuse questions or passages from existing exams."
+  },
+  "source_checks": {
+    "registry_path": "content/sources/sources.json",
+    "registered_source": {
+      "key": "original",
+      "license": "Original (QEnglishIT)",
+      "attribution": "QEnglishIT",
+      "url": null
+    },
+    "source_fields": {
+      "exam": "original",
+      "groups": {
+        "original": 49
+      },
+      "questions": {
+        "original": 100
+      }
+    },
+    "external_urls_in_exam": [],
+    "external_comparison": "Not performed. Source registry and URL checks are local metadata checks. Authorship and source use are attested firsthand."
+  },
+  "sha256": {
+    "exam_file_bytes": "811e23b26e7de0f1030a2b74362d32ae89aa5c063c27afa8e5dcfd00f7a0f2ec",
+    "spec_file_bytes": "048c588b3761ffc534bc06e747e235df5cad8a2af40acbc3fff58de881a756ee",
+    "exam_review_revision": "f13e17f5187a5c14a8b30d28195677b26f49bb36297d02f1d09f66529c605f7e",
+    "exam_review_revision_method": "SHA-256 of JSON.stringify(parsed exam), as used by scripts/qa/review-tests.mjs.",
+    "blind_pack": {
+      "path": "content/_reviews/qe-reading-007.blind.json",
+      "file_bytes": "29d7a03f3253c8fc88edfae6ec9a87b3c88d7f12e1b62f0cba3a84000ab1046a",
+      "declared_revision": "f13e17f5187a5c14a8b30d28195677b26f49bb36297d02f1d09f66529c605f7e",
+      "matches_exam_revision": true
+    }
+  },
+  "strict_validation": {
+    "scope": "content/tests/toeic_reading/qe-reading-007.json",
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "algorithm": "questionFingerprint from scripts/validate/validate-content.mjs",
+    "corpus_scope": "Exam JSON with top-level groups under content/tests, excluding underscore-prefixed paths and the target exam.",
+    "question_count": 100,
+    "unique_target_questions": 100,
+    "other_exam_files_scanned": 274,
+    "other_questions_scanned": 15010,
+    "collision_count": 0,
+    "database_check": "not run",
+    "passage_similarity_check": {
+      "method": "word 5-gram Jaccard",
+      "passages": 1105,
+      "maximum": 0.013605442176870748,
+      "closest": {
+        "slug": "qe-full-023",
+        "question": 173
+      }
+    }
+  },
+  "editorial_revision": {
+    "before": "c15e2cb4e9bddfa2b90fc383971ab7211efe22ac1dc368bc2ec141dc2398cfbd",
+    "changes": [
+      {
+        "question": 115,
+        "detail": "Replaced the two prepositions that allowed a plausible alternate reading."
+      },
+      {
+        "question": 142,
+        "detail": "Replaced an alternative sales phrasal verb in option C."
+      },
+      {
+        "question": 143,
+        "detail": "Clarified the withdrawal of paper invoice delivery in both passage languages."
+      }
+    ]
+  }
+}

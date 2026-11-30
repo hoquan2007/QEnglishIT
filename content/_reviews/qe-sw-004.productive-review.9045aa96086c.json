@@ -1,0 +1,169 @@
+{
+  "slug": "qe-sw-004",
+  "revision": "9045aa96086cdd5beabb7cda7cc9762e83d391f6dea79fa1c046acffcc5b4f00",
+  "review_type": "independent_productive_review",
+  "verdict": "pass_with_minor_revisions",
+  "findings": [
+    "All 19 tasks independently answerable at text/scene-description level; W6 requires explicitly hypothetical commercial facts or added price and policy information.",
+    "Nested rubric fields occur in all 19 timing records; only allowlisted prompt, scene and timing fields were displayed. Rubric values were excluded and unused. Remove rubric fields from future blind packs.",
+    "Speaking timing is consistent with the 11-task structure, 45-second shared preview for S8–10 and repetition of S10. Writing uses eight shared minutes for W1–5 (practice allocations 1+2+1+2+2), two ten-minute emails and a 30-minute essay, totaling 58 minutes of task time. Preserve pooled picture timing in full simulation.",
+    "S9: First Year Business explicitly requires less than two years, despite its category name. S10: Community Contribution, August 20, partner letter; Resource Efficiency, August 26, summary of savings. Both free and eligible for the five-year company.",
+    "W6 independent response illustrates fictional $480 annual and $45 monthly rates ($540/year; $60 difference), assumed change procedure and continuity of access; these are invented role-play details, not source facts. W7 likewise proposes conditional permission and reasonable organizer conditions.",
+    "Level estimates are editorial rather than calibrated CEFR mappings. Actual pictures/audio, speech delivery and runtime timer enforcement were not tested."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-004-s01",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Coherent employee auction announcement; no missing text or problematic ambiguity.",
+      "timing_check": "45 seconds feasible for the short passage.",
+      "independent_response_or_check": "Read verbatim, separating the list of equipment and emphasizing Friday afternoon, between one and two, following Tuesday, and card only. Check pronunciation of auction, surplus, cabinets and purchased."
+    },
+    {
+      "slug": "qe-sw-004-s02",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Natural service notice including a conditional case and collection/delivery instructions.",
+      "timing_check": "45 seconds sufficient at an intelligible pace.",
+      "independent_response_or_check": "Read verbatim; pause after working days and before the reminder. Check pronunciation of alterations, garment, additional, material and collection."
+    },
+    {
+      "slug": "qe-sw-004-s03",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Scene contains clear actions and details; specialist nouns can be paraphrased using simple English. Actual picture unverified.",
+      "timing_check": "45-second preparation and 30-second response appropriate.",
+      "independent_response_or_check": "A watchmaker is sitting at a well-lit workbench, looking through a small magnifying lens. The person is holding a tiny metal part with tweezers above an open watch case. There are several compartments containing screws on the bench, and a lamp is shining directly onto the work area."
+    },
+    {
+      "slug": "qe-sw-004-s04",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Distinct foreground action, second worker and background. Technical machine name need not be known to describe the image. Actual picture unverified.",
+      "timing_check": "30 seconds feasible for a concise description.",
+      "independent_response_or_check": "In an empty ice rink, a worker is driving a white machine across the ice to smooth its surface. Another worker is standing near an open gate and holding a long scraper. There are rows of dark blue seats behind the barrier, and lights are reflected on the ice."
+    },
+    {
+      "slug": "qe-sw-004-s05",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear personal survey question with flexible responses, including a shared or multipurpose room.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "My kitchen is the most difficult room to organize because I have many utensils and very little cupboard space."
+    },
+    {
+      "slug": "qe-sw-004-s06",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear request for habitual organization methods.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I keep small items in labelled containers and always put my keys in the same drawer."
+    },
+    {
+      "slug": "qe-sw-004-s07",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Explicit two-way preference and reason; either approach is defensible.",
+      "timing_check": "30 seconds sufficient.",
+      "independent_response_or_check": "Capacity would be more important to me because I live in a small apartment. I would choose a storage unit with adjustable shelves so I could keep books, boxes and other belongings in one place. I would also look for a simple design that fits the room."
+    },
+    {
+      "slug": "qe-sw-004-s08",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Deadline and fee explicitly provided for the named award.",
+      "timing_check": "45-second shared preview and 15-second response appropriate.",
+      "independent_response_or_check": "The deadline for the Customer Care award is August twelfth, and the entry fee is thirty dollars."
+    },
+    {
+      "slug": "qe-sw-004-s09",
+      "level_estimate": "A2–B1",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "The table clearly specifies strictly less than two years. The award name First Year Business could suggest a one-year limit, but the explicit eligibility rule controls.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "No, that's not quite right. Companies must have been operating for less than two years to enter that category."
+    },
+    {
+      "slug": "qe-sw-004-s10",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Exactly two free categories open to a five-year company; the other free category has a strict age-of-business condition.",
+      "timing_check": "30 seconds is feasible for the approximately 40-word answer, though it requires concise delivery. Shared guide preview and repetition are specified.",
+      "independent_response_or_check": "You can enter Community Contribution by August twentieth with a letter from a local partner organization. You can also enter Resource Efficiency by August twenty-sixth with a summary of your resource savings. Both categories are free."
+    },
+    {
+      "slug": "qe-sw-004-s11",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear policy opinion question; either position is defensible without legal knowledge.",
+      "timing_check": "45-second preparation and 60-second response appropriate.",
+      "independent_response_or_check": "I agree that companies should include a salary range in every job advertisement. First, it helps applicants decide whether a position matches their financial needs before spending time on an application. For example, someone considering a move to another city can compare the salary with expected living expenses. Second, employers benefit because they are more likely to receive applications from people who are comfortable with the proposed pay. A range also allows some flexibility for candidates with different levels of experience. Companies should explain how they determine the final salary within that range. Overall, salary information can make recruitment more transparent and efficient for both employers and applicants."
+    },
+    {
+      "slug": "qe-sw-004-w01",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both spatial and simultaneous-action keywords clearly supported.",
+      "timing_check": "One minute feasible within shared eight-minute block.",
+      "independent_response_or_check": "One person is holding a picture frame against the wall while another holds a spirit level."
+    },
+    {
+      "slug": "qe-sw-004-w02",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both action and location explicitly depicted; technical vocabulary need not be used beyond required words.",
+      "timing_check": "Two minutes feasible within shared block.",
+      "independent_response_or_check": "A glass artist is rotating a metal rod in front of an open furnace."
+    },
+    {
+      "slug": "qe-sw-004-w03",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Action and extent across floor clearly visible.",
+      "timing_check": "One minute feasible.",
+      "independent_response_or_check": "Two people are unrolling a patterned carpet across a wooden floor."
+    },
+    {
+      "slug": "qe-sw-004-w04",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Sander and cabinet door on workbench support both required words.",
+      "timing_check": "Two minutes feasible.",
+      "independent_response_or_check": "A carpenter is sanding a wooden cabinet door on a workbench."
+    },
+    {
+      "slug": "qe-sw-004-w05",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Rope looping around cleat explicitly stated; alternative noun phrases can avoid specialist vocabulary.",
+      "timing_check": "Two minutes feasible.",
+      "independent_response_or_check": "A person is looping a thick rope around a metal cleat on the pier."
+    },
+    {
+      "slug": "qe-sw-004-w06",
+      "level_estimate": "B1–B2",
+      "verdict": "revise_minor",
+      "prompt_and_stimulus": "The requested yearly cost comparison cannot be grounded in the supplied email because neither annual nor monthly rates are given. The change procedure and access policy are also unspecified. Add rates and policy details, or explicitly permit candidates to invent reasonable fictional rates and terms; do not require a particular numerical answer without supplying those facts.",
+      "timing_check": "Ten minutes sufficient once the role-play assumptions or price data are clear.",
+      "independent_response_or_check": "Dear Jules,\nThank you for contacting us. To switch to monthly payments from September 1, please complete the payment-plan change form at reception before your renewal date. For this reply, assume the annual plan costs $480 and the monthly plan costs $45 per month. The monthly plan would therefore total $540 over twelve months, which is $60 more than the annual plan. Your access would continue without interruption provided we receive the form and arrange your first monthly payment before September 1. Please let us know if you would like us to prepare the form for you.\nKind regards,\nMembership Services"
+    },
+    {
+      "slug": "qe-sw-004-w07",
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Directions specify permission, two conditions and a setup question. Actual organizer policy and speaker consent are absent, so the response must propose plausible conditional terms rather than assert an established policy.",
+      "timing_check": "Ten minutes appropriate.",
+      "independent_response_or_check": "Dear Priya,\nThank you for your inquiry about the October 14 panel. We can consider permitting recording, subject to approval from the speakers. If permission is granted, please set up your camera in the designated area without blocking the aisles, and share the recording only with members of your association rather than publishing it publicly. Could you confirm the dimensions of your tripod when fully extended so we can check the available space? Once we have that information and the speakers' agreement, we will confirm the arrangements.\nBest regards,\nEvents Team"
+    },
+    {
+      "slug": "qe-sw-004-w08",
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear comparison of marketing approaches; supports examples and nuanced reasoning without specialized market data.",
+      "timing_check": "Thirty minutes suitable for planning, drafting and checking an approximately 300-word essay.",
+      "independent_response_or_check": "When companies introduce a new product, I believe demonstrations are generally more effective than temporary discounts. A lower price can attract attention, but showing how a product works helps potential customers understand its value and decide whether it meets their needs.\n\nFirst, demonstrations can reduce uncertainty about unfamiliar products. Customers may hesitate to buy something they have never used, particularly if it is expensive or different from existing alternatives. For example, a company launching a new kitchen appliance could demonstrate how quickly it prepares a meal and how easily it can be cleaned. Customers who see the results may feel more confident about buying it than customers who simply see a lower price on a label. A useful demonstration can also answer questions and highlight features that would otherwise be overlooked.\n\nSecond, demonstrations can support a company's reputation over time. A product that delivers the benefits shown in a demonstration is more likely to satisfy customers. Those customers may recommend it to friends or return to purchase related products. In contrast, a large introductory discount may attract people who are interested mainly in finding a bargain. When the promotion ends, they may choose a cheaper competing product. Frequent discounts can also make it harder for companies to persuade customers to pay the regular price.\n\nHowever, discounts have advantages in certain situations. If a company introduces a familiar product, such as a new flavour of a popular snack, a small discount may encourage customers to try it without requiring a lengthy explanation. Businesses should consider the nature of their product and the concerns customers have before selecting a promotional strategy. They might also combine a short demonstration with a modest introductory offer.\n\nIn conclusion, demonstrations are particularly valuable when customers need to understand the benefits of a new product. By providing practical evidence and answering questions, companies can build confidence and encourage purchases based on lasting value. Discounts can complement this strategy, but they should not replace a clear explanation of what makes the product useful.",
+      "response_word_count": 335
+    }
+  ]
+}

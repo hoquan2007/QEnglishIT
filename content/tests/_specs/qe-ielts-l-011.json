@@ -1,0 +1,243 @@
+{
+  "slug": "qe-ielts-l-011",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions for fictional kiln induction, tree nursery orientation, reusable-container research and outdoor exhibit label durability lecture. No copied IELTS items. The academic lecture is authored educational content.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l011-p12.json",
+        "sha256": "a21f66b10010c10185dae904d9e3ffa89995025063ceee694685fd7a3e139416"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l011-p3.json",
+        "sha256": "56de63720f5d3035dbd8907384bdbdc4ec46d7cdc943885fd982e896553771ab"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l011-p4.json",
+        "sha256": "fe92b4bfc0a6dac525b045120aa3ad7199e9ebdb65fb4327d6d4c76023c020f5"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l011-build.mjs",
+        "sha256": "174bd946ea9c64b2935ec8d32a3e37e9cd66c1183f67619f96d9f4057fcb1c8c"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Booking a pottery kiln induction",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 348,
+        "turn_count": 22,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 180,
+        "planned_media_path": "media/tests/qe-ielts-l-011/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Orientation at an urban tree nursery",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 402,
+        "turn_count": 6,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 182,
+        "planned_media_path": "media/tests/qe-ielts-l-011/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Reusable lunch containers",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 187,
+        "turn_count": 12,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 87,
+        "planned_media_path": "media/tests/qe-ielts-l-011/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "MAYA": "uk_f",
+          "BEN": "us_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Durability of outdoor exhibit labels",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 266,
+        "turn_count": 1,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 110,
+        "planned_media_path": "media/tests/qe-ielts-l-011/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "LECTURER": "uk_f"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Ruskin",
+    "2": "group",
+    "3": "Saturday",
+    "4": "2",
+    "5": "24",
+    "6": "packaging",
+    "7": "closed shoes",
+    "8": "Mill",
+    "9": "covered",
+    "10": "text message",
+    "11": "C",
+    "12": "A",
+    "13": "B",
+    "14": "C",
+    "15": "A",
+    "16": "B",
+    "17": "F",
+    "18": "D",
+    "19": "A",
+    "20": "E",
+    "21": "B",
+    "22": "C",
+    "23": "A",
+    "24": "B",
+    "25": "C",
+    "26": "QR code",
+    "27": "building manager",
+    "28": "closing time",
+    "29": "till report",
+    "30": "diagram",
+    "31": "cracking",
+    "32": "colour",
+    "33": "blank margin",
+    "34": "orientation",
+    "35": "bottom edge",
+    "36": "distance",
+    "37": "illumination",
+    "38": "interval",
+    "39": "distance",
+    "40": "errors"
+  },
+  "mcq_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 4
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 350,
+    "scanned_questions": 21330,
+    "scanned_transcripts": 4173,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "72e65c14566d45aef3c02f1186d6ec87e7644044dc7688b40cc9d6c66dcadf39",
+    "exam_sha256": "d32cc6266af8848eb3879ad76b64ca2843fd3c16e3f886ec595b41ac4225b1f0",
+    "blind_sha256": "6e5cd887d6bc542b80f1cf57b3e03c00707a8797b4a0a4690d5f3da3d6f646e5",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

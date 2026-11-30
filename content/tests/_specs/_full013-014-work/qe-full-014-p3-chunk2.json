@@ -1,0 +1,176 @@
+[
+  {
+    "en": "M: I’m calling about the parcel I sent yesterday. I’ve just noticed that the street number on the address is wrong.\nW: Do you have the tracking number?\nM: Yes, it’s on my receipt. The parcel is going to Harbury.\nW: The parcel hasn’t left our depot yet. I can correct the number before it goes out this afternoon.",
+    "vi": "Nam: Tôi gọi về bưu kiện gửi hôm qua. Tôi vừa nhận ra số nhà trên địa chỉ bị sai.\nNữ: Anh có mã theo dõi không?\nNam: Có, trên biên lai. Bưu kiện đến Harbury.\nNữ: Bưu kiện chưa rời kho. Tôi có thể sửa số trước khi hàng đi chiều nay.",
+    "items": [
+      {
+        "stem": [
+          "Why is the man calling?",
+          "Vì sao người nam gọi?"
+        ],
+        "opts": [
+          [
+            "To correct a delivery address",
+            "Để sửa địa chỉ giao hàng"
+          ],
+          [
+            "To request a refund",
+            "Để yêu cầu hoàn tiền"
+          ],
+          [
+            "To change a payment method",
+            "Để đổi cách thanh toán"
+          ],
+          [
+            "To report a damaged parcel",
+            "Để báo bưu kiện bị hỏng"
+          ]
+        ],
+        "ex": "Anh phát hiện số nhà sai.",
+        "tag": "purpose",
+        "eng": "He noticed an incorrect street number."
+      },
+      {
+        "stem": [
+          "Where is the tracking number?",
+          "Mã theo dõi ở đâu?"
+        ],
+        "opts": [
+          [
+            "On a receipt",
+            "Trên biên lai"
+          ],
+          [
+            "On the parcel itself",
+            "Trên chính bưu kiện"
+          ],
+          [
+            "In an email from the recipient",
+            "Trong email từ người nhận"
+          ],
+          [
+            "On the depot’s website",
+            "Trên trang web kho"
+          ]
+        ],
+        "ex": "Anh nói mã theo dõi nằm trên biên lai.",
+        "tag": "detail",
+        "eng": "The man says the tracking number is on his receipt."
+      },
+      {
+        "stem": [
+          "Why can the woman make the change?",
+          "Vì sao người nữ có thể thực hiện thay đổi?"
+        ],
+        "opts": [
+          [
+            "The parcel is still at the depot.",
+            "Bưu kiện vẫn ở kho."
+          ],
+          [
+            "The recipient has already called.",
+            "Người nhận đã gọi."
+          ],
+          [
+            "The shipment was cancelled.",
+            "Lô hàng bị hủy."
+          ],
+          [
+            "The man paid for special delivery.",
+            "Anh đã trả phí giao đặc biệt."
+          ]
+        ],
+        "ex": "Bưu kiện chưa rời kho.",
+        "tag": "detail",
+        "eng": "The parcel has not left the depot yet."
+      }
+    ]
+  },
+  {
+    "en": "W: Have you ordered the new uniforms for the reception team?\nM: Not yet. Two new employees start next week, and I don’t know their sizes.\nW: I’ll ask them to send their measurements before Friday. The supplier needs a week to make the uniforms.\nM: Thanks. I’ll order everything together on Friday afternoon.",
+    "vi": "Nữ: Anh đã đặt đồng phục mới cho đội lễ tân chưa?\nNam: Chưa. Hai nhân viên mới bắt đầu tuần tới và tôi chưa biết cỡ của họ.\nNữ: Tôi sẽ nhờ họ gửi số đo trước thứ Sáu. Nhà cung cấp cần một tuần để may đồng phục.\nNam: Cảm ơn. Tôi sẽ đặt tất cả cùng lúc chiều thứ Sáu.",
+    "items": [
+      {
+        "stem": [
+          "What does the man need before placing an order?",
+          "Người nam cần gì trước khi đặt hàng?"
+        ],
+        "opts": [
+          [
+            "Two employees’ clothing sizes",
+            "Cỡ quần áo của hai nhân viên"
+          ],
+          [
+            "A revised supplier address",
+            "Địa chỉ nhà cung cấp mới"
+          ],
+          [
+            "Approval for a new design",
+            "Phê duyệt mẫu mới"
+          ],
+          [
+            "A list of customer names",
+            "Danh sách tên khách"
+          ]
+        ],
+        "ex": "Anh chưa biết cỡ của nhân viên mới.",
+        "tag": "detail",
+        "eng": "He does not know the new employees’ sizes."
+      },
+      {
+        "stem": [
+          "How long does the supplier need?",
+          "Nhà cung cấp cần bao lâu?"
+        ],
+        "opts": [
+          [
+            "One week",
+            "Một tuần"
+          ],
+          [
+            "Two weeks",
+            "Hai tuần"
+          ],
+          [
+            "One month",
+            "Một tháng"
+          ],
+          [
+            "Three days",
+            "Ba ngày"
+          ]
+        ],
+        "ex": "Nhà cung cấp cần một tuần để may đồng phục.",
+        "tag": "detail",
+        "eng": "The supplier needs one week to make the uniforms."
+      },
+      {
+        "stem": [
+          "When will the man place the order?",
+          "Người nam sẽ đặt hàng khi nào?"
+        ],
+        "opts": [
+          [
+            "Friday afternoon",
+            "Chiều thứ Sáu"
+          ],
+          [
+            "Monday morning",
+            "Sáng thứ Hai"
+          ],
+          [
+            "Next Wednesday",
+            "Thứ Tư tới"
+          ],
+          [
+            "Thursday evening",
+            "Tối thứ Năm"
+          ]
+        ],
+        "ex": "Anh dự định đặt tất cả chiều thứ Sáu.",
+        "tag": "detail",
+        "eng": "He plans to order everything on Friday afternoon."
+      }
+    ]
+  }
+]

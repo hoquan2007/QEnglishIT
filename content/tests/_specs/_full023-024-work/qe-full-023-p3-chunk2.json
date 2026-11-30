@@ -1,0 +1,528 @@
+[
+  {
+    "en": "M: The shipment of replacement glass panels has arrived at the depot. Unfortunately, one crate was wet when it arrived.\nW: Please photograph it before opening it. Our carrier requires a record of the condition of the packaging.\nM: I'll do that. Should I count the intact panels afterwards?\nW: Yes, then send me the inventory sheet.",
+    "vi": "M: Lô tấm kính thay thế đã đến kho. Tiếc là một thùng bị ướt khi đến.\nW: Chụp ảnh trước khi mở nhé. Đơn vị vận chuyển cần hồ sơ tình trạng bao bì.\nM: Tôi làm ngay. Sau đó đếm các tấm nguyên vẹn nhé?\nW: Đúng, rồi gửi tôi bảng kiểm kê.",
+    "items": [
+      {
+        "stem": [
+          "What did the man notice?",
+          "Người đàn ông nhận thấy gì?"
+        ],
+        "opts": [
+          [
+            "One crate was wet.",
+            "Một thùng bị ướt."
+          ],
+          [
+            "A shipment was incomplete.",
+            "Lô hàng thiếu."
+          ],
+          [
+            "The panels were the wrong size.",
+            "Tấm kính sai kích thước."
+          ],
+          [
+            "The depot was closed.",
+            "Kho đóng cửa."
+          ]
+        ],
+        "ex": "Thùng đến trong tình trạng ướt.",
+        "tag": "detail",
+        "eng": "The crate arrived wet."
+      },
+      {
+        "stem": [
+          "Why does the woman request photographs?",
+          "Tại sao người phụ nữ yêu cầu ảnh?"
+        ],
+        "opts": [
+          [
+            "To document packaging condition",
+            "Ghi nhận tình trạng bao bì"
+          ],
+          [
+            "To advertise the panels",
+            "Quảng cáo tấm kính"
+          ],
+          [
+            "To confirm the depot address",
+            "Xác nhận địa chỉ kho"
+          ],
+          [
+            "To show the inventory total",
+            "Cho thấy tổng hàng tồn"
+          ]
+        ],
+        "ex": "Đơn vị vận chuyển cần hồ sơ tình trạng.",
+        "tag": "detail",
+        "eng": "The carrier requires a condition record."
+      },
+      {
+        "stem": [
+          "What will be sent to the woman later?",
+          "Sau đó sẽ gửi gì cho người phụ nữ?"
+        ],
+        "opts": [
+          [
+            "An inventory sheet",
+            "Bảng kiểm kê"
+          ],
+          [
+            "A new delivery label",
+            "Nhãn giao hàng mới"
+          ],
+          [
+            "A purchase contract",
+            "Hợp đồng mua"
+          ],
+          [
+            "A depot access pass",
+            "Thẻ ra vào kho"
+          ]
+        ],
+        "ex": "Cô yêu cầu bảng sau kiểm đếm.",
+        "tag": "detail",
+        "eng": "She asks for the sheet after the count."
+      }
+    ]
+  },
+  {
+    "en": "W: I need an interpreter for our meeting with the Spanish delegation on the ninth. The meeting runs from ten to noon.\nM: I have two interpreters who speak Spanish, but one is booked until eleven.\nW: We need the same interpreter for the entire meeting. Is the other person free?\nM: Yes. I'll send you her confirmation form.",
+    "vi": "W: Tôi cần phiên dịch cho cuộc họp với đoàn Tây Ban Nha ngày mồng chín. Họp từ mười giờ đến trưa.\nM: Tôi có hai phiên dịch tiếng Tây Ban Nha, nhưng một người bận đến mười một giờ.\nW: Ta cần cùng một phiên dịch suốt cuộc họp. Người kia rảnh không?\nM: Có. Tôi gửi mẫu xác nhận của cô ấy.",
+    "items": [
+      {
+        "stem": [
+          "What service does the woman need?",
+          "Người phụ nữ cần dịch vụ gì?"
+        ],
+        "opts": [
+          [
+            "Interpreting",
+            "Phiên dịch"
+          ],
+          [
+            "Event catering",
+            "Cung cấp đồ ăn sự kiện"
+          ],
+          [
+            "Meeting recording",
+            "Ghi âm cuộc họp"
+          ],
+          [
+            "Guest transportation",
+            "Đưa đón khách"
+          ]
+        ],
+        "ex": "Cô yêu cầu phiên dịch.",
+        "tag": "detail",
+        "eng": "She requests an interpreter."
+      },
+      {
+        "stem": [
+          "Why is one interpreter unsuitable?",
+          "Tại sao một phiên dịch không phù hợp?"
+        ],
+        "opts": [
+          [
+            "She is unavailable at the start.",
+            "Cô không rảnh lúc bắt đầu."
+          ],
+          [
+            "She speaks a different language.",
+            "Cô nói ngôn ngữ khác."
+          ],
+          [
+            "She charges a higher rate.",
+            "Cô tính phí cao hơn."
+          ],
+          [
+            "She cannot travel to the venue.",
+            "Cô không đến được địa điểm."
+          ]
+        ],
+        "ex": "Một người bận đến mười một giờ, họp bắt đầu lúc mười.",
+        "tag": "inference",
+        "eng": "One interpreter is booked until eleven; the meeting begins at ten."
+      },
+      {
+        "stem": [
+          "What will the man provide?",
+          "Người đàn ông sẽ cung cấp gì?"
+        ],
+        "opts": [
+          [
+            "A confirmation form",
+            "Mẫu xác nhận"
+          ],
+          [
+            "A meeting recording",
+            "Bản ghi cuộc họp"
+          ],
+          [
+            "A revised agenda",
+            "Chương trình họp sửa đổi"
+          ],
+          [
+            "A language training schedule",
+            "Lịch đào tạo ngôn ngữ"
+          ]
+        ],
+        "ex": "Anh hứa gửi mẫu xác nhận.",
+        "tag": "detail",
+        "eng": "He promises a confirmation form."
+      }
+    ]
+  },
+  {
+    "en": "M: We promised our online customers a new collection of woven baskets this month. The photographer can only visit next Wednesday.\nW: That leaves just two days to prepare the product pages. Could we photograph the products ourselves first?\nM: For the website we need consistent lighting. The studio down the street rents equipment.\nW: I'll ask whether a lighting kit is available tomorrow.",
+    "vi": "M: Ta hứa khách trực tuyến bộ giỏ đan mới tháng này. Nhiếp ảnh gia chỉ đến được thứ Tư tới.\nW: Vậy chỉ còn hai ngày chuẩn bị trang sản phẩm. Ta tự chụp trước được không?\nM: Trang web cần ánh sáng đồng đều. Xưởng ảnh cuối phố cho thuê thiết bị.\nW: Tôi hỏi xem bộ đèn có sẵn ngày mai không.",
+    "items": [
+      {
+        "stem": [
+          "What will be offered to customers?",
+          "Khách sẽ được cung cấp gì?"
+        ],
+        "opts": [
+          [
+            "A collection of woven baskets",
+            "Bộ sưu tập giỏ đan"
+          ],
+          [
+            "A set of lighting equipment",
+            "Bộ thiết bị chiếu sáng"
+          ],
+          [
+            "A series of photography classes",
+            "Loạt lớp nhiếp ảnh"
+          ],
+          [
+            "A new online payment service",
+            "Dịch vụ thanh toán trực tuyến mới"
+          ]
+        ],
+        "ex": "Bộ sưu tập mới là giỏ đan.",
+        "tag": "detail",
+        "eng": "The new collection is woven baskets."
+      },
+      {
+        "stem": [
+          "What does the man say is important for the website?",
+          "Người đàn ông nói điều gì quan trọng cho web?"
+        ],
+        "opts": [
+          [
+            "Consistent lighting in images",
+            "Ánh sáng đồng đều trong ảnh"
+          ],
+          [
+            "A different product layout",
+            "Bố cục sản phẩm khác"
+          ],
+          [
+            "A larger selection of colours",
+            "Nhiều màu hơn"
+          ],
+          [
+            "A faster checkout process",
+            "Thanh toán nhanh hơn"
+          ]
+        ],
+        "ex": "Anh nêu ánh sáng đồng đều.",
+        "tag": "detail",
+        "eng": "He mentions consistent lighting."
+      },
+      {
+        "stem": [
+          "What will the woman check?",
+          "Người phụ nữ sẽ kiểm tra gì?"
+        ],
+        "opts": [
+          [
+            "Whether equipment can be rented tomorrow",
+            "Ngày mai có thể thuê thiết bị không"
+          ],
+          [
+            "Whether a product page has been deleted",
+            "Trang sản phẩm có bị xóa không"
+          ],
+          [
+            "Whether a photographer can work on Friday",
+            "Nhiếp ảnh gia làm thứ Sáu được không"
+          ],
+          [
+            "Whether the baskets can be shipped early",
+            "Giỏ gửi sớm được không"
+          ]
+        ],
+        "ex": "Cô hỏi bộ đèn có sẵn không.",
+        "tag": "detail",
+        "eng": "She will ask about a lighting kit's availability."
+      }
+    ]
+  },
+  {
+    "en": "W: The tasting event is going ahead despite the rain. The vineyard has offered us its covered terrace.\nM: That solves the seating issue. How will guests get there from the station?\nM2: I can drive the minibus, but it holds only twelve. We expect thirty-six guests.\nW: Let's schedule three trips, twenty minutes apart.",
+    "vi": "W: Buổi thử rượu vẫn diễn ra dù mưa. Vườn nho cho dùng sân hiên có mái.\nM: Vậy giải quyết chỗ ngồi. Khách đến từ ga thế nào?\nM2: Tôi lái xe buýt nhỏ được, nhưng chỉ chở mười hai người. Dự kiến ba mươi sáu khách.\nW: Lên lịch ba chuyến, cách nhau hai mươi phút.",
+    "items": [
+      {
+        "stem": [
+          "What has been arranged for the event?",
+          "Đã sắp xếp gì cho sự kiện?"
+        ],
+        "opts": [
+          [
+            "A covered seating area",
+            "Khu ngồi có mái"
+          ],
+          [
+            "A new date",
+            "Ngày mới"
+          ],
+          [
+            "A larger tasting menu",
+            "Thực đơn thử lớn hơn"
+          ],
+          [
+            "Additional station parking",
+            "Bãi đỗ xe ga bổ sung"
+          ]
+        ],
+        "ex": "Vườn nho cho dùng sân có mái.",
+        "tag": "detail",
+        "eng": "The vineyard offers its covered terrace."
+      },
+      {
+        "stem": [
+          "What concern does the second man raise?",
+          "Người đàn ông thứ hai nêu vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "The vehicle's capacity",
+            "Sức chứa xe"
+          ],
+          [
+            "The weather forecast",
+            "Dự báo thời tiết"
+          ],
+          [
+            "The price of admission",
+            "Giá vào cửa"
+          ],
+          [
+            "The condition of the terrace",
+            "Tình trạng sân hiên"
+          ]
+        ],
+        "ex": "Xe chỉ chở mười hai khách.",
+        "tag": "detail",
+        "eng": "The minibus can carry only twelve passengers."
+      },
+      {
+        "stem": [
+          "What solution is proposed?",
+          "Giải pháp nào được đề xuất?"
+        ],
+        "opts": [
+          [
+            "Running three shuttle trips",
+            "Chạy ba chuyến đưa đón"
+          ],
+          [
+            "Hiring a second driver",
+            "Thuê lái xe thứ hai"
+          ],
+          [
+            "Reducing the number of guests",
+            "Giảm số khách"
+          ],
+          [
+            "Moving the event to the station",
+            "Chuyển sự kiện đến ga"
+          ]
+        ],
+        "ex": "Ba chuyến chở đủ ba mươi sáu người.",
+        "tag": "detail",
+        "eng": "Three trips can accommodate thirty-six guests."
+      }
+    ]
+  },
+  {
+    "en": "M: The supplier has offered several replacement filters for the air purifier in our laboratory. We need the model that fits the L8 housing and captures particles down to 0.3 microns.\nW: We can pay up to sixty dollars each. Look at these specifications.\nM: I see which one meets all three requirements. I'll order four.",
+    "vi": "M: Nhà cung cấp có nhiều bộ lọc thay thế cho máy lọc không khí phòng thí nghiệm. Ta cần loại vừa vỏ L8 và lọc hạt nhỏ đến 0,3 micromet.\nW: Ta trả tối đa sáu mươi đô mỗi cái. Xem thông số này.\nM: Tôi thấy loại đáp ứng cả ba yêu cầu. Tôi đặt bốn cái.",
+    "items": [
+      {
+        "stem": [
+          "Where will the filters be used?",
+          "Bộ lọc được dùng ở đâu?"
+        ],
+        "opts": [
+          [
+            "In a laboratory",
+            "Trong phòng thí nghiệm"
+          ],
+          [
+            "In a delivery van",
+            "Trong xe giao hàng"
+          ],
+          [
+            "In a hotel lobby",
+            "Trong sảnh khách sạn"
+          ],
+          [
+            "In a printing workshop",
+            "Trong xưởng in"
+          ]
+        ],
+        "ex": "Máy lọc ở phòng thí nghiệm.",
+        "tag": "detail",
+        "eng": "The purifier is in their laboratory."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which filter will be ordered?",
+          "Nhìn bảng. Bộ lọc nào được đặt?"
+        ],
+        "opts": [
+          [
+            "F22",
+            "F22"
+          ],
+          [
+            "F18",
+            "F18"
+          ],
+          [
+            "F26",
+            "F26"
+          ],
+          [
+            "F30",
+            "F30"
+          ]
+        ],
+        "ex": "F22 vừa L8, lọc 0,3 micromet và giá $58.",
+        "tag": "graphic",
+        "eng": "F22 fits L8, captures 0.3-micron particles and costs $58."
+      },
+      {
+        "stem": [
+          "How many filters will the man order?",
+          "Người đàn ông đặt bao nhiêu bộ lọc?"
+        ],
+        "opts": [
+          [
+            "Four",
+            "Bốn"
+          ],
+          [
+            "Two",
+            "Hai"
+          ],
+          [
+            "Six",
+            "Sáu"
+          ],
+          [
+            "Eight",
+            "Tám"
+          ]
+        ],
+        "ex": "Anh nói rõ bốn.",
+        "tag": "detail",
+        "eng": "He explicitly says four."
+      }
+    ],
+    "graphic": [
+      "Filter / Housing / Minimum particle size / Unit price\nF18 / L8 / 0.5 micron / $44\nF22 / L8 / 0.3 micron / $58\nF26 / L6 / 0.3 micron / $51\nF30 / L8 / 0.3 micron / $72",
+      "Bộ lọc / Vỏ / Kích thước hạt nhỏ nhất / Đơn giá\nF18 / L8 / 0,5 micromet / $44\nF22 / L8 / 0,3 micromet / $58\nF26 / L6 / 0,3 micromet / $51\nF30 / L8 / 0,3 micromet / $72"
+    ]
+  },
+  {
+    "en": "W: The dance instructor asked us to replace the damaged mirrors in Studio Five.\nM: The installers have to remove the old mirrors first. They estimate the room will be unavailable for three days.\nW: Our weekday classes are full. Can we use the multipurpose hall while they work?\nM: I'll check the hall calendar before notifying the instructors.",
+    "vi": "W: Giáo viên múa yêu cầu thay gương hỏng ở phòng Năm.\nM: Thợ phải tháo gương cũ trước. Họ ước tính phòng không dùng được ba ngày.\nW: Các lớp ngày thường đã kín. Ta dùng hội trường đa năng khi họ làm được không?\nM: Tôi kiểm tra lịch hội trường trước khi báo giáo viên.",
+    "items": [
+      {
+        "stem": [
+          "What work is planned?",
+          "Công việc nào được lên kế hoạch?"
+        ],
+        "opts": [
+          [
+            "Replacing mirrors",
+            "Thay gương"
+          ],
+          [
+            "Refinishing the floor",
+            "Làm lại sàn"
+          ],
+          [
+            "Installing a sound system",
+            "Lắp âm thanh"
+          ],
+          [
+            "Painting the hall",
+            "Sơn hội trường"
+          ]
+        ],
+        "ex": "Gương hỏng sẽ được thay.",
+        "tag": "detail",
+        "eng": "The damaged mirrors are to be replaced."
+      },
+      {
+        "stem": [
+          "Why does the woman suggest another venue?",
+          "Tại sao người phụ nữ đề xuất địa điểm khác?"
+        ],
+        "opts": [
+          [
+            "Classes need to continue during repairs.",
+            "Lớp cần tiếp tục trong khi sửa."
+          ],
+          [
+            "The hall has a larger mirror.",
+            "Hội trường có gương lớn hơn."
+          ],
+          [
+            "A new class needs more participants.",
+            "Lớp mới cần nhiều học viên hơn."
+          ],
+          [
+            "The current instructor is leaving.",
+            "Giáo viên hiện tại sắp nghỉ."
+          ]
+        ],
+        "ex": "Phòng Năm không dùng được ba ngày.",
+        "tag": "inference",
+        "eng": "Studio Five will be unavailable for three days."
+      },
+      {
+        "stem": [
+          "What does the man intend to check?",
+          "Người đàn ông định kiểm tra gì?"
+        ],
+        "opts": [
+          [
+            "The hall's availability",
+            "Hội trường có trống không"
+          ],
+          [
+            "The mirror prices",
+            "Giá gương"
+          ],
+          [
+            "The dance registration totals",
+            "Tổng đăng ký lớp múa"
+          ],
+          [
+            "The installer credentials",
+            "Chứng chỉ của thợ"
+          ]
+        ],
+        "ex": "Anh sẽ xem lịch hội trường.",
+        "tag": "detail",
+        "eng": "He will check the hall calendar."
+      }
+    ]
+  }
+]

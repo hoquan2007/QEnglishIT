@@ -1,0 +1,70 @@
+{
+  "slug": "qe-ielts-l-011",
+  "revision": "94695431a740b73f5c270b64c06f18fd23f05250d588d0d880c6951261f9bfd3",
+  "blind_sha256": "89592a3f0829e4c7ec698a60f0ac61e253a2521447c6a2956b88d8826b61f682",
+  "answers": {
+    "1": "Ruskin",
+    "2": "group",
+    "3": "Saturday",
+    "4": "2",
+    "5": "24",
+    "6": "packaging",
+    "7": "closed shoes",
+    "8": "Mill",
+    "9": "covered",
+    "10": "text message",
+    "11": "C",
+    "12": "A",
+    "13": "B",
+    "14": "C",
+    "15": "A",
+    "16": "B",
+    "17": "F",
+    "18": "D",
+    "19": "A",
+    "20": "E",
+    "21": "B",
+    "22": "C",
+    "23": "A",
+    "24": "B",
+    "25": "C",
+    "26": "QR code",
+    "27": "building manager",
+    "28": "closing time",
+    "29": "till report",
+    "30": "diagram",
+    "31": "cracking",
+    "32": "colour",
+    "33": "blank margin",
+    "34": "orientation",
+    "35": "bottom edge",
+    "36": "distance",
+    "37": "illumination",
+    "38": "interval",
+    "39": "distance",
+    "40": "errors"
+  },
+  "notes": [
+    {
+      "questions": [
+        4,
+        5,
+        10,
+        30,
+        32
+      ],
+      "severity": "minor",
+      "finding": "Recommended rubric variants within stated limits: Q4 2, 2:00, two (p.m. supplied); Q5 24, twenty-four (pound sign supplied); Q10 text message, text (same delivery channel); Q30 diagram, a diagram; Q32 colour, color. Case-insensitive treatment recommended for Q1, Q3, Q8 and Q26. Actual accepted rubric not inspected."
+    },
+    {
+      "questions": [
+        15
+      ],
+      "severity": "minor",
+      "finding": "A uniquely reflects the request to cancel in advance. Notify the nursery in advance if plans change would paraphrase the transcript more exactly than notify before cancelling."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Reviewed blind transcript and questions only; actual audio and author rubric not inspected. Variant observations are recommendations for rubric verification."
+}

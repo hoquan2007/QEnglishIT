@@ -1,0 +1,71 @@
+{
+  "slug": "qe-listening-006",
+  "revision": "85e1196d35613c28775d59f19ac195224e91ac425da1ffce93d5ade547f0ae15",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening006-p1-p2.txt",
+        "sha256": "0c96635532f63fbc520b4f2d9474627ddc75af1a34a5be48d1d9062ef7c22570"
+      },
+      {
+        "path": "content/tests/_specs/_listening006-p3.txt",
+        "sha256": "21ded56f44ae03054bf86389d16d2c25cc73d3c949ba9385c4a701ba92630726"
+      },
+      {
+        "path": "content/tests/_specs/_listening006-p4.txt",
+        "sha256": "d190af1950a0733837c7f4b11f9979e831b1d0d2181cdea03e9dc807835ebb0b"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-AU": 20,
+    "en-CA": 20,
+    "en-GB": 25,
+    "en-US": 35
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-006.json",
+  "spec": "content/tests/_specs/qe-listening-006.json",
+  "blind_pack": "content/_reviews/qe-listening-006.blind.json",
+  "hashes": {
+    "content_sha256": "986bcf0e278a39ca26502d7fc3631eb8739adcf85262c7f67e00f0476f088842",
+    "blind_sha256": "0c7cb53b0d3f58ee3db9f05de1ef796c3ca267aba7ca2c3c9666e00c18ca2dba",
+    "spec_sha256": "b94e35a2d67428b57c24171ae12655135dca0fb9188c65a679d8f7fb082e3465"
+  },
+  "previous_revision": "3814b8cbc01b71eac108c2658e8775315fd700aabd58ddfc6b998b332cfb9f66",
+  "archive_path": "content/_reviews/_archive/qe-listening-006/3814b8cbc01b",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ],
+    "report": "content/_reports/qe-listening-006-strict-validation.md",
+    "dry_run": "PASS",
+    "dry_run_report": "content/_reports/qe-listening-006-dry-run.json"
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 20120,
+    "other_transcripts_scanned": 3117,
+    "collisions": 0
+  }
+}

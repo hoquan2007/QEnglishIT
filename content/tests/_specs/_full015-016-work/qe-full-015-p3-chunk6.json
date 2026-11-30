@@ -1,0 +1,176 @@
+[
+  {
+    "en": "M: The surveyor will visit our warehouse on Tuesday. Do we have the original building plans?\nW: I found a copy in the archive, but it predates the extension we built last year.\nM: Then we need the updated version from the contractor. Can you request it?\nW: Yes. I’ll ask them to email it before Monday.",
+    "vi": "Nam: Chuyên viên khảo sát sẽ đến kho thứ Ba. Ta có bản vẽ gốc không?\nNữ: Tôi tìm thấy bản sao trong kho lưu trữ, nhưng nó có trước phần mở rộng xây năm ngoái.\nNam: Vậy cần bản cập nhật từ nhà thầu. Cô yêu cầu được không?\nNữ: Được. Tôi sẽ yêu cầu họ gửi email trước thứ Hai.",
+    "items": [
+      {
+        "stem": [
+          "Why is the archived plan insufficient?",
+          "Vì sao bản vẽ lưu trữ không đủ?"
+        ],
+        "opts": [
+          [
+            "It does not show a later addition.",
+            "Nó không thể hiện phần xây thêm."
+          ],
+          [
+            "It is missing the contractor’s signature.",
+            "Nó thiếu chữ ký nhà thầu."
+          ],
+          [
+            "It belongs to another building.",
+            "Nó thuộc tòa nhà khác."
+          ],
+          [
+            "It cannot be opened on a computer.",
+            "Không mở được trên máy tính."
+          ]
+        ],
+        "ex": "Bản vẽ có trước phần mở rộng kho.",
+        "tag": "inference",
+        "eng": "The plan was made before the warehouse extension."
+      },
+      {
+        "stem": [
+          "Who has the updated plan?",
+          "Ai có bản vẽ cập nhật?"
+        ],
+        "opts": [
+          [
+            "The contractor",
+            "Nhà thầu"
+          ],
+          [
+            "The surveyor",
+            "Chuyên viên khảo sát"
+          ],
+          [
+            "The archive clerk",
+            "Nhân viên lưu trữ"
+          ],
+          [
+            "A warehouse customer",
+            "Khách kho"
+          ]
+        ],
+        "ex": "Anh nói lấy bản cập nhật từ nhà thầu.",
+        "tag": "detail",
+        "eng": "The man says to get the updated version from the contractor."
+      },
+      {
+        "stem": [
+          "What will the woman request?",
+          "Người phụ nữ sẽ yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "An electronic copy of the current plan",
+            "Bản điện tử của bản vẽ hiện tại"
+          ],
+          [
+            "A new survey appointment",
+            "Lịch khảo sát mới"
+          ],
+          [
+            "An estimate for an extension",
+            "Dự toán phần mở rộng"
+          ],
+          [
+            "A printed archive index",
+            "Danh mục lưu trữ in"
+          ]
+        ],
+        "ex": "Cô sẽ yêu cầu nhà thầu gửi bản vẽ sửa qua email.",
+        "tag": "detail",
+        "eng": "She will ask the contractor to email the revised plan."
+      }
+    ]
+  },
+  {
+    "en": "W: We’re nearly out of the large envelopes for the membership cards. The supplier’s minimum order is five hundred.\nM: That’s too many for us. Ask the events office if they need the same size. We could place a joint order.\nW: I’ll check with them. If they need two hundred, we can take the other three hundred.",
+    "vi": "Nữ: Chúng ta gần hết phong bì lớn cho thẻ thành viên. Đơn tối thiểu nhà cung cấp là năm trăm.\nNam: Quá nhiều cho chúng ta. Hỏi phòng sự kiện xem họ cần cùng cỡ không. Ta có thể đặt chung.\nNữ: Tôi sẽ hỏi. Nếu họ cần hai trăm, chúng ta lấy ba trăm còn lại.",
+    "items": [
+      {
+        "stem": [
+          "What item is in short supply?",
+          "Mặt hàng nào sắp hết?"
+        ],
+        "opts": [
+          [
+            "Large envelopes",
+            "Phong bì lớn"
+          ],
+          [
+            "Membership cards",
+            "Thẻ thành viên"
+          ],
+          [
+            "Event tickets",
+            "Vé sự kiện"
+          ],
+          [
+            "Address labels",
+            "Nhãn địa chỉ"
+          ]
+        ],
+        "ex": "Cô nói họ gần hết phong bì lớn.",
+        "tag": "detail",
+        "eng": "The woman says they are nearly out of large envelopes."
+      },
+      {
+        "stem": [
+          "Why does the man suggest a joint order?",
+          "Vì sao người đàn ông đề xuất đặt chung?"
+        ],
+        "opts": [
+          [
+            "The minimum quantity exceeds their needs.",
+            "Số lượng tối thiểu vượt nhu cầu."
+          ],
+          [
+            "The supplier cannot deliver to their office.",
+            "Nhà cung cấp không giao tới văn phòng họ."
+          ],
+          [
+            "The events office has a different supplier.",
+            "Phòng sự kiện có nhà cung cấp khác."
+          ],
+          [
+            "The current envelopes are the wrong size.",
+            "Phong bì hiện tại sai kích cỡ."
+          ]
+        ],
+        "ex": "Năm trăm nhiều hơn nhu cầu văn phòng.",
+        "tag": "inference",
+        "eng": "Five hundred is more than the office needs."
+      },
+      {
+        "stem": [
+          "What will the woman find out?",
+          "Người phụ nữ sẽ tìm hiểu gì?"
+        ],
+        "opts": [
+          [
+            "Whether another department needs envelopes",
+            "Bộ phận khác có cần phong bì không"
+          ],
+          [
+            "When membership cards will expire",
+            "Khi nào thẻ thành viên hết hạn"
+          ],
+          [
+            "How to design an envelope",
+            "Cách thiết kế phong bì"
+          ],
+          [
+            "Where to store five hundred cards",
+            "Nơi cất năm trăm thẻ"
+          ]
+        ],
+        "ex": "Cô sẽ kiểm tra nhu cầu phòng sự kiện.",
+        "tag": "detail",
+        "eng": "She will check the events office’s needs."
+      }
+    ]
+  }
+]

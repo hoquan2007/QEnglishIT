@@ -1,0 +1,32 @@
+{
+  "slug": "qe-ielts-l-005",
+  "revision": "93156496465e5fd4ae29bfb7a520dfc6578ed93fb3fab63eb85ffe5456a308f5",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "scope": "Answer variants",
+      "severity": "minor",
+      "finding": "Variants are independent recommendations, not confirmed author-key entries. Preserve word limits and normal spelling/case normalization; ensure Q34 accepts all four defensible forms."
+    },
+    {
+      "scope": "Difficulty",
+      "severity": "quality",
+      "finding": "Several Part 4 completions are near-verbatim retrieval. The corrections and alternatives across Parts 1–3 are plausible and no competing MCQ or matching answer was found."
+    },
+    {
+      "scope": "Limitations",
+      "severity": "limitation",
+      "finding": "PASS concerns transcript-based answerability only. Author-key agreement and variant coverage, actual recording quality, pronunciation, delivery timing, and originality against external sources have not been verified."
+    }
+  ],
+  "admin_sample": [
+    7,
+    27
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

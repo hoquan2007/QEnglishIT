@@ -1,0 +1,93 @@
+{
+  "slug": "qe-mini-reading-014",
+  "revision": "a8e13a08fcd7d71db3573972b7a3e83a236911f812152879b533caf932fd51ee",
+  "exam_type": "toeic_mini",
+  "source": "original",
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 14,
+    "3": 15,
+    "4": 15,
+    "5": 24,
+    "6": 12,
+    "7": 14
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 12,
+      "B": 13,
+      "C": 13,
+      "D": 12
+    },
+    "reading": {
+      "A": 13,
+      "B": 12,
+      "C": 13,
+      "D": 12
+    },
+    "total": {
+      "A": 25,
+      "B": 25,
+      "C": 26,
+      "D": 24
+    }
+  },
+  "maximum_answer_run": 3,
+  "photo_scenes": 6,
+  "graphic_linked_questions": 2,
+  "graphic_linked_groups": [
+    24,
+    45
+  ],
+  "planned_accents": {
+    "en-US": 36,
+    "en-GB": 24,
+    "en-AU": 20,
+    "en-CA": 20
+  },
+  "content_path": "content/tests/toeic_mini/qe-mini-reading-014.json",
+  "spec": "content/tests/_specs/qe-mini-reading-014.json",
+  "blind_pack": "content/_reviews/qe-mini-reading-014.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Bilingual transcripts, photo scene prompts and graphic data; rendered media pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 19905,
+    "other_files_scanned": 544,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore and raw paths; question objects with options, question_text and correct_answer"
+  },
+  "sha256": {
+    "content/tests/toeic_mini/qe-mini-reading-014.json": "8312d3ac93fdd57c25cbdb26fefe84e0bd79849d8abf2c02d98d47f7db94ebc2",
+    "content/tests/_specs/qe-mini-reading-014.json": "9f80fec57b24fe121ced5071b7109a81eaa0c9ed7bb9ce30bdd8b8dd5af49ba2",
+    "content/_reviews/qe-mini-reading-014.blind.json": "6cca932ee72e426c75945b50a7965f2b06cb9839fb150dcbe258dc686b5e1e6d",
+    "content/tests/_specs/_mini014-listening.txt": "1c5909cab2bf026162c92e41e5f75a336ff14b41d46bfba880f415b62d3c8705",
+    "content/tests/_specs/_mini014-reading.txt": "68b8d6c9f5835ff78571a86214d995cfbb78db3c8ccc52ff9a1abd82de979968"
+  },
+  "previous_revision": "8afd71ccc294f73cff93e15bdd78fca0161d7f4663590abb5f590542cdefb030",
+  "review_archive": [
+    {
+      "path": "content/_reviews/qe-mini-reading-014.blind.8afd71ccc294f73cff93e15bdd78fca0161d7f4663590abb5f590542cdefb030.json",
+      "sha256": "03649fb760bff3b87debb9fbae14085fcf4b40f8b2283d5f7839139a6a5983e4"
+    },
+    {
+      "path": "content/_reviews/qe-mini-reading-014.blind-answers.8afd71ccc294f73cff93e15bdd78fca0161d7f4663590abb5f590542cdefb030.json",
+      "sha256": "e694fbbdc1a436da71c2757b9f7844e2f01bab492c275d3b2cf8ac89c75587c0"
+    },
+    {
+      "path": "content/_reviews/qe-mini-reading-014.blind-review-report.8afd71ccc294f73cff93e15bdd78fca0161d7f4663590abb5f590542cdefb030.json",
+      "sha256": "e243de285ff3bab0848ebab1878c18561108579ee3128b46a405e2196ba077a2"
+    }
+  ]
+}

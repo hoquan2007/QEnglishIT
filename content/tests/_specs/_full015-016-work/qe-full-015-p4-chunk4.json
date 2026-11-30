@@ -1,0 +1,180 @@
+[
+  {
+    "en": "N: Before we finish the conference call, please look at the delivery schedule on your screen. The crates assigned to the 10:30 truck are too tall for its loading door. Move that shipment to the first departure after lunch. The truck leaving at three is already full. Let the customer know about the change before printing the new labels.",
+    "vi": "N: Trước khi kết thúc cuộc gọi hội nghị, hãy xem lịch giao hàng trên màn hình. Các thùng hàng được xếp cho xe lúc 10:30 quá cao so với cửa bốc hàng. Chuyển lô đó sang chuyến đầu tiên sau bữa trưa. Xe lúc ba giờ đã đầy. Hãy báo khách hàng về thay đổi trước khi in nhãn mới.",
+    "items": [
+      {
+        "stem": [
+          "What problem is mentioned?",
+          "Vấn đề nào được đề cập?"
+        ],
+        "opts": [
+          [
+            "Some crates will not fit through a door.",
+            "Một số thùng không lọt qua cửa."
+          ],
+          [
+            "A truck needs more fuel.",
+            "Một xe tải cần thêm nhiên liệu."
+          ],
+          [
+            "A customer has changed an address.",
+            "Khách hàng đã đổi địa chỉ."
+          ],
+          [
+            "Shipping labels are missing.",
+            "Nhãn vận chuyển bị thiếu."
+          ]
+        ],
+        "ex": "Thùng hàng cao hơn cửa bốc hàng.",
+        "tag": "detail",
+        "eng": "The crates are taller than the loading door."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which customer will receive a schedule update?",
+          "Nhìn bảng. Khách hàng nào sẽ nhận cập nhật lịch?"
+        ],
+        "opts": [
+          [
+            "Brinton Tools",
+            "Brinton Tools"
+          ],
+          [
+            "Oakfield Market",
+            "Oakfield Market"
+          ],
+          [
+            "Linden Print",
+            "Linden Print"
+          ],
+          [
+            "Severn Clinic",
+            "Severn Clinic"
+          ]
+        ],
+        "ex": "Chuyến lúc 10:30 dành cho Brinton Tools.",
+        "tag": "graphic",
+        "eng": "The 10:30 departure belongs to Brinton Tools."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which departure will be used for the moved shipment?",
+          "Nhìn bảng. Chuyến nào sẽ dùng cho lô hàng chuyển lịch?"
+        ],
+        "opts": [
+          [
+            "1:15 P.M.",
+            "13:15"
+          ],
+          [
+            "9:00 A.M.",
+            "9:00"
+          ],
+          [
+            "10:30 A.M.",
+            "10:30"
+          ],
+          [
+            "3:00 P.M.",
+            "15:00"
+          ]
+        ],
+        "ex": "Chuyến đầu sau bữa trưa là lúc 13:15.",
+        "tag": "graphic",
+        "eng": "The first departure after lunch is at 1:15 P.M."
+      }
+    ],
+    "graphic": [
+      "| Departure | Customer |\n|---|---|\n| 9:00 A.M. | Oakfield Market |\n| 10:30 A.M. | Brinton Tools |\n| 1:15 P.M. | Linden Print |\n| 3:00 P.M. | Severn Clinic |",
+      "| Giờ khởi hành | Khách hàng |\n|---|---|\n| 9:00 | Oakfield Market |\n| 10:30 | Brinton Tools |\n| 13:15 | Linden Print |\n| 15:00 | Severn Clinic |"
+    ]
+  },
+  {
+    "en": "N: Here is a reminder for members of the Westbrook swimming pool. Starting next month, the Tuesday evening lane session will begin half an hour earlier, at six. This change allows our staff to clean the pool before closing. Anyone who cannot attend the new time may transfer to the Thursday session without paying an administration fee. Speak to Elena at reception by the twenty-eighth.",
+    "vi": "N: Xin nhắc các thành viên hồ bơi Westbrook. Từ tháng tới, buổi bơi theo làn tối thứ Ba bắt đầu sớm hơn nửa giờ, lúc sáu giờ. Thay đổi này giúp nhân viên vệ sinh hồ trước giờ đóng cửa. Ai không thể tham gia giờ mới có thể chuyển sang buổi thứ Năm mà không mất phí hành chính. Hãy gặp Elena tại lễ tân trước ngày 28.",
+    "items": [
+      {
+        "stem": [
+          "What will change next month?",
+          "Điều gì sẽ thay đổi tháng tới?"
+        ],
+        "opts": [
+          [
+            "The start time of a session",
+            "Giờ bắt đầu một buổi bơi"
+          ],
+          [
+            "The price of a membership",
+            "Giá thẻ thành viên"
+          ],
+          [
+            "The number of swimming lanes",
+            "Số làn bơi"
+          ],
+          [
+            "The location of a reception desk",
+            "Vị trí bàn lễ tân"
+          ]
+        ],
+        "ex": "Buổi bơi tối thứ Ba bắt đầu sớm hơn.",
+        "tag": "detail",
+        "eng": "Tuesday evening swimming starts earlier."
+      },
+      {
+        "stem": [
+          "What is the reason for the change?",
+          "Lý do của thay đổi là gì?"
+        ],
+        "opts": [
+          [
+            "To provide time for cleaning",
+            "Để có thời gian vệ sinh"
+          ],
+          [
+            "To offer an additional lesson",
+            "Để mở thêm một buổi học"
+          ],
+          [
+            "To reduce waiting at reception",
+            "Để giảm thời gian chờ tại lễ tân"
+          ],
+          [
+            "To accommodate a competition",
+            "Để tổ chức cuộc thi"
+          ]
+        ],
+        "ex": "Nhân viên cần thời gian vệ sinh trước khi đóng cửa.",
+        "tag": "detail",
+        "eng": "Staff need enough time to clean before closing."
+      },
+      {
+        "stem": [
+          "What can members do free of charge?",
+          "Thành viên có thể làm gì miễn phí?"
+        ],
+        "opts": [
+          [
+            "Change to a different session",
+            "Chuyển sang buổi khác"
+          ],
+          [
+            "Bring a guest to the pool",
+            "Đưa khách đến hồ bơi"
+          ],
+          [
+            "Rent swimming equipment",
+            "Thuê thiết bị bơi"
+          ],
+          [
+            "Extend their memberships",
+            "Gia hạn thẻ thành viên"
+          ]
+        ],
+        "ex": "Chuyển sang thứ Năm không mất phí hành chính.",
+        "tag": "detail",
+        "eng": "Transfer to Thursday incurs no administration fee."
+      }
+    ]
+  }
+]

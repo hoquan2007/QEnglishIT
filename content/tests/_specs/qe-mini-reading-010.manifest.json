@@ -1,0 +1,65 @@
+{
+  "slug": "qe-mini-reading-010",
+  "revision": "3f9f376c536c89f5b91d058dd715a3b2669c5ad760a498dc22bb02de627c02f9",
+  "exam_type": "toeic_mini",
+  "source": "original",
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 14,
+    "3": 15,
+    "4": 15,
+    "5": 24,
+    "6": 12,
+    "7": 14
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 12,
+      "B": 17,
+      "C": 10,
+      "D": 11
+    },
+    "reading": {
+      "A": 15,
+      "B": 10,
+      "C": 15,
+      "D": 10
+    }
+  },
+  "photo_scenes": 6,
+  "graphic_linked_questions": 2,
+  "planned_accents": {
+    "en-US": 36,
+    "en-GB": 24,
+    "en-AU": 20,
+    "en-CA": 20
+  },
+  "content_path": "content/tests/toeic_mini/qe-mini-reading-010.json",
+  "spec": "content/tests/_specs/qe-mini-reading-010.json",
+  "blind_pack": "content/_reviews/qe-mini-reading-010.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Bilingual transcripts, photo scene prompts and graphic data; rendered media pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 16070,
+    "other_files_scanned": 495,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore and raw paths; question objects with options, question_text and correct_answer"
+  },
+  "sha256": {
+    "content/tests/toeic_mini/qe-mini-reading-010.json": "d0d429979712d0b53f5ddbb2305b5cf4cd4919a4803d7b51ea5814904348c663",
+    "content/tests/_specs/qe-mini-reading-010.json": "2b7038a2406d60afb1242d3716621302ba155e3f83054e587906359372b1ea97",
+    "content/_reviews/qe-mini-reading-010.blind.json": "16103a29db4b48a53329599abddab07f5a5d77e9a8f4a15f8c8a317b1f7d9fc5"
+  }
+}

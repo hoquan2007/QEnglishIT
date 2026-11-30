@@ -1,0 +1,75 @@
+{
+  "slug": "qe-ielts-l-013",
+  "revision": "5270ce12a4aec2e439ec9c3577855fe4b34b95558c720f1506fa828555fd6841",
+  "blind_sha256": "4fe58135321207fad34fe4052972eae87b64cbc6caa5ef60d5fe4a3cdb56dd07",
+  "answers": {
+    "1": "Ashford",
+    "2": "cargo",
+    "3": "10",
+    "4": "9",
+    "5": "15",
+    "6": "deposit",
+    "7": "waterproof cover",
+    "8": "Chapel",
+    "9": "courtyard",
+    "10": "email",
+    "11": "C",
+    "12": "A",
+    "13": "B",
+    "14": "C",
+    "15": "A",
+    "16": "D",
+    "17": "F",
+    "18": "B",
+    "19": "E",
+    "20": "C",
+    "21": "B",
+    "22": "A",
+    "23": "C",
+    "24": "B",
+    "25": "A",
+    "26": "practice map",
+    "27": "seminar room",
+    "28": "pencil",
+    "29": "short interview",
+    "30": "bar chart",
+    "31": "areas",
+    "32": "particles",
+    "33": "balance",
+    "34": "control",
+    "35": "depth",
+    "36": "photograph",
+    "37": "airflow",
+    "38": "leak",
+    "39": "line graph",
+    "40": "mean"
+  },
+  "notes": [
+    {
+      "questions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "severity": "minor",
+      "finding": "Form-answer variants supported by the transcript: Q2 cargo / cargo model; Q3 10 / 10th / tenth; Q4 9 / nine / 9:00 / 09:00 (a.m. is printed); Q5 15 / fifteen (pound sign printed); Q6 deposit / a deposit; Q10 email / e-mail. Case-insensitive matching is appropriate, including Q1 and Q8. Actual rubric coverage was not inspected."
+    },
+    {
+      "questions": [
+        7,
+        26,
+        28,
+        29,
+        37
+      ],
+      "severity": "minor",
+      "finding": "Consider Q7 waterproof cover / cover (the generic headword identifies the recommended protection, though full phrase is preferable), Q26 practice map / map / a map, Q28 pencil / a pencil, Q29 short interview / interview / an interview, and Q37 airflow / air flow. Each fits the relevant question and word limit; the transcripts support the concepts."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Transcript-only review of the exact blind pack. Actual audio, author source, answer key, rubric and grading were not inspected."
+}

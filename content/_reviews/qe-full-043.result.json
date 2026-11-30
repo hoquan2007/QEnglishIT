@@ -1,0 +1,45 @@
+{
+  "slug": "qe-full-043",
+  "revision": "667dd93e3b1e9d1534997e4f2f5e2d2cbf52641a4fe6d4ff05e4a89ab2b31260",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "question": 163,
+      "severity": "minor",
+      "finding": "B is uniquely supported; the system makes canceled appointments available to staff immediately, rather than staff themselves making them available. Consider 'Staff can promptly rebook vacant appointments' for closer alignment."
+    },
+    {
+      "scope": "Difficulty",
+      "severity": "quality",
+      "finding": "Several Part 1–2 and reading distractors are conspicuously unrelated to the stimulus. The answers remain determinate, but the resulting difficulty may be lower than intended."
+    },
+    {
+      "scope": "Graphic and numerical checks",
+      "severity": "info",
+      "finding": "Q36 Cedar (matte, Tuesday 16:00); Q54 suite 314 ($980, window, shared room); Q81 650 = 600 + 50; Q93 boarding point D; Q153 $40 = $24 + $16; Q187 10:50 = 11:10 minus 20 minutes; Q198 30 minutes = 3.5 hours minus 3 hours."
+    },
+    {
+      "scope": "Limitations",
+      "severity": "limitation",
+      "finding": "PASS is an editorial assessment of the blind pack's answerability. Actual audio, photographs, rendering, empirical difficulty, and author-key agreement were not verified."
+    }
+  ],
+  "admin_sample": [
+    1,
+    14,
+    19,
+    38,
+    93,
+    118,
+    146,
+    149,
+    151,
+    172
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

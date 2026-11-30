@@ -1,0 +1,143 @@
+[
+  {
+    "en": "E-MAIL — From: Fen Park, Event Coordinator\nTo: Harlow Audio\nWe need two wireless microphones and a portable speaker for a seminar on June 14. Our venue has power outlets but no audio equipment. We expect 45 attendees. Could you deliver by 8 a.m. and collect after 4 p.m.? Please quote the standard rental and any delivery fee separately.\n\nREPLY — From: Harlow Audio\nOur seminar package includes the requested equipment and is rated for audiences of up to 60. Rental is $95. Delivery and collection together cost $30. We can meet your requested delivery time, but our last collection is at 3:30 p.m. Alternatively, your staff can return the equipment to our depot by noon the following day at no additional charge beyond the $15 delivery-only fee.",
+    "vi": "THƯ — Từ: Fen Park, Điều phối viên sự kiện\nĐến: Harlow Audio\nChúng tôi cần hai micro không dây và loa di động cho hội thảo ngày 14 tháng Sáu. Địa điểm có ổ điện nhưng không có thiết bị âm thanh. Dự kiến 45 người. Có thể giao trước 8 giờ sáng và thu hồi sau 4 giờ chiều không? Vui lòng báo giá thuê và phí giao riêng.\n\nPHẢN HỒI — Từ: Harlow Audio\nGói hội thảo gồm thiết bị được yêu cầu và phù hợp tối đa 60 người. Phí thuê 95 đô la. Giao và thu hồi tổng cộng 30 đô la. Chúng tôi có thể đáp ứng giờ giao, nhưng giờ thu hồi cuối là 15:30. Hoặc nhân viên của bạn có thể trả tại kho trước trưa hôm sau, không mất phí ngoài 15 đô la phí chỉ giao hàng.",
+    "items": [
+      {
+        "stem": [
+          "What is the purpose of the first e-mail?",
+          "Mục đích của thư đầu?"
+        ],
+        "opts": [
+          [
+            "To obtain an equipment rental quotation",
+            "Xin báo giá thuê thiết bị"
+          ],
+          [
+            "To arrange a venue inspection",
+            "Sắp xếp kiểm tra địa điểm"
+          ],
+          [
+            "To confirm a seminar reservation",
+            "Xác nhận đặt hội thảo"
+          ],
+          [
+            "To request technical training",
+            "Yêu cầu đào tạo kỹ thuật"
+          ]
+        ],
+        "ex": "Fen yêu cầu giá thuê và giao.",
+        "tag": "purpose",
+        "eng": "Fen requests rental and delivery prices."
+      },
+      {
+        "stem": [
+          "What is indicated about the venue?",
+          "Địa điểm có đặc điểm gì?"
+        ],
+        "opts": [
+          [
+            "It has electrical outlets.",
+            "Có ổ điện."
+          ],
+          [
+            "It seats exactly 60 people.",
+            "Có đúng 60 chỗ."
+          ],
+          [
+            "It provides a sound technician.",
+            "Có kỹ thuật viên âm thanh."
+          ],
+          [
+            "It is located near the depot.",
+            "Nằm gần kho."
+          ]
+        ],
+        "ex": "Fen nêu có ổ điện.",
+        "tag": "detail",
+        "eng": "Fen mentions available power outlets."
+      },
+      {
+        "stem": [
+          "Which requested service cannot be provided at the specified time?",
+          "Dịch vụ nào không thể cung cấp vào giờ yêu cầu?"
+        ],
+        "opts": [
+          [
+            "Equipment collection",
+            "Thu hồi thiết bị"
+          ],
+          [
+            "Morning delivery",
+            "Giao buổi sáng"
+          ],
+          [
+            "Microphone rental",
+            "Thuê micro"
+          ],
+          [
+            "Speaker rental",
+            "Thuê loa"
+          ]
+        ],
+        "ex": "Thu hồi kết thúc lúc 15:30, sớm hơn giờ yêu cầu sau 16:00.",
+        "tag": "cross-text",
+        "eng": "Collection ends at 3:30, earlier than the requested time after 4."
+      },
+      {
+        "stem": [
+          "How much will Fen pay if staff return the equipment themselves?",
+          "Fen trả bao nhiêu nếu nhân viên tự trả thiết bị?"
+        ],
+        "opts": [
+          [
+            "$110",
+            "110 đô la"
+          ],
+          [
+            "$95",
+            "95 đô la"
+          ],
+          [
+            "$125",
+            "125 đô la"
+          ],
+          [
+            "$140",
+            "140 đô la"
+          ]
+        ],
+        "ex": "Tiền thuê 95 cộng phí chỉ giao 15 bằng 110.",
+        "tag": "cross-text",
+        "eng": "Rental of $95 plus delivery-only fee of $15 totals $110."
+      },
+      {
+        "stem": [
+          "What must staff do to use the alternative arrangement?",
+          "Nhân viên phải làm gì để dùng phương án thay thế?"
+        ],
+        "opts": [
+          [
+            "Return the equipment by noon the next day.",
+            "Trả thiết bị trước trưa hôm sau."
+          ],
+          [
+            "Leave the equipment at the venue overnight.",
+            "Để thiết bị qua đêm tại địa điểm."
+          ],
+          [
+            "Collect the equipment at the depot before 8 a.m.",
+            "Nhận thiết bị tại kho trước 8 giờ."
+          ],
+          [
+            "Reduce the number of microphones ordered.",
+            "Giảm số micro đặt thuê."
+          ]
+        ],
+        "ex": "Phương án yêu cầu trả tại kho trước trưa hôm sau.",
+        "tag": "detail",
+        "eng": "The alternative requires return at the depot by noon the following day."
+      }
+    ]
+  }
+]

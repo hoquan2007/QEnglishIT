@@ -1,0 +1,72 @@
+{
+  "slug": "qe-listening-012",
+  "revision": "b3719942267e51688561870ef85e3cbc55160f4b4516d31b677b564a35c1b118",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening012-p1-p2.txt",
+        "sha256": "ee77bc8e557967773d82f0763e2b7a1608063900e78743c31dd06b7ae93f2502"
+      },
+      {
+        "path": "content/tests/_specs/_listening012-p3.txt",
+        "sha256": "3722db2808a0d8ad63bccfdef84caf0a0a29aa1d9b7d1cd4d4ea18dff6c82e37"
+      },
+      {
+        "path": "content/tests/_specs/_listening012-p4.txt",
+        "sha256": "ad87bf2512df66abbfc00d0f34173c0c7af2457c484adee4fda888651a5cc5da"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-CA": 20,
+    "en-AU": 20,
+    "en-GB": 25,
+    "en-US": 35
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-012.json",
+  "spec": "content/tests/_specs/qe-listening-012.json",
+  "blind_pack": "content/_reviews/qe-listening-012.blind.json",
+  "hashes": {
+    "content_sha256": "a30068ad9e1a69f73c474fff361d7310a7119a1ba842fcb70e8d41ed18be34ef",
+    "blind_sha256": "fb7b1a40f6878d8b281a6d5b337cc1807d59302d1287198253266f534b53f1e6",
+    "spec_sha256": "d8ee83fd62729c9d4ce5d284902df7f31d09dc262ce25aa20d69ad7d9a549fc3"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 22915,
+    "other_transcripts_scanned": 3859,
+    "collisions": 0
+  },
+  "editorial_revision": {
+    "previous_revision": "d32e10da19b5c398b56604837860dc076eecf5c04805970e97c8adfe6016701d",
+    "archive": "content/_reviews/_archive/qe-listening-012/d32e10da19b5/",
+    "scope": "Q78 oven safety check and release; Q89/90 equipment desk location; Q29 and 13 Part 2 contextual distractors; all keys retained",
+    "review_status": "pending fresh independent review"
+  }
+}

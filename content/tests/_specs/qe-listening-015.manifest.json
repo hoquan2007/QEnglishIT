@@ -1,0 +1,73 @@
+{
+  "slug": "qe-listening-015",
+  "revision": "792fa6d039a3971bd6842d0230494c03495b864da55eb4fc0c12d477a82f0ecc",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening015-p1-p2.txt",
+        "sha256": "a9b516363cf84d8b95d4a4dc827ff3b972117e61e14239f08cb27fbda0df74a4"
+      },
+      {
+        "path": "content/tests/_specs/_listening015-p3.txt",
+        "sha256": "fc3cab7d30b5a7decb441e43e249e905b64001bccf96dbe32f0c9d7ddb6d3dc1"
+      },
+      {
+        "path": "content/tests/_specs/_listening015-p4.txt",
+        "sha256": "89e4b62b56b7600842848bc3ff24d58903999e49f8340098c6d6a97b6a8a4b3d"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-AU": 20,
+    "en-GB": 25,
+    "en-CA": 20,
+    "en-US": 35
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-015.json",
+  "spec": "content/tests/_specs/qe-listening-015.json",
+  "blind_pack": "content/_reviews/qe-listening-015.blind.json",
+  "hashes": {
+    "content_sha256": "9ad73d0a789f59e90186e56a75110149eb7b5ed3e54804ffed57d32dae1ba4b2",
+    "blind_sha256": "ffb247157c7b025054dffbadd9b0a880b8924e883e9c0b8678b699f93f760ce1",
+    "spec_sha256": "225437125d5ae4609f20c2b9be2ff4e7ed23ab9460289840b40cc802fb58b9d2"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 23970,
+    "other_transcripts_scanned": 4075,
+    "collisions": 0,
+    "other_files_scanned": 606
+  },
+  "local_text_collisions": {
+    "other_transcripts_scanned": 4207,
+    "other_passages_scanned": 1752,
+    "collisions": 0,
+    "scope": "Exact normalized transcripts, passages and Part 2 prompts"
+  }
+}

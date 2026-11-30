@@ -1,0 +1,176 @@
+[
+  {
+    "en": "Chat — Exhibition setup, 8:15 A.M.\nMara: The electrician has finished installing the overhead lights. Can the display team start?\nJon: Yes, except in the east corner. A delivery of glass cases is due there at nine.\nMara: I will have them work on the entrance displays first.\nJon: Good. The cases must be inspected for damage before we unpack the artwork.\nMara: I can do that. Please ask the delivery driver to find me at the information desk.",
+    "vi": "Trò chuyện — Lắp đặt triển lãm, 8:15 sáng\nMara: Thợ điện đã lắp xong đèn trần. Đội trưng bày bắt đầu được chưa?\nJon: Được, trừ góc phía đông. Lô tủ kính dự kiến đến đó lúc chín giờ.\nMara: Tôi sẽ cho họ làm trưng bày ở lối vào trước.\nJon: Tốt. Phải kiểm tra tủ xem có hỏng không trước khi mở gói tác phẩm.\nMara: Tôi làm được. Hãy bảo tài xế tìm tôi ở bàn thông tin.",
+    "items": [
+      {
+        "stem": [
+          "Why is the east corner unavailable to the display team?",
+          "Vì sao đội trưng bày chưa thể làm ở góc phía đông?"
+        ],
+        "opts": [
+          [
+            "A delivery is expected there.",
+            "Có lô hàng sắp đến đó."
+          ],
+          [
+            "The lighting is being repaired.",
+            "Đèn đang được sửa."
+          ],
+          [
+            "Artwork has been damaged.",
+            "Tác phẩm bị hỏng."
+          ],
+          [
+            "Visitors are already inside.",
+            "Khách đã vào trong."
+          ]
+        ],
+        "ex": "Jon nói tủ kính sẽ đến khu đó lúc chín giờ.",
+        "tag": "detail",
+        "eng": "Jon says glass cases are due in that area at nine."
+      },
+      {
+        "stem": [
+          "At 8:15 A.M., what does Mara mean when she writes, I can do that?",
+          "Trong cuộc trò chuyện 8:15, Mara có ý gì khi viết I can do that?"
+        ],
+        "opts": [
+          [
+            "She can inspect the glass cases.",
+            "Cô có thể kiểm tra tủ kính."
+          ],
+          [
+            "She can install the overhead lights.",
+            "Cô có thể lắp đèn trần."
+          ],
+          [
+            "She can drive the delivery vehicle.",
+            "Cô có thể lái xe giao hàng."
+          ],
+          [
+            "She can unpack the artwork before the delivery.",
+            "Cô có thể mở gói tác phẩm trước giao hàng."
+          ]
+        ],
+        "ex": "Câu trả lời chỉ yêu cầu kiểm tra tủ của Jon.",
+        "tag": "inference",
+        "eng": "Her reply refers to Jon’s requirement to inspect cases for damage."
+      },
+      {
+        "stem": [
+          "Where should the driver meet Mara?",
+          "Tài xế nên gặp Mara ở đâu?"
+        ],
+        "opts": [
+          [
+            "At the information desk",
+            "Tại bàn thông tin"
+          ],
+          [
+            "In the east corner",
+            "Ở góc phía đông"
+          ],
+          [
+            "At the staff entrance",
+            "Ở lối nhân viên"
+          ],
+          [
+            "In the delivery vehicle",
+            "Trong xe giao hàng"
+          ]
+        ],
+        "ex": "Mara yêu cầu tài xế tìm cô ở bàn thông tin.",
+        "tag": "detail",
+        "eng": "Mara asks the driver to find her at the information desk."
+      }
+    ]
+  },
+  {
+    "en": "NORTHVALE SERVICE REQUEST\nRequest number: NV-406\nCustomer: H. Chen\nProduct: Electric kettle, model P18\nPurchase date: February 11\nReported issue: Switch fails to stay on\nPreferred resolution: Replacement\nProof of purchase: Attached\n\nOffice use only\nReceived: March 2\nInspection: No sign of accidental damage; fault reproduced\nDecision: Replacement approved\nNext step: Customer to collect replacement from the service counter after March 5. Bring the original kettle.",
+    "vi": "YÊU CẦU DỊCH VỤ NORTHVALE\nMã yêu cầu: NV-406\nKhách: H. Chen\nSản phẩm: Ấm điện, mẫu P18\nNgày mua: 11/2\nVấn đề: Công tắc không giữ ở vị trí bật\nGiải pháp mong muốn: Đổi sản phẩm\nChứng từ mua: Đính kèm\n\nDành cho văn phòng\nNhận: 2/3\nKiểm tra: Không có dấu hiệu hỏng do tai nạn; tái hiện được lỗi\nQuyết định: Chấp thuận đổi\nBước tiếp: Khách nhận sản phẩm thay thế tại quầy dịch vụ sau ngày 5/3. Mang theo ấm cũ.",
+    "items": [
+      {
+        "stem": [
+          "What problem did the customer report?",
+          "Khách báo lỗi gì?"
+        ],
+        "opts": [
+          [
+            "A switch malfunction",
+            "Lỗi công tắc"
+          ],
+          [
+            "A damaged power cord",
+            "Dây nguồn hỏng"
+          ],
+          [
+            "A leaking container",
+            "Bình bị rò"
+          ],
+          [
+            "A missing instruction manual",
+            "Thiếu hướng dẫn"
+          ]
+        ],
+        "ex": "Công tắc ấm không giữ ở vị trí bật.",
+        "tag": "detail",
+        "eng": "The kettle switch fails to stay on."
+      },
+      {
+        "stem": [
+          "What did the inspection establish?",
+          "Kiểm tra xác nhận điều gì?"
+        ],
+        "opts": [
+          [
+            "The reported fault could be reproduced.",
+            "Có thể tái hiện lỗi đã báo."
+          ],
+          [
+            "The product had been dropped.",
+            "Sản phẩm đã bị rơi."
+          ],
+          [
+            "The customer had purchased a different model.",
+            "Khách đã mua mẫu khác."
+          ],
+          [
+            "The receipt was missing.",
+            "Biên lai bị thiếu."
+          ]
+        ],
+        "ex": "Phiếu kiểm tra ghi đã tái hiện lỗi.",
+        "tag": "detail",
+        "eng": "The inspection records that the fault was reproduced."
+      },
+      {
+        "stem": [
+          "What must Mr. or Ms. Chen bring to the counter?",
+          "Ông hoặc bà Chen phải mang gì đến quầy?"
+        ],
+        "opts": [
+          [
+            "The original kettle",
+            "Ấm điện cũ"
+          ],
+          [
+            "A completed new request form",
+            "Mẫu yêu cầu mới đã điền"
+          ],
+          [
+            "A payment card",
+            "Thẻ thanh toán"
+          ],
+          [
+            "An unopened package",
+            "Gói hàng chưa mở"
+          ]
+        ],
+        "ex": "Hướng dẫn bước tiếp yêu cầu mang ấm cũ.",
+        "tag": "detail",
+        "eng": "The next-step instruction requires the original kettle."
+      }
+    ]
+  }
+]

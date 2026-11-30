@@ -1,0 +1,239 @@
+{
+  "slug": "qe-ielts-l-008",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions. Fictional service and radio station, illustrative university experiment and fog-harvesting lecture; no copied IELTS material.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l008-p12.json",
+        "sha256": "afdf5486fdd21e64a17c44df632bc2e3283e3f3b42958b4a98ed0a2a3ef620f6"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l008-p3.json",
+        "sha256": "a55cee4a5ad1c6fe28d1fb72d5858742e94bfeb3a88413277500cc8d12506f45"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l008-p4.json",
+        "sha256": "824d632634de653603b7233b4c00b198b360d5b6f0e27f956600c665ccf4a140"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Booking a clothing alteration fitting",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 406,
+        "turn_count": 20,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 206,
+        "planned_media_path": "media/tests/qe-ielts-l-008/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Volunteer induction at a community radio station",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 484,
+        "turn_count": 6,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 218,
+        "planned_media_path": "media/tests/qe-ielts-l-008/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Designing an experiment on insulated lunch containers",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 699,
+        "turn_count": 19,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 310,
+        "planned_media_path": "media/tests/qe-ielts-l-008/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "us_f",
+          "M": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Collecting water from coastal fog",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 717,
+        "turn_count": 7,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 300,
+        "planned_media_path": "media/tests/qe-ielts-l-008/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "us_m"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Marlowe",
+    "2": "8",
+    "3": "5:45",
+    "4": "side entrance",
+    "5": "34",
+    "6": "dress shoes",
+    "7": "spare button",
+    "8": "20",
+    "9": "text message",
+    "10": "appointment code",
+    "11": "A",
+    "12": "B",
+    "13": "C",
+    "14": "A",
+    "15": "C",
+    "16": "D",
+    "17": "B",
+    "18": "F",
+    "19": "A",
+    "20": "E",
+    "21": "B",
+    "22": "A",
+    "23": "C",
+    "24": "B",
+    "25": "A",
+    "26": "water bath",
+    "27": "numbered label",
+    "28": "measuring cylinder",
+    "29": "line graph",
+    "30": "field trial",
+    "31": "mesh",
+    "32": "gutter",
+    "33": "wind direction",
+    "34": "square metre",
+    "35": "rainfall",
+    "36": "airflow",
+    "37": "positions",
+    "38": "flexible cables",
+    "39": "diversion valve",
+    "40": "maintenance responsibilities"
+  },
+  "mcq_distribution": {
+    "A": 4,
+    "B": 3,
+    "C": 3
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 323,
+    "scanned_questions": 19075,
+    "scanned_transcripts": 3469,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "926b2d117418605eda6d519edc4750266f2a21392ca320a1ae4936bc74af6db9",
+    "exam_sha256": "c5473c2e5d406c95537b770f5f669312a3e003e27c1ac768fda662d45dac7b3c",
+    "blind_sha256": "c2834f17c122a7c028f2a9629f30b5d25beb77cf64225eb9ac8d5a751cc2cdcf",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

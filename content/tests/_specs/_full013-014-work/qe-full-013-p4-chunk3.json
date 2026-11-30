@@ -1,0 +1,93 @@
+[
+  {
+    "en": "N: Hello, Ms. Hayes. The motor for your washing machine has arrived. We can send a technician tomorrow. Please check the available times I sent you. You said you must leave home by noon. Our technician needs a full hour, so choose the latest appointment that will finish before noon.",
+    "vi": "Người dẫn: Xin chào bà Hayes. Động cơ máy giặt của bà đã đến. Chúng tôi có thể cử kỹ thuật viên ngày mai. Vui lòng xem các giờ còn trống tôi đã gửi. Bà nói phải ra khỏi nhà trước trưa. Kỹ thuật viên cần đủ một giờ, nên hãy chọn lịch muộn nhất kết thúc trước trưa.",
+    "items": [
+      {
+        "stem": [
+          "Why is the speaker calling?",
+          "Vì sao người nói gọi?"
+        ],
+        "opts": [
+          [
+            "To arrange a repair visit",
+            "Để hẹn sửa chữa"
+          ],
+          [
+            "To request a product return",
+            "Để yêu cầu trả hàng"
+          ],
+          [
+            "To collect a payment",
+            "Để thu tiền"
+          ],
+          [
+            "To advertise a sale",
+            "Để quảng cáo giảm giá"
+          ]
+        ],
+        "ex": "Động cơ đã đến và có thể hẹn sửa.",
+        "tag": "detail",
+        "eng": "A replacement motor is ready and a visit can be scheduled."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which time should Ms. Hayes select?",
+          "Nhìn bảng. Bà Hayes nên chọn giờ nào?"
+        ],
+        "opts": [
+          [
+            "10:30 AM",
+            "10 giờ 30 sáng"
+          ],
+          [
+            "9:00 AM",
+            "9 giờ sáng"
+          ],
+          [
+            "11:30 AM",
+            "11 giờ 30 sáng"
+          ],
+          [
+            "1:00 PM",
+            "1 giờ chiều"
+          ]
+        ],
+        "ex": "Lịch muộn nhất kết thúc trước trưa là 10 giờ 30 đến 11 giờ 30.",
+        "tag": "graphic",
+        "eng": "The latest slot ending before noon is 10:30 to 11:30."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Who would attend the selected appointment?",
+          "Nhìn bảng. Ai sẽ đến theo lịch đã chọn?"
+        ],
+        "opts": [
+          [
+            "Maya",
+            "Maya"
+          ],
+          [
+            "Oscar",
+            "Oscar"
+          ],
+          [
+            "Daniel",
+            "Daniel"
+          ],
+          [
+            "Ruth",
+            "Ruth"
+          ]
+        ],
+        "ex": "Lịch 10 giờ 30 được giao cho Maya.",
+        "tag": "graphic",
+        "eng": "The 10:30 appointment is assigned to Maya."
+      }
+    ],
+    "graphic": [
+      "| Time | Technician |\n|---|---|\n| 9:00 AM | Oscar |\n| 10:30 AM | Maya |\n| 11:30 AM | Daniel |\n| 1:00 PM | Ruth |",
+      "| Giờ | Kỹ thuật viên |\n|---|---|\n| 9 giờ sáng | Oscar |\n| 10 giờ 30 sáng | Maya |\n| 11 giờ 30 sáng | Daniel |\n| 1 giờ chiều | Ruth |"
+    ]
+  }
+]

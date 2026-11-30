@@ -1,0 +1,82 @@
+{
+  "slug": "qe-vstep-011",
+  "revision": "4f16436d54863177eea433f9fe8083d0d0a7b6ce35b3566c487f31c4992f2b40",
+  "exam_type": "vstep",
+  "source": "original",
+  "provenance": "AI-assisted original fictional practice material authored for QEnglishIT; no external exam items or source passages copied. Source registry key: original.",
+  "total_questions": 75,
+  "part_counts": {
+    "1": 8,
+    "2": 12,
+    "3": 15,
+    "4": 40
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "reading": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    },
+    "total": {
+      "A": 19,
+      "B": 19,
+      "C": 19,
+      "D": 18
+    }
+  },
+  "maximum_answer_run": 3,
+  "english_words": {
+    "listening": 1472,
+    "reading": [
+      365,
+      392,
+      417,
+      573
+    ]
+  },
+  "content_path": "content/tests/vstep/qe-vstep-011.json",
+  "spec": "content/tests/_specs/qe-vstep-011.json",
+  "blind_pack": "content/_reviews/qe-vstep-011.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "publication_ready": false,
+  "published": false,
+  "database_seeded": false,
+  "media": {
+    "listening": "Original English and Vietnamese scripts. Audio recordings and measured durations pending.",
+    "reading": "Original paragraph-aligned bilingual passages."
+  },
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 75,
+    "other_question_objects_scanned": 25290,
+    "other_files_scanned": 623,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore and raw paths; question objects with options, question_text and correct_answer"
+  },
+  "sha256": {
+    "content/tests/vstep/qe-vstep-011.json": "27f8228cad021773742dc95e1d9ff89554abdfa9583a9e517345e75658acadae",
+    "content/tests/_specs/qe-vstep-011.json": "b40d60b6cba1d31364fb4892533eee9720f18a41c64c78498aca84e875fef229",
+    "content/_reviews/qe-vstep-011.blind.json": "a153869c2db4bc83ecdf416962e564a2f52c792c1093ce31203b1fdba2ce43a0",
+    "content/tests/_specs/_vstep011-short.txt": "66fb44d8b22c6114ff996caf414f51d148bcc74cf67f249bd0861debb6f5142a",
+    "content/tests/_specs/_vstep011-dialogues.txt": "51750cbad2460c596eb9e0135ee44aa647cf9c341bcefd259b28d664bea235eb",
+    "content/tests/_specs/_vstep011-talks.txt": "cdc54ca2223a605efc4d4edc407c35f2bebb01409db8d4168997508cd4a5c04a",
+    "content/tests/_specs/_vstep011-reading1.txt": "01e459669528ae0512fb2224c491e27ea90ccb6b5cb3214e773ee9c79917a5c3",
+    "content/tests/_specs/_vstep011-reading2.txt": "6b09ebbd1ba9a9d1f68bdf8c7a8fc419f07cfd01ddc6fd1684861920bbed514a",
+    "content/tests/_specs/_vstep011-reading3.txt": "bc8714912a7fb97ac0649d435a9b9b3d75158fab3c0f78739f8406eed7123690",
+    "content/tests/_specs/_vstep011-reading4.txt": "c3a77182ba02c65f8279bdefc8f184e4c017b48868581cd51279e3b4a72c0c12"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "qe-ielts-ar-012",
+  "revision": "9fb14d03d6c8e10771b96f1b10f9dea99492876aa58552561f42d4d0d2539d7c",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "question": 8,
+      "severity": "variant",
+      "answer": "locking pin",
+      "finding": "'pin' is also directly supported and identifies the sole release component."
+    },
+    {
+      "question": 10,
+      "severity": "variant",
+      "answer": "raised map",
+      "finding": "'map' is grammatically valid and points to the sole map showing the layout."
+    },
+    {
+      "question": 11,
+      "severity": "editorial",
+      "answer": "engraved code",
+      "finding": "The passage says the code corresponds to an inventory entry, so the stem is a reasonable paraphrase. The supplied article 'an' rules out bare 'code'."
+    },
+    {
+      "question": 12,
+      "severity": "variant",
+      "answer": "blank strips",
+      "finding": "'strips' also identifies the stocked item; the phrase 'ready for printing new directions' already implies that the strips are blank."
+    },
+    {
+      "question": 19,
+      "severity": "variant",
+      "answer": "measuring scale",
+      "finding": "'scale' and 'a scale' convey the same size indicator within the word limit."
+    },
+    {
+      "question": 22,
+      "severity": "variant",
+      "answer": "glossary",
+      "finding": "'small glossary' and 'a glossary' are supported by the passage."
+    },
+    {
+      "question": 32,
+      "severity": "editorial",
+      "answer": "Y",
+      "finding": "Paragraph C explicitly permits members to endorse an argument introduced by someone else after separating arguments from ownership. The tentative 'may make it easier' is a reasonable inference, although directly asking whether others can endorse such an argument would be more literal."
+    }
+  ],
+  "admin_sample": [
+    9,
+    18
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

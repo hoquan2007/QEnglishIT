@@ -1,0 +1,243 @@
+{
+  "slug": "qe-ielts-l-010",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions for fictional rehearsal-room booking, maritime archive induction, fabric repair workshop research and illustrative pavement temperature lecture. No copied IELTS items. The academic lecture is authored educational content.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l010-p12.json",
+        "sha256": "67fdb1f96e55b4dc541ae56acb4d15edbc884bb954833725a17903f0f3dab7bf"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l010-p3.json",
+        "sha256": "37d364ab8aba8e5a9b0fbf2690841c1ad4bbf205292b0c6acb5bf5d57b026ac7"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l010-p4.json",
+        "sha256": "7932649e3b209cf0722edfc818fa02382a7a57159bb3a4bcbc9cc788984a1838"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l010-build.mjs",
+        "sha256": "4197c61de8c5f866bbe042ec07616e445da2a571888c10913cd426a5c5a5d4fe"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Booking a rehearsal room for a community performance",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 365,
+        "turn_count": 23,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 188,
+        "planned_media_path": "media/tests/qe-ielts-l-010/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Volunteer induction at a local maritime archive",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 452,
+        "turn_count": 6,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 204,
+        "planned_media_path": "media/tests/qe-ielts-l-010/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Evaluating a fabric repair workshop study",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 562,
+        "turn_count": 17,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 250,
+        "planned_media_path": "media/tests/qe-ielts-l-010/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "us_f",
+          "M": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Interpreting pavement temperature measurements",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 531,
+        "turn_count": 7,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 223,
+        "planned_media_path": "media/tests/qe-ielts-l-010/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "us_m"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Calder",
+    "2": "courtyard",
+    "3": "Tuesday",
+    "4": "6",
+    "5": "32",
+    "6": "folding table",
+    "7": "recorder",
+    "8": "membership card",
+    "9": "locker",
+    "10": "windows",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "E",
+    "17": "A",
+    "18": "C",
+    "19": "F",
+    "20": "D",
+    "21": "C",
+    "22": "A",
+    "23": "B",
+    "24": "C",
+    "25": "A",
+    "26": "pencil",
+    "27": "numbered stickers",
+    "28": "locked drawer",
+    "29": "tally",
+    "30": "instructor",
+    "31": "spatial patterns",
+    "32": "emissivity",
+    "33": "material type",
+    "34": "temperature scales",
+    "35": "plan",
+    "36": "categories",
+    "37": "time",
+    "38": "cloud cover",
+    "39": "wet",
+    "40": "spread"
+  },
+  "mcq_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 4
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 342,
+    "scanned_questions": 20675,
+    "scanned_transcripts": 3963,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "b961c2289c34256eb2384248bb67fd502bb807780741f2392abab4a34f65bf0e",
+    "exam_sha256": "31bea905885e39be7bbf7f6fcf8b5645e6e759e73fff615f817417d4d0251784",
+    "blind_sha256": "a19933dd3e6cc3cc0943337b534737b67ba0eb523a096fd71b4d162591795094",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "slug": "qe-sw-001",
+  "revision": "db3edb5523c36832807f50372fc700f33d72fdc5ab7c5c7ce87ba924a9a40b89",
+  "review_type": "independent_productive_blind_review",
+  "method": "Fresh review using only allowlisted blind prompt, scene, keywords and timing. No source or sample responses consulted.",
+  "media_caveats": [
+    "Scene descriptions only; actual images, audio, pronunciation and timer enforcement unverified."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-001-s01",
+      "task_type": "read_aloud",
+      "prep_seconds": 45,
+      "response_seconds": 45,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear visitor announcement; 57 words readily fit the allotted reading time.",
+      "timing_check": "45s preparation / 45s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "Read the supplied passage verbatim; stress ‘second floor’, ‘four thirty’, and ‘no additional charge’; pause after ‘today’ and ‘event’.",
+      "findings": [
+        "Clear visitor announcement; 57 words readily fit the allotted reading time."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s02",
+      "task_type": "read_aloud",
+      "prep_seconds": 45,
+      "response_seconds": 45,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Natural business announcement and manageable length.",
+      "timing_check": "45s preparation / 45s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "Read verbatim, with phrase breaks after ‘catalogue’, ‘following morning’ and ‘directly’; articulate ‘facilities’ and ‘storeroom’.",
+      "findings": [
+        "Natural business announcement and manageable length."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s03",
+      "task_type": "describe_picture",
+      "prep_seconds": 45,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Scene supports spatial and action descriptions.",
+      "timing_check": "45s preparation / 30s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "In a bicycle repair shop, a mechanic in a navy apron is adjusting the back wheel of a bicycle on a stand. A customer in a green jacket is watching and holding a helmet. Another bicycle is against the wall, and tools are neatly arranged near a bright window.",
+      "findings": [
+        "Scene supports spatial and action descriptions."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s04",
+      "task_type": "describe_picture",
+      "prep_seconds": 45,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Distinct visible activities support a coherent response.",
+      "timing_check": "45s preparation / 30s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "Two employees are working at a collection counter beneath a striped awning. One is passing a parcel to a customer, while the other is checking a clipboard. Boxes are stored behind them, and a van is parked next to the building.",
+      "findings": [
+        "Distinct visible activities support a coherent response."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s05",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Direct frequency question.",
+      "timing_check": "3s preparation / 15s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "I visit the local market about once a week, usually on Saturday mornings when I have more time.",
+      "findings": [
+        "Direct frequency question."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s06",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear continuation.",
+      "timing_check": "3s preparation / 15s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "I normally buy vegetables, fruit and eggs there because I can choose fresh products from several different sellers.",
+      "findings": [
+        "Clear continuation."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s07",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Explicit single improvement and reason.",
+      "timing_check": "3s preparation / 30s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "I would like the market to have a covered walkway. In rainy weather it is difficult to carry shopping bags and an umbrella at the same time. A roof would make shopping more comfortable and encourage me to go even when the weather is bad.",
+      "findings": [
+        "Explicit single improvement and reason."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s08",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Exactly supported by schedule.",
+      "timing_check": "3s preparation / 15s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "The first session, Welcome and orientation, starts at nine a.m. in the Oak room.",
+      "findings": [
+        "Exactly supported by schedule."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s09",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Explicit fee correction.",
+      "timing_check": "3s preparation / 15s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "No, the feedback clinic is included in the registration fee, just like the other sessions.",
+      "findings": [
+        "Explicit fee correction."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s10",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both sessions, complete times and rooms; no ambiguity.",
+      "timing_check": "3s preparation / 30s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "After lunch, you can attend Meeting facilitation from 12:30 to 1:20 in Pine, followed by the Feedback clinic from 1:30 to 2:10 in Oak.",
+      "findings": [
+        "Both sessions, complete times and rooms; no ambiguity."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-s11",
+      "task_type": "express_opinion",
+      "prep_seconds": 45,
+      "response_seconds": 60,
+      "time_minutes": null,
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear position and two workplace examples; fits approximately one minute.",
+      "timing_check": "45s preparation / 60s response; shared schedule gets 45s before S8–10, S10 repeated.",
+      "independent_response_or_check": "I agree that employers should set aside regular time for learning. First, employees can improve their skills without sacrificing their evenings. For example, a customer service team could spend an hour each week practising how to handle difficult calls. That would help staff feel more confident and improve customer satisfaction. Second, regular training can make a company more adaptable. If staff learn new software gradually, a change in systems will be less disruptive. Managers should schedule training around busy periods so that essential work is still completed. Overall, I think the benefits justify the time.",
+      "findings": [
+        "Clear position and two workplace examples; fits approximately one minute."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w01",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 1,
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; visible action.",
+      "timing_check": "1 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "The florist is arranging yellow flowers in a glass vase.",
+      "findings": [
+        "Both keywords; visible action."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w02",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; scene supports sentence.",
+      "timing_check": "2 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "Two passengers are standing under a large clock and looking at the departure board.",
+      "findings": [
+        "Both keywords; scene supports sentence."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w03",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 1,
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords and simultaneous actions.",
+      "timing_check": "1 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "A baker places a tray of bread on a shelf while a coworker cleans the counter.",
+      "findings": [
+        "Both keywords and simultaneous actions."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w04",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; spatial relation explicit.",
+      "timing_check": "2 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "A watering can is next to the tomato plants.",
+      "findings": [
+        "Both keywords; spatial relation explicit."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w05",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; explicit action.",
+      "timing_check": "2 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "A woman is connecting a cable to the projector on the conference table.",
+      "findings": [
+        "Both keywords; explicit action."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w06",
+      "task_type": "respond_email",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 10,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Revised internal notes give capacity, time, access route and deadline; no policy assumptions needed.",
+      "timing_check": "10 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "Dear Marta,\n\nWe can move your group of eight to the Friday tour at 2 p.m. The visit will last approximately one hour. The demonstration room is on the second floor, but it is accessible from reception through a step-free entrance and an elevator.\n\nPlease confirm by noon on Thursday that the new time works for your group so we can update the booking.\n\nBest regards,\nVisitor Services Coordinator",
+      "findings": [
+        "Revised internal notes give capacity, time, access route and deadline; no policy assumptions needed."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w07",
+      "task_type": "respond_email",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 10,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Revised notes supply two evidence items, stock, delivery condition and deadline; clear and answerable.",
+      "timing_check": "10 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "Dear Denis,\n\nThank you for letting us know. I am sorry that two of the lamps arrived with cracked shades. Matching replacement shades are available. Please send us photographs of the damage and a copy of the signed delivery receipt by tomorrow morning, and keep the original packaging. Once we receive these items, we can arrange express delivery by Monday afternoon, in time for your display. We can also provide tracking details.\n\nKind regards,\nCustomer Support",
+      "findings": [
+        "Revised notes supply two evidence items, stock, delivery condition and deadline; clear and answerable."
+      ]
+    },
+    {
+      "slug": "qe-sw-001-w08",
+      "task_type": "opinion_essay",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 30,
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear comparative opinion, examples and counterpoint; 300+ words; sufficient scope for 30 minutes.",
+      "timing_check": "30 minutes; W1–5 share 8 minutes in simulation where applicable.",
+      "independent_response_or_check": "For most workplaces, I think employees should be allowed to choose their clothing within reasonable professional and safety guidelines. A flexible dress code can improve comfort, reduce unnecessary expenses and help people concentrate on their work. However, employers should still explain what clothing is appropriate for particular duties.\n\nComfort is an important consideration because employees spend many hours at work. Someone who works at a computer for most of the day may find a comfortable shirt and trousers more practical than a formal suit. If employees are comfortable, they may be able to focus on a difficult assignment for longer. In a software development team, for instance, the quality of a programmer's work usually depends on careful thinking and communication, not on whether the programmer wears a tie.\n\nA flexible policy can also reduce costs for employees. Formal jackets, shoes and other business clothing can be expensive to purchase and maintain. A new employee who has just started earning a salary may already need to pay for transport and housing. Allowing suitable clothes that the employee already owns can make the transition into a new job easier. It can also avoid unnecessary shopping for items that are rarely used outside the office.\n\nNevertheless, some situations require a particular standard. A factory worker may need protective clothing, and a receptionist meeting important visitors may be expected to dress more formally. These requirements serve specific purposes. A company could explain them in a short policy and allow employees to make their own choices on ordinary days. Managers would also need to apply the same rules consistently so that people are treated fairly.\n\nOverall, a flexible dress code is better for most workplaces because it respects employees' individual needs while leaving room for practical exceptions. By connecting clothing requirements to the actual responsibilities of each job, employers can maintain a professional environment without making everyone follow unnecessary restrictions every day.",
+      "findings": [
+        "Clear comparative opinion, examples and counterpoint; 300+ words; sufficient scope for 30 minutes."
+      ]
+    }
+  ],
+  "overall_findings": [
+    "All 19 prompts answerable; revised email internal notes supply the necessary policy and delivery facts."
+  ]
+}

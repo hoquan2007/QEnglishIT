@@ -1,0 +1,27 @@
+{
+  "slug": "qe-p5-015",
+  "revision": "87af9732ba930b3aaa6fc229432601256ee0e6e978f265dde5284b0c67e22a6c",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 40,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 37,
+      "reviewer_answer": "B",
+      "author_answer": "C"
+    },
+    {
+      "number": 38,
+      "reviewer_answer": "A",
+      "author_answer": "B"
+    }
+  ],
+  "reviewer_notes": "33: sentence logic odd ('Without an additional fee...') but only 'unviable' fits grammatically",
+  "admin_sample": [
+    27,
+    33
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

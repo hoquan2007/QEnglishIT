@@ -1,0 +1,93 @@
+[
+  {
+    "en": "M: I'm booking a vehicle for a trip to our branch office on Wednesday. There will be four of us, and we need room for two large sample cases.\nW: The standard cars have enough seats, but the boot space may be too small. The estate car is being serviced that day.\nM: We have to leave by eight thirty. Is there another suitable vehicle available then?\nW: Check the schedule. The van has only three seats, so you should book the larger passenger vehicle.\nM: I'll do that now.",
+    "vi": "M: Tôi đặt xe đi văn phòng chi nhánh thứ Tư. Có bốn người và cần chỗ cho hai thùng mẫu lớn.\nW: Xe tiêu chuẩn đủ ghế nhưng cốp có thể quá nhỏ. Xe wagon đang bảo dưỡng ngày đó.\nM: Phải đi trước 8 giờ 30. Có xe phù hợp khác rảnh khi đó không?\nW: Xem lịch nhé. Xe tải nhỏ chỉ có ba ghế, nên hãy đặt xe chở khách lớn hơn.\nM: Tôi sẽ đặt ngay.",
+    "items": [
+      {
+        "stem": [
+          "Why does the man need a vehicle?",
+          "Vì sao người đàn ông cần xe?"
+        ],
+        "opts": [
+          [
+            "To visit a branch office",
+            "Đến văn phòng chi nhánh"
+          ],
+          [
+            "To collect a vehicle from a garage",
+            "Nhận xe từ gara"
+          ],
+          [
+            "To transport newly hired employees home",
+            "Chở nhân viên mới về nhà"
+          ],
+          [
+            "To deliver a car to a customer",
+            "Giao xe cho khách"
+          ]
+        ],
+        "ex": "Chuyến đi đến văn phòng chi nhánh.",
+        "tag": "detail",
+        "eng": "The trip is to a branch office."
+      },
+      {
+        "stem": [
+          "What is indicated about the estate car?",
+          "Điều gì được nêu về xe wagon?"
+        ],
+        "opts": [
+          [
+            "It will be undergoing maintenance.",
+            "Xe sẽ được bảo dưỡng."
+          ],
+          [
+            "It has too few seats.",
+            "Xe quá ít ghế."
+          ],
+          [
+            "It is booked for a customer visit.",
+            "Xe được đặt để thăm khách."
+          ],
+          [
+            "It is due to arrive at nine.",
+            "Xe dự kiến đến lúc chín."
+          ]
+        ],
+        "ex": "Xe được bảo dưỡng thứ Tư.",
+        "tag": "detail",
+        "eng": "It is being serviced on Wednesday."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which vehicle should the man book?",
+          "Xem bảng. Người đàn ông nên đặt xe nào?"
+        ],
+        "opts": [
+          [
+            "Vehicle D",
+            "Xe D"
+          ],
+          [
+            "Vehicle A",
+            "Xe A"
+          ],
+          [
+            "Vehicle B",
+            "Xe B"
+          ],
+          [
+            "Vehicle C",
+            "Xe C"
+          ]
+        ],
+        "ex": "D có sáu ghế, cốp lớn và rảnh trước 8 giờ 30.",
+        "tag": "graphic",
+        "eng": "D is a six-seat vehicle with a large boot available before 8:30."
+      }
+    ],
+    "graphic": [
+      "| Vehicle | Seats | Cargo space | Available Wednesday |\n|---|---:|---|---|\n| A | 5 | Small | 7:30 |\n| B | 5 | Large | Service |\n| C | 3 | Large | 7:00 |\n| D | 6 | Large | 8:00 |",
+      "| Xe | Ghế | Khoang hàng | Rảnh thứ Tư |\n|---|---:|---|---|\n| A | 5 | Nhỏ | 7:30 |\n| B | 5 | Lớn | Bảo dưỡng |\n| C | 3 | Lớn | 7:00 |\n| D | 6 | Lớn | 8:00 |"
+    ]
+  }
+]

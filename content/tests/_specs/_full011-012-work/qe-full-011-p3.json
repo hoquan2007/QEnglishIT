@@ -1,0 +1,1137 @@
+[
+  {
+    "en": "W: Accounting needs the original electricity invoice for April. The shared folder only contains a summary.\nM: The paper bill is in a file on my desk. I will scan it after my bank appointment.\nW: Thanks. They need it before noon tomorrow to close the accounts.",
+    "vi": "W: Kế toán cần hóa đơn điện gốc tháng Tư. Thư mục chung chỉ có bản tổng hợp.\nM: Hóa đơn giấy ở hồ sơ trên bàn tôi. Tôi sẽ quét sau cuộc hẹn ngân hàng.\nW: Cảm ơn. Họ cần trước trưa mai để chốt sổ.",
+    "items": [
+      {
+        "stem": [
+          "What document does accounting need?",
+          "Kế toán cần tài liệu gì?"
+        ],
+        "opts": [
+          [
+            "A utility bill",
+            "Hóa đơn điện nước"
+          ],
+          [
+            "A bank statement",
+            "Sao kê ngân hàng"
+          ],
+          [
+            "A payroll report",
+            "Báo cáo lương"
+          ],
+          [
+            "A budget forecast",
+            "Dự báo ngân sách"
+          ]
+        ],
+        "ex": "Họ cần hóa đơn tiền điện.",
+        "tag": "detail",
+        "number": 32
+      },
+      {
+        "stem": [
+          "Where is the original?",
+          "Bản gốc ở đâu?"
+        ],
+        "opts": [
+          [
+            "On the man’s desk",
+            "Trên bàn người đàn ông"
+          ],
+          [
+            "At the bank",
+            "Tại ngân hàng"
+          ],
+          [
+            "In the shared folder",
+            "Trong thư mục chung"
+          ],
+          [
+            "At the reception desk",
+            "Tại lễ tân"
+          ]
+        ],
+        "ex": "Hóa đơn giấy nằm trong hồ sơ trên bàn.",
+        "tag": "detail",
+        "number": 33
+      },
+      {
+        "stem": [
+          "What will the man do next after his appointment?",
+          "Sau cuộc hẹn anh sẽ làm gì?"
+        ],
+        "opts": [
+          [
+            "Scan a document",
+            "Quét tài liệu"
+          ],
+          [
+            "Pay an invoice",
+            "Thanh toán hóa đơn"
+          ],
+          [
+            "Close the accounts",
+            "Chốt sổ"
+          ],
+          [
+            "Prepare a summary",
+            "Lập bản tổng hợp"
+          ]
+        ],
+        "ex": "Anh sẽ quét hóa đơn.",
+        "tag": "next-action",
+        "number": 34
+      }
+    ]
+  },
+  {
+    "en": "M: I saw your bakery’s advertisement for a part-time assistant. Are the shifts in the morning?\nW: We need someone from three until seven to prepare the following day’s orders. Have you done packaging work?\nM: Yes, at a confectionery shop last summer.\nW: Could you come in on Tuesday for an interview?",
+    "vi": "M: Tôi thấy quảng cáo tuyển trợ lý bán thời gian của tiệm bánh. Ca làm buổi sáng phải không?\nW: Chúng tôi cần người từ ba đến bảy giờ để chuẩn bị đơn ngày hôm sau. Anh từng đóng gói chưa?\nM: Có, ở tiệm bánh kẹo hè trước.\nW: Anh đến phỏng vấn thứ Ba được không?",
+    "items": [
+      {
+        "stem": [
+          "What is the man interested in?",
+          "Người đàn ông quan tâm điều gì?"
+        ],
+        "opts": [
+          [
+            "A job opening",
+            "Vị trí tuyển dụng"
+          ],
+          [
+            "A catering service",
+            "Dịch vụ ăn uống"
+          ],
+          [
+            "A bakery franchise",
+            "Nhượng quyền tiệm bánh"
+          ],
+          [
+            "A packaging supplier",
+            "Nhà cung cấp bao bì"
+          ]
+        ],
+        "ex": "Anh hỏi về việc trợ lý bán thời gian.",
+        "tag": "detail",
+        "number": 35
+      },
+      {
+        "stem": [
+          "When would the assistant work?",
+          "Trợ lý sẽ làm khi nào?"
+        ],
+        "opts": [
+          [
+            "Late afternoons",
+            "Cuối buổi chiều"
+          ],
+          [
+            "Early mornings",
+            "Sáng sớm"
+          ],
+          [
+            "At lunchtime",
+            "Giờ trưa"
+          ],
+          [
+            "Overnight",
+            "Qua đêm"
+          ]
+        ],
+        "ex": "Ca từ 3 đến 7 giờ chiều.",
+        "tag": "detail",
+        "number": 36
+      },
+      {
+        "stem": [
+          "What does the woman request?",
+          "Người phụ nữ yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "Attend an interview",
+            "Đến phỏng vấn"
+          ],
+          [
+            "Bring a sample",
+            "Mang mẫu"
+          ],
+          [
+            "Call a former employer",
+            "Gọi chủ cũ"
+          ],
+          [
+            "Place an order",
+            "Đặt hàng"
+          ]
+        ],
+        "ex": "Cô mời anh phỏng vấn thứ Ba.",
+        "tag": "detail",
+        "number": 37
+      }
+    ]
+  },
+  {
+    "en": "W: The printer says the apartment photographs in our brochure are too small for print.\nM: I can ask the photographer for the original files. We downloaded smaller copies for the website.\nW: Send the originals straight to the printer today. The viewing event is this weekend.",
+    "vi": "W: Nhà in nói ảnh căn hộ trong tờ giới thiệu quá nhỏ để in.\nM: Tôi xin nhiếp ảnh gia tệp gốc. Ta đã tải bản nhỏ cho trang web.\nW: Gửi bản gốc thẳng đến nhà in hôm nay. Cuối tuần có sự kiện xem nhà.",
+    "items": [
+      {
+        "stem": [
+          "What problem did the printer report?",
+          "Nhà in báo vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "The image resolution is insufficient.",
+            "Độ phân giải ảnh không đủ."
+          ],
+          [
+            "The paper is unavailable.",
+            "Giấy hết hàng."
+          ],
+          [
+            "The prices are outdated.",
+            "Giá đã cũ."
+          ],
+          [
+            "The layout exceeds the page size.",
+            "Bố cục vượt kích thước trang."
+          ]
+        ],
+        "ex": "Ảnh quá nhỏ để in.",
+        "tag": "detail",
+        "number": 38
+      },
+      {
+        "stem": [
+          "Why were smaller files downloaded?",
+          "Vì sao tải tệp nhỏ?"
+        ],
+        "opts": [
+          [
+            "For use on a website",
+            "Để dùng trên trang web"
+          ],
+          [
+            "For a newspaper advertisement",
+            "Để quảng cáo báo"
+          ],
+          [
+            "To save printing costs",
+            "Để giảm phí in"
+          ],
+          [
+            "To send to buyers by post",
+            "Để gửi bưu điện cho người mua"
+          ]
+        ],
+        "ex": "Bản nhỏ dùng cho web.",
+        "tag": "detail",
+        "number": 39
+      },
+      {
+        "stem": [
+          "Why must the files be sent promptly?",
+          "Vì sao phải gửi tệp nhanh?"
+        ],
+        "opts": [
+          [
+            "A viewing event is approaching.",
+            "Sự kiện xem nhà sắp diễn ra."
+          ],
+          [
+            "A printing contract expires today.",
+            "Hợp đồng in hết hạn hôm nay."
+          ],
+          [
+            "The photographer is relocating.",
+            "Nhiếp ảnh gia sắp chuyển đi."
+          ],
+          [
+            "The website is being rebuilt.",
+            "Trang web đang làm lại."
+          ]
+        ],
+        "ex": "Sự kiện diễn ra cuối tuần.",
+        "tag": "reason",
+        "number": 40
+      }
+    ]
+  },
+  {
+    "en": "M1: We received 120 chairs for the concert.\nW: We ordered 150. Can the rest arrive tomorrow?\nM2: The second truck broke down. Thirty chairs will arrive before ten.\nW: Let us assemble the stage first.",
+    "vi": "M1: Ta nhận 120 ghế cho buổi hòa nhạc.\nW: Ta đặt 150. Phần còn lại đến mai được không?\nM2: Xe thứ hai hỏng. Ba mươi ghế sẽ tới trước mười giờ.\nW: Hãy dựng sân khấu trước.",
+    "items": [
+      {
+        "stem": [
+          "What problem is discussed?",
+          "Họ bàn vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "Too few chairs arrived.",
+            "Ghế giao thiếu."
+          ],
+          [
+            "The venue is too small.",
+            "Địa điểm quá nhỏ."
+          ],
+          [
+            "The invoice was overpaid.",
+            "Hóa đơn trả thừa."
+          ],
+          [
+            "The concert was cancelled.",
+            "Buổi diễn bị hủy."
+          ]
+        ],
+        "ex": "Chỉ nhận 120 trong số 150 ghế.",
+        "tag": "detail",
+        "number": 41
+      },
+      {
+        "stem": [
+          "Why are some chairs late?",
+          "Vì sao ghế đến muộn?"
+        ],
+        "opts": [
+          [
+            "A truck broke down.",
+            "Xe tải hỏng."
+          ],
+          [
+            "Stock ran out.",
+            "Hết hàng."
+          ],
+          [
+            "The order was late.",
+            "Đặt muộn."
+          ],
+          [
+            "The venue was closed.",
+            "Địa điểm đóng cửa."
+          ]
+        ],
+        "ex": "Xe thứ hai bị hỏng.",
+        "tag": "detail",
+        "number": 42
+      },
+      {
+        "stem": [
+          "What will they prepare first?",
+          "Họ chuẩn bị gì trước?"
+        ],
+        "opts": [
+          [
+            "The stage",
+            "Sân khấu"
+          ],
+          [
+            "The seating",
+            "Chỗ ngồi"
+          ],
+          [
+            "The ticket booth",
+            "Quầy vé"
+          ],
+          [
+            "The entrance signs",
+            "Biển lối vào"
+          ]
+        ],
+        "ex": "Họ dựng sân khấu trước.",
+        "tag": "detail",
+        "number": 43
+      }
+    ]
+  },
+  {
+    "en": "W: A patient wants to move her blood test from Friday to Monday.\nM: Someone cancelled at eleven twenty on Monday.\nW: That suits her. Remind her to bring the referral letter.\nM: I will text her.",
+    "vi": "W: Một bệnh nhân muốn dời xét nghiệm máu từ thứ Sáu sang thứ Hai.\nM: Có người hủy lịch 11:20 thứ Hai.\nW: Giờ đó hợp cô ấy. Nhắc mang giấy giới thiệu.\nM: Tôi sẽ nhắn tin.",
+    "items": [
+      {
+        "stem": [
+          "What are they arranging?",
+          "Họ đang sắp xếp gì?"
+        ],
+        "opts": [
+          [
+            "A revised appointment",
+            "Lịch hẹn mới"
+          ],
+          [
+            "A staff meeting",
+            "Họp nhân viên"
+          ],
+          [
+            "A laboratory purchase",
+            "Mua thiết bị xét nghiệm"
+          ],
+          [
+            "A payment plan",
+            "Kế hoạch thanh toán"
+          ]
+        ],
+        "ex": "Họ đổi lịch xét nghiệm.",
+        "tag": "detail",
+        "number": 44
+      },
+      {
+        "stem": [
+          "How did a time become available?",
+          "Vì sao có giờ trống?"
+        ],
+        "opts": [
+          [
+            "Another booking was cancelled.",
+            "Lịch khác bị hủy."
+          ],
+          [
+            "A nurse extended her shift.",
+            "Điều dưỡng kéo dài ca."
+          ],
+          [
+            "A room was added.",
+            "Có thêm phòng."
+          ],
+          [
+            "A test finished early.",
+            "Xét nghiệm xong sớm."
+          ]
+        ],
+        "ex": "Bệnh nhân khác hủy lịch.",
+        "tag": "detail",
+        "number": 45
+      },
+      {
+        "stem": [
+          "What should the patient bring?",
+          "Bệnh nhân cần mang gì?"
+        ],
+        "opts": [
+          [
+            "A referral letter",
+            "Giấy giới thiệu"
+          ],
+          [
+            "A receipt",
+            "Biên lai"
+          ],
+          [
+            "A test result",
+            "Kết quả xét nghiệm"
+          ],
+          [
+            "A photograph",
+            "Ảnh"
+          ]
+        ],
+        "ex": "Cần mang giấy giới thiệu.",
+        "tag": "detail",
+        "number": 46
+      }
+    ]
+  },
+  {
+    "en": "M: My briefcase is forty centimetres wide. I need a locker until eight tonight.\nW: Here is the locker chart. E3 has a broken latch and is unavailable.\nM: I will take the suitable one. Where do I pay?\nW: At the information desk.",
+    "vi": "M: Cặp tôi rộng 40 cm. Tôi cần tủ tới tám giờ tối.\nW: Đây là bảng tủ. E3 hỏng chốt, không dùng được.\nM: Tôi lấy tủ phù hợp. Trả tiền ở đâu?\nW: Tại quầy thông tin.",
+    "items": [
+      {
+        "stem": [
+          "What does the man want to store?",
+          "Anh muốn gửi gì?"
+        ],
+        "opts": [
+          [
+            "A briefcase",
+            "Chiếc cặp"
+          ],
+          [
+            "A helmet",
+            "Mũ bảo hiểm"
+          ],
+          [
+            "A tripod",
+            "Chân máy"
+          ],
+          [
+            "A musical instrument",
+            "Nhạc cụ"
+          ]
+        ],
+        "ex": "Anh cần tủ cho cặp.",
+        "tag": "detail",
+        "number": 47
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which locker should he select?",
+          "Xem bảng. Anh nên chọn tủ nào?"
+        ],
+        "opts": [
+          [
+            "E4",
+            "E4"
+          ],
+          [
+            "E2",
+            "E2"
+          ],
+          [
+            "E3",
+            "E3"
+          ],
+          [
+            "W1",
+            "W1"
+          ]
+        ],
+        "ex": "E4 đủ rộng và mở đến 21:00; E2 hẹp, E3 hỏng, W1 đóng sớm.",
+        "tag": "graphic",
+        "number": 48
+      },
+      {
+        "stem": [
+          "Look at the graphic. What fee will he pay?",
+          "Xem bảng. Anh trả phí bao nhiêu?"
+        ],
+        "opts": [
+          [
+            "$6",
+            "6 đô"
+          ],
+          [
+            "$4",
+            "4 đô"
+          ],
+          [
+            "$5",
+            "5 đô"
+          ],
+          [
+            "$8",
+            "8 đô"
+          ]
+        ],
+        "ex": "Phí E4 là 6 đô.",
+        "tag": "graphic",
+        "number": 49
+      }
+    ],
+    "graphic": [
+      "| Locker | Width | Accessible until | Fee |\n| --- | --- | --- | --- |\n| E2 | 35 cm | 21:00 | $4 |\n| E3 | 45 cm | 21:00 | $5 |\n| E4 | 45 cm | 21:00 | $6 |\n| W1 | 60 cm | 18:00 | $8 |",
+      "| Tủ | Rộng | Mở đến | Phí |\n| --- | --- | --- | --- |\n| E2 | 35 cm | 21:00 | $4 |\n| E3 | 45 cm | 21:00 | $5 |\n| E4 | 45 cm | 21:00 | $6 |\n| W1 | 60 cm | 18:00 | $8 |"
+    ]
+  },
+  {
+    "en": "W: The craft fair organiser wants samples of our cups by Friday.\nM: The glazing kiln is booked until Wednesday.\nW: Borrow the teaching room kiln on Monday. It holds six cups.\nM: That is plenty. We need four samples.",
+    "vi": "W: Ban tổ chức hội chợ muốn mẫu cốc trước thứ Sáu.\nM: Lò nung men kín lịch tới thứ Tư.\nW: Mượn lò phòng học thứ Hai đi. Nó chứa sáu cốc.\nM: Đủ rồi. Ta cần bốn mẫu.",
+    "items": [
+      {
+        "stem": [
+          "What are the speakers preparing?",
+          "Họ chuẩn bị gì?"
+        ],
+        "opts": [
+          [
+            "Samples for a fair",
+            "Mẫu cho hội chợ"
+          ],
+          [
+            "Materials for a class",
+            "Vật liệu cho lớp"
+          ],
+          [
+            "A kiln repair",
+            "Sửa lò"
+          ],
+          [
+            "A shop opening",
+            "Khai trương cửa hàng"
+          ]
+        ],
+        "ex": "Hội chợ yêu cầu mẫu cốc.",
+        "tag": "detail",
+        "number": 50
+      },
+      {
+        "stem": [
+          "What is the man concerned about?",
+          "Anh lo điều gì?"
+        ],
+        "opts": [
+          [
+            "Equipment availability",
+            "Thiết bị có sẵn hay không"
+          ],
+          [
+            "Glaze quality",
+            "Chất lượng men"
+          ],
+          [
+            "Sample cost",
+            "Giá mẫu"
+          ],
+          [
+            "Fair location",
+            "Địa điểm hội chợ"
+          ]
+        ],
+        "ex": "Lò nung kín lịch.",
+        "tag": "detail",
+        "number": 51
+      },
+      {
+        "stem": [
+          "Why is the smaller kiln suitable?",
+          "Vì sao lò nhỏ phù hợp?"
+        ],
+        "opts": [
+          [
+            "It holds all the required samples.",
+            "Nó chứa đủ mẫu."
+          ],
+          [
+            "It uses less power.",
+            "Nó dùng ít điện."
+          ],
+          [
+            "It creates a special finish.",
+            "Nó tạo lớp phủ đặc biệt."
+          ],
+          [
+            "It can be transported to the fair.",
+            "Nó chuyển được tới hội chợ."
+          ]
+        ],
+        "ex": "Chứa sáu cốc trong khi cần bốn.",
+        "tag": "inference",
+        "number": 52
+      }
+    ]
+  },
+  {
+    "en": "M: Guests in room 308 want a quieter room because of construction across the street.\nW: Room 512 faces the courtyard, but it is still being cleaned.\nM: They leave for a museum at two.\nW: I will ask housekeeping to finish before then.",
+    "vi": "M: Khách phòng 308 muốn phòng yên hơn vì công trình bên kia đường.\nW: Phòng 512 hướng sân trong nhưng đang dọn.\nM: Họ đi bảo tàng lúc hai giờ.\nW: Tôi nhờ buồng phòng dọn xong trước lúc đó.",
+    "items": [
+      {
+        "stem": [
+          "Why do the guests want to move?",
+          "Vì sao khách muốn chuyển phòng?"
+        ],
+        "opts": [
+          [
+            "Construction is disturbing them.",
+            "Công trình làm phiền họ."
+          ],
+          [
+            "Their room is too small.",
+            "Phòng quá nhỏ."
+          ],
+          [
+            "They want a better view.",
+            "Họ muốn tầm nhìn đẹp."
+          ],
+          [
+            "Their bathroom needs repairs.",
+            "Phòng tắm cần sửa."
+          ]
+        ],
+        "ex": "Công trình bên kia đường gây ồn.",
+        "tag": "detail",
+        "number": 53
+      },
+      {
+        "stem": [
+          "What is special about room 512?",
+          "Phòng 512 có gì đặc biệt?"
+        ],
+        "opts": [
+          [
+            "It faces an interior courtyard.",
+            "Phòng hướng sân trong."
+          ],
+          [
+            "It is on the ground floor.",
+            "Phòng ở tầng trệt."
+          ],
+          [
+            "It has a larger bed.",
+            "Phòng có giường lớn hơn."
+          ],
+          [
+            "It is reserved for another guest.",
+            "Phòng đã được đặt."
+          ]
+        ],
+        "ex": "Phòng hướng sân trong.",
+        "tag": "detail",
+        "number": 54
+      },
+      {
+        "stem": [
+          "What will the woman do?",
+          "Cô sẽ làm gì?"
+        ],
+        "opts": [
+          [
+            "Contact housekeeping",
+            "Liên hệ buồng phòng"
+          ],
+          [
+            "Book a museum tour",
+            "Đặt chuyến tham quan"
+          ],
+          [
+            "Carry the luggage",
+            "Chuyển hành lý"
+          ],
+          [
+            "Issue a refund",
+            "Hoàn tiền"
+          ]
+        ],
+        "ex": "Cô nhờ buồng phòng dọn sớm.",
+        "tag": "detail",
+        "number": 55
+      }
+    ]
+  },
+  {
+    "en": "W1: For the webinar on expense reports, we need an exercise.\nM: I can set up a demonstration account with fictitious employee data.\nW2: I will email the login details the day before.\nW1: Let us reserve the final ten minutes for practice.",
+    "vi": "W1: Hội thảo về báo cáo chi phí cần bài tập.\nM: Tôi tạo tài khoản minh họa với dữ liệu nhân viên giả.\nW2: Tôi gửi thông tin đăng nhập trước một ngày.\nW1: Dành mười phút cuối để thực hành.",
+    "items": [
+      {
+        "stem": [
+          "What is the webinar about?",
+          "Hội thảo về gì?"
+        ],
+        "opts": [
+          [
+            "Expense reporting",
+            "Báo cáo chi phí"
+          ],
+          [
+            "Recruitment",
+            "Tuyển dụng"
+          ],
+          [
+            "Presentation design",
+            "Thiết kế trình bày"
+          ],
+          [
+            "Data recovery",
+            "Khôi phục dữ liệu"
+          ]
+        ],
+        "ex": "Chủ đề là báo cáo chi phí.",
+        "tag": "detail",
+        "number": 56
+      },
+      {
+        "stem": [
+          "What will the man create?",
+          "Anh sẽ tạo gì?"
+        ],
+        "opts": [
+          [
+            "A practice account",
+            "Tài khoản thực hành"
+          ],
+          [
+            "A payroll file",
+            "Tệp bảng lương"
+          ],
+          [
+            "An attendance record",
+            "Sổ điểm danh"
+          ],
+          [
+            "A video tutorial",
+            "Video hướng dẫn"
+          ]
+        ],
+        "ex": "Tài khoản minh họa dùng dữ liệu giả.",
+        "tag": "detail",
+        "number": 57
+      },
+      {
+        "stem": [
+          "When will the exercise occur?",
+          "Bài tập diễn ra khi nào?"
+        ],
+        "opts": [
+          [
+            "At the end of the webinar",
+            "Cuối hội thảo"
+          ],
+          [
+            "Before login details arrive",
+            "Trước khi có thông tin đăng nhập"
+          ],
+          [
+            "During the lunch break",
+            "Trong giờ ăn trưa"
+          ],
+          [
+            "On the previous day",
+            "Ngày hôm trước"
+          ]
+        ],
+        "ex": "Mười phút cuối dành thực hành.",
+        "tag": "detail",
+        "number": 58
+      }
+    ]
+  },
+  {
+    "en": "M: The garden centre charges forty dollars to deliver twenty shrubs.\nW: Our maintenance van will be returning from a hardware store on Friday. It could collect them.\nM: Can you check whether the shrubs will fit?\nW: I will ask the driver to measure the cargo area.",
+    "vi": "M: Trung tâm cây cảnh tính 40 đô giao 20 cây bụi.\nW: Xe bảo trì sẽ về từ cửa hàng dụng cụ thứ Sáu. Có thể lấy cây.\nM: Chị kiểm tra cây có vừa xe không nhé?\nW: Tôi nhờ tài xế đo khoang hàng.",
+    "items": [
+      {
+        "stem": [
+          "What are the speakers buying?",
+          "Họ mua gì?"
+        ],
+        "opts": [
+          [
+            "Plants",
+            "Cây"
+          ],
+          [
+            "Garden tools",
+            "Dụng cụ làm vườn"
+          ],
+          [
+            "A vehicle",
+            "Xe"
+          ],
+          [
+            "Building materials",
+            "Vật liệu xây dựng"
+          ]
+        ],
+        "ex": "Họ mua 20 cây bụi.",
+        "tag": "detail",
+        "number": 59
+      },
+      {
+        "stem": [
+          "Why does the woman suggest using the van?",
+          "Vì sao cô đề xuất dùng xe?"
+        ],
+        "opts": [
+          [
+            "To avoid a delivery fee",
+            "Tránh phí giao"
+          ],
+          [
+            "To return equipment",
+            "Trả thiết bị"
+          ],
+          [
+            "To test a new route",
+            "Thử tuyến mới"
+          ],
+          [
+            "To carry additional staff",
+            "Chở thêm nhân viên"
+          ]
+        ],
+        "ex": "Tự lấy tiết kiệm 40 đô phí giao.",
+        "tag": "detail",
+        "number": 60
+      },
+      {
+        "stem": [
+          "What information does the man need?",
+          "Anh cần thông tin gì?"
+        ],
+        "opts": [
+          [
+            "The cargo area dimensions",
+            "Kích thước khoang hàng"
+          ],
+          [
+            "The driver’s licence number",
+            "Số giấy phép lái xe"
+          ],
+          [
+            "The price per shrub",
+            "Giá mỗi cây"
+          ],
+          [
+            "The store’s opening hours",
+            "Giờ mở cửa"
+          ]
+        ],
+        "ex": "Cần đo khoang để biết cây có vừa không.",
+        "tag": "detail",
+        "number": 61
+      }
+    ]
+  },
+  {
+    "en": "W: The press release for our insulated bottle is ready. Shall I distribute it?\nM: Wait until the retailer confirms it is on the shelves. Customers might read the news and be unable to buy it.\nW: I see your point. I will call their merchandising team.",
+    "vi": "W: Thông cáo cho bình giữ nhiệt đã sẵn sàng. Tôi phát hành nhé?\nM: Đợi nhà bán lẻ xác nhận hàng lên kệ. Khách có thể đọc tin nhưng không mua được.\nW: Tôi hiểu ý anh. Tôi gọi nhóm trưng bày của họ.",
+    "items": [
+      {
+        "stem": [
+          "What product is being promoted?",
+          "Sản phẩm gì được quảng bá?"
+        ],
+        "opts": [
+          [
+            "A bottle",
+            "Chiếc bình"
+          ],
+          [
+            "A kitchen appliance",
+            "Thiết bị bếp"
+          ],
+          [
+            "A shopping bag",
+            "Túi mua sắm"
+          ],
+          [
+            "A travel case",
+            "Hộp du lịch"
+          ]
+        ],
+        "ex": "Thông cáo về bình giữ nhiệt.",
+        "tag": "detail",
+        "number": 62
+      },
+      {
+        "stem": [
+          "Why should the announcement wait?",
+          "Vì sao nên hoãn thông báo?"
+        ],
+        "opts": [
+          [
+            "The item may not be available to customers yet.",
+            "Khách có thể chưa mua được hàng."
+          ],
+          [
+            "The release needs another photograph.",
+            "Thông cáo cần thêm ảnh."
+          ],
+          [
+            "The price has changed.",
+            "Giá đã đổi."
+          ],
+          [
+            "The retailer requested a refund.",
+            "Nhà bán lẻ yêu cầu hoàn tiền."
+          ]
+        ],
+        "ex": "Cần xác nhận hàng đã lên kệ.",
+        "tag": "detail",
+        "number": 63
+      },
+      {
+        "stem": [
+          "What does “I see your point” mean?",
+          "“I see your point” có nghĩa gì?"
+        ],
+        "opts": [
+          [
+            "She understands his reasoning.",
+            "Cô hiểu lập luận của anh."
+          ],
+          [
+            "She has located the product.",
+            "Cô đã tìm thấy sản phẩm."
+          ],
+          [
+            "She found an error in the release.",
+            "Cô tìm thấy lỗi thông cáo."
+          ],
+          [
+            "She has checked the store layout.",
+            "Cô kiểm tra bố cục cửa hàng."
+          ]
+        ],
+        "ex": "Cụm từ thể hiện hiểu ý kiến.",
+        "tag": "inference",
+        "number": 64
+      }
+    ]
+  },
+  {
+    "en": "M: This rented carpet cleaner stopped spraying water halfway through the job.\nW: Did the tank still contain solution?\nM: Yes, and I checked the filter as instructed.\nW: I will ask our technician to inspect it. For now, I can waive today’s rental fee and give you another machine.",
+    "vi": "M: Máy giặt thảm thuê ngừng phun nước giữa chừng.\nW: Bình vẫn còn dung dịch chứ?\nM: Có, và tôi đã kiểm tra bộ lọc theo hướng dẫn.\nW: Tôi nhờ kỹ thuật viên kiểm tra. Trước mắt tôi miễn phí thuê hôm nay và đổi máy khác.",
+    "items": [
+      {
+        "stem": [
+          "Why is the man at the rental shop?",
+          "Vì sao anh đến cửa hàng cho thuê?"
+        ],
+        "opts": [
+          [
+            "A machine malfunctioned.",
+            "Máy bị lỗi."
+          ],
+          [
+            "He needs more solution.",
+            "Anh cần thêm dung dịch."
+          ],
+          [
+            "His rental period ended.",
+            "Hết thời hạn thuê."
+          ],
+          [
+            "He wants to purchase a cleaner.",
+            "Anh muốn mua máy."
+          ]
+        ],
+        "ex": "Máy ngừng phun nước khi đang sử dụng.",
+        "tag": "detail",
+        "number": 65
+      },
+      {
+        "stem": [
+          "What has the man already done?",
+          "Anh đã làm gì?"
+        ],
+        "opts": [
+          [
+            "Examined a filter",
+            "Kiểm tra bộ lọc"
+          ],
+          [
+            "Replaced a tank",
+            "Thay bình"
+          ],
+          [
+            "Called a technician",
+            "Gọi kỹ thuật viên"
+          ],
+          [
+            "Extended the rental",
+            "Gia hạn thuê"
+          ]
+        ],
+        "ex": "Anh đã kiểm tra bộ lọc.",
+        "tag": "detail",
+        "number": 66
+      },
+      {
+        "stem": [
+          "What does the woman offer?",
+          "Cô đề nghị gì?"
+        ],
+        "opts": [
+          [
+            "A replacement and a fee waiver",
+            "Đổi máy và miễn phí"
+          ],
+          [
+            "A free cleaning service",
+            "Dịch vụ giặt miễn phí"
+          ],
+          [
+            "A discount on a purchase",
+            "Giảm giá mua hàng"
+          ],
+          [
+            "A refund for the solution",
+            "Hoàn tiền dung dịch"
+          ]
+        ],
+        "ex": "Cô đổi máy và miễn phí thuê hôm nay.",
+        "tag": "detail",
+        "number": 67
+      }
+    ]
+  },
+  {
+    "en": "W: The bus company proposes a new contract. Extra stops are free, but the rate per kilometre is higher.\nM: It might still save money if we combine two morning routes. We need to compare total distance.\nW: I will ask the coordinator to calculate that before we sign.\nM: We have until next Friday to respond.",
+    "vi": "W: Công ty xe buýt đề xuất hợp đồng mới. Điểm dừng thêm miễn phí nhưng giá mỗi km cao hơn.\nM: Vẫn có thể tiết kiệm nếu gộp hai tuyến sáng. Cần so sánh tổng quãng đường.\nW: Tôi nhờ điều phối viên tính trước khi ký.\nM: Ta có đến thứ Sáu tới để trả lời.",
+    "items": [
+      {
+        "stem": [
+          "What change is proposed?",
+          "Thay đổi nào được đề xuất?"
+        ],
+        "opts": [
+          [
+            "A higher rate per kilometre",
+            "Giá mỗi km cao hơn"
+          ],
+          [
+            "A fee for additional stops",
+            "Phí điểm dừng thêm"
+          ],
+          [
+            "A shorter contract",
+            "Hợp đồng ngắn hơn"
+          ],
+          [
+            "A smaller vehicle",
+            "Xe nhỏ hơn"
+          ]
+        ],
+        "ex": "Giá theo km tăng.",
+        "tag": "detail",
+        "number": 68
+      },
+      {
+        "stem": [
+          "What does the man suggest comparing?",
+          "Anh đề xuất so sánh gì?"
+        ],
+        "opts": [
+          [
+            "The total distance travelled",
+            "Tổng quãng đường"
+          ],
+          [
+            "The number of drivers",
+            "Số tài xế"
+          ],
+          [
+            "The age of the buses",
+            "Tuổi xe buýt"
+          ],
+          [
+            "The number of passengers",
+            "Số hành khách"
+          ]
+        ],
+        "ex": "Anh muốn so sánh tổng quãng đường.",
+        "tag": "detail",
+        "number": 69
+      },
+      {
+        "stem": [
+          "What is implied about the contract?",
+          "Hợp đồng có hàm ý gì?"
+        ],
+        "opts": [
+          [
+            "It has not been accepted yet.",
+            "Chưa được chấp nhận."
+          ],
+          [
+            "It expires tomorrow.",
+            "Hết hạn ngày mai."
+          ],
+          [
+            "It includes weekend travel.",
+            "Gồm chuyến cuối tuần."
+          ],
+          [
+            "It must be signed immediately.",
+            "Phải ký ngay."
+          ]
+        ],
+        "ex": "Họ còn phải tính toán trước khi ký.",
+        "tag": "inference",
+        "number": 70
+      }
+    ]
+  }
+]

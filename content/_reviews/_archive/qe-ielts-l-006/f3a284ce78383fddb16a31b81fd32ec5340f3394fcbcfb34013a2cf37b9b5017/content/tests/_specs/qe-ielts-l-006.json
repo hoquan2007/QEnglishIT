@@ -1,0 +1,243 @@
+{
+  "slug": "qe-ielts-l-006",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions. Fictional organizations, scenarios and illustrative monitoring programme; no copied IELTS material.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l006-p1.txt",
+        "sha256": "4c040868d44182b318c008f9c49f5cf8f6dc74670e90aabb6b43dfc8bc257470"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l006-p2.txt",
+        "sha256": "882fa52a33cda0b74341631e02cdcfe13b546006006caa712f7fd0f2f52187e7"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l006-p3.txt",
+        "sha256": "abe3d00830463827180a79e97f0561dd50da85984c1027096d9712b97f798f59"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l006-p4.txt",
+        "sha256": "191b99a4b95eb4f291d8164f954968969d787c2c37530dc058e01cf1f9596e5e"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Booking a birdwatching trip",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 455,
+        "turn_count": 22,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 231,
+        "planned_media_path": "media/tests/qe-ielts-l-006/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "M": "us_m",
+          "W": "uk_f"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Visiting a community materials exchange",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 511,
+        "turn_count": 7,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 231,
+        "planned_media_path": "media/tests/qe-ielts-l-006/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Studying signs for a water refill station",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 745,
+        "turn_count": 18,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 329,
+        "planned_media_path": "media/tests/qe-ielts-l-006/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "us_f",
+          "M": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Monitoring salt marsh restoration",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 712,
+        "turn_count": 8,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 299,
+        "planned_media_path": "media/tests/qe-ielts-l-006/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "us_m"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Fenwick",
+    "2": "17",
+    "3": "8:40",
+    "4": "north gate",
+    "5": "28",
+    "6": "binoculars",
+    "7": "windproof jacket",
+    "8": "12",
+    "9": "drinking water",
+    "10": "booking reference",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "C",
+    "15": "B",
+    "16": "D",
+    "17": "A",
+    "18": "F",
+    "19": "B",
+    "20": "E",
+    "21": "C",
+    "22": "A",
+    "23": "B",
+    "24": "A",
+    "25": "C",
+    "26": "interview card",
+    "27": "reference number",
+    "28": "hand counter",
+    "29": "lighting conditions",
+    "30": "bar chart",
+    "31": "elevation",
+    "32": "drainage channels",
+    "33": "estuary",
+    "34": "loggers",
+    "35": "salinity",
+    "36": "quadrats",
+    "37": "marker layer",
+    "38": "sieve",
+    "39": "disturbance",
+    "40": "uncertainty"
+  },
+  "mcq_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 4
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 314,
+    "scanned_questions": 18320,
+    "scanned_transcripts": 3309,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "f3a284ce78383fddb16a31b81fd32ec5340f3394fcbcfb34013a2cf37b9b5017",
+    "exam_sha256": "6f601d6bfe4fb34280bc5d85aa324ac65603897b99cfe937608b0610379e888a",
+    "blind_sha256": "278a9d4f58655baaef187c0bf67e8ff284cbd3723fa8cdd803b365233ad15ec0",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

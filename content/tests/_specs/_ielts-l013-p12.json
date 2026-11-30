@@ -1,0 +1,296 @@
+{
+  "p1": {
+    "topic": "Booking a community cargo trailer",
+    "voices": {
+      "W": "uk_f",
+      "M": "us_m"
+    },
+    "en": "W: Hello, Greenbank Community Transport. How can I help?\nM: I'd like to borrow a bicycle trailer to take some boxes to a recycling centre. I've used the ordinary bikes before, but never a trailer.\nW: Certainly. We have two styles, one for carrying children and one for cargo. For boxes, you need the cargo model. Can I have your surname?\nM: Ashford, A-S-H-F-O-R-D.\nW: Thank you. We lend trailers for a morning or for a full day. You may return a morning loan by noon. Would that be enough?\nM: I'd prefer the full day. I have several trips to make.\nW: We have one free on the eighth of October, but the tenth would give you a wider choice.\nM: I have an appointment on the eighth. Let's take the tenth.\nW: On that date we open at eight. You'll need to collect the trailer at nine, when our mechanic is available to fit it to your bicycle.\nM: Fine. How much does the full day cost?\nW: The usual charge is eighteen pounds, but members of the community centre pay fifteen. Are you a member?\nM: Yes, I am. Is there anything else to pay?\nW: We ask for a deposit, which is refunded when you bring everything back in good condition.\nM: Do I need to bring straps?\nW: The trailer comes with straps. We recommend bringing a waterproof cover for your boxes, as the sides of the trailer are open.\nM: Where should I go to collect it?\nW: Come to our rear entrance on Chapel Street. The main door on Market Street is for pedestrians only.\nM: Is there somewhere to practise before going onto the road?\nW: Yes, there's a marked circuit in the courtyard. The mechanic will show you how to turn and brake.\nM: And if I have to cancel?\nW: Please call us before the previous evening. We send confirmation by email, with a link to our hire conditions.\nM: Thanks very much.",
+    "vi": "W: Xin chào, Trung tâm Vận tải Cộng đồng Greenbank. Tôi có thể giúp gì?\nM: Tôi muốn mượn rơ-moóc xe đạp để chở vài thùng đến trung tâm tái chế. Tôi từng dùng xe đạp thường nhưng chưa từng dùng rơ-moóc.\nW: Được ạ. Có hai kiểu, một để chở trẻ em và một để chở hàng. Với các thùng, anh cần kiểu chở hàng. Cho tôi biết họ của anh nhé?\nM: Ashford, A-S-H-F-O-R-D.\nW: Cảm ơn. Chúng tôi cho mượn rơ-moóc trong một buổi sáng hoặc cả ngày. Mượn buổi sáng có thể trả trước trưa. Như vậy đủ không?\nM: Tôi muốn cả ngày. Tôi phải đi nhiều chuyến.\nW: Ngày tám tháng Mười còn một chiếc, nhưng ngày mười sẽ có nhiều lựa chọn hơn.\nM: Tôi có hẹn ngày tám. Chọn ngày mười nhé.\nW: Hôm đó chúng tôi mở cửa lúc tám giờ. Anh cần đến lấy rơ-moóc lúc chín giờ, khi thợ máy có mặt để lắp vào xe đạp của anh.\nM: Được. Cả ngày giá bao nhiêu?\nW: Giá thường là mười tám bảng, nhưng thành viên trung tâm cộng đồng trả mười lăm bảng. Anh có phải thành viên không?\nM: Có. Còn khoản nào khác không?\nW: Chúng tôi yêu cầu tiền đặt cọc, được hoàn lại khi anh trả mọi thứ trong tình trạng tốt.\nM: Tôi có cần mang dây buộc không?\nW: Rơ-moóc có sẵn dây buộc. Chúng tôi khuyên mang tấm phủ chống nước cho các thùng vì hai bên rơ-moóc để hở.\nM: Tôi đến đâu để lấy?\nW: Hãy đến lối vào phía sau trên đường Chapel. Cửa chính trên đường Market chỉ dành cho người đi bộ.\nM: Có chỗ tập trước khi ra đường không?\nW: Có, một đường vòng được đánh dấu trong sân. Thợ máy sẽ hướng dẫn cách rẽ và phanh.\nM: Nếu phải hủy thì sao?\nW: Vui lòng gọi trước tối hôm trước. Chúng tôi gửi xác nhận qua email, kèm liên kết đến điều kiện thuê.\nM: Cảm ơn rất nhiều.",
+    "q": [
+      [
+        "Borrower's surname: ______.",
+        "Họ người mượn: ______.",
+        "Ashford",
+        [],
+        "He spells his surname.",
+        "Anh đánh vần họ."
+      ],
+      [
+        "Required trailer model: ______.",
+        "Kiểu rơ-moóc cần mượn: ______.",
+        "cargo",
+        [
+          "cargo model"
+        ],
+        "The cargo model is intended for boxes.",
+        "Kiểu chở hàng dùng cho các thùng."
+      ],
+      [
+        "Agreed hire date: ______ October.",
+        "Ngày thuê đã thống nhất: ______ tháng Mười.",
+        "10",
+        [
+          "10th",
+          "tenth",
+          "the tenth",
+          "the 10th",
+          "10th of",
+          "tenth of"
+        ],
+        "He chooses the tenth because he has an appointment on the eighth.",
+        "Anh chọn ngày mười vì bận ngày tám."
+      ],
+      [
+        "Collection appointment: ______ a.m.",
+        "Giờ hẹn lấy: ______ giờ sáng.",
+        "9",
+        [
+          "nine",
+          "9:00",
+          "9.00",
+          "09:00",
+          "09.00",
+          "nine o'clock"
+        ],
+        "The mechanic is available at nine.",
+        "Thợ máy có mặt lúc chín giờ."
+      ],
+      [
+        "Member's full-day charge: £______.",
+        "Giá cả ngày cho thành viên: ______ bảng.",
+        "15",
+        [
+          "fifteen"
+        ],
+        "Members pay fifteen pounds.",
+        "Thành viên trả mười lăm bảng."
+      ],
+      [
+        "Refundable payment required: ______.",
+        "Khoản thanh toán được hoàn lại: ______.",
+        "deposit",
+        [
+          "a deposit"
+        ],
+        "A deposit is refunded when equipment is returned in good condition.",
+        "Tiền đặt cọc được hoàn khi thiết bị trả lại trong tình trạng tốt."
+      ],
+      [
+        "Suggested protection for boxes: ______.",
+        "Vật dụng bảo vệ thùng được gợi ý: ______.",
+        "waterproof cover",
+        [
+          "cover",
+          "a cover"
+        ],
+        "The trailer has straps, but a waterproof cover is recommended.",
+        "Rơ-moóc có dây buộc nhưng nên mang tấm phủ chống nước."
+      ],
+      [
+        "Rear entrance is on ______ Street.",
+        "Lối vào phía sau nằm trên đường ______.",
+        "Chapel",
+        [],
+        "Chapel Street is the collection entrance.",
+        "Đường Chapel là lối vào lấy đồ."
+      ],
+      [
+        "Practice circuit located in the ______.",
+        "Đường vòng tập nằm trong ______.",
+        "courtyard",
+        [],
+        "The courtyard contains a marked circuit.",
+        "Trong sân có đường vòng được đánh dấu."
+      ],
+      [
+        "Confirmation sent by ______.",
+        "Xác nhận được gửi qua ______.",
+        "email",
+        [
+          "e-mail"
+        ],
+        "Confirmation is sent by email.",
+        "Xác nhận được gửi qua email."
+      ]
+    ]
+  },
+  "p2": {
+    "topic": "Volunteer induction at a community costume store",
+    "voices": {
+      "N": "uk_m"
+    },
+    "en": "N: Welcome to the East Wharf Costume Store. We lend costumes to small theatre groups and schools. Our volunteers do not make costumes for sale; most of our time is spent keeping donated items suitable for future productions. Today you will learn how a garment moves through the store.\nWhen a donation arrives, we first ask whether it can be washed or cleaned safely. A garment that looks attractive may be unsuitable because it has a fragile lining. Please leave decisions about specialist cleaning to our coordinator. We have a small budget for this purpose, but using the wrong method may cause permanent damage.\nOur catalogue used to be organised entirely by historical period. That made it difficult for borrowers who needed clothing of a particular size. We have retained period information in the descriptions, but the first search now uses measurements. Volunteers should measure garments lying flat, following the diagram on each worktable.\nDo not promise a costume to a group over the telephone. A garment may be recorded as available but have been reserved earlier that day. The booking coordinator checks the latest reservations before confirming any loan.\nAt the end of a loan we ask borrowers to report damage. We understand that costumes are sometimes damaged in ordinary use. Knowing about a loose fastening, for instance, allows us to repair it before the next borrower needs it.\nNow let me show you the work areas. At the intake counter, we attach temporary numbers to new donations so separate pieces stay together. The inspection table has a bright lamp for checking seams and linings. At the measuring bench, write down the garment's width and length; don't estimate these from its label. The repair station contains thread and spare fastenings for straightforward repairs. Use the photography corner to take pictures against a plain grey background for the catalogue. Finally, the dispatch rack is for items that have already been checked and reserved for collection. It is important that nothing awaiting inspection gets put there. You'll begin at the intake counter today, then move to the measuring bench with an experienced volunteer.",
+    "vi": "N: Chào mừng đến Kho Trang phục East Wharf. Chúng tôi cho các đoàn kịch nhỏ và trường học mượn trang phục. Tình nguyện viên không may trang phục để bán; phần lớn thời gian dành cho việc giữ đồ quyên góp phù hợp với các vở diễn sau. Hôm nay các bạn sẽ học quy trình xử lý một bộ trang phục trong kho.\nKhi có đồ quyên góp, trước hết chúng tôi hỏi liệu có thể giặt hoặc làm sạch an toàn không. Một bộ đồ trông đẹp có thể không phù hợp vì lớp lót dễ hỏng. Hãy để điều phối viên quyết định về việc làm sạch chuyên biệt. Chúng tôi có ngân sách nhỏ cho việc này, nhưng phương pháp sai có thể gây hỏng vĩnh viễn.\nDanh mục từng được sắp xếp hoàn toàn theo thời kỳ lịch sử. Điều đó gây khó cho người mượn cần đồ có kích cỡ cụ thể. Chúng tôi giữ thông tin thời kỳ trong mô tả, nhưng tìm kiếm đầu tiên nay dùng số đo. Tình nguyện viên nên đặt đồ nằm phẳng để đo theo sơ đồ trên từng bàn.\nKhông hứa cho một nhóm mượn trang phục qua điện thoại. Một bộ đồ có thể được ghi là còn nhưng đã được đặt trước đó trong ngày. Điều phối viên đặt mượn kiểm tra lượt đặt mới nhất trước khi xác nhận.\nKhi kết thúc lượt mượn, chúng tôi yêu cầu người mượn báo hư hỏng. Chúng tôi hiểu đồ đôi khi bị hỏng khi sử dụng bình thường. Biết có móc cài lỏng, chẳng hạn, cho phép sửa trước khi người tiếp theo cần.\nGiờ tôi sẽ giới thiệu các khu làm việc. Tại quầy tiếp nhận, chúng tôi gắn số tạm cho đồ quyên góp mới để các phần rời không bị tách. Bàn kiểm tra có đèn sáng để kiểm tra đường may và lớp lót. Tại bàn đo, ghi chiều rộng và chiều dài của đồ; đừng ước lượng theo nhãn. Khu sửa chữa có chỉ và móc cài dự phòng cho sửa chữa đơn giản. Dùng góc chụp ảnh để chụp trên nền xám trơn cho danh mục. Cuối cùng, giá giao đồ dành cho đồ đã kiểm tra và được đặt đến lấy. Không để đồ chờ kiểm tra ở đó. Hôm nay các bạn bắt đầu tại quầy tiếp nhận, sau đó đến bàn đo cùng một tình nguyện viên có kinh nghiệm.",
+    "mcq": [
+      [
+        "What is the store's main function?",
+        "Chức năng chính của kho là gì?",
+        "C",
+        [
+          [
+            "Producing costumes for retail customers",
+            "Sản xuất trang phục cho khách mua lẻ"
+          ],
+          [
+            "Providing specialist cleaning to the public",
+            "Cung cấp dịch vụ làm sạch chuyên biệt cho công chúng"
+          ],
+          [
+            "Maintaining costumes for borrowers",
+            "Bảo quản trang phục để cho mượn"
+          ]
+        ],
+        "The store keeps donations usable for theatre groups and schools.",
+        "Kho giữ đồ quyên góp dùng được cho đoàn kịch và trường học."
+      ],
+      [
+        "Why must specialist cleaning be referred to the coordinator?",
+        "Vì sao phải chuyển việc làm sạch chuyên biệt cho điều phối viên?",
+        "A",
+        [
+          [
+            "Unsuitable methods can damage garments.",
+            "Phương pháp không phù hợp có thể làm hỏng đồ."
+          ],
+          [
+            "Every donation requires specialist cleaning.",
+            "Mọi đồ quyên góp đều cần làm sạch chuyên biệt."
+          ],
+          [
+            "Borrowers must agree to cleaning costs.",
+            "Người mượn phải đồng ý chi phí làm sạch."
+          ]
+        ],
+        "The coordinator decides how to avoid permanent damage.",
+        "Điều phối viên quyết định cách tránh hư hỏng vĩnh viễn."
+      ],
+      [
+        "What changed about the catalogue search?",
+        "Tìm kiếm trong danh mục đã thay đổi thế nào?",
+        "B",
+        [
+          [
+            "Historical information was removed.",
+            "Thông tin lịch sử bị xóa."
+          ],
+          [
+            "Measurements became the initial search criterion.",
+            "Số đo trở thành tiêu chí tìm kiếm đầu tiên."
+          ],
+          [
+            "Only recent donations are listed by size.",
+            "Chỉ đồ quyên góp gần đây được liệt kê theo kích cỡ."
+          ]
+        ],
+        "Period remains in descriptions, but measurements now come first.",
+        "Thời kỳ vẫn có trong mô tả nhưng số đo được ưu tiên."
+      ],
+      [
+        "Why should volunteers avoid confirming loans by telephone?",
+        "Vì sao tình nguyện viên nên tránh xác nhận lượt mượn qua điện thoại?",
+        "C",
+        [
+          [
+            "Telephone requests are limited to schools.",
+            "Yêu cầu qua điện thoại chỉ dành cho trường học."
+          ],
+          [
+            "Measurements must be taken during collection.",
+            "Phải đo khi đến lấy đồ."
+          ],
+          [
+            "Availability information may be out of date.",
+            "Thông tin còn đồ có thể chưa cập nhật."
+          ]
+        ],
+        "The coordinator checks current reservations.",
+        "Điều phối viên kiểm tra lượt đặt hiện tại."
+      ],
+      [
+        "Why are borrowers asked to report damage?",
+        "Vì sao người mượn được yêu cầu báo hư hỏng?",
+        "A",
+        [
+          [
+            "Repairs can be arranged before the next loan.",
+            "Có thể sắp xếp sửa trước lượt mượn tiếp theo."
+          ],
+          [
+            "Damaged items are always sold immediately.",
+            "Đồ hỏng luôn được bán ngay."
+          ],
+          [
+            "Volunteers need to assess the borrower's sewing skills.",
+            "Tình nguyện viên cần đánh giá kỹ năng may của người mượn."
+          ]
+        ],
+        "Reporting a defect allows timely repairs.",
+        "Báo lỗi giúp sửa kịp thời."
+      ]
+    ],
+    "stations": [
+      [
+        "Dispatch rack",
+        "Giá giao đồ"
+      ],
+      [
+        "Measuring bench",
+        "Bàn đo"
+      ],
+      [
+        "Photography corner",
+        "Góc chụp ảnh"
+      ],
+      [
+        "Intake counter",
+        "Quầy tiếp nhận"
+      ],
+      [
+        "Repair station",
+        "Khu sửa chữa"
+      ],
+      [
+        "Inspection table",
+        "Bàn kiểm tra"
+      ]
+    ],
+    "matching": [
+      [
+        "Assign numbers to keep donated pieces together.",
+        "Gắn số để giữ các phần đồ quyên góp cùng nhau.",
+        "D",
+        "Temporary numbers are assigned at intake.",
+        "Số tạm được gắn tại quầy tiếp nhận."
+      ],
+      [
+        "Examine seams under a bright lamp.",
+        "Kiểm tra đường may dưới đèn sáng.",
+        "F",
+        "The inspection table has a lamp.",
+        "Bàn kiểm tra có đèn."
+      ],
+      [
+        "Record dimensions of a garment.",
+        "Ghi kích thước trang phục.",
+        "B",
+        "The measuring bench is used for width and length.",
+        "Bàn đo dùng để ghi chiều rộng và dài."
+      ],
+      [
+        "Replace a simple fastening.",
+        "Thay móc cài đơn giản.",
+        "E",
+        "Spare fastenings are kept at the repair station.",
+        "Móc cài dự phòng ở khu sửa chữa."
+      ],
+      [
+        "Prepare catalogue images.",
+        "Chuẩn bị ảnh danh mục.",
+        "C",
+        "The photography corner provides a grey background.",
+        "Góc chụp ảnh có nền xám."
+      ]
+    ]
+  }
+}

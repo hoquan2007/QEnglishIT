@@ -1,0 +1,93 @@
+[
+  {
+    "en": "M: This is Theo speaking from the printing department. Our standard print runs are fully booked on Thursday, but we have several slots available on Friday. The sales team needs two hundred copies of a product sheet, printed in colour on A4 paper. The digital file will be approved by ten on Friday, and the sheets must be ready for a courier collecting at three. Please select the first suitable slot on the schedule. All listed times include setup and printing.",
+    "vi": "M: Tôi là Theo từ bộ phận in. Các lượt in thường thứ Năm đã kín, nhưng thứ Sáu còn một số khung. Phòng bán hàng cần hai trăm bản tài liệu sản phẩm, in màu trên giấy A4. Tệp số sẽ được duyệt trước mười giờ thứ Sáu, và tài liệu phải sẵn sàng cho chuyển phát đến lấy lúc ba giờ. Hãy chọn khung phù hợp đầu tiên trên lịch. Mọi giờ liệt kê gồm cả chuẩn bị và in.",
+    "items": [
+      {
+        "stem": [
+          "What does the sales team need?",
+          "Phòng bán hàng cần gì?"
+        ],
+        "opts": [
+          [
+            "Printed product information",
+            "Thông tin sản phẩm đã in"
+          ],
+          [
+            "New colour printing equipment",
+            "Thiết bị in màu mới"
+          ],
+          [
+            "A courier service contract",
+            "Hợp đồng chuyển phát"
+          ],
+          [
+            "A digital order form",
+            "Mẫu đặt hàng số"
+          ]
+        ],
+        "ex": "Họ cần hai trăm bản tài liệu sản phẩm.",
+        "tag": "detail",
+        "eng": "They need two hundred printed product sheets."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which slot should be selected?",
+          "Nhìn bảng. Nên chọn khung nào?"
+        ],
+        "opts": [
+          [
+            "Slot 3",
+            "Khung 3"
+          ],
+          [
+            "Slot 1",
+            "Khung 1"
+          ],
+          [
+            "Slot 2",
+            "Khung 2"
+          ],
+          [
+            "Slot 4",
+            "Khung 4"
+          ]
+        ],
+        "ex": "Khung 3 là khung in màu A4 đầu tiên sau duyệt và kết thúc trước lấy hàng.",
+        "tag": "graphic",
+        "eng": "Slot 3 is the first A4 colour slot after approval and finishes before collection."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Why is Slot 2 unsuitable?",
+          "Nhìn bảng. Vì sao khung 2 không phù hợp?"
+        ],
+        "opts": [
+          [
+            "It is for black-and-white printing.",
+            "Nó dành cho in đen trắng."
+          ],
+          [
+            "It uses larger paper.",
+            "Nó dùng giấy lớn hơn."
+          ],
+          [
+            "It ends after the courier arrives.",
+            "Nó kết thúc sau khi chuyển phát đến."
+          ],
+          [
+            "It starts on Thursday.",
+            "Nó bắt đầu thứ Năm."
+          ]
+        ],
+        "ex": "Khung 2 là A4 nhưng in đơn sắc.",
+        "tag": "graphic",
+        "eng": "Slot 2 is A4 but monochrome."
+      }
+    ],
+    "graphic": [
+      "| Friday slot | Time | Paper | Colour mode |\n|---|---|---|---|\n| 1 | 9:00–9:45 | A4 | Colour |\n| 2 | 10:30–11:15 | A4 | Black and white |\n| 3 | 12:00–12:45 | A4 | Colour |\n| 4 | 3:15–4:00 | A4 | Colour |",
+      "| Khung thứ Sáu | Giờ | Giấy | Chế độ màu |\n|---|---|---|---|\n| 1 | 9:00–9:45 | A4 | Màu |\n| 2 | 10:30–11:15 | A4 | Đen trắng |\n| 3 | 12:00–12:45 | A4 | Màu |\n| 4 | 15:15–16:00 | A4 | Màu |"
+    ]
+  }
+]

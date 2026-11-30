@@ -1,0 +1,260 @@
+{
+  "slug": "qe-vstep-006",
+  "exam_type": "vstep",
+  "source": "original",
+  "provenance": "AI-assisted original fictional practice material authored for QEnglishIT; no external exam items or source passages copied. Source registry key: original.",
+  "status": "draft",
+  "level": "B1-C1",
+  "difficulty": 4,
+  "duration_minutes": 100,
+  "sections": [
+    {
+      "key": "listening",
+      "title": "Listening",
+      "parts": [
+        1,
+        2,
+        3
+      ],
+      "count": 35,
+      "minutes": 40
+    },
+    {
+      "key": "reading",
+      "title": "Reading",
+      "parts": [
+        4
+      ],
+      "count": 40,
+      "minutes": 60
+    }
+  ],
+  "question_types": {
+    "mcq": 75
+  },
+  "answer_distribution_target": {
+    "A": 19,
+    "B": 19,
+    "C": 19,
+    "D": 18
+  },
+  "answer_distribution": {
+    "A": 19,
+    "B": 19,
+    "C": 19,
+    "D": 18
+  },
+  "skills": [
+    "detail",
+    "inference",
+    "purpose",
+    "reference",
+    "vocab-in-context",
+    "main-idea"
+  ],
+  "difficulty_plan": "B1 short recordings and first passage; B2 dialogues, talks and middle passages; C1 inference in talks and final reading.",
+  "media": {
+    "listening": "Original English and Vietnamese scripts. Audio recordings and measured durations pending.",
+    "reading": "Original paragraph-aligned bilingual passages."
+  },
+  "groups": [
+    {
+      "part": 1,
+      "topic": "Museum coat lockers",
+      "range": [
+        1,
+        1
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Course materials",
+      "range": [
+        2,
+        2
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Exhibition printing",
+      "range": [
+        3,
+        3
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Library book drop",
+      "range": [
+        4,
+        4
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Dentist message",
+      "range": [
+        5,
+        5
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Office fruit delivery",
+      "range": [
+        6,
+        6
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Audio tour",
+      "range": [
+        7,
+        7
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 1,
+      "topic": "Community event payment",
+      "range": [
+        8,
+        8
+      ],
+      "format": "Short recording"
+    },
+    {
+      "part": 2,
+      "topic": "Shared bicycle parking",
+      "range": [
+        9,
+        12
+      ],
+      "format": "Conversation"
+    },
+    {
+      "part": 2,
+      "topic": "Language exchange",
+      "range": [
+        13,
+        16
+      ],
+      "format": "Conversation"
+    },
+    {
+      "part": 2,
+      "topic": "Theatre costume storage",
+      "range": [
+        17,
+        20
+      ],
+      "format": "Conversation"
+    },
+    {
+      "part": 3,
+      "topic": "orchard leaf sampling",
+      "range": [
+        21,
+        25
+      ],
+      "format": "Talk"
+    },
+    {
+      "part": 3,
+      "topic": "apprenticeship handbook",
+      "range": [
+        26,
+        30
+      ],
+      "format": "Talk"
+    },
+    {
+      "part": 3,
+      "topic": "instrument packaging",
+      "range": [
+        31,
+        35
+      ],
+      "format": "Talk"
+    },
+    {
+      "part": 4,
+      "topic": "accessible community swimming",
+      "range": [
+        36,
+        45
+      ],
+      "format": "Reading passage"
+    },
+    {
+      "part": 4,
+      "topic": "preventing bird collisions",
+      "range": [
+        46,
+        55
+      ],
+      "format": "Reading passage"
+    },
+    {
+      "part": 4,
+      "topic": "indexing historical correspondence",
+      "range": [
+        56,
+        65
+      ],
+      "format": "Reading passage"
+    },
+    {
+      "part": 4,
+      "topic": "municipal service capacity planning",
+      "range": [
+        66,
+        75
+      ],
+      "format": "Reading passage"
+    }
+  ],
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 75,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_duplicate_scan": {
+    "files": 534,
+    "question_prompts": 17478,
+    "stimuli": 4231,
+    "passage_max_5gram_jaccard": 0.0044943820224719105,
+    "transcript_max_5gram_jaccard": 0.011235955056179775,
+    "collisions": []
+  },
+  "review": {
+    "revision": "cd2f147978be941f80de1f1ddda80be1b1146630659000ad87d04727f562b2b7",
+    "exam_sha256": "a4d43e5f19e41f6371123e5e192ec5b32bcbe2d0dd26c2451463bb3a91b6209b",
+    "blind_sha256": "3321513d7f6e7819ce519772eb98ead8bd8c5bb410b7873f9ef22b22c5969ccf",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

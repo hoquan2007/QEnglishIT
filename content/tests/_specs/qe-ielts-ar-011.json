@@ -1,0 +1,295 @@
+{
+  "slug": "qe-ielts-ar-011",
+  "exam_type": "ielts_academic_reading",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "difficulty": 4,
+  "source": "original",
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or keys used.",
+    "scenario_status": "Passages 1 and 2 describe fictional projects; passage 3 is an original argument using hypothetical examples.",
+    "source_key": "original",
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_ielts-ar011-p1.txt",
+        "sha256": "e243e094b885c781b38b51f7e7f44d48cb3abfdfcdf989632b1525708f52b0d0"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar011-p2.txt",
+        "sha256": "f698711b46a377c64262685e5702263f59cd983406db872327bfbc613fd02d47"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar011-p3.txt",
+        "sha256": "aefdb0b8c8b6b4e650706da7be40be82d8be776f3f4393ec2b5d4da14afe8566"
+      }
+    ]
+  },
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      676,
+      688,
+      832
+    ],
+    "total": 2196
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "Rainwater storage for a community garden",
+      "blocks": [
+        {
+          "type": "tfng",
+          "first": 1,
+          "last": 7
+        },
+        {
+          "type": "gap_fill",
+          "first": 8,
+          "last": 13,
+          "max_words": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Archiving the ordinary sounds of a market",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 14,
+          "last": 18
+        },
+        {
+          "type": "short_answer",
+          "first": 19,
+          "last": 22,
+          "max_words": 2
+        },
+        {
+          "type": "mcq",
+          "first": 23,
+          "last": 26
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Search tools and the value of exploratory research",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 27,
+          "last": 30
+        },
+        {
+          "type": "ynng",
+          "first": 31,
+          "last": 36
+        },
+        {
+          "type": "mcq",
+          "first": 37,
+          "last": 40
+        }
+      ]
+    }
+  ],
+  "answer_bank": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "T",
+    "6": "NG",
+    "7": "T",
+    "8": "mesh",
+    "9": "slope",
+    "10": "valves",
+    "11": "coloured marks",
+    "12": "platform",
+    "13": "days",
+    "14": "D",
+    "15": "B",
+    "16": "G",
+    "17": "A",
+    "18": "E",
+    "19": "metal shutters",
+    "20": "measuring tape",
+    "21": "field notes",
+    "22": "glossary",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "B",
+    "27": "D",
+    "28": "B",
+    "29": "F",
+    "30": "C",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "NG",
+    "36": "N",
+    "37": "B",
+    "38": "D",
+    "39": "A",
+    "40": "C"
+  },
+  "answer_distribution": {
+    "tfng": {
+      "F": 2,
+      "T": 3,
+      "NG": 2
+    },
+    "gap_fill": {
+      "mesh": 1,
+      "slope": 1,
+      "valves": 1,
+      "coloured marks": 1,
+      "platform": 1,
+      "days": 1
+    },
+    "matching": {
+      "D": 2,
+      "B": 2,
+      "G": 1,
+      "A": 1,
+      "E": 1,
+      "F": 1,
+      "C": 1
+    },
+    "short_answer": {
+      "metal shutters": 1,
+      "measuring tape": 1,
+      "field notes": 1,
+      "glossary": 1
+    },
+    "mcq": {
+      "C": 2,
+      "A": 2,
+      "D": 2,
+      "B": 2
+    },
+    "ynng": {
+      "Y": 2,
+      "N": 2,
+      "NG": 2
+    }
+  },
+  "local_duplicate_audit": {
+    "questions_scanned": 20180,
+    "passages_scanned": 1393,
+    "paragraphs_scanned": 7560,
+    "unique_fingerprints": 40,
+    "collisions": [],
+    "method": "Exact normalized passage/paragraph text and question fingerprints across discovered local content; not semantic similarity."
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "database_seeded": false,
+  "published": false,
+  "revision": "b1ea6dff962a40c7f8ce1f9bf2ee0dc39cc81568a17afa66423b6a43dd9291f0",
+  "hashes": {
+    "content_sha256": "b6cb01876b4c0ec9ab013c29e8639c2ca6cf442e8973a92264bc2f6ad6769503",
+    "blind_sha256": "5a99d334f9a533316851ac5fbe499968bee5acd42079b99e03c4d44ad78fb91e"
+  },
+  "previous_revision": "93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315",
+  "review_archive": [
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind.f3e66ba12b536948279d94c30b9a0322216f6e864bbfdc160dd2e526cfd25513.json",
+      "sha256": "4373647729856d5ba4b5da9ee20ecd8fa6de0ca235aa5f45ba881aa2e258584d"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind-answers.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind-answers.f3e66ba12b536948279d94c30b9a0322216f6e864bbfdc160dd2e526cfd25513.json",
+      "sha256": "8ca9f0be202ac8898b43ae89c26a7622add57832f8e4655c1a98700c563f4941"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.result.json",
+      "path": "content/_reviews/qe-ielts-ar-011.result.f3e66ba12b536948279d94c30b9a0322216f6e864bbfdc160dd2e526cfd25513.json",
+      "sha256": "13405d057e57e058245a9e2fb67b31be28df98ca1e832469762e26057eaac0a4"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind.dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855.json",
+      "sha256": "e5b4359058714e80f3b2022e6febcd48fe9a99f3cd862278d5fff18701d30332"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind-answers.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind-answers.dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855.json",
+      "sha256": "b62d63f1929452ceaa2664a35adb871be0660a3a24455196ee348bc794848668"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.result.json",
+      "path": "content/_reviews/qe-ielts-ar-011.result.dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855.json",
+      "sha256": "1fe7b7efa93d89c0ee5101b2b238d34a761e27ce0c416c49a435da719cedb69a"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind.93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315.json",
+      "sha256": "a53cbbd4220e8b4c08914baa8ea5380b9592fbdb56dbf1f44aab573f84098f57"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind-answers.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind-answers.93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315.json",
+      "sha256": "ea1276927c722c712ecca9c27b1f8d35cafca4cf0d5e9f7a359b443aa5169aec"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.result.json",
+      "path": "content/_reviews/qe-ielts-ar-011.result.93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315.json",
+      "sha256": "2a76c53917e1c94db77b4ffd618dd4c2d180a10da1f00fb487465f0b3f9bfa32"
+    },
+    {
+      "original": "content/tests/ielts/qe-ielts-ar-011.json",
+      "path": "content/_reviews/_archive/qe-ielts-ar-011/93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315/qe-ielts-ar-011.json",
+      "sha256": "1e75ed8888e8be5ade31a213aee92a038ba264b13dea728d787d8d6e31a5d2d6"
+    },
+    {
+      "original": "content/tests/_specs/qe-ielts-ar-011.json",
+      "path": "content/_reviews/_archive/qe-ielts-ar-011/93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315/qe-ielts-ar-011.spec.json",
+      "sha256": "39aa4c2b4ce96121b147a1f341cec7265947fecec834f6785ee6ab8993369750"
+    },
+    {
+      "original": "content/tests/_specs/qe-ielts-ar-011.manifest.json",
+      "path": "content/_reviews/_archive/qe-ielts-ar-011/93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315/qe-ielts-ar-011.manifest.json",
+      "sha256": "e0d0b1515081ad921a21523ddd5a69c47daf062af96bc1114af6c4ec97a63768"
+    },
+    {
+      "original": "content/tests/_specs/_ielts-ar011-p2.txt",
+      "path": "content/_reviews/_archive/qe-ielts-ar-011/93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315/_ielts-ar011-p2.txt",
+      "sha256": "d0ea87d35b2e36d9ddffd00a0153fb80f6f5b31c6b2ca3278d6dec220614f993"
+    }
+  ],
+  "rubric_resolution": {
+    "11": "Already accepted marks, coloured marks, colored marks",
+    "19": "Already accepted shutters",
+    "20": "Added tape",
+    "21": "Retained field notes and notes; added the notes (exact two-word phrase in paragraph D)",
+    "22": "Retained glossary and small glossary; accepted a glossary as a natural two-word answer using words in the source phrase a small glossary, omitting its optional adjective (not contiguous verbatim)."
+  }
+}

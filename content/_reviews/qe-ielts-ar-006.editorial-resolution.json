@@ -1,0 +1,879 @@
+{
+  "slug": "qe-ielts-ar-006",
+  "revision": "f4705b9173d0bcb1f44890f6d86087eded292c6fa410e3a4cf5f9fed6d76b428",
+  "previous_revision": "9580da5a46439925563a8c65715eec87adc80d3cb5fb60285ba16944eb754324",
+  "source_review": "content/_reviews/_archive/qe-ielts-ar-006/9580da5a4643/qe-ielts-ar-006.bilingual-editorial-review.json",
+  "archive": "content/_reviews/_archive/qe-ielts-ar-006/9580da5a4643",
+  "archived_artifacts": [
+    {
+      "name": "qe-ielts-ar-006.answers.json",
+      "sha256": "4674459a79f68a7db30103504b30ab2b8b62f521a7b2f66f3d98588982b7a488"
+    },
+    {
+      "name": "qe-ielts-ar-006.bilingual-editorial-review.json",
+      "sha256": "5e97cf0248ee6ac78540410d916b2371f1e8f00ef2150368664442ce30bb5846"
+    },
+    {
+      "name": "qe-ielts-ar-006.blind.json",
+      "sha256": "c1e8d38dc091b2bb5110c2fb2c645bfe050cf39ee65ac3882178cad9f334cd17"
+    },
+    {
+      "name": "qe-ielts-ar-006.independent-lock.9580da5a4644.json",
+      "sha256": "7edb8bb897f80a96f4adc5bbca063ca4d64916320c14347abd40c74278f63143"
+    },
+    {
+      "name": "qe-ielts-ar-006.result.json",
+      "sha256": "cb50726278650f2d4153d8cec4e1720e16468024972020258679e02acebfd469"
+    }
+  ],
+  "old_test_sha256": "7d8609a0e2ec91386af632ffa57acdc88c43afcc7ecaad2203265bbd621984dc",
+  "new_test_sha256": "7481d5efa8a9c6aaeca3413832f156d8f8c11ce586c2548eb9e33de6b24c22ea",
+  "status": "editorial_revision_complete_pending_independent_review",
+  "severity_counts": {
+    "medium": 14,
+    "low": 19,
+    "none": 7
+  },
+  "findings": [
+    {
+      "question": 1,
+      "severity": "low",
+      "finding": "The Vietnamese phrase 'theo thứ tự đơn đến' is compressed and unnatural. The explanation is faithful to paragraph A.",
+      "recommendation": "Use 'Lịch giao trước đây tuân theo thứ tự các yêu cầu được gửi đến.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Lịch giao trước đây theo thứ tự đơn đến.",
+          "after": "Lịch giao trước đây tuân theo thứ tự các yêu cầu được gửi đến."
+        }
+      }
+    },
+    {
+      "question": 2,
+      "severity": "low",
+      "finding": "'Thu số đo nhiệt độ ô quan sát' is an awkward collocation, although the morning-versus-afternoon contrast is preserved.",
+      "recommendation": "Use 'Nhân viên chỉ ghi nhận nhiệt độ tại ô quan sát vào buổi chiều.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Nhân viên chỉ thu số đo nhiệt độ ô quan sát vào buổi chiều.",
+          "after": "Nhân viên chỉ ghi nhận nhiệt độ tại ô quan sát vào buổi chiều."
+        }
+      }
+    },
+    {
+      "question": 3,
+      "severity": "none",
+      "finding": "The translation preserves the single-manufacturer claim. Both explanation languages correctly state that paragraph B does not identify a manufacturer.",
+      "recommendation": "No change required.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 4,
+      "severity": "low",
+      "finding": "'Chứa nước dư phía dưới' is understandable but unnatural and underspecified compared with excess water remaining in lower soil.",
+      "recommendation": "Use 'Người làm vườn nhận ra rằng lớp đất trông có vẻ khô vẫn có thể còn lượng nước dư thừa ở bên dưới.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Người làm vườn nhận ra đất có vẻ khô vẫn có thể chứa nước dư phía dưới.",
+          "after": "Người làm vườn nhận ra rằng lớp đất trông có vẻ khô vẫn có thể còn lượng nước dư thừa ở bên dưới."
+        }
+      }
+    },
+    {
+      "question": 5,
+      "severity": "low",
+      "finding": "'Vẫn có thể vào khung giao đầu' is not idiomatic Vietnamese. The conditional meaning is retained.",
+      "recommendation": "Use 'Không đạt bài kiểm tra thoát nước vẫn có thể được xếp vào đợt giao hàng đầu tiên.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Không đạt kiểm tra thoát nước vẫn có thể vào khung giao đầu.",
+          "after": "Không đạt bài kiểm tra thoát nước vẫn có thể được xếp vào đợt giao hàng đầu tiên."
+        }
+      }
+    },
+    {
+      "question": 6,
+      "severity": "low",
+      "finding": "'Các lần đổi dự kiến' is vague for proposed transfers of trees between destinations. The explanation otherwise matches paragraph E.",
+      "recommendation": "Use 'Vườn ươm kiểm tra các phương án điều chuyển cây dự kiến theo yêu cầu trồng của từng cây.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Vườn ươm đối chiếu các lần đổi dự kiến với yêu cầu trồng cây.",
+          "after": "Vườn ươm kiểm tra các phương án điều chuyển cây dự kiến theo yêu cầu trồng của từng cây."
+        }
+      }
+    },
+    {
+      "question": 7,
+      "severity": "low",
+      "finding": "The Vietnamese is understandable, but the generic singular 'Xe' is less precise for plural 'vehicles'. The explanation correctly notes that fuel data are absent.",
+      "recommendation": "Use 'Các phương tiện tiêu thụ ít nhiên liệu hơn trong mùa xuân đầu tiên áp dụng hệ thống sửa đổi.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Xe dùng ít nhiên liệu hơn trong mùa xuân đầu của hệ thống sửa đổi.",
+          "after": "Các phương tiện tiêu thụ ít nhiên liệu hơn trong mùa xuân đầu tiên áp dụng hệ thống sửa đổi."
+        }
+      }
+    },
+    {
+      "question": 8,
+      "severity": "low",
+      "finding": "'Rễ phía trên' is a literal and slightly awkward rendering of 'upper roots'. The explanation names the instrument sought by the blank, so it must remain post-submission only.",
+      "recommendation": "Use 'Một ______ được đặt ở độ sâu tương ứng với phần rễ phía trên.' Keep the explanation hidden until submission.",
+      "answer_leakage": "Conditional. The explanation explicitly names the target instrument.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Một ______ được đặt ở độ sâu của rễ phía trên. (Tối đa hai từ trong bài.)",
+          "after": "Một ______ được đặt ở độ sâu tương ứng với phần rễ phía trên. (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 9,
+      "severity": "medium",
+      "finding": "The English stem asks about 'water levels', which implies measurement. Paragraph C only says staff checked whether water was present at the bottom of the pit. The Vietnamese 'mực nước' repeats the unsupported measurement implication. The explanation also names the pit sought by the blank.",
+      "recommendation": "Change the English stem to 'The presence of water at the bottom of an ______ was checked after rainfall.' Translate as 'Sau mưa, người ta kiểm tra xem đáy một ______ có nước hay không.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly identifies the location term sought by the blank.",
+      "status": "addressed",
+      "changes": {
+        "question_text": {
+          "before": "Following rainfall, water levels at the bottom of an ______ were checked. (NO MORE THAN TWO WORDS from the passage.)",
+          "after": "The presence of water at the bottom of an ______ was checked after rainfall. (NO MORE THAN TWO WORDS from the passage.)"
+        },
+        "translation": {
+          "before": "Sau mưa, mực nước ở đáy một ______ được kiểm tra. (Tối đa hai từ trong bài.)",
+          "after": "Sau mưa, người ta kiểm tra xem đáy một ______ có nước hay không. (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 10,
+      "severity": "low",
+      "finding": "'Thẻ chống nước để tại chỗ' is understandable but sounds abrupt. The explanation directly names the object sought by the blank.",
+      "recommendation": "Use 'Các quan sát về khả năng thoát nước được ghi vào một ______ được giữ lại tại địa điểm trồng.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the target object.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Quan sát thoát nước được ghi trên một ______ để tại chỗ. (Tối đa hai từ trong bài.)",
+          "after": "Các quan sát về khả năng thoát nước được ghi vào một ______ được giữ lại tại địa điểm trồng. (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 11,
+      "severity": "low",
+      "finding": "The translation is understandable, but 'ưu tiên trong mỗi khung' is less natural than referring to the order of priority within each delivery window. The explanation names the missing concept.",
+      "recommendation": "Use 'Thứ tự ưu tiên trong mỗi đợt giao hàng dựa trên ______ ban đầu.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation states the information required to complete the blank.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Ưu tiên trong mỗi khung dựa vào ______ ban đầu. (Tối đa hai từ trong bài.)",
+          "after": "Thứ tự ưu tiên trong mỗi đợt giao hàng dựa trên ______ ban đầu. (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 12,
+      "severity": "low",
+      "finding": "'Vẫn ở trên' is less precise than the passage's statement that the specification remained attached to the trunk. The explanation gives the location required by the blank.",
+      "recommendation": "Use 'Quy cách trồng ban đầu của cây vẫn được gắn trên ______.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the location sought by the blank.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Quy cách trồng ban đầu của cây vẫn ở trên ______. (Tối đa hai từ trong bài.)",
+          "after": "Quy cách trồng ban đầu của cây vẫn được gắn trên ______. (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 13,
+      "severity": "low",
+      "finding": "'Đợt ... muộn bất thường' is slightly awkward for a late frost event. The explanation names the missing weather condition.",
+      "recommendation": "Use 'Cần thêm một mùa để đánh giá hiệu quả trong trường hợp sương giá xuất hiện muộn bất thường.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the condition sought by the blank.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Cần thêm một mùa để đánh giá hiệu quả trong đợt ______ muộn bất thường. (Tối đa hai từ trong bài.)",
+          "after": "Cần thêm một mùa để đánh giá hiệu quả trong trường hợp ______ xuất hiện muộn bất thường. (Tối đa hai từ trong bài.)"
+        }
+      },
+      "resolution_note": "Applied the fluency recommendation but intentionally preserved the blank. The suggested full phrase would disclose the answer."
+    },
+    {
+      "question": 14,
+      "severity": "none",
+      "finding": "The heading instruction is translated naturally. The explanation accurately identifies the distinction between traffic effects and bridge condition in paragraph A.",
+      "recommendation": "No change required.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 15,
+      "severity": "low",
+      "finding": "The Vietnamese explanation 'phân nhóm giao thông' is vague. Paragraph B specifically describes classifying vehicles into size categories and excluding unusually fast or slow crossings.",
+      "recommendation": "Use 'Đoạn B mô tả việc phân loại xe theo kích thước và loại bỏ các lượt xe có tốc độ bất thường.'",
+      "status": "addressed",
+      "changes": {
+        "explanation": {
+          "before": "EN: B describes categorising traffic and excluding extreme speeds.\nVI: Đoạn B mô tả phân nhóm giao thông và loại tốc độ bất thường.",
+          "after": "EN: B describes categorising traffic and excluding extreme speeds.\nVI: Đoạn B mô tả việc phân loại xe theo kích thước và loại bỏ các lượt xe có tốc độ bất thường."
+        }
+      }
+    },
+    {
+      "question": 16,
+      "severity": "medium",
+      "finding": "The English explanation says 'sensor orientation', but paragraph C says the photograph recorded the orientation of the clamp. The Vietnamese explanation repeats the same object mismatch with 'hướng cảm biến'.",
+      "recommendation": "Revise the explanation pair to 'C discusses secure sensor mounting and recording the clamp's orientation.' / 'Đoạn C bàn về cách cố định cảm biến và ghi lại hướng lắp của kẹp.'",
+      "status": "addressed",
+      "changes": {
+        "explanation": {
+          "before": "EN: C discusses stable mounting and recording sensor orientation.\nVI: Đoạn C bàn về lắp ổn định và lưu hướng cảm biến.",
+          "after": "EN: C discusses secure sensor mounting and recording the clamp's orientation.\nVI: Đoạn C bàn về cách cố định cảm biến và ghi lại hướng lắp của kẹp."
+        }
+      }
+    },
+    {
+      "question": 17,
+      "severity": "none",
+      "finding": "The translation and bilingual explanation accurately describe the temperature-specific reference ranges in paragraph D.",
+      "recommendation": "No change required.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 18,
+      "severity": "medium",
+      "finding": "'Dữ liệu không có' does not accurately express periods when sensors were unavailable because of maintenance. 'Khảo sát không thành công' is also vague for investigations that found no apparent defect.",
+      "recommendation": "Use 'Đoạn F lưu cả hồ sơ những lần kiểm tra không phát hiện khuyết tật lẫn những khoảng thời gian cảm biến ngừng hoạt động.'",
+      "status": "addressed",
+      "changes": {
+        "explanation": {
+          "before": "EN: F records both unsuccessful investigations and unavailable data.\nVI: Đoạn F ghi cả khảo sát không thành công và dữ liệu không có.",
+          "after": "EN: F retains records of inspections that found no apparent defect and periods when sensors were unavailable.\nVI: Đoạn F lưu cả hồ sơ những lần kiểm tra không phát hiện khuyết tật rõ ràng lẫn những khoảng thời gian cảm biến ngừng hoạt động."
+        }
+      }
+    },
+    {
+      "question": 19,
+      "severity": "medium",
+      "finding": "The English phrase 'instead of a registration' is ambiguous and incomplete. The Vietnamese correctly interprets it as a vehicle registration plate, but the English and Vietnamese prompts should state the same thing explicitly. The explanation names the identifier sought by the short-answer item.",
+      "recommendation": "Use 'What identifier linked each vibration recording to a crossing instead of a vehicle registration number?' Translate as 'Mã nhận diện nào liên kết mỗi bản ghi dao động với một lượt xe qua cầu thay cho biển số xe?' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the identifier sought by the item.",
+      "status": "addressed",
+      "changes": {
+        "question_text": {
+          "before": "What identifier linked a vibration recording to a crossing instead of a registration? (NO MORE THAN TWO WORDS from the passage.)",
+          "after": "What identifier linked each vibration recording to a crossing instead of a vehicle registration number? (NO MORE THAN TWO WORDS from the passage.)"
+        },
+        "translation": {
+          "before": "Mã nhận diện nào liên kết bản ghi dao động với lượt xe thay cho biển số? (Tối đa hai từ trong bài.)",
+          "after": "Mã nhận diện nào liên kết mỗi bản ghi dao động với một lượt xe qua cầu thay cho biển số xe? (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 20,
+      "severity": "none",
+      "finding": "The Vietnamese short-answer prompt is natural and faithful. The explanation correctly reflects the replacement described in paragraph C.",
+      "recommendation": "No change required. Keep the explanation post-submission only.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 21,
+      "severity": "none",
+      "finding": "The prompt and translation accurately ask for the item sent to direct the inspection crew. The explanation matches paragraph E.",
+      "recommendation": "No change required. Keep the explanation post-submission only.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 22,
+      "severity": "low",
+      "finding": "'Bộ phận bị lỏng nào' is grammatical but less natural than asking which component was loose. The explanation names the expected response.",
+      "recommendation": "Use 'Đội kiểm tra phát hiện bộ phận nào bị lỏng gần mối nối?' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the component sought by the item.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Đội kiểm tra phát hiện bộ phận bị lỏng nào gần mối nối? (Tối đa hai từ trong bài.)",
+          "after": "Đội kiểm tra phát hiện bộ phận nào bị lỏng gần mối nối? (Tối đa hai từ trong bài.)"
+        }
+      }
+    },
+    {
+      "question": 23,
+      "severity": "medium",
+      "finding": "The translated option phrase 'tạo biến thiên' is unnatural and omits the key idea that speed changes the recorded signals within a vehicle-size category. The explanation is aligned with paragraph B.",
+      "recommendation": "Revise the relevant option translation to 'Tốc độ bất thường có thể khiến tín hiệu khác biệt ngay cả trong cùng một nhóm xe.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Vì sao tập tham chiếu loại lượt xe có tốc độ quá cao hoặc thấp?\nA. Máy quay chỉ nhận diện được xe đứng yên.\nB. Tốc độ qua cầu xác định tuổi cầu.\nC. Tốc độ bất thường có thể tạo biến thiên trong cùng nhóm xe.\nD. Nghiên cứu tập trung vào xe vượt giới hạn tốc độ.",
+          "after": "Vì sao tập tham chiếu loại lượt xe có tốc độ quá cao hoặc thấp?\nA. Máy quay chỉ nhận diện được xe đứng yên.\nB. Tốc độ qua cầu xác định tuổi cầu.\nC. Tốc độ bất thường có thể khiến tín hiệu khác biệt ngay cả trong cùng một nhóm xe.\nD. Nghiên cứu tập trung vào xe vượt giới hạn tốc độ."
+        }
+      }
+    },
+    {
+      "question": 24,
+      "severity": "medium",
+      "finding": "The translated option 'khi dải nhiệt độ cũ trở lại' is awkward. 'Sự dịch tần số' in the explanation is also unnatural terminology for a frequency shift.",
+      "recommendation": "Use 'Độ lệch tần số thường biến mất khi nhiệt độ trở lại khoảng trước đó.' In the explanation, use 'độ lệch tần số' consistently.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Phát hiện nào hỗ trợ lập các khoảng tham chiếu riêng theo nhiệt độ?\nA. Thay đổi tần số thường đảo ngược khi dải nhiệt độ cũ trở lại.\nB. Mọi đỉnh dao động biến mất vào ngày lạnh.\nC. Tốc độ xe trở nên đồng đều khi trời ấm.\nD. Tín hiệu giống hệt nhau ở mọi mùa.",
+          "after": "Phát hiện nào hỗ trợ lập các khoảng tham chiếu riêng theo nhiệt độ?\nA. Độ lệch tần số thường biến mất khi nhiệt độ trở lại khoảng trước đó.\nB. Mọi đỉnh dao động biến mất vào ngày lạnh.\nC. Tốc độ xe trở nên đồng đều khi trời ấm.\nD. Tín hiệu giống hệt nhau ở mọi mùa."
+        },
+        "explanation": {
+          "before": "EN: D says the frequency shifts generally reversed when temperatures returned.\nVI: Đoạn D nói sự dịch tần số thường đảo ngược khi nhiệt độ trở lại.",
+          "after": "EN: D says the frequency shifts generally reversed when temperatures returned.\nVI: Đoạn D cho biết độ lệch tần số thường biến mất khi nhiệt độ trở lại khoảng trước đó."
+        }
+      }
+    },
+    {
+      "question": 25,
+      "severity": "low",
+      "finding": "'Chứng minh điều gì' is stronger than the passage's more cautious account of what the trial demonstrated. The remaining translation and explanation are aligned.",
+      "recommendation": "Use 'Lần thử liên quan đến mối nối cho thấy điều gì?'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Lần thử liên quan đến mối nối chứng minh điều gì?\nA. Một sửa chữa loại bỏ mọi vấn đề công trình sau đó.\nB. Cảm biến có thể thay hoàn toàn đội kiểm tra.\nC. Nhiễu động luôn xuất hiện trên cả công trình.\nD. So sánh tín hiệu giữa các vị trí có thể thu hẹp phạm vi khảo sát.",
+          "after": "Lần thử liên quan đến mối nối cho thấy điều gì?\nA. Một sửa chữa loại bỏ mọi vấn đề công trình sau đó.\nB. Cảm biến có thể thay hoàn toàn đội kiểm tra.\nC. Nhiễu động luôn xuất hiện trên cả công trình.\nD. So sánh tín hiệu giữa các vị trí có thể thu hẹp phạm vi khảo sát."
+        }
+      }
+    },
+    {
+      "question": 26,
+      "severity": "medium",
+      "finding": "The option translation 'số đo không có với số đo bình thường' is awkward and imprecise. The explanation's 'khoảng trống' should identify these as gaps in the data timeline, which must not be mistaken for normal structural behaviour.",
+      "recommendation": "Use 'Để tránh nhầm những khoảng thời gian không có dữ liệu với thời gian kết cấu hoạt động bình thường.' In the explanation, use 'không được xem các khoảng trống dữ liệu là thời gian kết cấu hoạt động bình thường.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Vì sao các khoảng bảo trì được ghi rõ?\nA. Để chứng minh bảo trì luôn cải thiện cầu.\nB. Để tránh nhầm số đo không có với số đo bình thường.\nC. Để bỏ nhu cầu ghi đợt kiểm tra không thành công.\nD. Để tính tuổi thọ từng cảm biến.",
+          "after": "Vì sao các khoảng bảo trì được ghi rõ?\nA. Để chứng minh bảo trì luôn cải thiện cầu.\nB. Để tránh nhầm những khoảng thời gian không có dữ liệu với thời gian kết cấu hoạt động bình thường.\nC. Để bỏ nhu cầu ghi đợt kiểm tra không thành công.\nD. Để tính tuổi thọ từng cảm biến."
+        },
+        "explanation": {
+          "before": "EN: F says gaps must not be interpreted as normal structural behaviour.\nVI: Đoạn F nói không được hiểu khoảng trống là hoạt động công trình bình thường.",
+          "after": "EN: F says gaps must not be interpreted as normal structural behaviour.\nVI: Đoạn F nêu rằng không được xem các khoảng trống dữ liệu là thời gian kết cấu hoạt động bình thường."
+        }
+      }
+    },
+    {
+      "question": 27,
+      "severity": "low",
+      "finding": "The shared heading list contains the awkward phrase 'Tính diễn giải của thời điểm lịch sử được chọn'. The explanation's 'chọn ngày' is less precise because paragraph A discusses selecting a particular year.",
+      "recommendation": "Revise heading G to 'Việc lựa chọn một mốc thời gian lịch sử mang tính diễn giải.' Use 'việc chọn một năm cụ thể' in the explanation. Apply the shared heading correction to questions 27-30.",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Chọn tiêu đề phù hợp nhất cho đoạn A.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của dấu vết lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Tính diễn giải của thời điểm lịch sử được chọn",
+          "after": "Chọn tiêu đề phù hợp nhất cho đoạn A.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của tư liệu lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Việc lựa chọn một mốc thời gian lịch sử mang tính diễn giải"
+        },
+        "explanation": {
+          "before": "EN: A argues that choosing a date involves interpretation.\nVI: Đoạn A lập luận chọn ngày bao hàm diễn giải.",
+          "after": "EN: A argues that selecting a particular year involves interpretation.\nVI: Đoạn A lập luận rằng việc chọn một năm cụ thể đã bao hàm sự diễn giải."
+        }
+      },
+      "resolution_note": "Both shared Vietnamese headings B and G were corrected consistently in all four items."
+    },
+    {
+      "question": 28,
+      "severity": "medium",
+      "finding": "The explanation phrase 'quan hệ về nước đã đổi' is unnatural and imprecise for altered water relationships. The shared heading 'dấu vết lịch sử' is less suitable than 'tư liệu lịch sử' in this academic context.",
+      "recommendation": "Use 'Đoạn B cho thấy các đường ranh giới trùng khớp có thể che giấu sự thay đổi trong các mối quan hệ thủy văn.' Consider revising heading B to 'Giá trị và giới hạn của tư liệu lịch sử.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Chọn tiêu đề phù hợp nhất cho đoạn B.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của dấu vết lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Tính diễn giải của thời điểm lịch sử được chọn",
+          "after": "Chọn tiêu đề phù hợp nhất cho đoạn B.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của tư liệu lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Việc lựa chọn một mốc thời gian lịch sử mang tính diễn giải"
+        },
+        "explanation": {
+          "before": "EN: B illustrates that matching boundary lines can conceal altered water relationships.\nVI: Đoạn B minh họa ranh giới giống nhau có thể che khuất quan hệ về nước đã đổi.",
+          "after": "EN: B illustrates that matching boundary lines can conceal altered water relationships.\nVI: Đoạn B cho thấy các đường ranh giới trùng khớp có thể che giấu sự thay đổi trong các mối quan hệ thủy văn."
+        }
+      },
+      "resolution_note": "Both shared Vietnamese headings B and G were corrected consistently in all four items."
+    },
+    {
+      "question": 29,
+      "severity": "low",
+      "finding": "'Mục tiêu theo quá trình' is an unnatural rendering of process-oriented aims. The English explanation is aligned with paragraph D.",
+      "recommendation": "Use 'Đoạn D mô tả các mục tiêu tập trung vào quá trình và cách đánh giá chúng theo thời gian.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Chọn tiêu đề phù hợp nhất cho đoạn D.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của dấu vết lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Tính diễn giải của thời điểm lịch sử được chọn",
+          "after": "Chọn tiêu đề phù hợp nhất cho đoạn D.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của tư liệu lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Việc lựa chọn một mốc thời gian lịch sử mang tính diễn giải"
+        },
+        "explanation": {
+          "before": "EN: D describes process-oriented aims and appropriate evaluation over time.\nVI: Đoạn D mô tả mục tiêu theo quá trình và cách đánh giá theo thời gian.",
+          "after": "EN: D describes process-oriented aims and appropriate evaluation over time.\nVI: Đoạn D mô tả các mục tiêu tập trung vào quá trình và cách đánh giá chúng theo thời gian."
+        }
+      },
+      "resolution_note": "Both shared Vietnamese headings B and G were corrected consistently in all four items."
+    },
+    {
+      "question": 30,
+      "severity": "medium",
+      "finding": "'Mục đích sử dụng tương lai cạnh tranh' is an unnatural phrase and obscures that different future uses may conflict over the same space.",
+      "recommendation": "Use 'Đoạn E giải thích các mục đích sử dụng cảnh quan trong tương lai có thể xung đột với nhau và vì sao cần thảo luận.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Chọn tiêu đề phù hợp nhất cho đoạn E.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của dấu vết lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Tính diễn giải của thời điểm lịch sử được chọn",
+          "after": "Chọn tiêu đề phù hợp nhất cho đoạn E.\nA. Câu hỏi chưa giải quyết về ưu tiên tương lai\nB. Giá trị và giới hạn của tư liệu lịch sử\nC. Đánh giá quá trình thay vì kết quả ban đầu\nD. Vì sao sự giống nhau về hình thức có thể gây hiểu lầm\nE. Lập luận ủng hộ sao chép bản đồ cổ nhất hiện có\nF. Tính linh hoạt đi kèm phép thử thành công có ý nghĩa\nG. Việc lựa chọn một mốc thời gian lịch sử mang tính diễn giải"
+        },
+        "explanation": {
+          "before": "EN: E explains competing future uses and the need for discussion.\nVI: Đoạn E giải thích mục đích sử dụng tương lai cạnh tranh và nhu cầu thảo luận.",
+          "after": "EN: E explains competing future uses and the need for discussion.\nVI: Đoạn E giải thích các mục đích sử dụng cảnh quan trong tương lai có thể xung đột với nhau và vì sao cần thảo luận."
+        }
+      },
+      "resolution_note": "Both shared Vietnamese headings B and G were corrected consistently in all four items."
+    },
+    {
+      "question": 31,
+      "severity": "medium",
+      "finding": "'Các quá trình cảnh quan cũ' is not idiomatic Vietnamese and does not clearly express processes that formerly produced or shaped the landscape.",
+      "recommendation": "Use 'Tác giả cho rằng chỉ tái tạo diện mạo cảnh quan cũng đủ để bảo đảm khôi phục những quá trình từng định hình cảnh quan.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Tác giả cho rằng chỉ tái tạo hình thức bảo đảm khôi phục các quá trình cảnh quan cũ.",
+          "after": "Tác giả cho rằng chỉ tái tạo diện mạo cảnh quan cũng đủ để bảo đảm khôi phục những quá trình từng định hình cảnh quan."
+        }
+      }
+    },
+    {
+      "question": 32,
+      "severity": "medium",
+      "finding": "'Xác định kết nối sinh cảnh cũ' is compressed and unnatural. The intended meaning is locating routes or links between habitats that were formerly connected.",
+      "recommendation": "Use 'Tác giả cho rằng tư liệu lịch sử có thể hữu ích trong việc xác định các tuyến kết nối giữa những sinh cảnh từng liên thông.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Tác giả coi hồ sơ lịch sử có khả năng hữu ích khi xác định kết nối sinh cảnh cũ.",
+          "after": "Tác giả cho rằng tư liệu lịch sử có thể hữu ích trong việc xác định các tuyến kết nối giữa những sinh cảnh từng liên thông."
+        }
+      }
+    },
+    {
+      "question": 33,
+      "severity": "none",
+      "finding": "The translation accurately preserves the comparison between aerial photographs and historical maps. The explanation correctly says their relative reliability is not discussed.",
+      "recommendation": "No change required.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 34,
+      "severity": "low",
+      "finding": "The meaning is accurate, but 'ủng hộ xác định' is less grammatical than 'ủng hộ việc xác định'.",
+      "recommendation": "Use 'Tác giả ủng hộ việc xác định cách đánh giá các quá trình phục hồi theo thời gian.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Tác giả ủng hộ xác định cách đánh giá quá trình phục hồi theo thời gian.",
+          "after": "Tác giả ủng hộ việc xác định cách đánh giá các quá trình phục hồi theo thời gian."
+        }
+      }
+    },
+    {
+      "question": 35,
+      "severity": "medium",
+      "finding": "The English compound 'costly-to-reverse arrangements' is cumbersome. The Vietnamese 'tốn kém nếu đảo ngược' is a literal, unnatural rendering and leaves the timing relationship difficult to parse.",
+      "recommendation": "Use 'The writer favours public discussion only after arrangements that would be costly to reverse have been adopted.' Translate as 'Tác giả ủng hộ việc chỉ tổ chức thảo luận công khai sau khi đã áp dụng một phương án mà việc đảo ngược sẽ tốn kém.'",
+      "status": "addressed",
+      "changes": {
+        "question_text": {
+          "before": "The writer favours public discussion only after costly-to-reverse arrangements are adopted.",
+          "after": "The writer favours public discussion only after arrangements that would be costly to reverse have been adopted."
+        },
+        "translation": {
+          "before": "Tác giả ủng hộ chỉ thảo luận công khai sau khi chọn cách bố trí tốn kém nếu đảo ngược.",
+          "after": "Tác giả ủng hộ việc chỉ tổ chức thảo luận công khai sau khi đã áp dụng một phương án mà việc đảo ngược sẽ tốn kém."
+        }
+      }
+    },
+    {
+      "question": 36,
+      "severity": "none",
+      "finding": "The translation and explanation accurately preserve the unsupported five-year evaluation-period claim and its absence from paragraph F.",
+      "recommendation": "No change required.",
+      "status": "no_change_required",
+      "changes": {}
+    },
+    {
+      "question": 37,
+      "severity": "medium",
+      "finding": "'Banks' and 'bờ' are ambiguous without the low earth-bank context in paragraph B. The stem 'xây lại bờ' is too generic. The translated option about the water supply is also less precise than the passage's water supply to the rebuilt banks.",
+      "recommendation": "Clarify the English stem as 'rebuilding the low earth banks' and translate it as 'xây dựng lại các bờ đất thấp'. Render the water-supply option as 'Lượng nước cấp cho các bờ có thể vẫn bị con kênh làm thay đổi.'",
+      "status": "addressed",
+      "changes": {
+        "question_text": {
+          "before": "In paragraph B, why might rebuilding the banks fail to restore the former conditions?",
+          "after": "In paragraph B, why might rebuilding the low earth banks fail to restore the former conditions?"
+        },
+        "translation": {
+          "before": "Trong đoạn B, vì sao xây lại bờ có thể không khôi phục điều kiện cũ?\nA. Bản vẽ cũ không có ranh giới thửa ruộng.\nB. Nguồn nước có thể vẫn bị kênh làm thay đổi.\nC. Trước đây bờ ngăn trầm tích tích tụ.\nD. Thung lũng chưa từng có đồng cỏ.",
+          "after": "Trong đoạn B, vì sao việc xây dựng lại các bờ đất thấp có thể không khôi phục được điều kiện trước đây?\nA. Bản vẽ cũ không có ranh giới thửa ruộng.\nB. Lượng nước cấp cho các bờ có thể vẫn bị con kênh làm thay đổi.\nC. Trước đây bờ ngăn trầm tích tích tụ.\nD. Thung lũng chưa từng có đồng cỏ."
+        },
+        "options": {
+          "before": [
+            {
+              "key": "A",
+              "text": "The old plan lacked any field boundaries."
+            },
+            {
+              "key": "B",
+              "text": "The water supply may remain altered by the channel."
+            },
+            {
+              "key": "C",
+              "text": "The banks formerly prevented sediment from accumulating."
+            },
+            {
+              "key": "D",
+              "text": "The valley had never contained meadows."
+            }
+          ],
+          "after": [
+            {
+              "key": "A",
+              "text": "The old plan lacked any field boundaries."
+            },
+            {
+              "key": "B",
+              "text": "The water supply to the banks may remain altered by the channel."
+            },
+            {
+              "key": "C",
+              "text": "The banks formerly prevented sediment from accumulating."
+            },
+            {
+              "key": "D",
+              "text": "The valley had never contained meadows."
+            }
+          ]
+        }
+      },
+      "resolution_note": "Clarified the English stem, option B and Vietnamese pair. Passage B now explicitly identifies the same low earth banks; answer remains B."
+    },
+    {
+      "question": 38,
+      "severity": "low",
+      "finding": "'Sinh cảnh kết nối' is an awkward noun phrase. The rest of the translation and explanation preserve the warning in paragraph C.",
+      "recommendation": "Use 'Tham khảo hồ sơ lịch sử về những sinh cảnh từng được kết nối.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Đoạn C xác định nguy cơ gì?\nA. Khảo sát ánh sáng ở mặt đất rừng.\nB. Tham khảo hồ sơ lịch sử về sinh cảnh kết nối.\nC. Dùng chứng cứ lịch sử định hướng nghiên cứu mới.\nD. Coi hình ảnh lịch sử là thiết kế bắt buộc tuân theo.",
+          "after": "Đoạn C xác định nguy cơ gì?\nA. Khảo sát ánh sáng ở mặt đất rừng.\nB. Tham khảo hồ sơ lịch sử về những sinh cảnh từng được kết nối.\nC. Dùng chứng cứ lịch sử định hướng nghiên cứu mới.\nD. Coi hình ảnh lịch sử là thiết kế bắt buộc tuân theo."
+        }
+      }
+    },
+    {
+      "question": 39,
+      "severity": "medium",
+      "finding": "'Khoảnh tiếp theo' is unclear, and option A's 'chứng cứ một quá trình liên tục' is grammatically incomplete. The explanation also uses the awkward phrase 'chứng cứ phát triển sinh thái liên tục'.",
+      "recommendation": "Use 'Vì sao đoạn D phân biệt một khoảnh cây đã được trồng với sự hình thành các khoảnh mới tiếp theo?' Revise option A to 'Để phân biệt công việc ban đầu với bằng chứng cho thấy quá trình sinh thái đang tiếp diễn.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Vì sao đoạn D phân biệt khoảnh đã trồng với sự hình thành khoảnh tiếp theo?\nA. Để phân biệt công việc ban đầu với chứng cứ một quá trình liên tục.\nB. Để lập luận luôn phải tránh trồng cây.\nC. Để cho thấy khoảnh được trồng không bao giờ tồn tại.\nD. Để khẳng định ảnh không thể mô tả thực vật.",
+          "after": "Vì sao đoạn D phân biệt một khoảnh cây đã được trồng với sự hình thành các khoảnh mới tiếp theo?\nA. Để phân biệt công việc ban đầu với bằng chứng cho thấy quá trình sinh thái đang tiếp diễn.\nB. Để lập luận luôn phải tránh trồng cây.\nC. Để cho thấy khoảnh được trồng không bao giờ tồn tại.\nD. Để khẳng định ảnh không thể mô tả thực vật."
+        },
+        "explanation": {
+          "before": "EN: D distinguishes initial intervention from evidence of continuing ecological development.\nVI: Đoạn D phân biệt can thiệp ban đầu với chứng cứ phát triển sinh thái liên tục.",
+          "after": "EN: D distinguishes initial intervention from evidence of continuing ecological development.\nVI: Đoạn D phân biệt sự can thiệp ban đầu với bằng chứng cho thấy quá trình phát triển sinh thái đang tiếp diễn."
+        }
+      }
+    },
+    {
+      "question": 40,
+      "severity": "low",
+      "finding": "'Cho phép biến đổi' is vague because it does not identify what is allowed to vary. The explanation otherwise captures the writer's position.",
+      "recommendation": "Use 'Dùng tư liệu lịch sử để định hướng các mục tiêu có thể đo lường và vẫn linh hoạt trước những thay đổi.'",
+      "status": "addressed",
+      "changes": {
+        "translation": {
+          "before": "Kết luận nào phản ánh đúng nhất quan điểm chung của tác giả?\nA. Tái tạo cảnh quan được ghi nhận sớm nhất sát nhất có thể.\nB. Bỏ chứng cứ lịch sử khi công việc thực tế bắt đầu.\nC. Dùng chứng cứ lịch sử định hướng mục tiêu đo được và cho phép biến đổi.\nD. Chấp nhận mọi kết quả ngoài dự kiến là chứng cứ thành công.",
+          "after": "Kết luận nào phản ánh đúng nhất quan điểm chung của tác giả?\nA. Tái tạo cảnh quan được ghi nhận sớm nhất sát nhất có thể.\nB. Bỏ chứng cứ lịch sử khi công việc thực tế bắt đầu.\nC. Dùng tư liệu lịch sử để định hướng các mục tiêu có thể đo lường và vẫn linh hoạt trước những thay đổi.\nD. Chấp nhận mọi kết quả ngoài dự kiến là chứng cứ thành công."
+        }
+      }
+    }
+  ],
+  "passage_word_counts": {
+    "method": "English body words only; excludes titles and paragraph labels; hyphenated words counted as one",
+    "passages": [
+      {
+        "part": 1,
+        "before": 552,
+        "after": 817,
+        "added": 265
+      },
+      {
+        "part": 2,
+        "before": 547,
+        "after": 815,
+        "added": 268
+      },
+      {
+        "part": 3,
+        "before": 620,
+        "after": 890,
+        "added": 270
+      }
+    ],
+    "total_before": 1719,
+    "total_after": 2522
+  },
+  "expansion": {
+    "method": "Original English evidence sentences retained, with two explicit terminology clarifications in P2 B and P3 B. Added original bilingual context to each of the 18 existing paragraphs; no new paragraphs or evidence locations.",
+    "added_by_paragraph": [
+      {
+        "part": 1,
+        "paragraphs": [
+          {
+            "label": "A",
+            "en": "A delivery also occupied part of the pavement, leaving residents and the planting crew to work around the containers. The nursery could prepare its stock well in advance, but that preparation alone did little to resolve the practical difficulties once the trees had left its premises.",
+            "vi": "Một đợt giao cây cũng chiếm một phần vỉa hè, khiến cư dân và đội trồng cây phải tìm cách di chuyển, làm việc quanh các chậu cây. Vườn ươm có thể chuẩn bị cây từ sớm, nhưng riêng việc chuẩn bị đó ít giúp giải quyết những khó khăn thực tế sau khi cây đã rời vườn ươm."
+          },
+          {
+            "label": "B",
+            "en": "The plot had to represent the ground in which planting would actually take place. A sunny patch beside a building might be attractive to a volunteer taking readings, for example, yet give a misleading impression of conditions on the shaded side of the street.",
+            "vi": "Ô quan sát phải đại diện cho nền đất nơi cây sẽ thực sự được trồng. Chẳng hạn, một khoảng đất đầy nắng cạnh tòa nhà có thể thuận tiện cho tình nguyện viên ghi số đo, nhưng lại tạo ra ấn tượng sai lệch về điều kiện ở phía đường có bóng râm."
+          },
+          {
+            "label": "C",
+            "en": "This difference mattered because the visible surface offered little guidance about the environment that the tree would encounter once it was planted. The gardeners wanted a practical indication of conditions below ground that could be obtained during their ordinary visits to the site.",
+            "vi": "Sự khác biệt này có ý nghĩa vì bề mặt nhìn thấy được ít cho biết về môi trường mà cây sẽ gặp sau khi trồng. Những người làm vườn muốn có một dấu hiệu thực tế về điều kiện dưới mặt đất, có thể thu được trong những lần đến địa điểm trồng theo công việc thường lệ."
+          },
+          {
+            "label": "D",
+            "en": "From the point of view of residents, the change required a different understanding of what a delivery promise meant. The office had to communicate the likely period of arrival in a way that allowed people to organise work while acknowledging uncertainty about local conditions.",
+            "vi": "Đối với cư dân, thay đổi này đòi hỏi cách hiểu khác về cam kết giao cây. Văn phòng phải thông báo khoảng thời gian cây có thể đến sao cho mọi người có thể sắp xếp công việc, đồng thời vẫn tính đến sự bất định của điều kiện tại địa phương."
+          },
+          {
+            "label": "E",
+            "en": "The arrangement also made the physical organisation of the nursery important. Staff needed enough room to reach plants that were ready to leave even if neighbouring plants were still waiting. A change in destination could therefore affect the sequence of work in the yard.",
+            "vi": "Cách làm này cũng khiến việc bố trí không gian trong vườn ươm trở nên quan trọng. Nhân viên cần đủ chỗ để tiếp cận những cây đã sẵn sàng xuất đi dù những cây bên cạnh vẫn đang chờ. Vì vậy, thay đổi điểm đến có thể ảnh hưởng đến trình tự công việc trong sân vườn ươm."
+          },
+          {
+            "label": "F",
+            "en": "The evaluation was intended to guide decisions about whether the extra organisational work was worthwhile. The staff were especially interested in whether improvements at the planting sites could be achieved while keeping the distribution of trees manageable for the nursery throughout the busy season.",
+            "vi": "Việc đánh giá nhằm hỗ trợ quyết định xem công sức tổ chức tăng thêm có đáng bỏ ra hay không. Nhân viên đặc biệt quan tâm đến khả năng cải thiện tình hình ở các điểm trồng cây mà vẫn giữ cho việc phân phối cây của vườn ươm có thể quản lý được trong suốt mùa cao điểm."
+          }
+        ]
+      },
+      {
+        "part": 2,
+        "paragraphs": [
+          {
+            "label": "A",
+            "en": "A useful monitoring programme consequently had to begin with a careful account of the circumstances in which observations were made. If engineers compared two recordings without considering their origins, an ordinary difference in the loads passing over the bridge might appear to be evidence of deterioration.",
+            "vi": "Do đó, một chương trình giám sát hữu ích phải bắt đầu bằng việc ghi nhận cẩn thận hoàn cảnh thu thập các quan sát. Nếu kỹ sư so sánh hai bản ghi mà không xét đến nguồn gốc của chúng, sự khác biệt thông thường về tải trọng đi qua cầu có thể bị hiểu thành bằng chứng xuống cấp."
+          },
+          {
+            "label": "B",
+            "en": "The categories were deliberately broad enough to be usable during ordinary traffic. Grouping observations in this way allowed the team to compare a collection of similar crossings rather than drawing conclusions from the order in which the traffic happened to arrive at the bridge.",
+            "vi": "Các nhóm được chủ ý thiết kế đủ rộng để có thể sử dụng trong điều kiện giao thông thông thường. Cách nhóm các quan sát này giúp nhóm kỹ sư so sánh tập hợp những lượt xe qua cầu tương tự nhau, thay vì rút ra kết luận từ thứ tự ngẫu nhiên mà các xe đến cầu."
+          },
+          {
+            "label": "C",
+            "en": "This experience made repeatability a practical concern for the people working on the bridge. A unit might eventually need attention or replacement, and a change in the physical relationship between it and the steel could make a comparison with earlier measurements difficult to interpret.",
+            "vi": "Kinh nghiệm này khiến khả năng tái lập trở thành mối quan tâm thực tế đối với những người làm việc trên cầu. Một thiết bị cuối cùng có thể cần được kiểm tra hoặc thay thế, và sự thay đổi mối quan hệ vật lý giữa thiết bị với phần thép có thể khiến việc so sánh với số đo trước đó khó diễn giải."
+          },
+          {
+            "label": "D",
+            "en": "A single range covering the entire year would have had to accommodate substantial variation. Dividing the observations according to the conditions in which they had been obtained provided a more useful basis for deciding whether a new signal was sufficiently unusual to deserve attention.",
+            "vi": "Một khoảng tham chiếu duy nhất cho cả năm sẽ phải bao quát sự biến thiên đáng kể. Phân chia các quan sát theo điều kiện thu thập chúng tạo ra cơ sở hữu ích hơn để quyết định liệu một tín hiệu mới có đủ bất thường để cần xem xét hay không."
+          },
+          {
+            "label": "E",
+            "en": "For a crew working on a large structure, the initial choice of where to concentrate its attention has practical consequences. Examining a small area in detail can require considerable effort even when its general position is already known to the people carrying out the work.",
+            "vi": "Với đội làm việc trên một kết cấu lớn, lựa chọn ban đầu về nơi cần tập trung chú ý có hệ quả thực tế. Việc kiểm tra kỹ một khu vực nhỏ có thể đòi hỏi nhiều công sức ngay cả khi những người thực hiện đã biết vị trí chung của khu vực đó."
+          },
+          {
+            "label": "F",
+            "en": "The records were intended to help engineers judge how much confidence to place in the monitoring programme as it developed. A continuous display on a screen was of limited value without knowledge of the occasions on which the underlying observations could actually be made.",
+            "vi": "Các hồ sơ nhằm giúp kỹ sư đánh giá mức độ tin cậy có thể đặt vào chương trình giám sát trong quá trình phát triển. Một màn hình hiển thị liên tục có giá trị hạn chế nếu không biết những thời điểm mà các quan sát làm cơ sở cho dữ liệu thực sự có thể được thực hiện."
+          }
+        ]
+      },
+      {
+        "part": 3,
+        "paragraphs": [
+          {
+            "label": "A",
+            "en": "Even the choice of a familiar period rather than a remote one can involve assumptions about which features deserve attention. What appears to be a neutral description of the past may reflect the particular interests of the people who have chosen that historical moment.",
+            "vi": "Ngay cả việc chọn một giai đoạn quen thuộc thay vì một giai đoạn xa xưa cũng có thể hàm chứa giả định về những đặc điểm đáng được chú ý. Điều tưởng như là mô tả trung lập về quá khứ có thể phản ánh mối quan tâm riêng của những người đã chọn mốc lịch sử đó."
+          },
+          {
+            "label": "B",
+            "en": "An observer walking through the valley after construction might recognise the old pattern without being able to judge what was occurring beneath the visible surface. The close resemblance between the two arrangements could therefore be reassuring while leaving the essential question about their functioning unresolved.",
+            "vi": "Một người đi bộ qua thung lũng sau khi xây dựng có thể nhận ra cách bố trí cũ mà không thể đánh giá điều đang xảy ra bên dưới bề mặt nhìn thấy được. Vì vậy, sự tương đồng giữa hai cách bố trí có thể tạo cảm giác yên tâm trong khi câu hỏi thiết yếu về cách chúng vận hành vẫn chưa được giải đáp."
+          },
+          {
+            "label": "C",
+            "en": "The distinction is between asking what a piece of evidence suggests and deciding in advance what a project must deliver. A productive investigation leaves room for the questions posed at its beginning to be refined as researchers develop a better understanding of the place.",
+            "vi": "Sự khác biệt nằm ở việc đặt câu hỏi một tư liệu gợi ra điều gì và việc quyết định trước một dự án bắt buộc phải đạt được điều gì. Một cuộc khảo sát hiệu quả cho phép điều chỉnh những câu hỏi đặt ra lúc đầu khi các nhà nghiên cứu hiểu rõ hơn về địa điểm."
+          },
+          {
+            "label": "D",
+            "en": "The task of monitoring then extends beyond making an inventory of what is present at a particular moment. It also requires attention to the way conditions develop between observations, since the results of a single intervention and those of subsequent ecological activity have different implications.",
+            "vi": "Khi đó, công việc giám sát vượt ra ngoài việc lập danh mục những gì hiện diện tại một thời điểm nhất định. Nó cũng đòi hỏi chú ý đến cách các điều kiện diễn biến giữa những lần quan sát, vì kết quả của một lần can thiệp và kết quả của hoạt động sinh thái tiếp theo mang ý nghĩa khác nhau."
+          },
+          {
+            "label": "E",
+            "en": "People can agree about the physical history of a place and still attach different importance to its possible future uses. Recognising this distinction gives the discussion a clearer purpose: participants can consider the implications of choices instead of assuming that factual agreement will settle their differences.",
+            "vi": "Mọi người có thể đồng thuận về lịch sử vật chất của một địa điểm nhưng vẫn coi trọng các mục đích sử dụng tương lai ở mức độ khác nhau. Nhận ra sự phân biệt này giúp cuộc thảo luận có mục đích rõ ràng hơn: người tham gia có thể cân nhắc hệ quả của các lựa chọn thay vì giả định rằng đồng thuận về sự kiện sẽ giải quyết bất đồng."
+          },
+          {
+            "label": "F",
+            "en": "The proposed approach places responsibility on those managing the project to explain what their observations mean. When an outcome differs from expectations, its significance can be considered in relation to the aims already stated, so the decision about how to proceed remains open to scrutiny.",
+            "vi": "Cách tiếp cận được đề xuất đặt trách nhiệm lên những người quản lý dự án trong việc giải thích ý nghĩa của các quan sát. Khi một kết quả khác với dự kiến, ý nghĩa của nó có thể được xem xét trong mối liên hệ với các mục tiêu đã nêu, nhờ đó quyết định về cách tiếp tục vẫn có thể được xem xét một cách kỹ lưỡng."
+          }
+        ]
+      }
+    ]
+  },
+  "evidence_check": [
+    {
+      "questions": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "note": "P1 A–F original order, observation conditions, drainage, eligibility, request priority, tree specification and further season retained. Added context avoids competing completion terms."
+    },
+    {
+      "questions": [
+        3,
+        7
+      ],
+      "note": "No manufacturer identity/count or fuel consumption data added; both remain NOT GIVEN."
+    },
+    {
+      "questions": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "note": "P2 headings stay focused on traffic versus bridge condition, comparability, mounting, seasonal ranges and monitoring limitations. Local incident and all short-answer terms retained."
+    },
+    {
+      "questions": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        37,
+        38,
+        39,
+        40
+      ],
+      "note": "P3 paragraphs retain interpretive date selection, misleading visual resemblance, historical evidence, longitudinal process assessment, competing priorities and accountable flexibility. No new competing option evidence intended."
+    },
+    {
+      "questions": [
+        33,
+        36
+      ],
+      "note": "No comparison of aerial-photo versus map reliability or ideal evaluation duration added; both remain NOT GIVEN."
+    }
+  ],
+  "answer_key_unchanged": true,
+  "accepted_answers_unchanged": true,
+  "question_count": 40,
+  "publication": "draft/unpublished",
+  "leakage": {
+    "completion_blanks_preserved": true,
+    "explanations": "Retained in author data for post-reveal use only. Existing TestRunner renders explanations inside revealed conditional; no UI changes in this exam-only task. Fresh blind pack excludes explanations, translations and answer keys."
+  },
+  "validation": {
+    "status": "pass",
+    "command": "node scripts/validate/validate-content.mjs --strict --json --no-report content/tests/ielts/qe-ielts-ar-006.json",
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "independent_answer_review": "pending",
+  "admin_sample_review": "pending",
+  "seeded": false,
+  "blind_pack": {
+    "file": "content/_reviews/qe-ielts-ar-006.blind.json",
+    "revision": "f4705b9173d0bcb1f44890f6d86087eded292c6fa410e3a4cf5f9fed6d76b428",
+    "questions": 40,
+    "sha256": "1e6a5b626dfbdf0bebca41aed1d675e9bbb9a7f25a3e41286e94e3f4a204bf7c",
+    "verified_no_answer_fields": true,
+    "independent_solution": "pending"
+  },
+  "verification": {
+    "archived_artifact_hashes_verified": true,
+    "source_test_hash_verified": true,
+    "original_key_matches_authoring_spec": true,
+    "original_accepted_answers_unchanged": true,
+    "group_sizes": [
+      13,
+      13,
+      14
+    ],
+    "duration_minutes": 60,
+    "medium_resolved": 14,
+    "low_resolved": 19,
+    "no_change_required": 7,
+    "scope": "Local target exam only; database duplicate check not requested, no seed or publication."
+  }
+}

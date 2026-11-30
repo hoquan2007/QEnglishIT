@@ -1,0 +1,498 @@
+[
+  {
+    "slug": "qe-grammar-450-002",
+    "number": 13,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "------- an unusual story!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What a"
+        },
+        {
+          "key": "C",
+          "text": "How an"
+        },
+        {
+          "key": "D",
+          "text": "What"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "after": {
+      "question_text": "------- an unusual story!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What a"
+        },
+        {
+          "key": "C",
+          "text": "How an"
+        },
+        {
+          "key": "D",
+          "text": "What an"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "reason": "No option \"What an\"; key D \"What\" was defective. Fixed D text. Bank batch-f fixed too."
+  },
+  {
+    "slug": "qe-grammar-450-002",
+    "number": 22,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "10:25 = twenty-five past ten; solver erred."
+  },
+  {
+    "slug": "qe-grammar-450-002",
+    "number": 39,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "------- a wonderful surprise!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What an"
+        },
+        {
+          "key": "C",
+          "text": "How a"
+        },
+        {
+          "key": "D",
+          "text": "What"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "after": {
+      "question_text": "------- a wonderful surprise!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What an"
+        },
+        {
+          "key": "C",
+          "text": "How a"
+        },
+        {
+          "key": "D",
+          "text": "What a"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "reason": "Key \"What\" incomplete; changed D to \"What a\", explanation updated. Bank fixed too."
+  },
+  {
+    "slug": "qe-grammar-450-003",
+    "number": 3,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "------- a bright room this is!",
+      "options": [
+        {
+          "key": "A",
+          "text": "What"
+        },
+        {
+          "key": "B",
+          "text": "How"
+        },
+        {
+          "key": "C",
+          "text": "What an"
+        },
+        {
+          "key": "D",
+          "text": "How a"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    "after": {
+      "question_text": "------- a bright room this is!",
+      "options": [
+        {
+          "key": "A",
+          "text": "What a"
+        },
+        {
+          "key": "B",
+          "text": "How"
+        },
+        {
+          "key": "C",
+          "text": "What an"
+        },
+        {
+          "key": "D",
+          "text": "How a"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    "reason": "Key \"What\" incomplete; A -> \"What a\". Bank fixed."
+  },
+  {
+    "slug": "qe-grammar-450-003",
+    "number": 23,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "------- a long journey it was!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What an"
+        },
+        {
+          "key": "C",
+          "text": "What"
+        },
+        {
+          "key": "D",
+          "text": "How a"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    "after": {
+      "question_text": "------- a long journey it was!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What an"
+        },
+        {
+          "key": "C",
+          "text": "What a"
+        },
+        {
+          "key": "D",
+          "text": "How a"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    "reason": "Key \"What\" incomplete; C -> \"What a\". Bank fixed."
+  },
+  {
+    "slug": "qe-grammar-450-004",
+    "number": 40,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "------- a cold morning it is!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What an"
+        },
+        {
+          "key": "C",
+          "text": "How a"
+        },
+        {
+          "key": "D",
+          "text": "What"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "after": {
+      "question_text": "------- a cold morning it is!",
+      "options": [
+        {
+          "key": "A",
+          "text": "How"
+        },
+        {
+          "key": "B",
+          "text": "What an"
+        },
+        {
+          "key": "C",
+          "text": "How a"
+        },
+        {
+          "key": "D",
+          "text": "What a"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "reason": "Key \"What\" incomplete; D -> \"What a\". Bank fixed."
+  },
+  {
+    "slug": "qe-grammar-450-001",
+    "number": 9,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "note: going to with forecast evidence is the best answer; unchanged."
+  },
+  {
+    "slug": "qe-grammar-450-001",
+    "number": 17,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "note: only cardinal fits; unchanged."
+  },
+  {
+    "slug": "qe-grammar-450-004",
+    "number": 15,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "note: manager's office is standard; unchanged."
+  },
+  {
+    "slug": "qe-grammar-600-002",
+    "number": 2,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "note: to the island is correct; unchanged."
+  },
+  {
+    "slug": "qe-grammar-600-003",
+    "number": 29,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "We got ------- the taxi outside the hotel.",
+      "options": [
+        {
+          "key": "A",
+          "text": "off"
+        },
+        {
+          "key": "B",
+          "text": "through"
+        },
+        {
+          "key": "C",
+          "text": "across"
+        },
+        {
+          "key": "D",
+          "text": "into"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "after": {
+      "question_text": "We got ------- the taxi outside the hotel and headed for the airport.",
+      "options": [
+        {
+          "key": "A",
+          "text": "off"
+        },
+        {
+          "key": "B",
+          "text": "through"
+        },
+        {
+          "key": "C",
+          "text": "across"
+        },
+        {
+          "key": "D",
+          "text": "into"
+        }
+      ],
+      "correct_answer": "D"
+    },
+    "reason": "\"got off\" plausible; added continuation so only \"into\" fits; translation updated. Bank batch-c fixed too."
+  },
+  {
+    "slug": "qe-grammar-700-001",
+    "number": 37,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "Ms. Linh is proficient ------- three programming languages.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "text": "at"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "for"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    "after": {
+      "question_text": "Ms. Linh is proficient ------- three programming languages.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "text": "to"
+        },
+        {
+          "key": "C",
+          "text": "on"
+        },
+        {
+          "key": "D",
+          "text": "for"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    "reason": "proficient in/at both acceptable; replaced \"at\" with \"to\". Bank batch-a fixed too."
+  },
+  {
+    "slug": "qe-grammar-700-003",
+    "number": 29,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "note: give consideration is the collocation; unchanged."
+  },
+  {
+    "slug": "qe-grammar-700-003",
+    "number": 34,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "note: negative control tests => cannot have been; unchanged."
+  },
+  {
+    "slug": "qe-grammar-700-003",
+    "number": 39,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "Heat water to 100 degrees, and it ------- .",
+      "options": [
+        {
+          "key": "A",
+          "text": "will boil"
+        },
+        {
+          "key": "B",
+          "text": "would boil"
+        },
+        {
+          "key": "C",
+          "text": "boils"
+        },
+        {
+          "key": "D",
+          "text": "boiled"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    "after": {
+      "question_text": "Heat water to 100 degrees, and it ------- .",
+      "options": [
+        {
+          "key": "A",
+          "text": "is boiling"
+        },
+        {
+          "key": "B",
+          "text": "would boil"
+        },
+        {
+          "key": "C",
+          "text": "boils"
+        },
+        {
+          "key": "D",
+          "text": "boiled"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    "reason": "will boil and boils both acceptable; replaced \"will boil\" with \"is boiling\"; translation updated. Bank batch-b fixed too."
+  },
+  {
+    "slug": "qe-grammar-700-004",
+    "number": 25,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "the next day is correct for reported \"tomorrow\"."
+  },
+  {
+    "slug": "qe-grammar-700-005",
+    "number": 28,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "leaves -> doesn't it."
+  },
+  {
+    "slug": "qe-grammar-800-002",
+    "number": 36,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "\"makes he\" is not modern English; does he make correct."
+  },
+  {
+    "slug": "qe-grammar-800-003",
+    "number": 40,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Had the company not lost... correct; Were not grammatical here."
+  },
+  {
+    "slug": "qe-grammar-800-004",
+    "number": 10,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "The software itself is correct; \"its\" ungrammatical."
+  }
+]

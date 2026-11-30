@@ -1,0 +1,180 @@
+[
+  {
+    "en": "N: This is a reminder for passengers on the Willow Coast ferry. Because of a technical inspection, the morning departure from Port Ashton has been moved to the time shown in the revised timetable. Passengers with a reserved vehicle space should check in thirty minutes before the new departure. Tickets remain valid.",
+    "vi": "N: Đây là lời nhắc cho hành khách phà Willow Coast. Do kiểm tra kỹ thuật, chuyến sáng từ Port Ashton được chuyển sang giờ trong lịch sửa đổi. Hành khách đã đặt chỗ cho xe cần làm thủ tục trước giờ khởi hành mới ba mươi phút. Vé vẫn có hiệu lực.",
+    "items": [
+      {
+        "stem": [
+          "Look at the graphic. What is the new departure time from Port Ashton in the morning?",
+          "Xem bảng. Giờ khởi hành mới buổi sáng từ Port Ashton là mấy giờ?"
+        ],
+        "opts": [
+          [
+            "9:20 A.M.",
+            "9:20 sáng"
+          ],
+          [
+            "8:40 A.M.",
+            "8:40 sáng"
+          ],
+          [
+            "10:10 A.M.",
+            "10:10 sáng"
+          ],
+          [
+            "4:15 P.M.",
+            "4:15 chiều"
+          ]
+        ],
+        "ex": "Lịch sửa đổi ghi 9:20 cho chuyến sáng từ Port Ashton.",
+        "tag": "graphic",
+        "eng": "The revised timetable lists 9:20 for the morning departure from Port Ashton."
+      },
+      {
+        "stem": [
+          "Look at the graphic. By what time must a driver on the affected trip check in?",
+          "Xem bảng. Tài xế chuyến bị ảnh hưởng phải làm thủ tục muộn nhất lúc nào?"
+        ],
+        "opts": [
+          [
+            "8:50 A.M.",
+            "8:50 sáng"
+          ],
+          [
+            "8:10 A.M.",
+            "8:10 sáng"
+          ],
+          [
+            "9:40 A.M.",
+            "9:40 sáng"
+          ],
+          [
+            "3:45 P.M.",
+            "3:45 chiều"
+          ]
+        ],
+        "ex": "Trừ ba mươi phút từ giờ khởi hành mới 9:20.",
+        "tag": "graphic",
+        "eng": "Subtract thirty minutes from the revised 9:20 departure."
+      },
+      {
+        "stem": [
+          "What does the speaker say about existing tickets?",
+          "Người nói cho biết gì về vé hiện có?"
+        ],
+        "opts": [
+          [
+            "They can still be used.",
+            "Vẫn dùng được."
+          ],
+          [
+            "They must be exchanged.",
+            "Phải đổi vé."
+          ],
+          [
+            "They include a meal.",
+            "Bao gồm bữa ăn."
+          ],
+          [
+            "They are refundable only online.",
+            "Chỉ hoàn tiền trực tuyến."
+          ]
+        ],
+        "ex": "Thông báo nói vé vẫn có hiệu lực.",
+        "tag": "detail",
+        "eng": "The announcement says tickets remain valid."
+      }
+    ],
+    "graphic": [
+      "| Route | Original | Revised |\n|---|---|---|\n| Port Ashton → Bayford (morning) | 8:40 | 9:20 |\n| Bayford → Port Ashton (morning) | 10:10 | 10:10 |\n| Port Ashton → Bayford (afternoon) | 16:15 | 16:15 |",
+      "| Tuyến | Giờ cũ | Giờ mới |\n|---|---|---|\n| Port Ashton → Bayford (sáng) | 8:40 | 9:20 |\n| Bayford → Port Ashton (sáng) | 10:10 | 10:10 |\n| Port Ashton → Bayford (chiều) | 16:15 | 16:15 |"
+    ]
+  },
+  {
+    "en": "N: Thank you for joining the Greenhall volunteer orientation. We have enough people to sort donated coats, but we still need two people at the registration desk. That job involves greeting visitors and entering names into a tablet. If you are comfortable using a tablet, please speak to me during the break.",
+    "vi": "N: Cảm ơn đã tham gia buổi hướng dẫn tình nguyện Greenhall. Chúng tôi đủ người phân loại áo khoác quyên góp, nhưng vẫn cần hai người ở bàn đăng ký. Việc đó gồm chào khách và nhập tên vào máy tính bảng. Nếu bạn sử dụng máy tính bảng thành thạo, hãy nói chuyện với tôi trong giờ nghỉ.",
+    "items": [
+      {
+        "stem": [
+          "What is the speaker seeking?",
+          "Người nói đang tìm gì?"
+        ],
+        "opts": [
+          [
+            "Volunteers for registration",
+            "Tình nguyện viên đăng ký"
+          ],
+          [
+            "Donations of tablets",
+            "Máy tính bảng quyên góp"
+          ],
+          [
+            "A place to store coats",
+            "Nơi cất áo khoác"
+          ],
+          [
+            "A new orientation leader",
+            "Người hướng dẫn mới"
+          ]
+        ],
+        "ex": "Cần thêm hai người tại bàn đăng ký.",
+        "tag": "purpose",
+        "eng": "Two more people are needed at registration."
+      },
+      {
+        "stem": [
+          "What would the selected people do?",
+          "Người được chọn sẽ làm gì?"
+        ],
+        "opts": [
+          [
+            "Enter visitor information",
+            "Nhập thông tin khách"
+          ],
+          [
+            "Check clothing sizes",
+            "Kiểm tra cỡ quần áo"
+          ],
+          [
+            "Prepare meals",
+            "Chuẩn bị bữa ăn"
+          ],
+          [
+            "Drive delivery vans",
+            "Lái xe giao hàng"
+          ]
+        ],
+        "ex": "Họ sẽ nhập tên trên máy tính bảng.",
+        "tag": "detail",
+        "eng": "They will enter names on a tablet."
+      },
+      {
+        "stem": [
+          "What should interested listeners do?",
+          "Người nghe quan tâm nên làm gì?"
+        ],
+        "opts": [
+          [
+            "Talk to the speaker during the break",
+            "Trao đổi với người nói trong giờ nghỉ"
+          ],
+          [
+            "Fill out a paper application",
+            "Điền đơn giấy"
+          ],
+          [
+            "Contact donors after the event",
+            "Liên hệ nhà tài trợ sau sự kiện"
+          ],
+          [
+            "Attend another orientation",
+            "Dự buổi hướng dẫn khác"
+          ]
+        ],
+        "ex": "Người nói yêu cầu trao đổi trong giờ nghỉ.",
+        "tag": "detail",
+        "eng": "The speaker asks them to speak during the break."
+      }
+    ]
+  }
+]

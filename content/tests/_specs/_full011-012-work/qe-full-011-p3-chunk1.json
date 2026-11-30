@@ -1,0 +1,254 @@
+[
+  {
+    "en": "W: Accounting needs the original electricity invoice for April. The shared folder only contains a summary.\nM: The paper bill is in a file on my desk. I will scan it after my bank appointment.\nW: Thanks. They need it before noon tomorrow to close the accounts.",
+    "vi": "W: Kế toán cần hóa đơn điện gốc tháng Tư. Thư mục chung chỉ có bản tổng hợp.\nM: Hóa đơn giấy ở hồ sơ trên bàn tôi. Tôi sẽ quét sau cuộc hẹn ngân hàng.\nW: Cảm ơn. Họ cần trước trưa mai để chốt sổ.",
+    "items": [
+      {
+        "stem": [
+          "What document does accounting need?",
+          "Kế toán cần tài liệu gì?"
+        ],
+        "opts": [
+          [
+            "A utility bill",
+            "Hóa đơn điện nước"
+          ],
+          [
+            "A bank statement",
+            "Sao kê ngân hàng"
+          ],
+          [
+            "A payroll report",
+            "Báo cáo lương"
+          ],
+          [
+            "A budget forecast",
+            "Dự báo ngân sách"
+          ]
+        ],
+        "ex": "Họ cần hóa đơn tiền điện.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Where is the original?",
+          "Bản gốc ở đâu?"
+        ],
+        "opts": [
+          [
+            "On the man’s desk",
+            "Trên bàn người đàn ông"
+          ],
+          [
+            "At the bank",
+            "Tại ngân hàng"
+          ],
+          [
+            "In the shared folder",
+            "Trong thư mục chung"
+          ],
+          [
+            "At the reception desk",
+            "Tại lễ tân"
+          ]
+        ],
+        "ex": "Hóa đơn giấy nằm trong hồ sơ trên bàn.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What will the man do next after his appointment?",
+          "Sau cuộc hẹn anh sẽ làm gì?"
+        ],
+        "opts": [
+          [
+            "Scan a document",
+            "Quét tài liệu"
+          ],
+          [
+            "Pay an invoice",
+            "Thanh toán hóa đơn"
+          ],
+          [
+            "Close the accounts",
+            "Chốt sổ"
+          ],
+          [
+            "Prepare a summary",
+            "Lập bản tổng hợp"
+          ]
+        ],
+        "ex": "Anh sẽ quét hóa đơn.",
+        "tag": "next-action"
+      }
+    ]
+  },
+  {
+    "en": "M: I saw your bakery’s advertisement for a part-time assistant. Are the shifts in the morning?\nW: We need someone from three until seven to prepare the following day’s orders. Have you done packaging work?\nM: Yes, at a confectionery shop last summer.\nW: Could you come in on Tuesday for an interview?",
+    "vi": "M: Tôi thấy quảng cáo tuyển trợ lý bán thời gian của tiệm bánh. Ca làm buổi sáng phải không?\nW: Chúng tôi cần người từ ba đến bảy giờ để chuẩn bị đơn ngày hôm sau. Anh từng đóng gói chưa?\nM: Có, ở tiệm bánh kẹo hè trước.\nW: Anh đến phỏng vấn thứ Ba được không?",
+    "items": [
+      {
+        "stem": [
+          "What is the man interested in?",
+          "Người đàn ông quan tâm điều gì?"
+        ],
+        "opts": [
+          [
+            "A job opening",
+            "Vị trí tuyển dụng"
+          ],
+          [
+            "A catering service",
+            "Dịch vụ ăn uống"
+          ],
+          [
+            "A bakery franchise",
+            "Nhượng quyền tiệm bánh"
+          ],
+          [
+            "A packaging supplier",
+            "Nhà cung cấp bao bì"
+          ]
+        ],
+        "ex": "Anh hỏi về việc trợ lý bán thời gian.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "When would the assistant work?",
+          "Trợ lý sẽ làm khi nào?"
+        ],
+        "opts": [
+          [
+            "Late afternoons",
+            "Cuối buổi chiều"
+          ],
+          [
+            "Early mornings",
+            "Sáng sớm"
+          ],
+          [
+            "At lunchtime",
+            "Giờ trưa"
+          ],
+          [
+            "Overnight",
+            "Qua đêm"
+          ]
+        ],
+        "ex": "Ca từ 3 đến 7 giờ chiều.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What does the woman request?",
+          "Người phụ nữ yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "Attend an interview",
+            "Đến phỏng vấn"
+          ],
+          [
+            "Bring a sample",
+            "Mang mẫu"
+          ],
+          [
+            "Call a former employer",
+            "Gọi chủ cũ"
+          ],
+          [
+            "Place an order",
+            "Đặt hàng"
+          ]
+        ],
+        "ex": "Cô mời anh phỏng vấn thứ Ba.",
+        "tag": "detail"
+      }
+    ]
+  },
+  {
+    "en": "W: The printer says the apartment photographs in our brochure are too small for print.\nM: I can ask the photographer for the original files. We downloaded smaller copies for the website.\nW: Send the originals straight to the printer today. The viewing event is this weekend.",
+    "vi": "W: Nhà in nói ảnh căn hộ trong tờ giới thiệu quá nhỏ để in.\nM: Tôi xin nhiếp ảnh gia tệp gốc. Ta đã tải bản nhỏ cho trang web.\nW: Gửi bản gốc thẳng đến nhà in hôm nay. Cuối tuần có sự kiện xem nhà.",
+    "items": [
+      {
+        "stem": [
+          "What problem did the printer report?",
+          "Nhà in báo vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "The image resolution is insufficient.",
+            "Độ phân giải ảnh không đủ."
+          ],
+          [
+            "The paper is unavailable.",
+            "Giấy hết hàng."
+          ],
+          [
+            "The prices are outdated.",
+            "Giá đã cũ."
+          ],
+          [
+            "The layout exceeds the page size.",
+            "Bố cục vượt kích thước trang."
+          ]
+        ],
+        "ex": "Ảnh quá nhỏ để in.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Why were smaller files downloaded?",
+          "Vì sao tải tệp nhỏ?"
+        ],
+        "opts": [
+          [
+            "For use on a website",
+            "Để dùng trên trang web"
+          ],
+          [
+            "For a newspaper advertisement",
+            "Để quảng cáo báo"
+          ],
+          [
+            "To save printing costs",
+            "Để giảm phí in"
+          ],
+          [
+            "To send to buyers by post",
+            "Để gửi bưu điện cho người mua"
+          ]
+        ],
+        "ex": "Bản nhỏ dùng cho web.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Why must the files be sent promptly?",
+          "Vì sao phải gửi tệp nhanh?"
+        ],
+        "opts": [
+          [
+            "A viewing event is approaching.",
+            "Sự kiện xem nhà sắp diễn ra."
+          ],
+          [
+            "A printing contract expires today.",
+            "Hợp đồng in hết hạn hôm nay."
+          ],
+          [
+            "The photographer is relocating.",
+            "Nhiếp ảnh gia sắp chuyển đi."
+          ],
+          [
+            "The website is being rebuilt.",
+            "Trang web đang làm lại."
+          ]
+        ],
+        "ex": "Sự kiện diễn ra cuối tuần.",
+        "tag": "reason"
+      }
+    ]
+  }
+]

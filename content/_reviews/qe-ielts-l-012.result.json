@@ -1,0 +1,41 @@
+{
+  "slug": "qe-ielts-l-012",
+  "revision": "fdd55f0b3cc4093ce3552bf8ea5f723c603e3356481df6bb39ca1a44988e895c",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        3,
+        4,
+        5
+      ],
+      "severity": "minor",
+      "finding": "Equivalent date/time/number forms within the stated limit should be accepted: Q3 19, 19th, nineteenth; Q4 7, 7:00, seven (p.m. already printed); Q5 13, thirteen (currency already printed). Case-insensitive scoring for text answers."
+    },
+    {
+      "questions": [
+        6,
+        7,
+        10,
+        28,
+        29,
+        30,
+        34,
+        35,
+        36
+      ],
+      "severity": "minor",
+      "finding": "Rubric variants to check: Q6 notebook/a notebook; Q7 warm jacket/jacket (less specific but directly supported); Q10 email/e-mail; Q28 travel voucher/voucher (transport purpose supplied by question); Q29 brief interview/interview/an interview; Q30 table/a table; Q34 centre/center; Q35 setting/speed (both explicitly used in context); Q36 lightweight ribbon/ribbon. Do not accept forms duplicating words already printed or exceeding word limits. No competing answer meanings found."
+    }
+  ],
+  "admin_sample": [
+    2,
+    34
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

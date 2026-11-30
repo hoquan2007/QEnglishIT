@@ -1,0 +1,179 @@
+{
+  "slug": "qe-ielts-l-005",
+  "revision": "b4b420b7a09a795729fe00513b88d1f3c96ef219f59f5c5c217e5f20e0d69dec",
+  "blind_sha256": "bb1f9aa4981b593e1640cd71dba5d30567a1131cec9bf04421275e881d846ad8",
+  "review_method": "Independent transcript-based blind solve of all four parts; only the supplied blind pack was consulted.",
+  "answers": {
+    "1": "Trevick",
+    "2": "26",
+    "3": "bakery",
+    "4": "6:45",
+    "5": "86",
+    "6": "notebook",
+    "7": "6",
+    "8": "lock",
+    "9": "20",
+    "10": "email address",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "E",
+    "17": "C",
+    "18": "F",
+    "19": "A",
+    "20": "D",
+    "21": "A",
+    "22": "C",
+    "23": "B",
+    "24": "A",
+    "25": "C",
+    "26": "clipboard",
+    "27": "reference code",
+    "28": "acoustic calibrator",
+    "29": "descriptive labels",
+    "30": "scatter plot",
+    "31": "infrared radiation",
+    "32": "surface temperature",
+    "33": "morning",
+    "34": "direct sunlight",
+    "35": "viewing angle",
+    "36": "smoke pencils",
+    "37": "moisture meter",
+    "38": "colour scale",
+    "39": "energy consumption",
+    "40": "trial"
+  },
+  "evidence": {
+    "1": "Spelled T-R-E-V-I-C-K.",
+    "2": "The first block is full; the second begins on the twenty-sixth.",
+    "3": "The annex entrance is beside a bakery.",
+    "4": "First-class arrival is quarter to seven; the advertised start is seven.",
+    "5": "Current fee is eighty-six pounds.",
+    "6": "The only item learners must bring is a notebook.",
+    "7": "Class size is limited to six despite eight workstands.",
+    "8": "The bicycle rack is unsupervised; bring a lock.",
+    "9": "Twenty pounds secures the place.",
+    "10": "Joining instructions require an email address.",
+    "11": "Stage lighting still needs testing.",
+    "12": "Visitors previously gathered in the same small rooms.",
+    "13": "The balcony handrail has not arrived.",
+    "14": "Garments on separate stands may be touched.",
+    "15": "Interested visitors should talk to a volunteer coordinator.",
+    "16": "Poster session moved from rehearsal studio to foyer.",
+    "17": "Sound effects are in the old ticket office.",
+    "18": "Mending costumes is in the dressing room.",
+    "19": "Archive photographs are shown in the rehearsal studio.",
+    "20": "Carpenter uses the loading bay; courtyard was rejected.",
+    "21": "Tutor recommends focusing on perceptions rather than causal claims.",
+    "22": "The two rooms have the same layout and furniture.",
+    "23": "They agree to use the time average.",
+    "24": "Both rooms will be visited in each time slot, alternating the order.",
+    "25": "Invite every fifth person leaving, subject to at least twenty minutes of study.",
+    "26": "The library manager specifically requests a clipboard.",
+    "27": "An anonymous reference code goes on observation and rating forms.",
+    "28": "The technician's device produces a known sound level.",
+    "29": "Tutor recommends descriptive labels at both scale endpoints.",
+    "30": "Measured averages and ratings will be plotted together.",
+    "31": "Thermal imaging instrument detects infrared radiation.",
+    "32": "Radiation is converted into a surface-temperature estimate.",
+    "33": "The first access was early in the morning.",
+    "34": "The lecture identifies direct sunlight; a facade exposed to the sun retains heat.",
+    "35": "Changing viewing angle helps identify reflections.",
+    "36": "Smoke pencils reveal air movement near a joint.",
+    "37": "Moisture meter measurements and maintenance records help investigate damp.",
+    "38": "Changing the colour scale can exaggerate temperature differences.",
+    "39": "Owners should compare energy consumption over longer periods.",
+    "40": "A trial in a less sensitive location is recommended first."
+  },
+  "accepted_variants": {
+    "2": [
+      "26th",
+      "twenty-sixth"
+    ],
+    "4": [
+      "6.45",
+      "06:45",
+      "06.45",
+      "6 45",
+      "18:45"
+    ],
+    "5": [
+      "eighty-six"
+    ],
+    "7": [
+      "six"
+    ],
+    "9": [
+      "twenty"
+    ],
+    "26": [
+      "a clipboard"
+    ],
+    "28": [
+      "calibrator"
+    ],
+    "29": [
+      "labels"
+    ],
+    "30": [
+      "scatterplot"
+    ],
+    "34": [
+      "sunlight",
+      "sun",
+      "the sun"
+    ],
+    "35": [
+      "angle"
+    ],
+    "38": [
+      "color scale",
+      "scale"
+    ]
+  },
+  "material_ambiguities": [],
+  "notes": [
+    {
+      "question": 4,
+      "severity": "minor",
+      "finding": "Accept equivalent numeric time formats. Quarter to seven conveys the correct time but exceeds the word limit; the printed p.m. supports 6:45."
+    },
+    {
+      "question": 27,
+      "severity": "minor",
+      "finding": "The spoken phrase 'anonymous reference code' exceeds the two-word limit; 'anonymous' is supplied by the stem, so 'reference code' is the valid completion."
+    },
+    {
+      "question": 34,
+      "severity": "variant_required",
+      "finding": "Both direct sunlight and the sun occur in the relevant sentence pair and satisfy the stem and limit. Sunlight and sun are also defensible. Accept these variants to prevent unfair grading."
+    },
+    {
+      "question": 25,
+      "severity": "minor",
+      "finding": "The option says every fifth eligible person, while the transcript literally says every fifth person leaving, provided they stayed at least twenty minutes. These may yield different sampling procedures, although C is clearly the intended and best option. Align the transcript and option if precise sampling is important."
+    },
+    {
+      "question": 36,
+      "severity": "minor",
+      "finding": "The supplementary smoke-pencil technique is plausible. Air may flow into or out of a gap depending on pressure conditions. The lecture mentions only smoke drawn toward the gap; describing smoke deflection in either direction would avoid an overly narrow diagnostic implication."
+    },
+    {
+      "question": 39,
+      "severity": "minor",
+      "finding": "Energy consumption is clearly the answer, but measuring space-heating energy specifically would be more rigorous than unspecified whole-building consumption when judging annual heating demand."
+    },
+    {
+      "scope": "Overall",
+      "severity": "quality",
+      "finding": "Strong chronological ordering and plausible corrections/distractors (dates, price, room changes, study design). Part 4 uses several near-verbatim note completions, which reduces inference demand somewhat. No unanswerable question or competing MCQ/matching key found."
+    },
+    {
+      "scope": "Limitations",
+      "severity": "limitation",
+      "finding": "Only text transcripts and question wording could be reviewed. Actual audio delivery, timing, pronunciation, intelligibility, recording quality and source originality against other material were not tested. Suggested variants are independent editorial recommendations; the author key and grading implementation were not consulted."
+    }
+  ]
+}

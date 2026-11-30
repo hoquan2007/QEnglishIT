@@ -1,0 +1,143 @@
+[
+  {
+    "en": "REQUEST FOR QUOTATION\nGablehurst Community Center\nWe need 60 stackable chairs for our multipurpose room. Chairs must have washable seats and be delivered by August 22. The room will host a public meeting on August 26. Please quote for delivery to our storage room one flight of stairs above ground level, including any extra handling charges.\n\nQUOTATION — Rowden Office Supply\n| Model | Seat | Unit price | Earliest delivery |\n|---|---|---:|---|\n| C14 | Nonwashable fabric | $34 | August 15 |\n| C21 | Molded plastic | $38 | August 19 |\n| C32 | Molded plastic | $32 | August 29 |\nAll models are stackable. Delivery to ground level is included. Carrying chairs up one flight of stairs costs $45 per order. Quotes remain valid for ten days.\n\nEMAIL\nFrom: Talia Rhodes, Gablehurst Community Center\nTo: Rowden Office Supply\nThank you for your quotation. We would like to order the model that meets both our seat and delivery requirements. Our building has no freight elevator, so please include the handling charge. Please also tell us whether the chairs arrive in bundles. We need to know how much clear floor space to leave for the delivery team.",
+    "vi": "YÊU CẦU BÁO GIÁ\nTrung tâm cộng đồng Gablehurst\nChúng tôi cần 60 ghế xếp chồng cho phòng đa năng. Ghế phải có mặt ngồi rửa được và giao trước hoặc đúng ngày 22/8. Phòng sẽ tổ chức họp công chúng ngày 26/8. Hãy báo giá giao tới phòng kho ở tầng trên một tầng, gồm mọi phí bốc xếp thêm.\n\nBÁO GIÁ — Rowden Office Supply\n| Mẫu | Mặt ngồi | Đơn giá | Giao sớm nhất |\n|---|---|---:|---|\n| C14 | Vải không giặt được | 34 đô la | 15/8 |\n| C21 | Nhựa đúc | 38 đô la | 19/8 |\n| C32 | Nhựa đúc | 32 đô la | 29/8 |\nMọi mẫu xếp chồng được. Giao tầng trệt đã bao gồm. Khiêng ghế lên một tầng giá 45 đô la mỗi đơn. Báo giá hiệu lực mười ngày.\n\nEMAIL\nTừ: Talia Rhodes, Trung tâm cộng đồng Gablehurst\nĐến: Rowden Office Supply\nCảm ơn báo giá. Chúng tôi muốn đặt mẫu đáp ứng cả yêu cầu mặt ngồi và giao hàng. Tòa nhà không có thang hàng, nên vui lòng bao gồm phí bốc xếp. Xin cho biết ghế có đến theo bó không. Chúng tôi cần biết để chừa bao nhiêu diện tích sàn trống cho đội giao.",
+    "items": [
+      {
+        "stem": [
+          "What is scheduled at the center on August 26?",
+          "Trung tâm có lịch gì ngày 26/8?"
+        ],
+        "opts": [
+          [
+            "A public meeting",
+            "Cuộc họp công chúng"
+          ],
+          [
+            "A furniture exhibition",
+            "Triển lãm nội thất"
+          ],
+          [
+            "A delivery of office supplies",
+            "Giao vật tư văn phòng"
+          ],
+          [
+            "A staff training session",
+            "Buổi đào tạo nhân viên"
+          ]
+        ],
+        "ex": "Yêu cầu nêu họp công chúng ngày 26/8.",
+        "tag": "detail",
+        "eng": "The request specifies a public meeting on August 26."
+      },
+      {
+        "stem": [
+          "Which model meets the center’s requirements?",
+          "Mẫu nào đáp ứng yêu cầu trung tâm?"
+        ],
+        "opts": [
+          [
+            "C21",
+            "C21"
+          ],
+          [
+            "C14",
+            "C14"
+          ],
+          [
+            "C32",
+            "C32"
+          ],
+          [
+            "Both C14 and C32",
+            "Cả C14 và C32"
+          ]
+        ],
+        "ex": "C21 có mặt nhựa rửa được và giao ngày 19/8 trước hạn.",
+        "tag": "cross-text",
+        "eng": "C21 has washable plastic seating and can arrive August 19, before the deadline."
+      },
+      {
+        "stem": [
+          "What is the total quoted amount for the requested chairs including carrying them upstairs?",
+          "Tổng giá báo cho số ghế yêu cầu gồm khiêng lên tầng trên là bao nhiêu?"
+        ],
+        "opts": [
+          [
+            "$2,325",
+            "2.325 đô la"
+          ],
+          [
+            "$2,280",
+            "2.280 đô la"
+          ],
+          [
+            "$2,085",
+            "2.085 đô la"
+          ],
+          [
+            "$1,965",
+            "1.965 đô la"
+          ]
+        ],
+        "ex": "Sáu mươi ghế C21 giá 38 đô la mỗi chiếc là 2.280 đô la, thêm 45 đô la bốc xếp.",
+        "tag": "cross-text",
+        "eng": "Sixty C21 chairs at $38 each cost $2,280, plus $45 handling."
+      },
+      {
+        "stem": [
+          "Why does Talia mention the absence of a freight elevator?",
+          "Vì sao Talia nhắc không có thang hàng?"
+        ],
+        "opts": [
+          [
+            "To explain why upstairs carrying must be included",
+            "Để giải thích vì sao cần tính phí khiêng lên tầng"
+          ],
+          [
+            "To ask for a different chair model",
+            "Để xin mẫu ghế khác"
+          ],
+          [
+            "To request delivery to the ground floor",
+            "Để yêu cầu giao tầng trệt"
+          ],
+          [
+            "To postpone the public meeting",
+            "Để hoãn họp công chúng"
+          ]
+        ],
+        "ex": "Ghế phải khiêng lên tầng nên áp dụng phí bốc xếp.",
+        "tag": "inference",
+        "eng": "The chairs must be carried upstairs, so the handling charge applies."
+      },
+      {
+        "stem": [
+          "What additional information does Talia request?",
+          "Talia yêu cầu thông tin bổ sung gì?"
+        ],
+        "opts": [
+          [
+            "How the chairs are grouped for delivery",
+            "Cách ghế được gom khi giao"
+          ],
+          [
+            "How long the quotation remains valid",
+            "Báo giá hiệu lực bao lâu"
+          ],
+          [
+            "Whether all models can be stacked",
+            "Mọi mẫu có xếp chồng được không"
+          ],
+          [
+            "Whether ground-floor delivery is included",
+            "Có bao gồm giao tầng trệt không"
+          ]
+        ],
+        "ex": "Cô hỏi ghế có giao theo bó không.",
+        "tag": "detail",
+        "eng": "She asks whether the chairs arrive in bundles."
+      }
+    ]
+  }
+]

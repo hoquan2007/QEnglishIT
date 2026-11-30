@@ -1,0 +1,63 @@
+{
+  "slug": "qe-ielts-l-011",
+  "revision": "72e65c14566d45aef3c02f1186d6ec87e7644044dc7688b40cc9d6c66dcadf39",
+  "blind_sha256": "6e5cd887d6bc542b80f1cf57b3e03c00707a8797b4a0a4690d5f3da3d6f646e5",
+  "answers": {
+    "1": "Ruskin",
+    "2": "group",
+    "3": "Saturday",
+    "4": "2",
+    "5": "24",
+    "6": "packaging",
+    "7": "closed shoes",
+    "8": "Mill",
+    "9": "covered",
+    "10": "text message",
+    "11": "C",
+    "12": "A",
+    "13": "B",
+    "14": "C",
+    "15": "A",
+    "16": "B",
+    "17": "F",
+    "18": "D",
+    "19": "A",
+    "20": "E",
+    "21": "B",
+    "22": "C",
+    "23": "A",
+    "24": "B",
+    "25": "C",
+    "26": "QR code",
+    "27": "building manager",
+    "28": "closing time",
+    "29": "till report",
+    "30": "diagram",
+    "31": "cracking",
+    "32": "colour",
+    "33": "blank margin",
+    "34": "orientation",
+    "35": "bottom edge",
+    "36": "distance",
+    "37": "illumination",
+    "38": "interval",
+    "39": "distance",
+    "40": "errors"
+  },
+  "notes": [
+    {
+      "questions": [
+        4,
+        5,
+        10,
+        30,
+        32
+      ],
+      "severity": "minor",
+      "finding": "Valid rubric candidates: Q4 2 / 2:00 / two (p.m. supplied); Q5 24 / twenty-four (pound sign supplied); Q10 text message / text; Q30 diagram / a diagram; Q32 colour / color. Case-insensitive handling for all text answers including Ruskin, Saturday, Mill and QR code. Q15 A now accurately paraphrases the advance notification requirement. No ambiguity found; actual rubric not inspected."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Reviewed current blind transcript and questions only; actual audio and author rubric not inspected. Variants are proposed for rubric verification."
+}

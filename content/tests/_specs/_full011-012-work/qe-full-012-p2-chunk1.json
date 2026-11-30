@@ -1,0 +1,250 @@
+[
+  {
+    "prompt": [
+      "Have you tested the spare battery yet?",
+      "Bạn đã kiểm tra pin dự phòng chưa?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Bạn đã kiểm tra pin dự phòng chưa?"
+        ],
+        "opts": [
+          [
+            "I’m waiting for it to finish charging.",
+            "Tôi đang đợi nó sạc xong."
+          ],
+          [
+            "It fits the smaller case.",
+            "Nó vừa với hộp nhỏ hơn."
+          ],
+          [
+            "The test room is upstairs.",
+            "Phòng kiểm tra ở tầng trên."
+          ]
+        ],
+        "ex": "Đợi sạc xong hàm ý chưa kiểm tra.",
+        "tag": "question-response",
+        "eng": "Waiting for the charge to finish explains why testing is still pending."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Which budget code should I use for the conference fee?",
+      "Tôi nên dùng mã ngân sách nào cho phí hội nghị?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tôi nên dùng mã ngân sách nào cho phí hội nghị?"
+        ],
+        "opts": [
+          [
+            "Ask Lena in accounts payable.",
+            "Hỏi Lena ở bộ phận công nợ phải trả."
+          ],
+          [
+            "The conference ended on Friday.",
+            "Hội nghị kết thúc thứ Sáu."
+          ],
+          [
+            "The fee includes refreshments.",
+            "Phí bao gồm đồ ăn nhẹ."
+          ]
+        ],
+        "ex": "Người ở kế toán có thể cung cấp mã.",
+        "tag": "question-response",
+        "eng": "The accounts payable colleague can supply the requested code."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Who approved the revised timetable?",
+      "Ai phê duyệt lịch trình đã sửa?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Ai phê duyệt lịch trình đã sửa?"
+        ],
+        "opts": [
+          [
+            "There’s a signature at the bottom.",
+            "Có chữ ký ở cuối trang."
+          ],
+          [
+            "The revised version has four pages.",
+            "Bản sửa có bốn trang."
+          ],
+          [
+            "We will meet at nine.",
+            "Chúng ta sẽ gặp lúc chín giờ."
+          ]
+        ],
+        "ex": "Chữ ký chỉ ra người phê duyệt.",
+        "tag": "question-response",
+        "eng": "The signature identifies the person who approved it."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Should we keep the samples overnight?",
+      "Chúng ta có nên giữ mẫu qua đêm không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Chúng ta có nên giữ mẫu qua đêm không?"
+        ],
+        "opts": [
+          [
+            "Only the ones in sealed containers.",
+            "Chỉ những mẫu trong hộp kín."
+          ],
+          [
+            "The night shift starts at ten.",
+            "Ca đêm bắt đầu lúc mười giờ."
+          ],
+          [
+            "The sample labels are yellow.",
+            "Nhãn mẫu có màu vàng."
+          ]
+        ],
+        "ex": "Câu trả lời giới hạn mẫu được giữ.",
+        "tag": "question-response",
+        "eng": "The response specifies which samples may be retained."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Why is the alarm at the side entrance disabled?",
+      "Tại sao chuông báo động ở cửa bên bị tắt?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tại sao chuông báo động ở cửa bên bị tắt?"
+        ],
+        "opts": [
+          [
+            "A technician is replacing the sensor.",
+            "Kỹ thuật viên đang thay cảm biến."
+          ],
+          [
+            "The entrance faces the parking area.",
+            "Cửa hướng ra bãi đỗ xe."
+          ],
+          [
+            "Please enter your code twice.",
+            "Vui lòng nhập mã hai lần."
+          ]
+        ],
+        "ex": "Việc thay cảm biến giải thích chuông bị tắt.",
+        "tag": "question-response",
+        "eng": "Sensor replacement explains the temporary deactivation."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "We still need two volunteers for the afternoon session, don’t we?",
+      "Chúng ta vẫn cần hai tình nguyện viên cho buổi chiều, phải không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Chúng ta vẫn cần hai tình nguyện viên cho buổi chiều, phải không?"
+        ],
+        "opts": [
+          [
+            "Nadia and Luis just signed up.",
+            "Nadia và Luis vừa đăng ký."
+          ],
+          [
+            "The morning session was useful.",
+            "Buổi sáng rất hữu ích."
+          ],
+          [
+            "Two copies should be enough.",
+            "Hai bản là đủ."
+          ]
+        ],
+        "ex": "Hai người vừa đăng ký đáp ứng nhu cầu.",
+        "tag": "question-response",
+        "eng": "The two new volunteers fill the stated shortage."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Did the courier leave a message for me?",
+      "Nhân viên chuyển phát có để lại lời nhắn cho tôi không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Nhân viên chuyển phát có để lại lời nhắn cho tôi không?"
+        ],
+        "opts": [
+          [
+            "Check the note beside your keyboard.",
+            "Kiểm tra tờ giấy cạnh bàn phím nhé."
+          ],
+          [
+            "The parcel weighs five kilos.",
+            "Gói hàng nặng năm ký."
+          ],
+          [
+            "A different company delivers on Mondays.",
+            "Một công ty khác giao hàng vào thứ Hai."
+          ]
+        ],
+        "ex": "Tờ giấy là nơi kiểm tra lời nhắn.",
+        "tag": "question-response",
+        "eng": "The note is the relevant place to check for a message."
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Where do we return the visitor badges?",
+      "Chúng ta trả thẻ khách ở đâu?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Chúng ta trả thẻ khách ở đâu?"
+        ],
+        "opts": [
+          [
+            "To the guard by the exit.",
+            "Cho bảo vệ cạnh lối ra."
+          ],
+          [
+            "They are valid until noon.",
+            "Chúng có hiệu lực đến trưa."
+          ],
+          [
+            "Visitors must wear them visibly.",
+            "Khách phải đeo thẻ ở nơi dễ thấy."
+          ]
+        ],
+        "ex": "Bảo vệ ở lối ra là nơi trả.",
+        "tag": "question-response",
+        "eng": "The guard at the exit is the return point."
+      }
+    ]
+  }
+]

@@ -1,0 +1,176 @@
+[
+  {
+    "en": "M: The supplier sent an updated estimate for the auditorium curtains. They can meet our original installation date if we approve the plain fabric today.\nW: The committee preferred the patterned fabric, but its production time is four weeks longer.\nM2: The auditorium must reopen before the school concert. We could choose the pattern for the smaller rehearsal room later.\nW: Agreed. I'll confirm the plain fabric with the supplier this afternoon.",
+    "vi": "M: Nhà cung cấp gửi dự toán mới cho rèm hội trường. Họ có thể đáp ứng ngày lắp ban đầu nếu hôm nay ta duyệt vải trơn.\nW: Ủy ban thích vải có hoa văn, nhưng thời gian sản xuất dài hơn bốn tuần.\nM2: Hội trường phải mở lại trước buổi hòa nhạc của trường. Sau này ta có thể chọn hoa văn cho phòng tập nhỏ hơn.\nW: Đồng ý. Chiều nay tôi sẽ xác nhận vải trơn với nhà cung cấp.",
+    "items": [
+      {
+        "stem": [
+          "What is being purchased?",
+          "Thứ gì đang được mua?"
+        ],
+        "opts": [
+          [
+            "Curtains for an auditorium",
+            "Rèm cho hội trường"
+          ],
+          [
+            "Seating for a rehearsal room",
+            "Ghế cho phòng tập"
+          ],
+          [
+            "Lighting for a school stage",
+            "Đèn cho sân khấu trường"
+          ],
+          [
+            "Fabric for concert uniforms",
+            "Vải cho đồng phục hòa nhạc"
+          ]
+        ],
+        "ex": "Dự toán liên quan rèm hội trường.",
+        "tag": "detail",
+        "eng": "The estimate concerns auditorium curtains."
+      },
+      {
+        "stem": [
+          "What is the disadvantage of the patterned material?",
+          "Nhược điểm của vật liệu có hoa văn là gì?"
+        ],
+        "opts": [
+          [
+            "It requires a longer production period.",
+            "Nó cần thời gian sản xuất dài hơn."
+          ],
+          [
+            "It is unsuitable for a smaller room.",
+            "Nó không phù hợp phòng nhỏ hơn."
+          ],
+          [
+            "It cannot be installed by the supplier.",
+            "Nhà cung cấp không thể lắp."
+          ],
+          [
+            "It exceeds the approved budget.",
+            "Nó vượt ngân sách duyệt."
+          ]
+        ],
+        "ex": "Vải hoa văn cần thêm bốn tuần sản xuất.",
+        "tag": "detail",
+        "eng": "The patterned fabric takes four additional weeks to produce."
+      },
+      {
+        "stem": [
+          "What is the main reason for the decision?",
+          "Lý do chính của quyết định là gì?"
+        ],
+        "opts": [
+          [
+            "To ensure the venue is ready for an event",
+            "Để bảo đảm địa điểm sẵn sàng cho sự kiện"
+          ],
+          [
+            "To satisfy the committee's preferred design",
+            "Để đáp ứng thiết kế ủy ban thích"
+          ],
+          [
+            "To reduce the number of installation workers",
+            "Để giảm số thợ lắp"
+          ],
+          [
+            "To standardize all rehearsal-room curtains",
+            "Để chuẩn hóa mọi rèm phòng tập"
+          ]
+        ],
+        "ex": "Mở lại trước buổi hòa nhạc là ưu tiên.",
+        "tag": "inference",
+        "eng": "Reopening before the concert is the priority."
+      }
+    ]
+  },
+  {
+    "en": "W: I'd like to reserve a workbench in your makerspace for this Saturday. I'll need to use a soldering station for about three hours.\nM: Let me check the schedule. The morning induction course ends at eleven, and the stations must cool for half an hour afterward.\nW: I could start at noon, then. Is there an extra charge for tools?\nM: Only for consumables such as solder. The equipment is covered by your day pass.",
+    "vi": "W: Tôi muốn đặt bàn làm việc trong xưởng sáng tạo thứ Bảy này. Tôi cần dùng trạm hàn khoảng ba giờ.\nM: Để tôi xem lịch. Khóa hướng dẫn buổi sáng kết thúc lúc mười một, và các trạm phải nguội trong nửa giờ sau đó.\nW: Vậy tôi có thể bắt đầu lúc trưa. Có phí thêm cho dụng cụ không?\nM: Chỉ với vật tư tiêu hao như thiếc hàn. Thiết bị đã gồm trong vé ngày của bà.",
+    "items": [
+      {
+        "stem": [
+          "What does the woman want to do?",
+          "Người phụ nữ muốn làm gì?"
+        ],
+        "opts": [
+          [
+            "Use equipment at a shared workshop",
+            "Sử dụng thiết bị tại xưởng chung"
+          ],
+          [
+            "Enroll in a morning induction course",
+            "Ghi danh khóa hướng dẫn sáng"
+          ],
+          [
+            "Buy a portable soldering station",
+            "Mua trạm hàn cầm tay"
+          ],
+          [
+            "Extend an annual workshop membership",
+            "Gia hạn thành viên xưởng năm"
+          ]
+        ],
+        "ex": "Bà muốn đặt bàn và dùng trạm hàn.",
+        "tag": "detail",
+        "eng": "She wants to reserve a workbench and use a soldering station."
+      },
+      {
+        "stem": [
+          "Why does the man mention the end of the morning course?",
+          "Vì sao người đàn ông đề cập giờ kết thúc khóa sáng?"
+        ],
+        "opts": [
+          [
+            "It affects when a station can be used.",
+            "Nó ảnh hưởng thời điểm sử dụng trạm."
+          ],
+          [
+            "It determines the price of a day pass.",
+            "Nó xác định giá vé ngày."
+          ],
+          [
+            "It is a prerequisite for buying tools.",
+            "Đó là điều kiện để mua dụng cụ."
+          ],
+          [
+            "It includes instruction on the woman's project.",
+            "Nó gồm hướng dẫn dự án của bà."
+          ]
+        ],
+        "ex": "Các trạm cần ba mươi phút để nguội sau khóa.",
+        "tag": "inference",
+        "eng": "Stations need thirty minutes to cool after the course."
+      },
+      {
+        "stem": [
+          "What would the woman need to pay for separately?",
+          "Người phụ nữ cần trả riêng cho gì?"
+        ],
+        "opts": [
+          [
+            "Materials used up during the work",
+            "Vật tư tiêu hao trong công việc"
+          ],
+          [
+            "Access to the workbench",
+            "Quyền sử dụng bàn"
+          ],
+          [
+            "Rental of the soldering station",
+            "Thuê trạm hàn"
+          ],
+          [
+            "The midday reservation",
+            "Đặt chỗ buổi trưa"
+          ]
+        ],
+        "ex": "Vật tư tiêu hao mất phí riêng, còn thiết bị được bao gồm.",
+        "tag": "detail",
+        "eng": "Consumables cost extra while equipment is included."
+      }
+    ]
+  }
+]

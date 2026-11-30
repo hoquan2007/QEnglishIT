@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: Did you see the revised cost for the employee badges? The supplier has included a one-time design fee.\nW: That wasn't in the original quotation. We already sent them the artwork, didn't we?\nM: Yes, and the order form says there's no fee for print-ready artwork.\nW: Before we approve the invoice, ask them to remove that charge.",
+    "vi": "M: Cô thấy chi phí sửa đổi cho thẻ nhân viên chưa? Nhà cung cấp đã thêm phí thiết kế một lần.\nW: Phí đó không có trong báo giá ban đầu. Ta đã gửi mẫu thiết kế cho họ rồi đúng không?\nM: Rồi, và mẫu đặt hàng ghi không tính phí nếu mẫu đã sẵn sàng in.\nW: Trước khi duyệt hóa đơn, hãy yêu cầu họ bỏ khoản phí đó.",
+    "items": [
+      {
+        "stem": [
+          "What has the supplier added?",
+          "Nhà cung cấp đã thêm gì?"
+        ],
+        "opts": [
+          [
+            "A charge for design work",
+            "Phí thiết kế"
+          ],
+          [
+            "A fee for urgent delivery",
+            "Phí giao gấp"
+          ],
+          [
+            "A charge for badge holders",
+            "Phí bao thẻ"
+          ],
+          [
+            "A discount for a large order",
+            "Giảm giá đơn lớn"
+          ]
+        ],
+        "ex": "Chi phí sửa đổi có phí thiết kế một lần.",
+        "tag": "detail",
+        "eng": "The revised cost includes a one-time design fee."
+      },
+      {
+        "stem": [
+          "Why do the speakers question the new charge?",
+          "Vì sao họ thắc mắc về khoản phí mới?"
+        ],
+        "opts": [
+          [
+            "They provided artwork that was ready to print.",
+            "Họ đã cung cấp mẫu sẵn sàng in."
+          ],
+          [
+            "They ordered fewer badges than expected.",
+            "Họ đặt ít thẻ hơn dự kiến."
+          ],
+          [
+            "They received the badges late.",
+            "Họ nhận thẻ muộn."
+          ],
+          [
+            "They paid the fee in advance.",
+            "Họ đã trả phí trước."
+          ]
+        ],
+        "ex": "Mẫu đặt hàng miễn phí nếu mẫu sẵn sàng in.",
+        "tag": "inference",
+        "eng": "The order form waives the fee for print-ready artwork."
+      },
+      {
+        "stem": [
+          "What does the woman want the man to do?",
+          "Người phụ nữ muốn anh làm gì?"
+        ],
+        "opts": [
+          [
+            "Request a corrected invoice",
+            "Yêu cầu hóa đơn đã sửa"
+          ],
+          [
+            "Design a different badge",
+            "Thiết kế thẻ khác"
+          ],
+          [
+            "Check the supplier's delivery hours",
+            "Kiểm tra giờ giao hàng nhà cung cấp"
+          ],
+          [
+            "Approve the additional cost",
+            "Duyệt chi phí bổ sung"
+          ]
+        ],
+        "ex": "Cô muốn anh yêu cầu nhà cung cấp bỏ phí trước khi duyệt.",
+        "tag": "inference",
+        "eng": "She wants him to ask the supplier to remove the fee before approval."
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "slug": "qe-listening-010",
+  "revision": "17b7f43012df3badcd85154817f6bf89bbe2808d7e0d909e310dd96492dd616b",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening010-p1-p2.txt",
+        "sha256": "ffd7d04e7a67844b6da6ff8bad9faa71acebffb4f159fab2ae9d9c4c10f69265"
+      },
+      {
+        "path": "content/tests/_specs/_listening010-p3.txt",
+        "sha256": "de496f88b46eb8375bf1210aa6648d6fc8995f2b3dfd1decda718553bbce7ba6"
+      },
+      {
+        "path": "content/tests/_specs/_listening010-p4.txt",
+        "sha256": "547d0a84fe5c92b25e7552189936c4a6728d28d4b274be25c466cd40f959b4f1"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-US": 35,
+    "en-CA": 20,
+    "en-AU": 20,
+    "en-GB": 25
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-010.json",
+  "spec": "content/tests/_specs/qe-listening-010.json",
+  "blind_pack": "content/_reviews/qe-listening-010.blind.json",
+  "hashes": {
+    "content_sha256": "d7c3835645994fe5004b3e29530948dc537b695bcd62413f948511b9e470c47b",
+    "blind_sha256": "0f51da002767218ae0db9fdfa6aa729c24a4790a6226ed2a373640db87279492",
+    "spec_sha256": "416c29bf9c82f9e2eda3032cfb0324c0d9e004dbbe326ff8d76b337a50a28ca0"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 22395,
+    "other_transcripts_scanned": 3693,
+    "collisions": 0
+  },
+  "editorial_revision": {
+    "previous_revision": "73e6436a7f61fd258b597daa7fefaab125ec5daa864b7af90485a639f0ba219b",
+    "archive": "content/_reviews/_archive/qe-listening-010/73e6436a7f61/",
+    "scope": "Q10 shaded bay; Q24 shared tour; Q46 arranging cleaning; answer keys retained",
+    "review_status": "pending fresh independent review"
+  }
+}

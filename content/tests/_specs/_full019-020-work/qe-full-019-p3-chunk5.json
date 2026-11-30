@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: Hi, I'm here to pick up the repaired jacket. The ticket number is 483.\nW: Let me check. Yes, the new zipper is in place, but the tailor noticed that one of the cuffs was coming loose. She's securing it now.\nM: Will that affect the price?\nW: No, it's a small repair. Could you come back in twenty minutes?\nM: That's fine. I'll get a coffee next door.",
+    "vi": "M: Xin chào, tôi đến nhận áo khoác đã sửa. Số phiếu là 483.\nW: Để tôi kiểm tra. Vâng, khóa kéo mới đã lắp, nhưng thợ may thấy một cổ tay áo bị bung. Cô ấy đang khâu lại.\nM: Điều đó có ảnh hưởng giá không?\nW: Không, sửa nhỏ thôi. Quý khách quay lại sau hai mươi phút được không?\nM: Được. Tôi sẽ uống cà phê bên cạnh.",
+    "items": [
+      {
+        "stem": [
+          "Where does the conversation most likely take place?",
+          "Cuộc trò chuyện có khả năng diễn ra ở đâu?"
+        ],
+        "opts": [
+          [
+            "At an alterations shop",
+            "Tại cửa hàng sửa quần áo"
+          ],
+          [
+            "At a coffee shop",
+            "Tại quán cà phê"
+          ],
+          [
+            "At a fabric warehouse",
+            "Tại kho vải"
+          ],
+          [
+            "At a clothing manufacturer's office",
+            "Tại văn phòng nhà sản xuất quần áo"
+          ]
+        ],
+        "ex": "Thợ may đang sửa áo khoác cho khách.",
+        "tag": "inference",
+        "eng": "A tailor is repairing a customer's jacket."
+      },
+      {
+        "stem": [
+          "What additional work is being done?",
+          "Công việc bổ sung nào đang làm?"
+        ],
+        "opts": [
+          [
+            "Securing a cuff",
+            "Khâu lại cổ tay áo"
+          ],
+          [
+            "Replacing a pocket",
+            "Thay túi áo"
+          ],
+          [
+            "Cleaning the jacket",
+            "Giặt áo khoác"
+          ],
+          [
+            "Shortening a sleeve",
+            "Rút ngắn tay áo"
+          ]
+        ],
+        "ex": "Thợ may thấy cổ tay áo bị bung.",
+        "tag": "detail",
+        "eng": "The tailor noticed a loose cuff."
+      },
+      {
+        "stem": [
+          "What will the man probably do next?",
+          "Người đàn ông có khả năng làm gì tiếp?"
+        ],
+        "opts": [
+          [
+            "Visit a nearby café",
+            "Ghé quán cà phê gần đó"
+          ],
+          [
+            "Pay for the extra repair",
+            "Trả phí sửa bổ sung"
+          ],
+          [
+            "Choose a different zipper",
+            "Chọn khóa kéo khác"
+          ],
+          [
+            "Ask for a new claim ticket",
+            "Xin phiếu nhận mới"
+          ]
+        ],
+        "ex": "Ông nói sẽ uống cà phê bên cạnh.",
+        "tag": "inference",
+        "eng": "He says he'll get a coffee next door."
+      }
+    ]
+  }
+]

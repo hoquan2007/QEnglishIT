@@ -1,0 +1,72 @@
+{
+  "slug": "qe-listening-013",
+  "revision": "29309b2b2f9489ac8271b45d00cdb174d759b84a19cdafee930a59b86d8a0bc2",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening013-p1-p2.txt",
+        "sha256": "cda4bc57fa2a6ce1e2fe00f71d8d5763594331a78a79fd48ce6a33d59d0f54ec"
+      },
+      {
+        "path": "content/tests/_specs/_listening013-p3.txt",
+        "sha256": "c6d5ef1c6fb49d8adaddf6d87d1022afb57648deb1e31a07d65e62e65bb2f678"
+      },
+      {
+        "path": "content/tests/_specs/_listening013-p4.txt",
+        "sha256": "336f43b36ec56b79ddeb4ecab63d1630421e723ef03bd9f674b26e58f3bd293f"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-US": 35,
+    "en-GB": 25,
+    "en-CA": 20,
+    "en-AU": 20
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-013.json",
+  "spec": "content/tests/_specs/qe-listening-013.json",
+  "blind_pack": "content/_reviews/qe-listening-013.blind.json",
+  "hashes": {
+    "content_sha256": "84c40a3459c576bc4448d190f53f74980cd1bfb33f701e7bae44012f4a803187",
+    "blind_sha256": "c2bca070147850b64122c263455ad67f914a48a1efef8305929be78fb57ca097",
+    "spec_sha256": "364b9177adceb82c38902326405da7d097fca4575bfedc665f65c86fabf39b06"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 23015,
+    "other_transcripts_scanned": 3913,
+    "collisions": 0
+  },
+  "editorial_revision": {
+    "previous_revision": "888e6f2da278df086e16ced2a53fffa2b33ec093b7f929602500d12ffb62f3f6",
+    "archive": "content/_reviews/_archive/qe-listening-013/888e6f2da278/",
+    "scope": "Q21 per-instrument scope; Q44 logging songs rather than recording audio; bilingual corrections; all keys retained",
+    "review_status": "pending fresh independent review"
+  }
+}

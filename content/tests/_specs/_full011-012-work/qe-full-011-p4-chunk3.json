@@ -1,0 +1,174 @@
+[
+  {
+    "en": "N: At tomorrow’s supplier exhibition, our demonstration requires a room with at least forty seats and a sink. The sink is needed to rinse the equipment. Room P2 has been reserved for another exhibitor. Please refer to the room chart and arrange for our supplies to be delivered to the suitable room before eleven.",
+    "vi": "N: Tại triển lãm nhà cung cấp ngày mai, buổi trình diễn cần phòng có ít nhất 40 chỗ và bồn rửa để rửa thiết bị. Phòng P2 đã dành cho đơn vị khác. Hãy xem bảng phòng và sắp xếp giao vật tư đến phòng phù hợp trước 11 giờ.",
+    "items": [
+      {
+        "stem": [
+          "Why is a sink required?",
+          "Vì sao cần bồn rửa?"
+        ],
+        "opts": [
+          [
+            "To rinse equipment",
+            "Để rửa thiết bị"
+          ],
+          [
+            "To prepare refreshments",
+            "Để chuẩn bị đồ uống"
+          ],
+          [
+            "To wash display tables",
+            "Để lau bàn trưng bày"
+          ],
+          [
+            "To test water quality",
+            "Để thử chất lượng nước"
+          ]
+        ],
+        "ex": "Bồn rửa dùng rửa thiết bị.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which room should be reserved?",
+          "Xem bảng. Nên đặt phòng nào?"
+        ],
+        "opts": [
+          [
+            "P4",
+            "P4"
+          ],
+          [
+            "P1",
+            "P1"
+          ],
+          [
+            "P2",
+            "P2"
+          ],
+          [
+            "P3",
+            "P3"
+          ]
+        ],
+        "ex": "P4 có 48 ghế và bồn rửa; P2 đã đặt, P1 thiếu ghế, P3 thiếu bồn.",
+        "tag": "graphic"
+      },
+      {
+        "stem": [
+          "Look at the graphic. On which floor is the chosen room?",
+          "Xem bảng. Phòng chọn ở tầng nào?"
+        ],
+        "opts": [
+          [
+            "Third",
+            "Tầng ba"
+          ],
+          [
+            "Ground",
+            "Tầng trệt"
+          ],
+          [
+            "First",
+            "Tầng một"
+          ],
+          [
+            "Second",
+            "Tầng hai"
+          ]
+        ],
+        "ex": "P4 nằm tầng ba.",
+        "tag": "graphic"
+      }
+    ],
+    "graphic": [
+      "| Room | Seats | Sink | Floor |\n| --- | --- | --- | --- |\n| P1 | 32 | Yes | Ground |\n| P2 | 50 | Yes | First |\n| P3 | 60 | No | Second |\n| P4 | 48 | Yes | Third |",
+      "| Phòng | Ghế | Bồn rửa | Tầng |\n| --- | --- | --- | --- |\n| P1 | 32 | Có | Trệt |\n| P2 | 50 | Có | Một |\n| P3 | 60 | Không | Hai |\n| P4 | 48 | Có | Ba |"
+    ]
+  },
+  {
+    "en": "N: This quarter our newsletter will feature interviews with employees who have changed roles within the company. We hope their stories will help colleagues learn about career opportunities. If you have moved to a different department in the past year, please contact the communications team by June 6. Interviews will take approximately thirty minutes.",
+    "vi": "N: Quý này bản tin sẽ đăng phỏng vấn nhân viên đã đổi vị trí trong công ty. Chúng tôi hy vọng câu chuyện giúp đồng nghiệp biết cơ hội nghề nghiệp. Nếu bạn chuyển bộ phận trong năm qua, liên hệ nhóm truyền thông trước 6/6. Phỏng vấn khoảng 30 phút.",
+    "items": [
+      {
+        "stem": [
+          "What is the newsletter’s planned feature?",
+          "Bản tin dự định đăng nội dung gì?"
+        ],
+        "opts": [
+          [
+            "Interviews about internal career moves",
+            "Phỏng vấn về chuyển việc nội bộ"
+          ],
+          [
+            "Reports on quarterly sales",
+            "Báo cáo doanh số quý"
+          ],
+          [
+            "Profiles of new clients",
+            "Hồ sơ khách mới"
+          ],
+          [
+            "A list of vacant offices",
+            "Danh sách văn phòng trống"
+          ]
+        ],
+        "ex": "Bản tin phỏng vấn nhân viên đổi vị trí.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Who is encouraged to contact communications?",
+          "Ai được khuyến khích liên hệ truyền thông?"
+        ],
+        "opts": [
+          [
+            "Employees who recently changed departments",
+            "Nhân viên mới chuyển bộ phận"
+          ],
+          [
+            "Employees nearing retirement",
+            "Nhân viên sắp nghỉ hưu"
+          ],
+          [
+            "External job applicants",
+            "Ứng viên bên ngoài"
+          ],
+          [
+            "People who manage newsletters",
+            "Người quản lý bản tin"
+          ]
+        ],
+        "ex": "Nhân viên chuyển bộ phận trong năm qua.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "How long are the interviews expected to last?",
+          "Phỏng vấn dự kiến dài bao lâu?"
+        ],
+        "opts": [
+          [
+            "About half an hour",
+            "Khoảng nửa giờ"
+          ],
+          [
+            "Ten minutes",
+            "Mười phút"
+          ],
+          [
+            "One hour",
+            "Một giờ"
+          ],
+          [
+            "Two hours",
+            "Hai giờ"
+          ]
+        ],
+        "ex": "Khoảng 30 phút.",
+        "tag": "detail"
+      }
+    ]
+  }
+]

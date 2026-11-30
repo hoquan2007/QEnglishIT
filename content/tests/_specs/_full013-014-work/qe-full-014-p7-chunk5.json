@@ -1,0 +1,149 @@
+[
+  {
+    "en": "From: Marcus Webb, Distribution\nTo: Warehouse staff\nSubject: Revised return process\n\nOur current system requires staff to print a return label before they inspect an item. This often results in labels being discarded when the customer has returned an incorrect product. [1] Starting Monday, staff should first scan the item number and compare it with the number in the return request. [2] If the numbers match, inspect the item and record its condition. [3] Only after recording the condition should staff print a return label. [4] Items with mismatched numbers should be placed in the review area without a label. Supervisors will resolve those cases at the end of each shift.",
+    "vi": "Từ: Marcus Webb, Phân phối\nĐến: Nhân viên kho\nChủ đề: Quy trình trả hàng sửa đổi\n\nHệ thống hiện tại yêu cầu in nhãn trả hàng trước khi kiểm tra món hàng. Điều này thường khiến nhãn bị bỏ đi khi khách trả nhầm sản phẩm. [1] Từ thứ Hai, nhân viên nên quét mã món hàng trước rồi đối chiếu mã trong yêu cầu trả hàng. [2] Nếu mã khớp, kiểm tra món hàng và ghi tình trạng. [3] Chỉ sau khi ghi tình trạng mới in nhãn trả hàng. [4] Món hàng có mã không khớp cần đặt vào khu xem xét mà không có nhãn. Giám sát sẽ giải quyết các trường hợp đó cuối mỗi ca.",
+    "items": [
+      {
+        "stem": [
+          "Why is the return process changing?",
+          "Vì sao quy trình trả hàng thay đổi?"
+        ],
+        "opts": [
+          [
+            "To reduce wasted labels",
+            "Để giảm lãng phí nhãn"
+          ],
+          [
+            "To shorten the return period",
+            "Để rút ngắn thời hạn trả hàng"
+          ],
+          [
+            "To reduce the number of supervisors",
+            "Để giảm số giám sát"
+          ],
+          [
+            "To eliminate product inspections",
+            "Để bỏ kiểm tra sản phẩm"
+          ]
+        ],
+        "ex": "In quá sớm dẫn đến nhãn bị bỏ đi.",
+        "tag": "inference",
+        "eng": "Printing too early leads to discarded labels."
+      },
+      {
+        "stem": [
+          "In which position does the following sentence best belong? The following procedure is intended to prevent this waste.",
+          "Câu sau phù hợp nhất ở vị trí nào? Quy trình sau nhằm ngăn lãng phí này."
+        ],
+        "opts": [
+          [
+            "[1]",
+            "[1]"
+          ],
+          [
+            "[2]",
+            "[2]"
+          ],
+          [
+            "[3]",
+            "[3]"
+          ],
+          [
+            "[4]",
+            "[4]"
+          ]
+        ],
+        "ex": "This waste chỉ nhãn bỏ đi, còn câu kế bắt đầu quy trình mới.",
+        "tag": "sentence-insertion",
+        "eng": "This waste refers to discarded labels, and the following sentence starts the revised procedure."
+      },
+      {
+        "stem": [
+          "What should staff do when the numbers differ?",
+          "Nhân viên nên làm gì khi mã khác nhau?"
+        ],
+        "opts": [
+          [
+            "Move the unlabeled item to the review area.",
+            "Chuyển món chưa dán nhãn tới khu xem xét."
+          ],
+          [
+            "Print a label immediately.",
+            "In nhãn ngay."
+          ],
+          [
+            "Send the item back to the customer.",
+            "Gửi món lại cho khách."
+          ],
+          [
+            "Enter a new product number in the request.",
+            "Nhập mã mới trong yêu cầu."
+          ]
+        ],
+        "ex": "Hướng dẫn cuối chỉ khu xem xét cho mã không khớp.",
+        "tag": "detail",
+        "eng": "The final instructions specify the review area for mismatches."
+      }
+    ]
+  },
+  {
+    "en": "KELROW LIBRARY — MEETING ROOM POLICY\n\nThe library’s upstairs meeting room can be reserved by nonprofit groups for up to two hours per visit. A group may make one reservation per week. The room is furnished with folding tables and twelve chairs. Groups must bring their own presentation equipment. Reservations can be made at the information desk or by telephone. If you cancel, please notify the library at least 24 hours before your scheduled time so another group can use the room.",
+    "vi": "THƯ VIỆN KELROW — CHÍNH SÁCH PHÒNG HỌP\n\nPhòng họp tầng trên có thể được các nhóm phi lợi nhuận đặt tối đa hai giờ mỗi lượt. Mỗi nhóm đặt một lần mỗi tuần. Phòng có bàn gấp và mười hai ghế. Nhóm phải tự mang thiết bị thuyết trình. Có thể đặt ở bàn thông tin hoặc qua điện thoại. Nếu hủy, hãy báo thư viện ít nhất 24 giờ trước lịch để nhóm khác dùng phòng.",
+    "items": [
+      {
+        "stem": [
+          "What is NOT provided in the meeting room?",
+          "Phòng họp KHÔNG cung cấp gì?"
+        ],
+        "opts": [
+          [
+            "Presentation equipment",
+            "Thiết bị thuyết trình"
+          ],
+          [
+            "Folding tables",
+            "Bàn gấp"
+          ],
+          [
+            "Chairs",
+            "Ghế"
+          ],
+          [
+            "Furniture",
+            "Nội thất"
+          ]
+        ],
+        "ex": "Nhóm phải tự cung cấp thiết bị thuyết trình.",
+        "tag": "negative-detail",
+        "eng": "Groups must supply their own presentation equipment."
+      },
+      {
+        "stem": [
+          "The word furnished in the notice is closest in meaning to what?",
+          "Từ furnished trong thông báo gần nghĩa nhất với từ nào?"
+        ],
+        "opts": [
+          [
+            "Equipped",
+            "Được trang bị"
+          ],
+          [
+            "Reserved",
+            "Được đặt trước"
+          ],
+          [
+            "Decorated",
+            "Được trang trí"
+          ],
+          [
+            "Repaired",
+            "Được sửa chữa"
+          ]
+        ],
+        "ex": "Furnished nghĩa là được cung cấp nội thất, ở đây là bàn ghế.",
+        "tag": "vocabulary-in-context",
+        "eng": "Furnished means supplied with furniture, here tables and chairs."
+      }
+    ]
+  }
+]

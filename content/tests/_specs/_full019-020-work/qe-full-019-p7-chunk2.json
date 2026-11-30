@@ -1,0 +1,62 @@
+[
+  {
+    "en": "TEXT MESSAGES\nIvy (9:12): The two chairs arrived, but their upholstery is blue rather than gray. I checked our order confirmation.\nOmar (9:14): The supplier has a gray fabric sample in our showroom. Could you take a photo of the label on its back?\nIvy (9:17): Found it. The number is 481-G. I'll send the picture now.\nOmar (9:19): Thanks. I'll ask whether the chairs can be re-covered locally instead of shipping them back.",
+    "vi": "TIN NHẮN\nIvy (9:12): Hai chiếc ghế đã đến, nhưng vải bọc màu xanh thay vì xám. Tôi đã kiểm tra xác nhận đơn hàng.\nOmar (9:14): Nhà cung cấp có mẫu vải xám tại phòng trưng bày của chúng ta. Bạn chụp nhãn ở mặt sau được không?\nIvy (9:17): Tìm thấy rồi. Mã là 481-G. Tôi sẽ gửi ảnh ngay.\nOmar (9:19): Cảm ơn. Tôi sẽ hỏi xem có thể bọc lại ghế tại địa phương thay vì gửi trả không.",
+    "items": [
+      {
+        "stem": [
+          "What problem does Ivy report?",
+          "Ivy báo cáo vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "The chairs are covered in the wrong color.",
+            "Ghế được bọc sai màu."
+          ],
+          [
+            "The supplier sent too few chairs.",
+            "Nhà cung cấp gửi thiếu ghế."
+          ],
+          [
+            "A fabric sample is damaged.",
+            "Mẫu vải bị hỏng."
+          ],
+          [
+            "The order confirmation is missing.",
+            "Xác nhận đơn hàng bị thiếu."
+          ]
+        ],
+        "ex": "Ivy nói ghế giao đến màu xanh thay vì xám.",
+        "tag": "detail",
+        "eng": "Ivy says the delivered chairs are blue instead of gray."
+      },
+      {
+        "stem": [
+          "What does Omar suggest investigating?",
+          "Omar đề xuất tìm hiểu điều gì?"
+        ],
+        "opts": [
+          [
+            "Whether the chairs can be reupholstered locally",
+            "Liệu có thể bọc lại ghế ở gần đó không"
+          ],
+          [
+            "Whether another showroom needs the chairs",
+            "Liệu phòng trưng bày khác cần ghế không"
+          ],
+          [
+            "Whether a discount is available on samples",
+            "Liệu mẫu vải có được giảm giá không"
+          ],
+          [
+            "Whether the order can be canceled before delivery",
+            "Liệu có thể hủy đơn trước khi giao không"
+          ]
+        ],
+        "ex": "Omar đề xuất hỏi về việc bọc lại tại địa phương để tránh gửi trả.",
+        "tag": "inference",
+        "eng": "Omar proposes asking about local re-covering to avoid a return shipment."
+      }
+    ]
+  }
+]

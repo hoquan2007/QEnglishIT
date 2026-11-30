@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-052",
+  "exam_type": "toeic_full",
+  "level": "800",
+  "difficulty": 4,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full052-p12.txt",
+        "sha256": "dab22781ddbbdb7ce70d84eed7f5b448069a39e5052f1918717bc11d6a33956c"
+      },
+      {
+        "path": "content/tests/_specs/_full052-p3.txt",
+        "sha256": "45efc0b7035d7b134a74cee8baabe57081f8e0d8d64c08d6a80d69ee9253a3eb"
+      },
+      {
+        "path": "content/tests/_specs/_full052-p4.txt",
+        "sha256": "b33db7bd5fbdff9a68d3d41ac7f682a9c471e8c3cb8d0d1695494a79d818284a"
+      },
+      {
+        "path": "content/tests/_specs/_full052-p5.txt",
+        "sha256": "57b1b92863a1e0bbbba93bc9b59dbc956cfb0d8c9847294f95d7f01f37941f0f"
+      },
+      {
+        "path": "content/tests/_specs/_full052-p6.txt",
+        "sha256": "3e4628e15bf22f4f5e7c0ccb1118eb4ca32f5a3ae9d30526bd634e04516da85c"
+      },
+      {
+        "path": "content/tests/_specs/_full052-p7a.txt",
+        "sha256": "2a1962d600999a59afd061be7231c6afc63b9d253169e8ba6e97ee275067d842"
+      },
+      {
+        "path": "content/tests/_specs/_full052-p7b.txt",
+        "sha256": "20545ac39cb9c0c8c8462dbe46473ce5c340251e481a2c710423af3a08e6e82f"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.9,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "server rack cabling",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "training classroom",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "clinic reception counter",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "laptop repair bench",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "lecture hall",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "supply cabinet",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "password reset session",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "platform launch",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "intake form",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "software updates",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "orientation",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "scheduling software",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "projector fault",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "tablet loans",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "coding course",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "patient directory",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "monitor cables",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "webinar recording",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "room booking",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "cloud backup",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "tutoring budget",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "wifi upgrade",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "sign-in sheet",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "extended warranty",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "trainee laptops",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "system downtime",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "schedule change",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "laundry service",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "tutorial choice",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "attendance report",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "desk coverage",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "orientation card printer",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "workshop enrollment",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "check-in kiosk update",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "design software seat count",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "lecture captions",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "records scanning vendor",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "tablet charger loss",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "remote access token",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "trainer certification renewal",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "appointment reminder plan",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "backup window overrun",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "lab reimaging weekend",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "gradebook training room",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "badge reader outage",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "tablet cart booking",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "reminder update choice",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "projector recycling",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "tutor induction week",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "server room alerts",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "referral letter scanning",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "laboratory booking migration",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "open evening guest wifi",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "exam invigilator briefing",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "clinic staff login change",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "training venue move notice",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "records request form letter",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "laptop swap schedule",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "laptop exchange week notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "clinic reminder change email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "help desk team chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "peer coaching article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "check-in tablet memo",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "spreadsheet course page",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "scheduling software invoice email",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "IT repair work order",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "certificate admission letter",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "campus laptop lockers article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "mailbox limits article and email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "records request policy and email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "training catalogue enrolment and confirmation",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "computer lab booking rules and exchange",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "network quote email and reply",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    35,
+    47,
+    77,
+    83
+  ],
+  "photo_scenes": [
+    "A technician crouches beside an open equipment rack, plugging a cable into a network switch. Several other cables hang in loose bundles from the top of the rack.",
+    "A presenter stands at the front of a small classroom, pointing at a slide on a screen. Several trainees seated at tables are taking notes.",
+    "A receptionist wearing a headset is looking at a computer monitor behind a counter. A stack of folders sits next to the keyboard, and the waiting chairs in the background are empty.",
+    "A technician is holding a small screwdriver over a laptop whose back panel has been removed. Several tiny screws are arranged in a tray beside it.",
+    "Rows of empty seats face a lectern in a large hall. A projector screen at the front has been lowered, and a microphone stands on the lectern.",
+    "A woman is reaching into an open cabinet to take a box from the top shelf. Reams of paper are stacked on the shelf below."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-052-listening.json",
+      "sha256": "e7f563621429a52eda815a1252e4e68da2da2e22c362b139da83535fd95d8c8f"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-052-reading.json",
+      "sha256": "eebe1d79b4cc679164c48a0f668dec026206b102fa6df014835b7b7c0598a3e4"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-052.blind.json",
+  "blind_pack_sha256": "83d627570d0bf351594cc28df71f12f9ec4efdd6a352b35d515fe5c6fec4de10",
+  "revision": "133e08e3da559b54bfa08dabdb87da3bf84cb9a6454248b585cfa9bb0978023c",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 25805,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

@@ -1,0 +1,88 @@
+{
+  "slug": "qe-vstep-013",
+  "revision": "e12decb5241d34b5e2d24f074db12e921bade66c501390eddd532b5f78fce7ff",
+  "exam_type": "vstep",
+  "source": "original",
+  "provenance": "AI-assisted original fictional practice material authored for QEnglishIT; no external exam items or source passages copied. Source registry key: original.",
+  "total_questions": 75,
+  "part_counts": {
+    "1": 8,
+    "2": 12,
+    "3": 15,
+    "4": 40
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 8
+    },
+    "reading": {
+      "A": 10,
+      "B": 10,
+      "C": 10,
+      "D": 10
+    },
+    "total": {
+      "A": 19,
+      "B": 19,
+      "C": 19,
+      "D": 18
+    }
+  },
+  "maximum_answer_run": 3,
+  "english_words": {
+    "listening": 1120,
+    "reading": [
+      358,
+      419,
+      355,
+      414
+    ]
+  },
+  "content_path": "content/tests/vstep/qe-vstep-013.json",
+  "spec": "content/tests/_specs/qe-vstep-013.json",
+  "blind_pack": "content/_reviews/qe-vstep-013.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "publication_ready": false,
+  "published": false,
+  "database_seeded": false,
+  "media": {
+    "listening": "Original English and Vietnamese scripts. Audio recordings and measured durations pending.",
+    "reading": "Original paragraph-aligned bilingual passages."
+  },
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 75,
+    "other_question_objects_scanned": 25880,
+    "other_files_scanned": 630,
+    "collisions": 0,
+    "test_questions_scanned": 23480,
+    "test_files_scanned": 375,
+    "scope": "Active local content JSON excluding underscore and raw paths; stored and recomputed fingerprints of question objects with question_text and answer metadata"
+  },
+  "local_passages": {
+    "unique_target_language_versions": 36,
+    "other_passage_versions_scanned": 13175,
+    "other_test_passage_versions_scanned": 13175,
+    "collisions": 0,
+    "normalization": "NFC, lowercase, punctuation removed, whitespace collapsed; passage/transcript and Vietnamese counterparts"
+  },
+  "sha256": {
+    "content/tests/vstep/qe-vstep-013.json": "4d75ed7eef1652945a68bc5cdb3cd86acf8895aa83d20535c4b72fb4278ce70e",
+    "content/tests/_specs/qe-vstep-013.json": "0260fb6e1b2ca2ef7e4cca98b9e953ba26b0d7812a3406beabf074bc840bd300",
+    "content/_reviews/qe-vstep-013.blind.json": "38c6ac3f4b258a9a960f5b230b266f69e499d1dac1bee5b2baa2112b4646ecbe",
+    "content/tests/_specs/_vstep013-listening.txt": "8944f7f98457747725cd2b7e156359c654db10da9a9dfb96238fd784e091b6ae",
+    "content/tests/_specs/_vstep013-reading.txt": "c68b096970c6e03acef2ba0d6bdca741a1f596993822c65da1f09a898226c7df",
+    "content/tests/_specs/_vstep013-reading-completion.txt": "88205f51783ddc0cab6eceb571f669f3eddf5cbe7c518053f4b910698eaf863c",
+    "content/tests/_specs/_vstep013-015-build.mjs": "31e57089c8b0e1824190b41f18b1df7d89d71eb37ee25c25d97eb04753fc00ba"
+  }
+}

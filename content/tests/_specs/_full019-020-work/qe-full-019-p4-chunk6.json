@@ -1,0 +1,93 @@
+[
+  {
+    "en": "N: Good afternoon, technicians. We have received an urgent request from a client whose water meter must be inspected before two this afternoon. The meter is located in a secure basement and can only be accessed by a technician carrying a level-two permit. Please check the schedule on the noticeboard. The inspection takes one hour, including travel from our office. Whoever is assigned should collect the meter number from me before leaving.",
+    "vi": "N: Chào buổi chiều, kỹ thuật viên. Chúng ta nhận yêu cầu khẩn từ khách cần kiểm tra đồng hồ nước trước hai giờ chiều nay. Đồng hồ ở tầng hầm bảo mật, chỉ kỹ thuật viên có giấy phép cấp hai được vào. Hãy xem lịch trên bảng. Kiểm tra mất một giờ, gồm di chuyển từ văn phòng. Người được phân công nhận số đồng hồ từ tôi trước khi đi.",
+    "items": [
+      {
+        "stem": [
+          "What has a client requested?",
+          "Khách yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "An urgent meter inspection",
+            "Kiểm tra đồng hồ khẩn"
+          ],
+          [
+            "A new basement access system",
+            "Hệ thống ra vào tầng hầm mới"
+          ],
+          [
+            "A replacement water pipe",
+            "Ống nước thay thế"
+          ],
+          [
+            "A copy of a previous inspection report",
+            "Bản sao báo cáo kiểm tra trước"
+          ]
+        ],
+        "ex": "Khách cần kiểm tra đồng hồ nước.",
+        "tag": "detail",
+        "eng": "The client needs a water meter inspection."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Who can carry out the inspection by the deadline?",
+          "Xem bảng. Ai có thể kiểm tra trước hạn?"
+        ],
+        "opts": [
+          [
+            "G. Knox",
+            "G. Knox"
+          ],
+          [
+            "F. Moss",
+            "F. Moss"
+          ],
+          [
+            "R. Dane",
+            "R. Dane"
+          ],
+          [
+            "P. Sato",
+            "P. Sato"
+          ]
+        ],
+        "ex": "Knox có quyền cấp hai và rảnh 12:30, đủ thời gian trước 2 giờ.",
+        "tag": "graphic",
+        "eng": "Knox has level two access and is free at 12:30, allowing completion before 2."
+      },
+      {
+        "stem": [
+          "What should the assigned technician obtain before leaving?",
+          "Kỹ thuật viên được phân công cần lấy gì trước khi đi?"
+        ],
+        "opts": [
+          [
+            "The meter number",
+            "Số đồng hồ"
+          ],
+          [
+            "A new access permit",
+            "Giấy phép ra vào mới"
+          ],
+          [
+            "The client's payment receipt",
+            "Biên nhận thanh toán của khách"
+          ],
+          [
+            "The service vehicle's registration number",
+            "Số đăng ký xe dịch vụ"
+          ]
+        ],
+        "ex": "Người nói sẽ cung cấp số đồng hồ.",
+        "tag": "detail",
+        "eng": "The speaker will provide the meter number."
+      }
+    ],
+    "graphic": [
+      "| Technician | Permit level | Free from |\n|---|---:|---|\n| F. Moss | 1 | 12:00 |\n| G. Knox | 2 | 12:30 |\n| R. Dane | 2 | 13:30 |\n| P. Sato | 1 | 12:15 |",
+      "| Kỹ thuật viên | Cấp giấy phép | Rảnh từ |\n|---|---:|---|\n| F. Moss | 1 | 12:00 |\n| G. Knox | 2 | 12:30 |\n| R. Dane | 2 | 13:30 |\n| P. Sato | 1 | 12:15 |"
+    ]
+  }
+]

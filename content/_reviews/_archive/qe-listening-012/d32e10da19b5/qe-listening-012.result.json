@@ -1,0 +1,61 @@
+{
+  "slug": "qe-listening-012",
+  "revision": "d32e10da19b5c398b56604837860dc076eecf5c04805970e97c8adfe6016701d",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 100,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        78
+      ],
+      "severity": "minor",
+      "finding": "B is uniquely supported by the explicit before-11:15 reassignment rule. Operationally, the electrician must inspect oven 2 before each group begins, yet it is unavailable until the exact 11:15 start of Reed Kitchen. Clarify that the oven is checked and released by 11:15, or that the check occurs during the replacement."
+    },
+    {
+      "questions": [
+        89,
+        90
+      ],
+      "severity": "minor",
+      "finding": "The talk says equipment office while the chart lists Main office for every kit. Align the location labels or indicate that the equipment office is within the main office. Kit 3 remains uniquely supported."
+    },
+    {
+      "questions": [
+        29
+      ],
+      "severity": "minor",
+      "finding": "A directly resolves the per-repair receipt question; C (printer out of toner) is a possible conversational obstacle but does not settle the receipt policy. A is clearly best. If stronger discrimination is desired, replace C with a related but non-responsive alternative."
+    },
+    {
+      "questions": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        17,
+        18,
+        21,
+        24,
+        26,
+        28,
+        30
+      ],
+      "severity": "quality",
+      "finding": "Part 2 is frequently solvable by matching the wh-question category; many distractors answer unrelated question categories. More plausible same-category alternatives could raise difficulty without creating ambiguity."
+    }
+  ],
+  "admin_sample": [
+    9,
+    15,
+    29,
+    38,
+    86
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

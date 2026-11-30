@@ -1,0 +1,72 @@
+{
+  "slug": "qe-listening-011",
+  "revision": "609bd0670b771d6a557a7a8d38d47a6eb289075cece6404c1948d0284b6aff9a",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening011-p1-p2.txt",
+        "sha256": "f9685dcb9699decf6a43513850bbeb17d3cd66b9c19d91c505deef9ade47327d"
+      },
+      {
+        "path": "content/tests/_specs/_listening011-p3.txt",
+        "sha256": "14be6d6e974e84f0b3eaca48e3608538f6718f31d8446f7456c35bb688abaa9f"
+      },
+      {
+        "path": "content/tests/_specs/_listening011-p4.txt",
+        "sha256": "93147ab920afcee3668d272cf33f114166583a7594e3532b4b3bdb16a4ad3e7b"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-CA": 20,
+    "en-US": 35,
+    "en-GB": 25,
+    "en-AU": 20
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-011.json",
+  "spec": "content/tests/_specs/qe-listening-011.json",
+  "blind_pack": "content/_reviews/qe-listening-011.blind.json",
+  "hashes": {
+    "content_sha256": "3f7d17b171a86649309d54db4954076199b5c737827c183e2a9aa70c36519e20",
+    "blind_sha256": "2b7df1c5c4dacac54abea645c9219bd0370b78c686d02a1e13fff9970cac9042",
+    "spec_sha256": "1a7d862282317984d88e6e2c3f893e513ac012094b8ccf910b499341f8c97987"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 22575,
+    "other_transcripts_scanned": 3747,
+    "collisions": 0
+  },
+  "editorial_revision": {
+    "previous_revision": "4e9b3c19270b30d1cb56c4d4b4fcccd3c30fc23d8099d5f9dc611d25e3e733c2",
+    "archive": "content/_reviews/_archive/qe-listening-011/4e9b3c19270b/",
+    "scope": "Q24 guide capacity; Q93 working-day labels; Q32/37/40/62/74/95 contextual distractors; all answer keys retained",
+    "review_status": "pending fresh independent review"
+  }
+}

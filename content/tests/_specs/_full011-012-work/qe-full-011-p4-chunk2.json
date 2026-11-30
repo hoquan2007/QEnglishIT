@@ -1,0 +1,170 @@
+[
+  {
+    "en": "N: Welcome to the Haverside textile mill. Before entering the production hall, put on the protective glasses provided at this desk. The tour will follow the yellow line on the floor. Please avoid touching the fabric rolls even when the machines are idle. At the end of the tour you may examine fabric samples in our visitor centre.",
+    "vi": "N: Chào mừng đến xưởng dệt Haverside. Trước khi vào khu sản xuất, hãy đeo kính bảo hộ tại quầy này. Chuyến tham quan theo vạch vàng trên sàn. Tránh chạm cuộn vải ngay cả khi máy ngừng. Cuối chuyến, quý khách có thể xem mẫu vải tại trung tâm khách.",
+    "items": [
+      {
+        "stem": [
+          "Where is the speaker?",
+          "Người nói ở đâu?"
+        ],
+        "opts": [
+          [
+            "At a textile mill",
+            "Tại xưởng dệt"
+          ],
+          [
+            "At a clothing store",
+            "Tại cửa hàng quần áo"
+          ],
+          [
+            "At a trade school",
+            "Tại trường nghề"
+          ],
+          [
+            "At a warehouse office",
+            "Tại văn phòng kho"
+          ]
+        ],
+        "ex": "Lời chào nêu xưởng dệt.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What must visitors wear?",
+          "Khách phải đeo gì?"
+        ],
+        "opts": [
+          [
+            "Protective glasses",
+            "Kính bảo hộ"
+          ],
+          [
+            "A visitor badge",
+            "Thẻ khách"
+          ],
+          [
+            "A reflective vest",
+            "Áo phản quang"
+          ],
+          [
+            "A face mask",
+            "Khẩu trang"
+          ]
+        ],
+        "ex": "Yêu cầu đeo kính bảo hộ.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What may visitors do at the end?",
+          "Cuối chuyến khách được làm gì?"
+        ],
+        "opts": [
+          [
+            "Examine fabric samples",
+            "Xem mẫu vải"
+          ],
+          [
+            "Operate a weaving machine",
+            "Vận hành máy dệt"
+          ],
+          [
+            "Purchase protective equipment",
+            "Mua thiết bị bảo hộ"
+          ],
+          [
+            "Inspect the production floor",
+            "Kiểm tra sàn sản xuất"
+          ]
+        ],
+        "ex": "Mẫu vải có ở trung tâm khách.",
+        "tag": "detail"
+      }
+    ]
+  },
+  {
+    "en": "N: This week our community garden is accepting applications for individual plots. Applicants who live within the town limits will be given priority. Each plot includes access to a shared water tap and tool shed, but gardeners must supply their own seeds. Please submit your form by May 12. We will allocate plots by lottery if demand exceeds availability.",
+    "vi": "N: Tuần này vườn cộng đồng nhận đăng ký ô đất cá nhân. Người sống trong địa giới thị trấn được ưu tiên. Mỗi ô có quyền dùng vòi nước và kho dụng cụ chung nhưng người làm vườn tự cung cấp hạt giống. Nộp đơn trước 12/5. Nếu nhu cầu vượt số ô, chúng tôi bốc thăm.",
+    "items": [
+      {
+        "stem": [
+          "What is being offered?",
+          "Điều gì được cung cấp?"
+        ],
+        "opts": [
+          [
+            "Space for gardening",
+            "Không gian làm vườn"
+          ],
+          [
+            "A gardening course",
+            "Khóa làm vườn"
+          ],
+          [
+            "Tools for sale",
+            "Dụng cụ bán"
+          ],
+          [
+            "A plant delivery service",
+            "Dịch vụ giao cây"
+          ]
+        ],
+        "ex": "Vườn nhận đăng ký ô đất.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What must applicants provide themselves?",
+          "Người đăng ký phải tự cung cấp gì?"
+        ],
+        "opts": [
+          [
+            "Seeds",
+            "Hạt giống"
+          ],
+          [
+            "Water",
+            "Nước"
+          ],
+          [
+            "Tools",
+            "Dụng cụ"
+          ],
+          [
+            "A storage shed",
+            "Kho chứa"
+          ]
+        ],
+        "ex": "Hạt giống do người trồng tự mua.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "When would a lottery be used?",
+          "Khi nào cần bốc thăm?"
+        ],
+        "opts": [
+          [
+            "If too many people apply",
+            "Nếu quá nhiều người đăng ký"
+          ],
+          [
+            "If tools become unavailable",
+            "Nếu thiếu dụng cụ"
+          ],
+          [
+            "If the town expands",
+            "Nếu thị trấn mở rộng"
+          ],
+          [
+            "If applications arrive late",
+            "Nếu đơn đến muộn"
+          ]
+        ],
+        "ex": "Bốc thăm khi nhu cầu vượt số ô.",
+        "tag": "inference"
+      }
+    ]
+  }
+]

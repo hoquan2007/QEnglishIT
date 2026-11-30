@@ -1,0 +1,22 @@
+{
+  "slug": "qe-grammar-700-003",
+  "revision": "9449d8256dba40dc263ae01a32eb7b928441a64def24425fc082479e5c5c7142",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 40,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 39,
+      "reviewer_answer": "A",
+      "author_answer": "C"
+    }
+  ],
+  "reviewer_notes": "34: 'cannot' chosen since negative control tests imply no contamination, but 'must' defensible depending on reading; 39: 'will boil' vs 'boils' both arguable; 29: 'give' vs 'take' careful consideration",
+  "admin_sample": [
+    15,
+    24
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

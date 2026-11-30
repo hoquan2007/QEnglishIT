@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: Hello, I'm calling from Alderbrook Fitness. We received the exercise mats, but two of the cartons are marked with a different product code.\nW: Could you read the code to me? It may be the thicker model we stock for studios.\nM: It's MT-42. Our order was for MT-24, the model that fits our storage shelves.\nW: I see the error. I'll arrange an exchange and send a prepaid return label.",
+    "vi": "M: Xin chào, tôi gọi từ Alderbrook Fitness. Chúng tôi nhận thảm tập rồi, nhưng hai thùng có mã sản phẩm khác.\nW: Anh đọc mã cho tôi được không? Có thể đó là mẫu dày hơn dành cho phòng tập.\nM: Mã MT-42. Đơn của chúng tôi là MT-24, mẫu vừa kệ lưu trữ.\nW: Tôi thấy lỗi rồi. Tôi sẽ thu xếp đổi hàng và gửi nhãn trả hàng trả phí trước.",
+    "items": [
+      {
+        "stem": [
+          "Why is the man calling?",
+          "Tại sao người đàn ông gọi điện?"
+        ],
+        "opts": [
+          [
+            "Some products may be incorrect.",
+            "Một số sản phẩm có thể bị giao sai."
+          ],
+          [
+            "A delivery has not arrived.",
+            "Hàng chưa đến."
+          ],
+          [
+            "A payment has been rejected.",
+            "Thanh toán bị từ chối."
+          ],
+          [
+            "Some storage shelves are damaged.",
+            "Một số kệ bị hư."
+          ]
+        ],
+        "ex": "Hai thùng có mã sản phẩm sai.",
+        "tag": "detail",
+        "eng": "Two cartons carry the wrong product code."
+      },
+      {
+        "stem": [
+          "Why did the man order MT-24?",
+          "Vì sao anh đặt MT-24?"
+        ],
+        "opts": [
+          [
+            "It fits existing shelves.",
+            "Nó vừa kệ hiện có."
+          ],
+          [
+            "It has a thicker surface.",
+            "Nó có bề mặt dày hơn."
+          ],
+          [
+            "It costs less to ship.",
+            "Chi phí vận chuyển thấp hơn."
+          ],
+          [
+            "It comes in two colours.",
+            "Nó có hai màu."
+          ]
+        ],
+        "ex": "Anh nói mẫu yêu cầu vừa kệ.",
+        "tag": "detail",
+        "eng": "He states the requested model fits the shelves."
+      },
+      {
+        "stem": [
+          "What will the woman send?",
+          "Người phụ nữ sẽ gửi gì?"
+        ],
+        "opts": [
+          [
+            "A return shipping label",
+            "Nhãn vận chuyển trả hàng"
+          ],
+          [
+            "A revised product catalogue",
+            "Danh mục sản phẩm đã sửa"
+          ],
+          [
+            "An invoice for the thicker mats",
+            "Hóa đơn thảm dày"
+          ],
+          [
+            "A shelf assembly guide",
+            "Hướng dẫn lắp kệ"
+          ]
+        ],
+        "ex": "Cô hứa gửi nhãn trả hàng trả phí trước.",
+        "tag": "detail",
+        "eng": "She promises a prepaid return label."
+      }
+    ]
+  }
+]

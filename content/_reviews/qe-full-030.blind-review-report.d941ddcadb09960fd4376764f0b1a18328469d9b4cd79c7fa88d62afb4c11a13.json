@@ -1,0 +1,83 @@
+{
+  "slug": "qe-full-030",
+  "revision": "d941ddcadb09960fd4376764f0b1a18328469d9b4cd79c7fa88d62afb4c11a13",
+  "blind_sha256": "a2a9a7f86d9daeee461b1ce71bb8f51f5e6972c089beb51b9119ef305aad6f62",
+  "review_method": "Independent blind solution using only the exact blind pack (image descriptions, transcripts, text graphics and reading passages); no author answers, no grading.",
+  "counts": {
+    "total": 200,
+    "answered": 200,
+    "listening": 100,
+    "reading": 100,
+    "parts": {
+      "1": 6,
+      "2": 25,
+      "3": 39,
+      "4": 30,
+      "5": 30,
+      "6": 16,
+      "7": 54
+    }
+  },
+  "answer_distribution": {
+    "B": 52,
+    "A": 52,
+    "D": 43,
+    "C": 53
+  },
+  "verdict": "revision_needed",
+  "material_ambiguities": [
+    {
+      "number": 48,
+      "severity": "material",
+      "answer": "A",
+      "alternative": "D",
+      "finding": "The man requires a heavier cover but says the interior can be standard paper. Plus ($390) meets those preferences most economically; Premium ($470) also has a heavy cover and a glossy interior, which is not expressly excluded. The stem asks for the suitable option without specifying the least expensive one.",
+      "recommendation": "Change the stem to ask for the least expensive option meeting the requirements, or make standard interior paper mandatory in the transcript. Keep A."
+    }
+  ],
+  "notes": [
+    {
+      "number": 65,
+      "severity": "minor",
+      "finding": "The transcript describes reusable crates and their benefit but does not explicitly call the arrangement a trial.",
+      "recommendation": "Use 'What benefit have the reusable crates provided?' Keep D."
+    },
+    {
+      "number": 91,
+      "severity": "minor",
+      "finding": "The transcript says attendees should return by 1:30 for the panel, not explicitly that the panel begins at exactly 1:30. C is the unique best response.",
+      "recommendation": "Ask 'What are attendees asked to return to the auditorium for?' or explicitly state the panel begins at 1:30."
+    },
+    {
+      "number": 118,
+      "severity": "minor",
+      "finding": "A is the natural conditional. 'Now that' can introduce an established change in a delivery schedule in an unstated context; the item would be cleaner with a noncompeting connector.",
+      "recommendation": "Replace D with a connector that cannot introduce a plausible reading here."
+    },
+    {
+      "number": 154,
+      "severity": "minor",
+      "finding": "The parking arrow points toward the exit, and the team plans a correction. C is strongly implied, but the intended direction is not explicitly identified.",
+      "recommendation": "Say the arrow points toward the exit instead of the parking area if direct support is desired."
+    },
+    {
+      "number": 193,
+      "severity": "minor",
+      "finding": "The transcript specifies a boatbuilder's name; a boatbuilder may be an individual or a company. A is the sole plausible choice, but 'a person's name' adds an assumption.",
+      "recommendation": "Use 'A boatbuilder's name was corrected.' Keep A."
+    },
+    {
+      "scope": "difficulty",
+      "severity": "minor",
+      "finding": "Several distractors are remote from the topic or test obvious word-form errors, especially Q1-6, Q7-31, Q32-100 and Q145. Q36, Q48, Q60, Q78, Q90 and Q178/Q188/Q197 offer more substantial information integration or arithmetic; overall the set is accessible and may underchallenge higher-score candidates.",
+      "recommendation": "Improve a selection of topic-adjacent distractors while retaining answer uniqueness."
+    },
+    {
+      "scope": "media",
+      "severity": "limitation",
+      "finding": "Part 1 was solved from image descriptions and Parts 1-4 from transcripts and text graphics. Actual photographs, audio fidelity, timing and accent distribution are unverified."
+    }
+  ],
+  "answer_agreement": "not graded",
+  "database_writes": 0
+}

@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-047",
+  "exam_type": "toeic_full",
+  "level": "850",
+  "difficulty": 4,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full047-p12.txt",
+        "sha256": "5cb11cc4ada217507a650ffed6b37ef5ce8f223a9200873a602a472d358f3df5"
+      },
+      {
+        "path": "content/tests/_specs/_full047-p3.txt",
+        "sha256": "aa41136f8b55fbeb1c27a2fa47e82d8440a2a992ae87afb2f40cab762a5fb76a"
+      },
+      {
+        "path": "content/tests/_specs/_full047-p4.txt",
+        "sha256": "e7a104b1e4f8ecb1697cd573243cf2583c4b45af5f2c326c32a461b2c551300e"
+      },
+      {
+        "path": "content/tests/_specs/_full047-p5.txt",
+        "sha256": "b4488ccd291aed66cd43f12fc05818c0d67cf8f551fdd24d8fde7c12bab0bd0f"
+      },
+      {
+        "path": "content/tests/_specs/_full047-p6.txt",
+        "sha256": "576bd02be33ac28a6ef60ff915b9bec731cdf73e2e737a9ff248f660a94c0469"
+      },
+      {
+        "path": "content/tests/_specs/_full047-p7a.txt",
+        "sha256": "d6d8d7a21d67a4f2caf8ff434a20e8395beb6e1079c9d769ada111729f52d3ee"
+      },
+      {
+        "path": "content/tests/_specs/_full047-p7b.txt",
+        "sha256": "5ad88f42ebc13e5ff3a47c4f3af864f23c7d8fc664a79b17b1fc0958a6039aa6"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.945,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "forklift aisle transit",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "wind tower ascent",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "bottling line conveyor",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "ceiling panel swap",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "whiteboard diagram",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "solar array field",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "boiler inspection oversight",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "conveyor motor delivery",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "delivery receipt tray",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "night shift extension",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "racking capacity",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "generator service status",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "dock crates complaint",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "turbine parts freight",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "safety briefing absence",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "pressure gauge request",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "audit postponement",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "cold storage drop",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "toner ordering turn",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "insulation quote",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "fuel audit outcome",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "forklift certification",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "spreadsheet merge",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "east gate badge",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "freight truck departure",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "overtime approval",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "spare filter storage",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "maintenance window",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "solar panel delay",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "safety glove stock",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "cooling tower inspection",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "forklift recertification",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "boiler shutdown",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "pallet labels",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "freight options",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "alarm testing",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "compressor audit",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "steel coil delivery",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "picking layout",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "backup generator",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "conveyor motor",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "site safety induction",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "power contract",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "dock rescheduling",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "pallet rack closure",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "rooftop inverter test",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "battery swap procedure",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "boiler service notice",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "refrigerated consignment",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "glazing plant tour",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "sorting line retrofit",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "crate labeling for moves",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "substation outage notice",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "supplier quality audit prep",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "memo on weekend counts",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "article on dye works energy",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "advertisement for hydraulic supplies",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "notice about passenger lift work",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "dock door allocation notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "rooftop solar inspection email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "production line text chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "cold store retrofit article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "battery room safety memo",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "energy audit web page",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "freight charge letter",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "compressed air work order",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "backup generator test email",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "turbine blade plant article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "turbine technician advertisement and application email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "conveyor quotation and revision email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "work lamp notice and replacement correspondence",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "power interruption notice and tenant correspondence",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "solar grant article, quotation and owner email",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    41,
+    56,
+    74,
+    80
+  ],
+  "photo_scenes": [
+    "A forklift is carrying a wrapped pallet down a narrow aisle in a warehouse. Tall shelving units stand on both sides, and no other people are visible.",
+    "A technician wearing a harness and a helmet is climbing a metal ladder inside the tower of a wind turbine. A thick cable runs along the wall beside the ladder.",
+    "Sealed bottles are travelling along a conveyor belt past a worker who is wearing a hairnet and gloves. Cardboard cartons are stacked at the far end of the line.",
+    "A maintenance worker standing on a stepladder is removing a rectangular light panel from an office ceiling. The desks below have been covered with plastic sheeting.",
+    "Two colleagues are standing at a whiteboard in a meeting room. One of them is pointing at a diagram while the other types notes on a tablet. A projection screen is rolled up above them.",
+    "Rows of solar panels tilt toward the sun in an open field. A truck is parked at the end of a gravel track, and no people can be seen."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-047-listening.json",
+      "sha256": "25e7e0231fdcfc27cf112affbec6fd18ab549e9e161c053754bd838c2cb487c0"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-047-reading.json",
+      "sha256": "376905c70bb464bcd92035a1fe368bdfa744765e335225170ae32316e9557d5b"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-047.blind.json",
+  "blind_pack_sha256": "278546ec429aa9b65a53b9dc3347fff449bb873647f03945a9901c07c92f8d80",
+  "revision": "c13e75e658aaf087467b182e41201980c797d833fbe3ad1eeb9b6198dc179e86",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 25005,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

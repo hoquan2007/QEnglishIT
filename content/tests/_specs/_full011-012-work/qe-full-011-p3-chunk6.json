@@ -1,0 +1,170 @@
+[
+  {
+    "en": "M: This rented carpet cleaner stopped spraying water halfway through the job.\nW: Did the tank still contain solution?\nM: Yes, and I checked the filter as instructed.\nW: I will ask our technician to inspect it. For now, I can waive today’s rental fee and give you another machine.",
+    "vi": "M: Máy giặt thảm thuê ngừng phun nước giữa chừng.\nW: Bình vẫn còn dung dịch chứ?\nM: Có, và tôi đã kiểm tra bộ lọc theo hướng dẫn.\nW: Tôi nhờ kỹ thuật viên kiểm tra. Trước mắt tôi miễn phí thuê hôm nay và đổi máy khác.",
+    "items": [
+      {
+        "stem": [
+          "Why is the man at the rental shop?",
+          "Vì sao anh đến cửa hàng cho thuê?"
+        ],
+        "opts": [
+          [
+            "A machine malfunctioned.",
+            "Máy bị lỗi."
+          ],
+          [
+            "He needs more solution.",
+            "Anh cần thêm dung dịch."
+          ],
+          [
+            "His rental period ended.",
+            "Hết thời hạn thuê."
+          ],
+          [
+            "He wants to purchase a cleaner.",
+            "Anh muốn mua máy."
+          ]
+        ],
+        "ex": "Máy ngừng phun nước khi đang sử dụng.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What has the man already done?",
+          "Anh đã làm gì?"
+        ],
+        "opts": [
+          [
+            "Examined a filter",
+            "Kiểm tra bộ lọc"
+          ],
+          [
+            "Replaced a tank",
+            "Thay bình"
+          ],
+          [
+            "Called a technician",
+            "Gọi kỹ thuật viên"
+          ],
+          [
+            "Extended the rental",
+            "Gia hạn thuê"
+          ]
+        ],
+        "ex": "Anh đã kiểm tra bộ lọc.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What does the woman offer?",
+          "Cô đề nghị gì?"
+        ],
+        "opts": [
+          [
+            "A replacement and a fee waiver",
+            "Đổi máy và miễn phí"
+          ],
+          [
+            "A free cleaning service",
+            "Dịch vụ giặt miễn phí"
+          ],
+          [
+            "A discount on a purchase",
+            "Giảm giá mua hàng"
+          ],
+          [
+            "A refund for the solution",
+            "Hoàn tiền dung dịch"
+          ]
+        ],
+        "ex": "Cô đổi máy và miễn phí thuê hôm nay.",
+        "tag": "detail"
+      }
+    ]
+  },
+  {
+    "en": "W: The bus company proposes a new contract. Extra stops are free, but the rate per kilometre is higher.\nM: It might still save money if we combine two morning routes. We need to compare total distance.\nW: I will ask the coordinator to calculate that before we sign.\nM: We have until next Friday to respond.",
+    "vi": "W: Công ty xe buýt đề xuất hợp đồng mới. Điểm dừng thêm miễn phí nhưng giá mỗi km cao hơn.\nM: Vẫn có thể tiết kiệm nếu gộp hai tuyến sáng. Cần so sánh tổng quãng đường.\nW: Tôi nhờ điều phối viên tính trước khi ký.\nM: Ta có đến thứ Sáu tới để trả lời.",
+    "items": [
+      {
+        "stem": [
+          "What change is proposed?",
+          "Thay đổi nào được đề xuất?"
+        ],
+        "opts": [
+          [
+            "A higher rate per kilometre",
+            "Giá mỗi km cao hơn"
+          ],
+          [
+            "A fee for additional stops",
+            "Phí điểm dừng thêm"
+          ],
+          [
+            "A shorter contract",
+            "Hợp đồng ngắn hơn"
+          ],
+          [
+            "A smaller vehicle",
+            "Xe nhỏ hơn"
+          ]
+        ],
+        "ex": "Giá theo km tăng.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What does the man suggest comparing?",
+          "Anh đề xuất so sánh gì?"
+        ],
+        "opts": [
+          [
+            "The total distance travelled",
+            "Tổng quãng đường"
+          ],
+          [
+            "The number of drivers",
+            "Số tài xế"
+          ],
+          [
+            "The age of the buses",
+            "Tuổi xe buýt"
+          ],
+          [
+            "The number of passengers",
+            "Số hành khách"
+          ]
+        ],
+        "ex": "Anh muốn so sánh tổng quãng đường.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What is implied about the contract?",
+          "Hợp đồng có hàm ý gì?"
+        ],
+        "opts": [
+          [
+            "It has not been accepted yet.",
+            "Chưa được chấp nhận."
+          ],
+          [
+            "It expires tomorrow.",
+            "Hết hạn ngày mai."
+          ],
+          [
+            "It includes weekend travel.",
+            "Gồm chuyến cuối tuần."
+          ],
+          [
+            "It must be signed immediately.",
+            "Phải ký ngay."
+          ]
+        ],
+        "ex": "Họ còn phải tính toán trước khi ký.",
+        "tag": "inference"
+      }
+    ]
+  }
+]

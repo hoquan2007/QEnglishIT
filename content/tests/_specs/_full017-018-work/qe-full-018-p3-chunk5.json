@@ -1,0 +1,89 @@
+[
+  {
+    "en": "W: The supplier's shipment arrived on time, but the packing list includes twenty additional fasteners that aren't in the boxes.\nM: Are the fasteners listed as a separate charge on the invoice?\nW: Yes, although we never ordered them. The items we actually requested are all here.\nM: I'll send a photo of the packing list and ask for the invoice to be amended. There's no need to delay the installation.",
+    "vi": "W: Lô hàng đến đúng giờ, nhưng phiếu đóng gói ghi thêm hai mươi chi tiết liên kết không có trong thùng.\nM: Chúng có được tính phí riêng trên hóa đơn không?\nW: Có, dù ta chưa từng đặt. Mọi món ta thực sự yêu cầu đều có.\nM: Tôi sẽ gửi ảnh phiếu đóng gói và yêu cầu sửa hóa đơn. Không cần hoãn lắp đặt.",
+    "items": [
+      {
+        "stem": [
+          "What discrepancy is being discussed?",
+          "Chênh lệch nào được thảo luận?"
+        ],
+        "opts": [
+          [
+            "Unordered items appear on shipment documents.",
+            "Món không đặt xuất hiện trên chứng từ hàng."
+          ],
+          [
+            "Some ordered equipment is missing.",
+            "Một số thiết bị đã đặt bị thiếu."
+          ],
+          [
+            "The delivery took longer than agreed.",
+            "Giao hàng lâu hơn thỏa thuận."
+          ],
+          [
+            "A discount was applied twice.",
+            "Giảm giá được áp dụng hai lần."
+          ]
+        ],
+        "ex": "Chứng từ ghi chi tiết không đặt và không giao.",
+        "tag": "detail",
+        "eng": "The paperwork lists fasteners that were neither ordered nor delivered."
+      },
+      {
+        "stem": [
+          "What is true of the requested items?",
+          "Điều gì đúng về các món đã yêu cầu?"
+        ],
+        "opts": [
+          [
+            "They have all arrived.",
+            "Tất cả đã đến."
+          ],
+          [
+            "They were billed at the wrong unit price.",
+            "Chúng bị tính sai đơn giá."
+          ],
+          [
+            "They require a separate delivery.",
+            "Chúng cần giao riêng."
+          ],
+          [
+            "They have been damaged in transit.",
+            "Chúng bị hư khi vận chuyển."
+          ]
+        ],
+        "ex": "Cô xác nhận đủ món đã yêu cầu.",
+        "tag": "detail",
+        "eng": "The woman confirms all requested items are present."
+      },
+      {
+        "stem": [
+          "Why can installation proceed?",
+          "Vì sao vẫn có thể lắp đặt?"
+        ],
+        "opts": [
+          [
+            "The billing problem does not affect needed materials.",
+            "Lỗi hóa đơn không ảnh hưởng vật tư cần thiết."
+          ],
+          [
+            "The supplier has already refunded the charge.",
+            "Nhà cung cấp đã hoàn phí."
+          ],
+          [
+            "The contractor has spare fasteners in stock.",
+            "Nhà thầu có chi tiết dự phòng."
+          ],
+          [
+            "The invoice was paid in advance.",
+            "Hóa đơn đã trả trước."
+          ]
+        ],
+        "ex": "Không thiếu thứ cần lắp đặt.",
+        "tag": "inference",
+        "eng": "Nothing required for the installation is missing."
+      }
+    ]
+  }
+]

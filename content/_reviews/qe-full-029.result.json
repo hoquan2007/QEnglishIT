@@ -1,0 +1,50 @@
+{
+  "slug": "qe-full-029",
+  "revision": "889de51b4b40874de17e295c3fb76f2d9e87efd36652389ba9a970c9924f3289",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "question": 77,
+      "severity": "minor",
+      "finding": "The stimulus says pavement repairs; 'road surface repairs' is the only relevant option but pavement may denote a pedestrian walkway in British English. Consider 'Repairs to the pavement are in progress' or 'Work on the paved area is in progress' for exactness. C remains clear."
+    },
+    {
+      "question": 148,
+      "severity": "minor",
+      "finding": "'Ms. or Mr. Park' is understandable but awkward; 'What is Park asked to do?' or 'What is Linh Park asked to do?' is more natural. C is unambiguous."
+    },
+    {
+      "scope": "Difficulty",
+      "severity": "quality",
+      "finding": "Some Part 1–2 and reading distractors remain conspicuously unrelated, and numerous items are direct retrieval. This is an editorial difficulty concern rather than an answer-validity defect."
+    },
+    {
+      "scope": "Numerical checks",
+      "severity": "info",
+      "finding": "Q39 F14 reaches Kelton Saturday 10:00; Q48 Harbor $24; Q66 Elm capacity 48, daylight, built-in projector, $385; Q78 Bay 4 at 11:35; Q178 $513 = 3 × 180 × 0.95; Q182 $140 = 8 × 15 + 2 × 10; Q193 $1332 = 8 × 185 × 0.90."
+    },
+    {
+      "scope": "Limitations",
+      "severity": "limitation",
+      "finding": "PASS is an independent editorial verdict on answerability of the supplied text pack, not a comparison with the author key. Actual recorded audio, photographs, delivery timing, visual rendering, external provenance and empirical difficulty were not verified."
+    }
+  ],
+  "admin_sample": [
+    11,
+    29,
+    40,
+    103,
+    115,
+    122,
+    124,
+    180,
+    183,
+    199
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

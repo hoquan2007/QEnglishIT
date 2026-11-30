@@ -1,0 +1,64 @@
+{
+  "slug": "qe-full-017",
+  "revision": "39ba7b744796e655874fe29ecf7957bcab7b56d09abfd09bdc6bf10a3a0e9a6a",
+  "exam_type": "toeic_full",
+  "source": "original",
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    }
+  },
+  "graphic_linked_questions": 4,
+  "photo_scenes": 6,
+  "planned_accents": {
+    "en-US": 35,
+    "en-GB": 25,
+    "en-CA": 20,
+    "en-AU": 20
+  },
+  "shards": [
+    "content/tests/toeic_full/qe-full-017-listening.json",
+    "content/tests/toeic_full/qe-full-017-reading.json"
+  ],
+  "specs": [
+    "content/tests/_specs/qe-full-017-listening.json",
+    "content/tests/_specs/qe-full-017-reading.json"
+  ],
+  "blind_pack": "content/_reviews/qe-full-017.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "bilingual transcripts, scene descriptions and graphic tables; rendered audio and photos pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 200,
+    "other_question_objects_scanned": 14870,
+    "collisions": 0
+  }
+}

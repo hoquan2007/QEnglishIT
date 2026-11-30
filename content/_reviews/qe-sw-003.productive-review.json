@@ -1,0 +1,169 @@
+{
+  "slug": "qe-sw-003",
+  "revision": "d5f289ff9ec62dcf56eb1d4b1b22ad56798b1cecee928f41ba2b420440cc12da",
+  "review_type": "independent_productive_review",
+  "verdict": "pass_with_notes",
+  "findings": [
+    "All 19 tasks independently answerable at text/scene-description level. No material ambiguity identified.",
+    "Nested rubric fields occur in all 19 timing records; allowlisted prompt, scene and timing fields only were displayed. Rubric values were excluded and unused. Remove rubric fields from future blind packs.",
+    "Speaking timing follows 11-task structure, shared 45-second preview for S8–10 and repetition of S10. Writing uses eight shared minutes for W1–5 (practice allocations 1+2+1+2+2), two ten-minute emails and 30-minute essay, totaling 58 minutes of task time. Preserve the shared block in simulation.",
+    "S10: age 12 and weekend availability qualify for Junior Water Skills ($12, Saturday 09:00–09:45) and Family Swim Technique ($16, Sunday 10:00–11:00); no adult accompaniment requirement stated.",
+    "W6/W7 need reasonable fictional business procedures, or provide policy/turnaround facts if a fact-grounded response is expected. The independent responses assume a receptionist is available, ID verification and key deactivation, and a corrected electronic certificate can be issued in time.",
+    "Level estimates are editorial, not calibrated CEFR mappings. Actual image/audio, speech delivery and runtime timing enforcement were not tested."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-003-s01",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear public announcement with coherent eligibility and validation steps.",
+      "timing_check": "45 seconds feasible for the short passage.",
+      "independent_response_or_check": "Read verbatim with pauses at sentence boundaries. Stress two hours, participating store and validated; check pronunciation of underground, receipt, escalator and vehicle."
+    },
+    {
+      "slug": "qe-sw-003-s02",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Natural workplace notice with complete submission instructions.",
+      "timing_check": "45 seconds feasible at an intelligible pace.",
+      "independent_response_or_check": "Read verbatim; phrase within seven days of returning together and pause before the correction sentence. Check expense, photograph, receipt, assistance."
+    },
+    {
+      "slug": "qe-sw-003-s03",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Scene provides distinct worker actions, objects, spatial relations and background; actual picture unverified.",
+      "timing_check": "45-second preparation and 30-second response sufficient.",
+      "independent_response_or_check": "Inside an aquarium, a worker is standing on a short platform and cleaning the outside of a large fish tank with a long-handled pad. Another worker is kneeling beside a bucket. Several silver fish are visible through the glass, and a yellow caution sign stands near the platform."
+    },
+    {
+      "slug": "qe-sw-003-s04",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear main activity and relevant objects; actual picture unverified.",
+      "timing_check": "30 seconds allows approximately 45–55 words.",
+      "independent_response_or_check": "A customer wearing a gray jacket is standing in front of a full-length mirror in a tailoring shop. A tailor is measuring one of the sleeves with a tape measure. Several garments are hanging on a wooden rack behind them, and some folded fabric lies on a stool beside the mirror."
+    },
+    {
+      "slug": "qe-sw-003-s05",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Accessible personal survey question; infrequent or hypothetical gift purchases can also be described.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I usually buy gifts for birthdays and weddings. I also give small presents to friends and relatives during holidays."
+    },
+    {
+      "slug": "qe-sw-003-s06",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Open but focused question; several relevant considerations possible.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I think about the person's interests, what they already own, and how much I can afford to spend."
+    },
+    {
+      "slug": "qe-sw-003-s07",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clearly asks preference and reason; either choice is defensible.",
+      "timing_check": "30 seconds appropriate.",
+      "independent_response_or_check": "I would rather receive an experience, such as a cooking class. I enjoy learning new things, and experiences give me memories that last longer than many ordinary objects. I could also share the experience with a friend."
+    },
+    {
+      "slug": "qe-sw-003-s08",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Unique named lesson, explicit day and time range.",
+      "timing_check": "45-second shared preview and 15-second response appropriate.",
+      "independent_response_or_check": "The Beginner Stroke lesson takes place on Tuesday from six to six forty-five in the evening."
+    },
+    {
+      "slug": "qe-sw-003-s09",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear false premise; guide distinguishes goggles from supplied kickboards.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "No. You need to bring your own goggles, but the centre provides kickboards."
+    },
+    {
+      "slug": "qe-sw-003-s10",
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Two options meet stated weekend and age conditions. Family Swim Technique may suggest adult accompaniment, but the only eligibility rule supplied is age 10+. Accept the two listed lessons without inventing additional restrictions.",
+      "timing_check": "30 seconds sufficient for both names, day/time and fees; shared guide and repetition are specified.",
+      "independent_response_or_check": "She can attend Junior Water Skills on Saturday from nine to nine forty-five a.m. for twelve dollars, or Family Swim Technique on Sunday from ten to eleven a.m. for sixteen dollars per participant."
+    },
+    {
+      "slug": "qe-sw-003-s11",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Balanced workplace opinion; permits either strategy and concrete examples.",
+      "timing_check": "45-second preparation and 60-second response appropriate.",
+      "independent_response_or_check": "I think recognizing whole departments is often more effective because most business results depend on teamwork. For example, a customer service department may improve its response times because several employees share information and help each other during busy periods. A team award encourages them to continue cooperating. It can also recognize staff whose contributions are less visible, such as people who prepare reports or maintain equipment. However, individual recognition still matters when someone makes an exceptional contribution. I would give teams regular awards for shared results and reserve individual awards for unusual achievements. This approach rewards cooperation while still giving talented employees a chance to stand out."
+    },
+    {
+      "slug": "qe-sw-003-w01",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords directly grounded in the scene.",
+      "timing_check": "One minute feasible within shared eight-minute block.",
+      "independent_response_or_check": "An optician is adjusting a pair of eyeglasses at a counter."
+    },
+    {
+      "slug": "qe-sw-003-w02",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Movement through doorway explicitly depicted.",
+      "timing_check": "Two minutes feasible within shared block.",
+      "independent_response_or_check": "Two movers are pushing a piano through a wide doorway."
+    },
+    {
+      "slug": "qe-sw-003-w03",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Action and position of tray/brushes clearly support both keywords.",
+      "timing_check": "One minute feasible; a compound sentence or modified noun phrase works.",
+      "independent_response_or_check": "A painter is stirring blue paint in a can beside a roller tray."
+    },
+    {
+      "slug": "qe-sw-003-w04",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Pulling suitcase handle upward supports extend naturally.",
+      "timing_check": "Two minutes feasible.",
+      "independent_response_or_check": "A shop assistant is extending the handle of a red suitcase while a customer watches."
+    },
+    {
+      "slug": "qe-sw-003-w05",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Direct action and destination support both keywords.",
+      "timing_check": "Two minutes feasible.",
+      "independent_response_or_check": "A person is pouring tea from a ceramic teapot into a cup."
+    },
+    {
+      "slug": "qe-sw-003-w06",
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Directions identify three communicative goals. Hotel opening hours and ID policy are absent; reasonable fictional role-play assumptions or conditional procedures are necessary. A driver's licence is available in the stimulus, but acceptance is not expressly established.",
+      "timing_check": "Ten minutes sufficient.",
+      "independent_response_or_check": "Dear Elena,\nThank you for contacting us. Please come directly to reception when you return at about 9:30 tonight. We can arrange a replacement key after verifying your identity. Bring your driver's licence so we can compare your name and photograph with the booking details and confirm your room number. If we need any further verification, our receptionist will assist you. For your security, we will deactivate the lost key before issuing a new one. Please let us know if your arrival time changes.\nKind regards,\nReception"
+    },
+    {
+      "slug": "qe-sw-003-w07",
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Error, correct spelling and deadline are explicit. Actual processing time and digital certificate policy are unspecified; a plausible arrangement should be allowed as role-play rather than treated as a fixed factual answer.",
+      "timing_check": "Ten minutes appropriate.",
+      "independent_response_or_check": "Dear Niko,\nI apologize for the incorrect spelling of your surname on the certificate. To correct our records, please send your course registration number and a copy of the certificate, and confirm that your full name is Niko Grant. We can prepare a corrected electronic certificate and email it to you before next Wednesday, so you can submit it to your employer on time. If you also require a printed copy, please let us know where to send it.\nBest regards,\nRecords Office"
+    },
+    {
+      "slug": "qe-sw-003-w08",
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear comparison with accessible economic and practical examples; 300 words is guidance, not an absolute minimum.",
+      "timing_check": "Thirty minutes suitable for planning, drafting and checking an approximately 300-word essay.",
+      "independent_response_or_check": "For a growing retail company, I believe opening stores in smaller towns is often a better strategy than concentrating entirely on large cities. Large cities may offer access to more customers, but smaller towns can provide opportunities to develop a loyal customer base while keeping operating costs under control.\n\nFirst, the cost of opening and operating a store is likely to be lower in a smaller town. Commercial premises in busy city centres can be expensive, especially for retailers that need a large amount of display space. A furniture company, for example, could rent a spacious showroom in a regional town for less than it would pay for a much smaller city location. It could then invest the money it saves in better products, staff training or local advertising. Lower expenses can also make it easier to survive during the first months of operation, when sales may still be unpredictable.\n\nSecond, a retailer may face less direct competition in a smaller town. Residents sometimes have to travel a considerable distance to buy specialized products. A new shop that offers these products locally could attract customers who value convenience. For example, a sports equipment retailer might establish a strong relationship with local schools and sports clubs by supplying the items they need and providing useful advice. These relationships could lead to repeat purchases and recommendations.\n\nNevertheless, companies should research each location carefully. A small town may have insufficient demand for some luxury or highly specialized products. Businesses should examine population, purchasing habits and existing competitors before committing to a long lease. They could also test demand through temporary shops or online orders.\n\nIn conclusion, smaller towns can offer growing retailers a combination of affordable premises, less competition and opportunities to build lasting customer relationships. While major cities remain attractive for certain products, a carefully chosen town can provide a stable foundation for expansion. The best decision should be based on local demand and expected profitability rather than population size alone.",
+      "response_word_count": 329
+    }
+  ]
+}

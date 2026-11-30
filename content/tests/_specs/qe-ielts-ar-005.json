@@ -1,0 +1,122 @@
+{
+  "slug": "qe-ielts-ar-005",
+  "exam_type": "ielts_academic_reading",
+  "source": "original",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "publication": "draft",
+  "passages": [
+    {
+      "part": 1,
+      "title": "A tide timetable for an island workshop",
+      "focus": "Chronological account of a fictional island boatyard's transition from a single tide gauge to a locally calibrated launching system.",
+      "blocks": [
+        {
+          "first": 1,
+          "last": 7,
+          "type": "tfng"
+        },
+        {
+          "first": 8,
+          "last": 13,
+          "type": "gap_fill",
+          "max_words": 2
+        }
+      ],
+      "evidence": "Separate chart datum, local wind effects, crew procedure and audit measures. Leave supplier and paint details unstated."
+    },
+    {
+      "part": 2,
+      "title": "How a silent film can be dated",
+      "focus": "Methodological account of estimating dates from film stock, street evidence and the provenance of exhibition copies. All case details are invented.",
+      "blocks": [
+        {
+          "first": 14,
+          "last": 18,
+          "type": "matching"
+        },
+        {
+          "first": 19,
+          "last": 22,
+          "type": "short_answer",
+          "max_words": 2
+        },
+        {
+          "first": 23,
+          "last": 26,
+          "type": "mcq"
+        }
+      ],
+      "evidence": "Give each lettered paragraph a distinct purpose. Separate production, release and print dates."
+    },
+    {
+      "part": 3,
+      "title": "When a queue is part of the service",
+      "focus": "Argument about visible waiting in public services and what disappears from administrative measurements when queues move online.",
+      "blocks": [
+        {
+          "first": 27,
+          "last": 30,
+          "type": "matching"
+        },
+        {
+          "first": 31,
+          "last": 36,
+          "type": "ynng"
+        },
+        {
+          "first": 37,
+          "last": 40,
+          "type": "mcq"
+        }
+      ],
+      "evidence": "Distinguish observation from endorsement, preserve conditional claims, and omit numerical and age-group comparisons."
+    }
+  ],
+  "answer_bank": {
+    "1": "T",
+    "2": "F",
+    "3": "NG",
+    "4": "T",
+    "5": "F",
+    "6": "T",
+    "7": "NG",
+    "8": "marker",
+    "9": "notebook",
+    "10": "crosswind",
+    "11": "flags",
+    "12": "rollers",
+    "13": "near misses",
+    "14": "D",
+    "15": "B",
+    "16": "F",
+    "17": "A",
+    "18": "E",
+    "19": "edge code",
+    "20": "tram stop",
+    "21": "export ledger",
+    "22": "paper sleeve",
+    "23": "B",
+    "24": "D",
+    "25": "A",
+    "26": "C",
+    "27": "F",
+    "28": "C",
+    "29": "A",
+    "30": "E",
+    "31": "N",
+    "32": "Y",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "D",
+    "38": "A",
+    "39": "C",
+    "40": "B"
+  },
+  "editorial_revision": {
+    "8": "Changed the prompt to distinguish the marker from the line on it.",
+    "22": "Accept sleeve as well as paper sleeve."
+  }
+}

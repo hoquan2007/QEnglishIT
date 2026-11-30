@@ -1,0 +1,41 @@
+{
+  "slug": "qe-ielts-ar-013",
+  "revision": "adcbb2334aa85895207fa3b3a97eb7e9ee23b9bd6a192adc577e9272aeaa42f8",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "question": 9,
+      "severity": "variant",
+      "answer": "warm air",
+      "finding": "'air' is also a direct grammatical extraction after 'rising'; warm air is more specific."
+    },
+    {
+      "question": 10,
+      "severity": "variant",
+      "answer": "star charts",
+      "finding": "'charts' is also a clear reference to the same materials."
+    },
+    {
+      "question": 21,
+      "severity": "variant",
+      "answer": "specified threshold",
+      "finding": "'threshold' and 'a threshold' are semantically supported, but only 'threshold' is a contiguous extraction without the intervening adjective; rubric should at least allow 'threshold'."
+    },
+    {
+      "question": 22,
+      "severity": "variant",
+      "answer": "environmental DNA",
+      "finding": "'DNA' or 'DNA samples' is a valid contiguous extraction within two words, and identifies the same sampling method."
+    }
+  ],
+  "admin_sample": [
+    38,
+    40
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

@@ -1,0 +1,338 @@
+[
+  {
+    "slug": "qe-vocab-a1-012",
+    "number": 22,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "This street has no shop to buy lunch in. Let's try the next ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "door"
+        },
+        {
+          "key": "B",
+          "text": "street"
+        },
+        {
+          "key": "C",
+          "text": "chair"
+        },
+        {
+          "key": "D",
+          "text": "floor"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    "after": {
+      "question_text": "This street has no shop to buy lunch in. Let's try the next ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "window"
+        },
+        {
+          "key": "B",
+          "text": "street"
+        },
+        {
+          "key": "C",
+          "text": "chair"
+        },
+        {
+          "key": "D",
+          "text": "floor"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    "reason": "\"next door\" is a plausible competing phrase; replaced door with window"
+  },
+  {
+    "slug": "qe-vocab-a2-011",
+    "number": 42,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "The map says to turn ___ at the bakery. That puts the bakery on your right as you go around the corner.",
+      "options": [
+        {
+          "key": "A",
+          "text": "around"
+        },
+        {
+          "key": "B",
+          "text": "right"
+        },
+        {
+          "key": "C",
+          "text": "back"
+        },
+        {
+          "key": "D",
+          "text": "left"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    "after": {
+      "question_text": "The map shows an arrow pointing to the right at the bakery. So it says to turn ___ there.",
+      "options": [
+        {
+          "key": "A",
+          "text": "around"
+        },
+        {
+          "key": "B",
+          "text": "right"
+        },
+        {
+          "key": "C",
+          "text": "back"
+        },
+        {
+          "key": "D",
+          "text": "left"
+        }
+      ],
+      "correct_answer": "B"
+    },
+    "reason": "Corner geometry was confusing; made direction explicit"
+  },
+  {
+    "slug": "qe-vocab-c1-012",
+    "number": 34,
+    "verdict": "ambiguous",
+    "before": {
+      "question_text": "The study is too narrow to ___ claims about all schools, though it raises questions worth investigating.",
+      "options": [
+        {
+          "key": "A",
+          "text": "document the popularity of"
+        },
+        {
+          "key": "B",
+          "text": "amplify"
+        },
+        {
+          "key": "C",
+          "text": "substantiate"
+        },
+        {
+          "key": "D",
+          "text": "issue"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    "after": {
+      "question_text": "same",
+      "options": [
+        {
+          "key": "A",
+          "text": "document the popularity of"
+        },
+        {
+          "key": "B",
+          "text": "amplify"
+        },
+        {
+          "key": "C",
+          "text": "substantiate"
+        },
+        {
+          "key": "D",
+          "text": "postpone"
+        }
+      ],
+      "correct_answer": "C"
+    },
+    "reason": "\"issue claims\" is defensible; replaced with postpone"
+  },
+  {
+    "slug": "qe-vocab-a1-011",
+    "number": 50,
+    "verdict": "key_correct (NOTE, small clarity tweak)",
+    "before": {
+      "question_text": "Leo wants to draw a line and then rub it out. He needs a ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "pencil"
+        },
+        {
+          "key": "B",
+          "text": "pen"
+        },
+        {
+          "key": "C",
+          "text": "brush"
+        },
+        {
+          "key": "D",
+          "text": "ruler"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    "after": {
+      "question_text": "Leo wants to draw a line that he can rub out later. He needs a ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "pencil"
+        },
+        {
+          "key": "B",
+          "text": "pen"
+        },
+        {
+          "key": "C",
+          "text": "brush"
+        },
+        {
+          "key": "D",
+          "text": "ruler"
+        }
+      ],
+      "correct_answer": "A"
+    },
+    "reason": "Pencil is the only erasable drawing tool; reworded"
+  },
+  {
+    "slug": "qe-vocab-b1-011",
+    "number": 33,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; blind file matches test; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1-011",
+    "number": 44,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; blind file matches test; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1-011",
+    "number": 45,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; blind file matches test; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1-011",
+    "number": 46,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; blind file matches test; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1-011",
+    "number": 47,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; blind file matches test; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 23,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 24,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 26,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 27,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 33,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 34,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1-012",
+    "number": 43,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error / note not a real defect"
+  },
+  {
+    "slug": "qe-vocab-b1b2-002",
+    "number": 32,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1b2-002",
+    "number": 33,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1b2-002",
+    "number": 34,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error"
+  },
+  {
+    "slug": "qe-vocab-b1b2-002",
+    "number": 35,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "Key unambiguous; solver error"
+  },
+  {
+    "slug": "qe-vocab-c1-012",
+    "number": 35,
+    "verdict": "key_correct",
+    "before": null,
+    "after": null,
+    "reason": "D clearly correct; solver error"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "en": "M1: We received 120 chairs for the concert.\nW: We ordered 150. Can the rest arrive tomorrow?\nM2: The second truck broke down. Thirty chairs will arrive before ten.\nW: Let us assemble the stage first.",
+    "vi": "M1: Ta nhận 120 ghế cho buổi hòa nhạc.\nW: Ta đặt 150. Phần còn lại đến mai được không?\nM2: Xe thứ hai hỏng. Ba mươi ghế sẽ tới trước mười giờ.\nW: Hãy dựng sân khấu trước.",
+    "items": [
+      {
+        "stem": [
+          "What problem is discussed?",
+          "Họ bàn vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "Too few chairs arrived.",
+            "Ghế giao thiếu."
+          ],
+          [
+            "The venue is too small.",
+            "Địa điểm quá nhỏ."
+          ],
+          [
+            "The invoice was overpaid.",
+            "Hóa đơn trả thừa."
+          ],
+          [
+            "The concert was cancelled.",
+            "Buổi diễn bị hủy."
+          ]
+        ],
+        "ex": "Chỉ nhận 120 trong số 150 ghế.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Why are some chairs late?",
+          "Vì sao ghế đến muộn?"
+        ],
+        "opts": [
+          [
+            "A truck broke down.",
+            "Xe tải hỏng."
+          ],
+          [
+            "Stock ran out.",
+            "Hết hàng."
+          ],
+          [
+            "The order was late.",
+            "Đặt muộn."
+          ],
+          [
+            "The venue was closed.",
+            "Địa điểm đóng cửa."
+          ]
+        ],
+        "ex": "Xe thứ hai bị hỏng.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What will they prepare first?",
+          "Họ chuẩn bị gì trước?"
+        ],
+        "opts": [
+          [
+            "The stage",
+            "Sân khấu"
+          ],
+          [
+            "The seating",
+            "Chỗ ngồi"
+          ],
+          [
+            "The ticket booth",
+            "Quầy vé"
+          ],
+          [
+            "The entrance signs",
+            "Biển lối vào"
+          ]
+        ],
+        "ex": "Họ dựng sân khấu trước.",
+        "tag": "detail"
+      }
+    ]
+  },
+  {
+    "en": "W: A patient wants to move her blood test from Friday to Monday.\nM: Someone cancelled at eleven twenty on Monday.\nW: That suits her. Remind her to bring the referral letter.\nM: I will text her.",
+    "vi": "W: Một bệnh nhân muốn dời xét nghiệm máu từ thứ Sáu sang thứ Hai.\nM: Có người hủy lịch 11:20 thứ Hai.\nW: Giờ đó hợp cô ấy. Nhắc mang giấy giới thiệu.\nM: Tôi sẽ nhắn tin.",
+    "items": [
+      {
+        "stem": [
+          "What are they arranging?",
+          "Họ đang sắp xếp gì?"
+        ],
+        "opts": [
+          [
+            "A revised appointment",
+            "Lịch hẹn mới"
+          ],
+          [
+            "A staff meeting",
+            "Họp nhân viên"
+          ],
+          [
+            "A laboratory purchase",
+            "Mua thiết bị xét nghiệm"
+          ],
+          [
+            "A payment plan",
+            "Kế hoạch thanh toán"
+          ]
+        ],
+        "ex": "Họ đổi lịch xét nghiệm.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "How did a time become available?",
+          "Vì sao có giờ trống?"
+        ],
+        "opts": [
+          [
+            "Another booking was cancelled.",
+            "Lịch khác bị hủy."
+          ],
+          [
+            "A nurse extended her shift.",
+            "Điều dưỡng kéo dài ca."
+          ],
+          [
+            "A room was added.",
+            "Có thêm phòng."
+          ],
+          [
+            "A test finished early.",
+            "Xét nghiệm xong sớm."
+          ]
+        ],
+        "ex": "Bệnh nhân khác hủy lịch.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What should the patient bring?",
+          "Bệnh nhân cần mang gì?"
+        ],
+        "opts": [
+          [
+            "A referral letter",
+            "Giấy giới thiệu"
+          ],
+          [
+            "A receipt",
+            "Biên lai"
+          ],
+          [
+            "A test result",
+            "Kết quả xét nghiệm"
+          ],
+          [
+            "A photograph",
+            "Ảnh"
+          ]
+        ],
+        "ex": "Cần mang giấy giới thiệu.",
+        "tag": "detail"
+      }
+    ]
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "slug": "qe-full-045",
+  "revision": "084e59287890febe652010ce12c40885cafd9b6464744b035c1f023e7bd9bf5a",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 200,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 133,
+      "reviewer_answer": "C",
+      "author_answer": "D"
+    },
+    {
+      "number": 146,
+      "reviewer_answer": "D",
+      "author_answer": "A"
+    }
+  ],
+  "reviewer_notes": "28: both A (retiring older tool, implies only one license needed) and C (three people use each license) defensible; chose A.",
+  "admin_sample": [
+    1,
+    5,
+    12,
+    64,
+    90,
+    109,
+    113,
+    118,
+    150,
+    181
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

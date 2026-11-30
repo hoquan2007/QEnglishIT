@@ -1,0 +1,30 @@
+{
+  "slug": "qe-full-052",
+  "revision": "133e08e3da559b54bfa08dabdb87da3bf84cb9a6454248b585cfa9bb0978023c",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 200,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 159,
+      "reviewer_answer": "B",
+      "author_answer": "D"
+    }
+  ],
+  "reviewer_notes": "Q15: indirect response (registration deadline) is the only relevant option. Q84: assumed earliest non-clashing Basics session = Thursday 10:00 (Monday 09:30 clashes; Wed 14:00 and Fri 16:00 are afternoons).",
+  "admin_sample": [
+    4,
+    6,
+    10,
+    24,
+    52,
+    107,
+    125,
+    154,
+    175,
+    186
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

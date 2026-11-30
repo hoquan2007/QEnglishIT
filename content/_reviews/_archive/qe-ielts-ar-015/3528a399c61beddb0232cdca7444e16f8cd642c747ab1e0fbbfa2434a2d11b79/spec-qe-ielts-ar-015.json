@@ -1,0 +1,219 @@
+{
+  "slug": "qe-ielts-ar-015",
+  "exam_type": "ielts_academic_reading",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "difficulty": 4,
+  "source": "original",
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or keys used.",
+    "scenario_status": "Passages 1 and 2 describe fictional and illustrative projects; passage 3 is an original argument using hypothetical examples.",
+    "source_key": "original",
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_ielts-ar015-p1.txt",
+        "sha256": "6caa8bb75d1b430c8ed8d2451e7dc08b3f6fa9e1c3b5e6b07d25dc921b03a72e"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar015-p2.txt",
+        "sha256": "d0d62c4ddf0670076d87659326e5b4bcf041541bd0b0b04f0d49cf05efa0f335"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar015-p3.txt",
+        "sha256": "b7d3dd9458cdf40bd0e193610b4df44314709696925d7a1d448ae66bd42fe08c"
+      }
+    ]
+  },
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      795,
+      771,
+      845
+    ],
+    "total": 2411
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "The neighbourhood umbrella repair scheme",
+      "blocks": [
+        {
+          "type": "tfng",
+          "first": 1,
+          "last": 7
+        },
+        {
+          "type": "gap_fill",
+          "first": 8,
+          "last": 13,
+          "max_words": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Evaluating sound screens in shared workspaces",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 14,
+          "last": 18
+        },
+        {
+          "type": "short_answer",
+          "first": 19,
+          "last": 22,
+          "max_words": 2
+        },
+        {
+          "type": "mcq",
+          "first": 23,
+          "last": 26
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "What a waiting-time target can tell us",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 27,
+          "last": 30
+        },
+        {
+          "type": "ynng",
+          "first": 31,
+          "last": 36
+        },
+        {
+          "type": "mcq",
+          "first": 37,
+          "last": 40
+        }
+      ]
+    }
+  ],
+  "answer_bank": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "NG",
+    "6": "T",
+    "7": "F",
+    "8": "spring",
+    "9": "measuring guide",
+    "10": "materials",
+    "11": "instruction card",
+    "12": "one month",
+    "13": "technicians",
+    "14": "D",
+    "15": "C",
+    "16": "F",
+    "17": "A",
+    "18": "E",
+    "19": "removable tape",
+    "20": "reference measurement",
+    "21": "predictable expressions",
+    "22": "diary",
+    "23": "B",
+    "24": "D",
+    "25": "A",
+    "26": "C",
+    "27": "B",
+    "28": "E",
+    "29": "C",
+    "30": "F",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "C",
+    "38": "A",
+    "39": "D",
+    "40": "B"
+  },
+  "answer_distribution": {
+    "tfng": {
+      "F": 3,
+      "T": 2,
+      "NG": 2
+    },
+    "gap_fill": {
+      "spring": 1,
+      "measuring guide": 1,
+      "materials": 1,
+      "instruction card": 1,
+      "one month": 1,
+      "technicians": 1
+    },
+    "matching": {
+      "D": 1,
+      "C": 2,
+      "F": 2,
+      "A": 1,
+      "E": 2,
+      "B": 1
+    },
+    "short_answer": {
+      "removable tape": 1,
+      "reference measurement": 1,
+      "predictable expressions": 1,
+      "diary": 1
+    },
+    "mcq": {
+      "B": 2,
+      "D": 2,
+      "A": 2,
+      "C": 2
+    },
+    "ynng": {
+      "Y": 2,
+      "N": 2,
+      "NG": 2
+    }
+  },
+  "local_duplicate_audit": {
+    "questions_scanned": 23115,
+    "passages_scanned": 1675,
+    "paragraphs_scanned": 9254,
+    "unique_fingerprints": 40,
+    "collisions": [],
+    "method": "Exact normalized passage/paragraph text and question fingerprints across discovered local content; not semantic similarity."
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "database_seeded": false,
+  "published": false,
+  "revision": "3528a399c61beddb0232cdca7444e16f8cd642c747ab1e0fbbfa2434a2d11b79",
+  "hashes": {
+    "content_sha256": "3ecc75c18c170ff8a5274241b8d0f2ec48586fd5b8052a9c7c1b54d177eca1ad",
+    "blind_sha256": "7e154991ffc815b17b628b2b1894a2019b47546a57e2af8e344de81d42c4cd90"
+  }
+}
