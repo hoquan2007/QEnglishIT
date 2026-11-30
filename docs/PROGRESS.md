@@ -2,6 +2,10 @@
 
 Cập nhật: 30/11/2026 (đã rà soát bằng subagent Sonnet và seed Supabase)
 
+## Migration 0006 đã áp dụng lên production, ngày 30/11/2026
+
+`0006_native_sw_exams` (bảng `sw_exam_revisions`, `sw_exam_reviews`, RLS `public read` mới cho `tests`/`speaking_tasks`/`writing_tasks`) đã chạy trên Supabase production (version 20261130174109). Chưa seed đề SW nào; số đề đã xuất bản không đổi (171/351).
+
 ## Rà soát toàn bộ nội dung chưa commit và seed, ngày 30/11/2026
 
 8 agent biên tập độc lập đã rà soát, sau đó 9 agent sửa và các solver mù giải lại.
