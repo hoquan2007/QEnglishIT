@@ -1,0 +1,4 @@
+# Vocabulary compiler outputs and provenance checksums depend on exact LF bytes.
+content/vocab/**/*.json text eol=lf
+content/sources/*.json text eol=lf
+scripts/vocab/**/*.json text eol=lf
