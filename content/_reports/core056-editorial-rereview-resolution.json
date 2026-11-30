@@ -1,0 +1,461 @@
+{
+  "batch": "Core056",
+  "status": "author_corrected_pending_independent_rereview",
+  "original_artifacts": {
+    "content/vocab/words/words-core-056.json": "a41b3104b5c5f606b2237c5b1ec3f49dd83465bedb2ccfbcd9c38e580dc39eda",
+    "scripts/vocab/curated/core-056.json": "fd779bc59eea559f83f530cbd87b661e3762a285d27dad746051f4c15d5c84fb",
+    "scripts/vocab/core-056-evidence.json": "23ef3f3ec06f7f41202b3fa1e2a05f6e99d27284480087e419edd3003e3c5daf",
+    "scripts/vocab/core-056-source-manifest.json": "caea34bda178c1b018c981b3c765a8a9f76d96e2f31059384af8d3f0c56978d2",
+    "content/_reports/core056-editorial-resolution.json": "521134d03f19de4294458d8d7f600d7a6079a05735b3585b730091174e3bbc1c",
+    "content/_reports/core056-independent-review.json": "9ecb32b96e2295f7a9af61ed8f5e438385aec4937f72c263f538e63df4a3017b",
+    "content/_reports/core056-strict-validation.json": "e32825c01eebbfffa547e2322f14193b8141442c84ba71b70b516f9a74da26d9"
+  },
+  "independent_rereview_sha256": "46716463422b104404c8b408a02f307e9eb74d0d9255422cc68cd7a2d3bc570b",
+  "revised_artifacts": {
+    "scripts/vocab/curated/core-056.json": "da8c6e27eda1e6e3a05da72310bedddffeb78cb53d53c27c3a4b855249efaf8d",
+    "content/vocab/words/words-core-056.json": "1ba262f28c3a51219e202db1533a002aa92fae6cb445199b65ca53a5c6919bb9",
+    "scripts/vocab/core-056-evidence.json": "a6e532a2523924d8f41dc4ba2a2a43fe1fb0491026b9a671c03b373b580f14cf",
+    "scripts/vocab/core-056-rereview-overlay.json": "e8e4c156aaad180a69f6f9ff77d69b416cee38f52d137453ab12195d0593df58",
+    "scripts/vocab/core-056-compile.py": "b934d3d14c28382f0b89391fdb9d702016a41609d1187ca5e3ef6e59e64ef672",
+    "content/_reports/core056-rereview-strict-validation.json": "23a0c4ddd3a50ec60e17dc2e67a047dd882cba94f71d3d47d9e94af33e40f626"
+  },
+  "counts": {
+    "words": 150,
+    "findings_dispositioned": 21,
+    "new_us_forms": 3,
+    "new_uk_forms": 45,
+    "existing_uk_forms_preserved": 5,
+    "raw_uk_forms_remaining": 100,
+    "receipt_records": 60,
+    "raw_ipa_receipts_preserved": 300,
+    "raw_sense_receipts_preserved": 150,
+    "sense_evidence_lemmas": 7,
+    "rank_estimates": 150,
+    "human_reviewed": 0
+  },
+  "findings": [
+    {
+      "index": 1,
+      "lemma": "beech",
+      "fields": [
+        "definition_en",
+        "sense_evidence"
+      ],
+      "assessment": "Core056-09 adds timber, but primary archived gloss describes tree only.",
+      "status": "resolved_existing_evidence_confirmed",
+      "detail": "Verified the already archived licensed timber sense against the permanent revision and checksum.",
+      "receipts": [
+        "beech-timber"
+      ],
+      "current_fields": {
+        "definition_en": "A tree belonging to the genus Fagus, or timber from that tree.",
+        "meaning_vi": "cây dẻ gai; gỗ dẻ gai",
+        "ipa_us": "/ˈbitʃ/",
+        "ipa_uk": "/bˈiːtʃ/"
+      }
+    },
+    {
+      "index": 2,
+      "lemma": "whine",
+      "fields": [
+        "definition_en",
+        "sense_evidence"
+      ],
+      "assessment": "Core056-10 adds machine sound, but archived gloss concerns complaining cry.",
+      "status": "resolved_sense_corroboration",
+      "detail": "Retained original learner wording and added direct noun mechanical-sound evidence from Oxford, plus licensed Wiktionary sound sense.",
+      "receipts": [
+        "whine-sound",
+        "whine-motor"
+      ],
+      "current_fields": {
+        "definition_en": "A prolonged, high-pitched sound resembling a cry of complaint, including a sound from a machine.",
+        "meaning_vi": "tiếng rên rỉ; tiếng rít cao",
+        "ipa_us": "/ˈhwaɪn/",
+        "ipa_uk": "/wˈaɪn/"
+      }
+    },
+    {
+      "index": 3,
+      "lemma": "uptake",
+      "fields": [
+        "meaning_vi",
+        "examples[1].vi",
+        "sense_evidence"
+      ],
+      "assessment": "Core056-11 improves broad meaning; absorption needs direct evidence. E2 khả năng hấp thụ describes ability rather than amount.",
+      "status": "resolved_learner_and_sense",
+      "detail": "Corrected quantity translation and archived absorption sense.",
+      "receipts": [
+        "uptake-absorption"
+      ],
+      "current_fields": {
+        "definition_en": "the adoption or absorption of something",
+        "meaning_vi": "sự tiếp nhận; mức độ sử dụng; sự hấp thụ",
+        "ipa_us": "/ˈəpˌteɪk/",
+        "ipa_uk": "/ˈʌpteɪk/"
+      }
+    },
+    {
+      "index": 4,
+      "lemma": "fishy",
+      "fields": [
+        "meaning_vi",
+        "sense_evidence"
+      ],
+      "assessment": "Core056-17 adds taste; raw gloss supports smell and figurative suspicion.",
+      "status": "resolved_learner_and_sense",
+      "detail": "Original paraphrase covers smell and taste; licensed broad sense and Oxford direct corroboration recorded. UK stress also corrected.",
+      "receipts": [
+        "fishy-literal",
+        "fishy-taste",
+        "fishy-uk-archive"
+      ],
+      "current_fields": {
+        "definition_en": "having an odor or flavor reminiscent of fish",
+        "meaning_vi": "có mùi hoặc vị tanh như cá",
+        "ipa_us": "/ˈfɪʃi/",
+        "ipa_uk": "/ˈfɪʃi/"
+      }
+    },
+    {
+      "index": 5,
+      "lemma": "reassurance",
+      "fields": [
+        "definition_en",
+        "sense_evidence"
+      ],
+      "assessment": "Definition includes words/actions, raw gloss concerns resulting feeling.",
+      "status": "resolved_sense_corroboration",
+      "detail": "Direct evidence for the act of reducing fear or doubt, with prior UK correction preserved.",
+      "receipts": [
+        "reassurance-act"
+      ],
+      "current_fields": {
+        "definition_en": "words or actions that reduce worry",
+        "meaning_vi": "sự trấn an",
+        "ipa_us": "/ˌɹiəˈʃʊɹəns/",
+        "ipa_uk": "/ˌriːəˈʃʊərəns/"
+      }
+    },
+    {
+      "index": 6,
+      "lemma": "exponentially",
+      "fields": [
+        "definition_en",
+        "sense_evidence"
+      ],
+      "assessment": "Mathematical sense is more precise than raw rapid-growth gloss.",
+      "status": "resolved_learner_and_sense",
+      "detail": "Original constant-factor definition for equal intervals, supported by mathematical adverb and adjective receipts; prior UK IPA retained.",
+      "receipts": [
+        "exponentially-math",
+        "exponential-math"
+      ],
+      "current_fields": {
+        "definition_en": "by a constant factor over equal intervals",
+        "meaning_vi": "theo cấp số nhân",
+        "ipa_us": "/ˌɛkspoʊˈnɛnʃəɫi/",
+        "ipa_uk": "/ɛkspəˈnɛnʃəli/"
+      }
+    },
+    {
+      "index": 7,
+      "lemma": "lawless",
+      "fields": [
+        "meaning_vi"
+      ],
+      "assessment": "Core056-20 still awkward and can imply laws do not exist.",
+      "status": "resolved_learner",
+      "detail": "Vietnamese wording and first example now describe failure of law enforcement.",
+      "receipts": [],
+      "current_fields": {
+        "definition_en": "without effective enforcement of laws",
+        "meaning_vi": "vô luật lệ; pháp luật không được thực thi, trật tự không được bảo đảm",
+        "ipa_us": "/ˈɫɔɫəs/",
+        "ipa_uk": "/lˈɔːləs/"
+      }
+    },
+    {
+      "index": 8,
+      "lemma": "extremism",
+      "fields": [
+        "ipa_us",
+        "ipa"
+      ],
+      "assessment": "US stressed /ɛ/ conflicts with US-tagged /i/ and UK /iː/.",
+      "status": "resolved_dialect",
+      "detail": "Exact GA and RP vowel/stress forms; legacy IPA synchronized.",
+      "receipts": [
+        "extremism-us",
+        "extremism-uk"
+      ],
+      "current_fields": {
+        "definition_en": "belief in or support for extreme political or ideological positions",
+        "meaning_vi": "chủ nghĩa cực đoan",
+        "ipa_us": "/ɪkˈstɹi.mɪ.zəm/",
+        "ipa_uk": "/ɪkˈstɹiː.mɪ.zəm/"
+      }
+    },
+    {
+      "index": 9,
+      "lemma": "hangar",
+      "fields": [
+        "ipa_uk"
+      ],
+      "assessment": "UK display has /ɡ/, archived UK-tagged form lacks it; possible variant.",
+      "status": "resolved_dialect",
+      "detail": "RP without /ɡ/ selected; regional non-coalescence remains attested.",
+      "receipts": [
+        "hangar-uk"
+      ],
+      "current_fields": {
+        "definition_en": "a large building used to shelter aircraft",
+        "meaning_vi": "nhà chứa máy bay",
+        "ipa_us": "/ˈhæŋɝ/",
+        "ipa_uk": "/ˈhæŋə/"
+      }
+    },
+    {
+      "index": 10,
+      "lemma": "transverse",
+      "fields": [
+        "ipa_uk"
+      ],
+      "assessment": "UK /s/ differs from UK-tagged /z/; possible variant.",
+      "status": "resolved_dialect",
+      "detail": "RP adjective /s/ and /z/ variants documented; selected /s/ with correct stress.",
+      "receipts": [
+        "transverse-uk"
+      ],
+      "current_fields": {
+        "definition_en": "positioned across the length of something",
+        "meaning_vi": "nằm ngang; cắt ngang",
+        "ipa_us": "/tɹænzˈvɝs/",
+        "ipa_uk": "/tɹansˈvɜːs/"
+      }
+    },
+    {
+      "index": 11,
+      "lemma": "convex",
+      "fields": [
+        "ipa_uk"
+      ],
+      "assessment": "UK final stress differs from tagged initial stress; variants possible.",
+      "status": "resolved_dialect",
+      "detail": "RP initial and final stress both attested; selected exact final-stress form.",
+      "receipts": [
+        "convex-uk"
+      ],
+      "current_fields": {
+        "definition_en": "curving outward like the outside of a sphere",
+        "meaning_vi": "lồi",
+        "ipa_us": "/ˈkɑnˌvɛks/",
+        "ipa_uk": "/kɒnˈvɛks/"
+      }
+    },
+    {
+      "index": 12,
+      "lemma": "bastion",
+      "fields": [
+        "ipa_us",
+        "ipa"
+      ],
+      "assessment": "Affricate differs from archived US-tagged /sti/ form; possible variants.",
+      "status": "resolved_variant",
+      "detail": "US affricate retained (tie-bar notation equivalent); UK RP form corrected.",
+      "receipts": [
+        "bastion-uk",
+        "bastion-us-variant"
+      ],
+      "current_fields": {
+        "definition_en": "a projecting fortified part of a defensive wall",
+        "meaning_vi": "pháo đài; thành lũy",
+        "ipa_us": "/ˈbæstʃən/",
+        "ipa_uk": "/ˈbæsti.ən/"
+      }
+    },
+    {
+      "index": 13,
+      "lemma": "coercion",
+      "fields": [
+        "ipa_us",
+        "ipa_uk",
+        "ipa"
+      ],
+      "assessment": "Both /ʃ/ differ from untagged /ʒ/; dialect not established.",
+      "status": "resolved_variant",
+      "detail": "Both GA fricatives attested; retained US /ʃ/, selected RP UK /ʃ/ with corrected stress notation.",
+      "receipts": [
+        "coercion-uk",
+        "coercion-us-variant"
+      ],
+      "current_fields": {
+        "definition_en": "the use of pressure or threats to force someone to act",
+        "meaning_vi": "sự cưỡng ép",
+        "ipa_us": "/koʊˈɝʃən/",
+        "ipa_uk": "/kəʊˈɜːʃən/"
+      }
+    },
+    {
+      "index": 14,
+      "lemma": "ethos",
+      "fields": [
+        "ipa_uk"
+      ],
+      "assessment": "Final /z/ is an editorial hypothesis, no archived Kaikki sound corroboration.",
+      "status": "resolved_dialect",
+      "detail": "UK /ɒs/ directly corroborated.",
+      "receipts": [
+        "ethos-uk"
+      ],
+      "current_fields": {
+        "definition_en": "the characteristic values and spirit of a group",
+        "meaning_vi": "tinh thần; hệ giá trị đặc trưng",
+        "ipa_us": "/ˈiθɑs/",
+        "ipa_uk": "/ˈiːθɒs/"
+      }
+    },
+    {
+      "index": 15,
+      "lemma": "unborn",
+      "fields": [
+        "ipa_us",
+        "ipa"
+      ],
+      "assessment": "Two primary stress marks in US display.",
+      "status": "resolved_dialect",
+      "detail": "Exact Oxford North American and British IPA, one primary stress.",
+      "receipts": [
+        "unborn-us",
+        "unborn-uk"
+      ],
+      "current_fields": {
+        "definition_en": "not yet born",
+        "meaning_vi": "chưa chào đời",
+        "ipa_us": "/ˌʌnˈbɔːrn/",
+        "ipa_uk": "/ˌʌnˈbɔːn/"
+      }
+    },
+    {
+      "index": 16,
+      "lemma": "eyewitness",
+      "fields": [
+        "ipa_us",
+        "ipa"
+      ],
+      "assessment": "Two primary stress marks in US display.",
+      "status": "resolved_dialect",
+      "detail": "Exact Oxford North American IPA; legacy IPA synchronized.",
+      "receipts": [
+        "eyewitness-us"
+      ],
+      "current_fields": {
+        "definition_en": "someone who personally saw an event happen",
+        "meaning_vi": "nhân chứng tận mắt",
+        "ipa_us": "/ˈaɪwɪtnəs/",
+        "ipa_uk": "/ˈaɪwɪtnəs/"
+      }
+    },
+    {
+      "index": 17,
+      "lemma": "adherence",
+      "fields": [
+        "ipa_uk"
+      ],
+      "assessment": "Unstressed vowels/stress notation differ from untagged archived sound.",
+      "status": "resolved_dialect",
+      "detail": "Exact UK-labelled IPA; added corroboration for rule-following sense.",
+      "receipts": [
+        "adherence-sense",
+        "adherence-uk"
+      ],
+      "current_fields": {
+        "definition_en": "the practice of following a rule or standard",
+        "meaning_vi": "sự tuân thủ",
+        "ipa_us": "/ədˈhɪɹəns/",
+        "ipa_uk": "/ədˈhɪə.ɹəns/"
+      }
+    },
+    {
+      "index": 18,
+      "lemma": "*",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "assessment": "Core056-34 documents eSpeak-derived notation; five editorial UK displays have supplementary evidence and 145 retain raw UK source.",
+      "status": "partially_resolved_documented_limitation",
+      "detail": "All 150 UK forms inspected against independent per-entry review; 45 additional exact dialect-labelled forms selected; five earlier forms preserved. 100 remain raw UK source displays with potential stress/vowel issues; no blanket normalization or unverified dialect claims."
+    },
+    {
+      "index": 19,
+      "lemma": "*",
+      "fields": [
+        "cefr",
+        "cefr_basis"
+      ],
+      "assessment": "Core056-35 documents 150 rank estimates, without sense-level assessment.",
+      "status": "documented_limitation",
+      "detail": "All 150 C1 labels remain rank estimates; sense difficulty and human review unverified."
+    },
+    {
+      "index": 20,
+      "lemma": "*",
+      "fields": [
+        "source_attribution"
+      ],
+      "assessment": "Core056-36 documents metadata-only registry description despite reproduced glosses; no legal conclusion.",
+      "status": "documented_limitation_proposed_integration",
+      "detail": "Shared source registry owner should describe actual archived gloss reuse, include Kaikki extraction source and Simple English Wiktionary contributors, CC-BY-SA/GFDL notices and applicable share-alike terms; retain permanent English Wiktionary revisions and Oxford factual citations. No independent distribution-license certification."
+    },
+    {
+      "index": 21,
+      "lemma": "*",
+      "fields": [
+        "ipa_provenance.uk",
+        "compiler"
+      ],
+      "assessment": "Compiler does not automatically replay five UK editorial forms per revision evidence.",
+      "status": "resolved_batch_replay",
+      "detail": "Shared compiler baseline replay verified before changes. Batch-only wrapper pins and replays new overlay; --check --verify-sources succeeded. Shared compiler owner should integrate overlay or dispatch wrapper."
+    }
+  ],
+  "validation": {
+    "baseline_shared_compiler_check": "PASS before revision",
+    "batch_compiler_replay": "PASS --check --verify-sources",
+    "strict": {
+      "errors": [],
+      "warnings": [
+        {
+          "code": "db_skipped",
+          "file": "D:\\QEnglishIT\\content",
+          "path": "$",
+          "message": "Database duplicate checks not requested; only local duplicates checked"
+        }
+      ],
+      "counts": {
+        "files": 1,
+        "tests": 0,
+        "questions": 0,
+        "exercise_questions": 0,
+        "reading_questions": 0,
+        "words": 150,
+        "lemmas": 150
+      }
+    },
+    "preserved_original_review_artifacts": {
+      "scripts/vocab/core-056-source-manifest.json": "caea34bda178c1b018c981b3c765a8a9f76d96e2f31059384af8d3f0c56978d2",
+      "content/_reports/core056-editorial-resolution.json": "521134d03f19de4294458d8d7f600d7a6079a05735b3585b730091174e3bbc1c",
+      "content/_reports/core056-independent-review.json": "9ecb32b96e2295f7a9af61ed8f5e438385aec4937f72c263f538e63df4a3017b",
+      "content/_reports/core056-strict-validation.json": "e32825c01eebbfffa547e2322f14193b8141442c84ba71b70b516f9a74da26d9"
+    }
+  },
+  "limitations": [
+    "Independent editorial re-review pending; no human review or audio verification.",
+    "Local strict duplicate checks passed; DB skipped by scope.",
+    "Source registry metadata proposal requires shared owner action.",
+    "New overlay replay requires batch adapter until shared owner integrates it.",
+    "Full source HTML remains in ignored local cache; public URLs and checksums are recorded. Remaining raw IPA values are source-attested, not universally dialect-verified."
+  ]
+}

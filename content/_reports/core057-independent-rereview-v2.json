@@ -1,0 +1,348 @@
+{
+  "batch": "Core057",
+  "review_date": "2026-11-26",
+  "review_type": "independent AI editorial and IPA re-review of current exact compiled bytes",
+  "verdict": "HOLD",
+  "human_reviewed": false,
+  "input_sha256": {
+    "content/vocab/words/words-core-057.json": "c97b1302a5b2bc29a8d9a4dbf3935cbc806dc3e1b176ce88b91ccb0af5a6ce6e",
+    "scripts/vocab/curated/core-057.json": "0815e42f618e3abe21fe6add610e33034662a9168848ae0e1550fb6dde7a27bb",
+    "scripts/vocab/core-057-evidence.json": "3aa73b57d27ab5dae5c681aad7af1dd3def7f1f7daf54b5bfe3331dccabc2863",
+    "scripts/vocab/core-057-source-manifest.json": "906e48fe629a8e67e80397eac755f84ab0b573f9b855ea78b6fee6a4f43b1f14",
+    "content/_reports/core057-independent-review.md": "59d60b6df16f565c1745bdc80ec3d2d26aea8e49c28a68e8555756d975af9efa",
+    "content/_reports/core057-editorial-revision.md": "2fc37741a8fd0da58ee7da8e287bf024553ca87b8e9812205234dc837f752b42",
+    "content/_reports/core057-strict-validation.json": "7d6dbc8f1a72b38e8714e02add8e2234443cf39821d69406a6a1ae81dc19489d",
+    "scripts/vocab/compile-curated.py": "7b551108b97252c9cd674c01323b62550e6e6a4e261f7bb93e4db8501a3f8e22",
+    "scripts/vocab/core-057-compile.py": "5347b8a527eb0cb072172797d9ebf38a3a52dc4610e1aeed2e84b63e88a44b40"
+  },
+  "coverage": {
+    "headwords_pos_definitions_meanings": 71,
+    "bilingual_examples": 142,
+    "collocations": 71,
+    "display_ipa": 142,
+    "human_reviewed_words": 0,
+    "audio_us": 0,
+    "audio_uk": 0
+  },
+  "checks": {
+    "strict_validator": {
+      "exit": 0,
+      "errors": 0,
+      "warnings": [
+        "db_skipped"
+      ],
+      "words": 71,
+      "lemmas": 71
+    },
+    "compiler_replay": "PASS byte-for-byte (--check)",
+    "curated_definition_meaning_collocation_mismatches": 0,
+    "ipa_legacy_alias_matches_us": true,
+    "raw_sense_records_verified": 71,
+    "raw_selected_evidence_ipa_receipts_verified": 142,
+    "raw_receipt_hash_or_value_errors": 0,
+    "compiled_provenance_batch_file_hash_errors": 0,
+    "evidence_compiled_sha256": "c97b1302a5b2bc29a8d9a4dbf3935cbc806dc3e1b176ce88b91ccb0af5a6ce6e",
+    "evidence_hash_matches_actual_compiled": true,
+    "evidence_display_ipa_mismatches": [],
+    "raw_source_sha256": {
+      "kaikki-simple": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "wordfreq": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "cefrj-1.6": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+      "ipa-dict-us": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "ipa-dict-uk": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77"
+    },
+    "initial_consonant_cluster_before_primary_stress": {
+      "count": 39,
+      "entries": [
+        {
+          "lemma": "detriment",
+          "ipa_uk": "/dˈɛtɹɪmənt/"
+        },
+        {
+          "lemma": "disparate",
+          "ipa_uk": "/dˈɪspəɹət/"
+        },
+        {
+          "lemma": "fad",
+          "ipa_uk": "/fˈæd/"
+        },
+        {
+          "lemma": "frown",
+          "ipa_uk": "/fɹˈaʊn/"
+        },
+        {
+          "lemma": "fruity",
+          "ipa_uk": "/fɹˈuːti/"
+        },
+        {
+          "lemma": "heroism",
+          "ipa_uk": "/hˈɛɹəʊˌɪzəm/"
+        },
+        {
+          "lemma": "longitude",
+          "ipa_uk": "/lˈɒndʒɪtjˌuːd/"
+        },
+        {
+          "lemma": "pelvis",
+          "ipa_uk": "/pˈɛlvɪs/"
+        },
+        {
+          "lemma": "puddle",
+          "ipa_uk": "/pˈʌdəl/"
+        },
+        {
+          "lemma": "realist",
+          "ipa_uk": "/ɹˈiəlɪst/"
+        },
+        {
+          "lemma": "silky",
+          "ipa_uk": "/sˈɪlki/"
+        },
+        {
+          "lemma": "speechless",
+          "ipa_uk": "/spˈiːtʃləs/"
+        },
+        {
+          "lemma": "tortoise",
+          "ipa_uk": "/tˈɔːtəs/"
+        },
+        {
+          "lemma": "tragically",
+          "ipa_uk": "/tɹˈædʒɪkli/"
+        },
+        {
+          "lemma": "typewriter",
+          "ipa_uk": "/tˈaɪpɹaɪtɐ/"
+        },
+        {
+          "lemma": "veggie",
+          "ipa_uk": "/vˈɛdʒi/"
+        },
+        {
+          "lemma": "wiggle",
+          "ipa_uk": "/wˈɪɡəl/"
+        },
+        {
+          "lemma": "brighten",
+          "ipa_uk": "/bɹˈaɪtən/"
+        },
+        {
+          "lemma": "flashy",
+          "ipa_uk": "/flˈæʃi/"
+        },
+        {
+          "lemma": "floppy",
+          "ipa_uk": "/flˈɒpi/"
+        },
+        {
+          "lemma": "hedgehog",
+          "ipa_uk": "/hˈɛdʒhɒɡ/"
+        },
+        {
+          "lemma": "jellyfish",
+          "ipa_uk": "/dʒˈɛlɪfɪʃ/"
+        },
+        {
+          "lemma": "nitrate",
+          "ipa_uk": "/nˈaɪtɹeɪt/"
+        },
+        {
+          "lemma": "prodigy",
+          "ipa_uk": "/pɹˈɒdɪdʒi/"
+        },
+        {
+          "lemma": "quilt",
+          "ipa_uk": "/kwˈɪlt/"
+        },
+        {
+          "lemma": "reptile",
+          "ipa_uk": "/ɹˈɛptaɪl/"
+        },
+        {
+          "lemma": "snowflake",
+          "ipa_uk": "/snˈəʊfleɪk/"
+        },
+        {
+          "lemma": "stag",
+          "ipa_uk": "/stˈæɡ/"
+        },
+        {
+          "lemma": "summertime",
+          "ipa_uk": "/sˈʌmətˌaɪm/"
+        },
+        {
+          "lemma": "timid",
+          "ipa_uk": "/tˈɪmɪd/"
+        },
+        {
+          "lemma": "troupe",
+          "ipa_uk": "/tɹˈuːp/"
+        },
+        {
+          "lemma": "bittersweet",
+          "ipa_uk": "/bˈɪtəswˌiːt/"
+        },
+        {
+          "lemma": "braid",
+          "ipa_uk": "/bɹˈeɪd/"
+        },
+        {
+          "lemma": "bulge",
+          "ipa_uk": "/bˈʌldʒ/"
+        },
+        {
+          "lemma": "grassy",
+          "ipa_uk": "/ɡɹˈɑːsi/"
+        },
+        {
+          "lemma": "hem",
+          "ipa_uk": "/hˈɛm/"
+        },
+        {
+          "lemma": "leakage",
+          "ipa_uk": "/lˈiːkɪdʒ/"
+        },
+        {
+          "lemma": "nozzle",
+          "ipa_uk": "/nˈɒzəl/"
+        },
+        {
+          "lemma": "modesty",
+          "ipa_uk": "/mˈɒdəsti/"
+        }
+      ],
+      "method": "Literal word-initial consonant(s) followed by primary stress marker; excludes initial vowels and secondary-stress-only matches."
+    },
+    "superseded_ipa_dict_receipts_verified": 5
+  },
+  "limitations": [
+    "AI review does not constitute human review. All reviewed flags are false.",
+    "Raw attestation and checksums establish provenance, not pedagogical correctness. The older UK ipa-dict source uses eSpeak-style notation and needs a syllable-aware, evidence-backed normalization pass. No blanket transformation was tested.",
+    "C1 is a frequency rank estimate for these headwords, not independent CEFR sense assessment.",
+    "Audio is absent; no audio accuracy or UK/US recording coverage was verified. No fresh DB duplicate preflight, seed, or DB access.",
+    "External corroboration is assessed from recorded receipts; no new full-page retrieval was performed. Indexed Cambridge excerpts are weaker than locally archived dialect-labelled source data.",
+    "Kaikki source attribution and CC BY-SA/GFDL obligations remain relevant where source gloss wording is reused or adapted; this review is not a legal/license clearance. Original examples are marked original, but no exhaustive external originality search was performed."
+  ],
+  "prior_review_dispositions": [
+    {
+      "lemma": "understandably",
+      "field": "meaning_vi",
+      "current_disposition": "partially resolved; misleading literal manner gloss and collocation remain"
+    },
+    {
+      "lemma": "frown",
+      "field": "examples[1].vi",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "prodigy",
+      "field": "meaning_vi",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "awkwardly",
+      "field": "examples[0].vi",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "commend",
+      "field": "collocations[0]",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "cinematography",
+      "field": "collocations[0]",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "brighten",
+      "field": "definition_en",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "secretive",
+      "field": "ipa_uk",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "estuary",
+      "field": "ipa_uk",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "auditory",
+      "field": "ipa_uk",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    },
+    {
+      "lemma": "wrongdoing",
+      "field": "ipa_uk",
+      "current_disposition": "revised value retained; no additional material issue identified"
+    }
+  ],
+  "evidence_quality": {
+    "selected_uk_kaikki": {
+      "explicit_uk_tags": [
+        "hierarchical",
+        "estuary",
+        "auditory"
+      ],
+      "untagged_with_indexed_cambridge_uk": [
+        "wrongdoing",
+        "secretive"
+      ]
+    },
+    "superseded_raw_ipa_dict_receipts": 5,
+    "source_counts_match": true,
+    "compiler_integration": "Standalone adapter --check now passes, superseding earlier pending integration statement."
+  },
+  "findings": [
+    {
+      "lemma": "understandably",
+      "fields": [
+        "meaning_vi",
+        "collocations[0].vi"
+      ],
+      "severity": "P2",
+      "assessment": "Một cách dễ hiểu can be interpreted as clearly/comprehensibly (e.g. speaking clearly), whereas understandably evaluates a reason or reaction as natural or reasonable. Current definition and both sentence translations demonstrate correct sense; lo ngại một cách dễ hiểu in collocation reinforces the ambiguity.",
+      "recommended_action": "Use vì lý do dễ hiểu; cũng dễ hiểu khi...; understandably concerned = lo ngại là điều dễ hiểu."
+    },
+    {
+      "lemma": "expel",
+      "fields": [
+        "ipa_uk"
+      ],
+      "severity": "P2",
+      "assessment": "Displayed /ɛkspˈɛl/ retains questionable initial vowel and stress placement. Local Kaikki line for verb contains untagged /ɪkˈspɛl/ and UK-tagged audio, but no UK-labelled IPA.",
+      "recommended_action": "Verify UK-labelled IPA and select conventional /ɪkˈspel/ or source-attested equivalent; keep raw receipt and distinguish audio tags from IPA tags."
+    },
+    {
+      "lemma": "*",
+      "fields": [
+        "ipa_uk"
+      ],
+      "severity": "P2",
+      "assessment": "39/71 initial consonant-cluster stress cases remain, including /dˈɛtɹɪmənt/, /fɹˈaʊn/, /ɡɹˈɑːsi/. Other medial and secondary-stress cases warrant targeted review.",
+      "recommended_action": "Normalize using evidence-backed syllable boundaries and retain raw receipts; check source vowel choices separately."
+    },
+    {
+      "lemma": "grassy",
+      "fields": [
+        "ipa_uk"
+      ],
+      "severity": "P3",
+      "assessment": "Local Kaikki explicitly tags /ˈɡrɑːsi/ as UK and /ˈɡræsi/ as US. UK /ɑː/ is supported; the raw display places stress after the cluster.",
+      "recommended_action": "Retain UK vowel and use the exact tagged UK form /ˈɡrɑːsi/ if conventional notation is adopted."
+    },
+    {
+      "lemma": "awkwardly",
+      "fields": [
+        "examples[0].vi"
+      ],
+      "severity": "P3",
+      "assessment": "Revised translation conveys against his knee, but giữ thăng bằng chiếc hộp nặng tựa vào đầu gối is awkward Vietnamese. Meaning is recoverable.",
+      "recommended_action": "Anh lúng túng giữ chiếc hộp nặng thăng bằng khi tựa nó vào đầu gối."
+    }
+  ],
+  "review_status": "Independent review complete for the listed compiled hash; HOLD pending material findings and pronunciation quality checks. Strict schema validation and replay passed. No human approval or seed readiness asserted."
+}

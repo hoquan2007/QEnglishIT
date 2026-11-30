@@ -1,0 +1,207 @@
+{
+  "status": "strict_local_pass",
+  "scope": "Gap013 original bilingual entries, source-backed CEFR-J POS/level and independently reconfirmed dialect IPA; no live DB or seed.",
+  "counts": {
+    "new_words": 11,
+    "exact_cefrj_pos_level": {
+      "A1": 0,
+      "A2": 1,
+      "B1": 0,
+      "B2": 10
+    },
+    "original_bilingual_pairs": 22,
+    "dialect_ipa_observations": {
+      "total": 22,
+      "cambridge_indexed_explicit_dialect": 20,
+      "collins_opened_page_explicit_dialect": 2
+    },
+    "estimated_cefr_or_ipa": 0,
+    "human_reviewed": 0,
+    "expanded_before": 10665,
+    "expanded_after": 10676,
+    "remaining_absent_exact_before": {
+      "A1": 32,
+      "A2": 11,
+      "B1": 22,
+      "B2": 47,
+      "C1": 433,
+      "null": 6
+    },
+    "remaining_absent_exact_after": {
+      "A1": 32,
+      "A2": 10,
+      "B1": 22,
+      "B2": 37,
+      "C1": 433,
+      "null": 6
+    },
+    "remaining_absent_normalized_before": {
+      "A1": 32,
+      "A2": 9,
+      "B1": 20,
+      "B2": 47,
+      "C1": 431,
+      "null": 6
+    },
+    "remaining_absent_normalized_after": {
+      "A1": 32,
+      "A2": 8,
+      "B1": 20,
+      "B2": 37,
+      "C1": 431,
+      "null": 6
+    },
+    "canonical_headwords_without_expanded": 1694
+  },
+  "disjointness": {
+    "prior_expanded_legacy_cached_db_exact": 0,
+    "normalized_accent_space_hyphen": 0,
+    "duplicate_english_examples_prior_expanded": 0,
+    "within_batch_english_example_duplicates": 0,
+    "within_batch_vietnamese_example_duplicates": 0,
+    "cache_snapshot_path": "scripts/vocab/.cache/s1-db-headwords-20261126.json",
+    "cache_snapshot_sha256": "dc3cee076f8a77fcc9ce0dfc2c412d05e18b8a92c061d3a6cb5b969363cb6749",
+    "live_database_checked": false
+  },
+  "canonical": {
+    "stored_deficits": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "exact_cefrj_only_deficits": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "curriculum_compiled_allocation": {
+      "A1": 741,
+      "A2": 1118,
+      "B1": 2011,
+      "B2": 2683,
+      "C1": 1780,
+      "specialty": 548
+    },
+    "new_canonical_assignments": 0,
+    "policy_report": "content/_reports/s1-gap-012-cefr-source-policy.json",
+    "note": "Existing exact CEFR-J headwords received compiled records; stored canonical allocation and source policy unchanged."
+  },
+  "lexical_decisions": {
+    "handicapped": "Lexical adjective with explicit dated/offensive register; recognition-only examples and preferred disabled.",
+    "untrimmed": "Independent lexical adjective; not a second verb lemma.",
+    "cybercafe": "Dated noun; accented variant absent from normalized prior inventory.",
+    "preindustrial": "CEFR-J spelling; hyphenated form absent from normalized prior inventory.",
+    "undreamed": "Lexical adjective, undreamt alternate form absent from prior inventory.",
+    "remaining": "No filler. Deferred inflected forms, spelling duplicates, POS/sense mismatch, restricted shared regex (o-clock), and unresolved dialect attestations including repaint noun and well-organized US."
+  },
+  "validation": {
+    "gap013_compile_check": "PASS byte-for-byte",
+    "strict_dry_run": "11 words/11 lemmas; 0 errors / 1 db_skipped warning; no database client or manifest write",
+    "strict_all_expanded": "78 files / 10676 words / 10676 lemmas / 0 errors / 1 db_skipped warning",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_raw_cache": "PASS",
+    "gap010_survey_overlay_reproducibility": "PASS",
+    "missing_audio_us": 11,
+    "missing_audio_uk": 11
+  },
+  "source_limitations": "All 22 dialect transcriptions independently reconfirmed on 2026-11-26: 20 from indexed Cambridge text with explicit UK/US labels, two from opened Collins page. Six direct Cambridge openings returned HTTP 403 during reconfirmation (anchorperson, gracefulness, unthinkably, pre-industrial, handicapped, scholasticism); indexed text explicitly supplies both dialects for each. Ten lexical senses backed by pinned local Wiktionary archives; cybercafe alternative spelling and dated noun sense confirmed in opened Wiktionary page identifying revision 90676948, without a local raw revision capture. CEFR-J attests exact word/POS level, not individual sense. No third-party dictionary-content license claimed for IPA corroboration. Original definitions and examples.",
+  "entries": [
+    {
+      "lemma": "handicapped",
+      "pos": "adj",
+      "cefr": "A2",
+      "ipa_us": "/ˈhæn.dɪ.kæpt/",
+      "ipa_uk": "/ˈhæn.dɪ.kæpt/",
+      "reviewed": false
+    },
+    {
+      "lemma": "anchorperson",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈæŋ.kɚˌpɝː.sən/",
+      "ipa_uk": "/ˈæŋ.kəˌpɜː.sən/",
+      "reviewed": false
+    },
+    {
+      "lemma": "cybercafe",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˌsaɪ.bɚ.kæfˈeɪ/",
+      "ipa_uk": "/ˈsaɪ.bəˌkæf.eɪ/",
+      "reviewed": false
+    },
+    {
+      "lemma": "gracefulness",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈɡreɪs.fəl.nəs/",
+      "ipa_uk": "/ˈɡreɪs.fəl.nəs/",
+      "reviewed": false
+    },
+    {
+      "lemma": "preindustrial",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+      "ipa_uk": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+      "reviewed": false
+    },
+    {
+      "lemma": "scholasticism",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/skəˈlæs.tə.sɪ.zəm/",
+      "ipa_uk": "/skəˈlæs.tɪ.sɪ.zəm/",
+      "reviewed": false
+    },
+    {
+      "lemma": "unclearly",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈklɪr.li/",
+      "ipa_uk": "/ʌnˈklɪə.li/",
+      "reviewed": false
+    },
+    {
+      "lemma": "unthinkably",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈθɪŋ.kə.bli/",
+      "ipa_uk": "/ʌnˈθɪŋ.kə.bli/",
+      "reviewed": false
+    },
+    {
+      "lemma": "untrimmed",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈtrɪmd/",
+      "ipa_uk": "/ʌnˈtrɪmd/",
+      "reviewed": false
+    },
+    {
+      "lemma": "outdistance",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ˌaʊtˈdɪs.təns/",
+      "ipa_uk": "/ˌaʊtˈdɪs.təns/",
+      "reviewed": false
+    },
+    {
+      "lemma": "undreamed",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈdrimd/",
+      "ipa_uk": "/ʌnˈdriːmd/",
+      "reviewed": false
+    }
+  ],
+  "sha256": {
+    "scripts/vocab/curated/s1-gap-013.json": "e57f3346f1e3058de434b9530899309866239ffb5390da356416648a4182c98c",
+    "scripts/vocab/s1-gap-013-ipa-receipts.json": "96c88301ae8602d402f8536e0fd87d038e238a83c2c1e5274f8698567e42ce9d",
+    "scripts/vocab/s1-gap-013-compile.py": "e53fa7a3426acbbdcd1f7e7a376e71e1d68f4c37a9eafe9da0785621672ecbe1",
+    "scripts/vocab/s1-gap-013-evidence.json": "f4710b8cc1416d1c46e30506955996d33261f98bd01bfec69acc6e873fbbd7a8",
+    "content/vocab/words/words-s1-gap-013.json": "173c533cb436d86eb707aa49964ac3f0389328f95fa7f25650533f0ec799e15b",
+    "content/_reports/seed-2026-11-26T06-24-31.086Z-18180.json": "12ce460ceedbcb772773e27ed04cb262f540d4a4b989dfe9a693885675a330f9"
+  }
+}

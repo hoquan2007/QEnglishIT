@@ -1,0 +1,3441 @@
+{
+  "batch": "core-055",
+  "date": "2026-11-26",
+  "purpose": "Targeted IPA corrections from current independent re-review; archived source only",
+  "independent_review": "content/_reports/core055-independent-rereview-v3.json",
+  "input_compiled_sha256": "db491c25f6842964a8e4095c8a58277fa08002cd47ca0a6b2c5d32491050732b",
+  "input_evidence_sha256": "aaad9169533c9a383b1caa47068995df377e4ab2efef99880814367978f55d51",
+  "curated_sha256": "93a0ac20f8f5ed61b29e54c89238c914ac4a2802e9bb477f46257ef233860fcc",
+  "source_hashes": {
+    "scripts/vocab/.cache/ipa-dict-uk.txt": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+    "scripts/vocab/.cache/kaikki-simple.jsonl.gz": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1"
+  },
+  "human_reviewed": false,
+  "changes": [
+    {
+      "lemma": "reunite",
+      "dialect": "uk",
+      "before": "/ɹˌiːjuːnˈaɪt/",
+      "after": "/ˌɹiːjuːˈnaɪt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "reunite",
+        "source_line_number": 48006,
+        "source_line_sha256": "9c5f0d59cb4af091362de9225305b3f64213afde58394b6aec732e70b198b935",
+        "raw_transcription": "/ɹˌiːjuːnˈaɪt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "reunite",
+        "source_line_number": 48006,
+        "source_line_sha256": "9c5f0d59cb4af091362de9225305b3f64213afde58394b6aec732e70b198b935",
+        "raw_transcription": "/ɹˌiːjuːnˈaɪt/"
+      }
+    },
+    {
+      "lemma": "moor",
+      "dialect": "uk",
+      "before": "/mˈɔː/",
+      "after": "/ˈmɔː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "moor",
+        "source_line_number": 36476,
+        "source_line_sha256": "07dfc44195090453a07b8bcfce79aa9c5efd4fcd64f6684dffbf3b7348397f3f",
+        "raw_transcription": "/mˈɔː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "moor",
+        "source_line_number": 36476,
+        "source_line_sha256": "07dfc44195090453a07b8bcfce79aa9c5efd4fcd64f6684dffbf3b7348397f3f",
+        "raw_transcription": "/mˈɔː/"
+      }
+    },
+    {
+      "lemma": "phony",
+      "dialect": "uk",
+      "before": "/fˈəʊni/",
+      "after": "/ˈfəʊni/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "phony",
+        "source_line_number": 41680,
+        "source_line_sha256": "77e79fc56bd53dc0fcbf5ca9bdd07b5a9a61040d949847754a8e900a73a70bf7",
+        "raw_transcription": "/fˈəʊni/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "phony",
+        "source_line_number": 41680,
+        "source_line_sha256": "77e79fc56bd53dc0fcbf5ca9bdd07b5a9a61040d949847754a8e900a73a70bf7",
+        "raw_transcription": "/fˈəʊni/"
+      }
+    },
+    {
+      "lemma": "sturgeon",
+      "dialect": "uk",
+      "before": "/stˈɜːdʒən/",
+      "after": "/ˈstɜːdʒən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sturgeon",
+        "source_line_number": 55543,
+        "source_line_sha256": "8c7bcd34ffc78fe8008b37a6905d350268d6a58d31747bc747d635c73c8566b8",
+        "raw_transcription": "/stˈɜːdʒən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sturgeon",
+        "source_line_number": 55543,
+        "source_line_sha256": "8c7bcd34ffc78fe8008b37a6905d350268d6a58d31747bc747d635c73c8566b8",
+        "raw_transcription": "/stˈɜːdʒən/"
+      }
+    },
+    {
+      "lemma": "informant",
+      "dialect": "uk",
+      "before": "/ɪnfˈɔːmənt/",
+      "after": "/ɪnˈfɔːmənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "informant",
+        "source_line_number": 29388,
+        "source_line_sha256": "881cbd0044f674bce3987008240172d88c9aadd6e365572cc5161ea08aa66d8e",
+        "raw_transcription": "/ɪnfˈɔːmənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "informant",
+        "source_line_number": 29388,
+        "source_line_sha256": "881cbd0044f674bce3987008240172d88c9aadd6e365572cc5161ea08aa66d8e",
+        "raw_transcription": "/ɪnfˈɔːmənt/"
+      }
+    },
+    {
+      "lemma": "intrusive",
+      "dialect": "uk",
+      "before": "/ɪntɹˈuːsɪv/",
+      "after": "/ɪnˈtɹuːsɪv/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "intrusive",
+        "source_line_number": 30249,
+        "source_line_sha256": "7caf98cad7cc1ad8fa9c31d52eabea71ae486f2bb82b30ae55987a2e389b81a4",
+        "raw_transcription": "/ɪntɹˈuːsɪv/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "intrusive",
+        "source_line_number": 30249,
+        "source_line_sha256": "7caf98cad7cc1ad8fa9c31d52eabea71ae486f2bb82b30ae55987a2e389b81a4",
+        "raw_transcription": "/ɪntɹˈuːsɪv/"
+      }
+    },
+    {
+      "lemma": "kiwi",
+      "dialect": "uk",
+      "before": "/kˈiːwiː/",
+      "after": "/ˈkiːwiː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "kiwi",
+        "source_line_number": 31536,
+        "source_line_sha256": "0fa44703b2cc91e13f08ee5b0269709e9859592e53985c0b29f61d5e31dca22d",
+        "raw_transcription": "/kˈiːwiː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "kiwi",
+        "source_line_number": 31536,
+        "source_line_sha256": "0fa44703b2cc91e13f08ee5b0269709e9859592e53985c0b29f61d5e31dca22d",
+        "raw_transcription": "/kˈiːwiː/"
+      }
+    },
+    {
+      "lemma": "mane",
+      "dialect": "uk",
+      "before": "/mˈeɪn/",
+      "after": "/ˈmeɪn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mane",
+        "source_line_number": 34151,
+        "source_line_sha256": "26116e60e0ad1f1651e00750207fb7f620b103014060a232f3b7500a3da013a4",
+        "raw_transcription": "/mˈeɪn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mane",
+        "source_line_number": 34151,
+        "source_line_sha256": "26116e60e0ad1f1651e00750207fb7f620b103014060a232f3b7500a3da013a4",
+        "raw_transcription": "/mˈeɪn/"
+      }
+    },
+    {
+      "lemma": "mitt",
+      "dialect": "uk",
+      "before": "/mˈɪt/",
+      "after": "/ˈmɪt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mitt",
+        "source_line_number": 36082,
+        "source_line_sha256": "c6f0d2eb8facbed10293a70cc17c663ce61c29f8970ee2c3a99d2251d197222b",
+        "raw_transcription": "/mˈɪt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mitt",
+        "source_line_number": 36082,
+        "source_line_sha256": "c6f0d2eb8facbed10293a70cc17c663ce61c29f8970ee2c3a99d2251d197222b",
+        "raw_transcription": "/mˈɪt/"
+      }
+    },
+    {
+      "lemma": "monsoon",
+      "dialect": "uk",
+      "before": "/mənsˈuːn/",
+      "after": "/mənˈsuːn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "monsoon",
+        "source_line_number": 36404,
+        "source_line_sha256": "46d8cb554e0071c2dbb32d49e4ab38266ac211100a196e9fe7e2f0892b2a2fe4",
+        "raw_transcription": "/mənsˈuːn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "monsoon",
+        "source_line_number": 36404,
+        "source_line_sha256": "46d8cb554e0071c2dbb32d49e4ab38266ac211100a196e9fe7e2f0892b2a2fe4",
+        "raw_transcription": "/mənsˈuːn/"
+      }
+    },
+    {
+      "lemma": "montage",
+      "dialect": "uk",
+      "before": "/mˈɒntɑːʒ/",
+      "after": "/ˈmɒntɑːʒ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "montage",
+        "source_line_number": 36413,
+        "source_line_sha256": "7aabeadb1a2469b31bf02bf1abbd0b6080dac18a02e43cb93932a47d8c08d61d",
+        "raw_transcription": "/mˈɒntɑːʒ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "montage",
+        "source_line_number": 36413,
+        "source_line_sha256": "7aabeadb1a2469b31bf02bf1abbd0b6080dac18a02e43cb93932a47d8c08d61d",
+        "raw_transcription": "/mˈɒntɑːʒ/"
+      }
+    },
+    {
+      "lemma": "negligent",
+      "dialect": "uk",
+      "before": "/nˈɛɡlɪdʒənt/",
+      "after": "/ˈnɛɡlɪdʒənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "negligent",
+        "source_line_number": 37524,
+        "source_line_sha256": "a75901a0846ba9d965e3c6217b90ce833b0436c1dfc186d61867002ae7b1b69f",
+        "raw_transcription": "/nˈɛɡlɪdʒənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "negligent",
+        "source_line_number": 37524,
+        "source_line_sha256": "a75901a0846ba9d965e3c6217b90ce833b0436c1dfc186d61867002ae7b1b69f",
+        "raw_transcription": "/nˈɛɡlɪdʒənt/"
+      }
+    },
+    {
+      "lemma": "precedence",
+      "dialect": "uk",
+      "before": "/pɹˈɛsɪdəns/",
+      "after": "/ˈpɹɛsɪdəns/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "precedence",
+        "source_line_number": 43410,
+        "source_line_sha256": "c5b601ac3fe1a08db2a6c7721e1afc86b33963ce8ebf1d5bb9720aa71f292f7d",
+        "raw_transcription": "/pɹˈɛsɪdəns/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "precedence",
+        "source_line_number": 43410,
+        "source_line_sha256": "c5b601ac3fe1a08db2a6c7721e1afc86b33963ce8ebf1d5bb9720aa71f292f7d",
+        "raw_transcription": "/pɹˈɛsɪdəns/"
+      }
+    },
+    {
+      "lemma": "propeller",
+      "dialect": "uk",
+      "before": "/pɹəpˈɛlɐ/",
+      "after": "/pɹəˈpɛlɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "propeller",
+        "source_line_number": 44269,
+        "source_line_sha256": "defb952e5896509c05a273425404bacab01ee5c2782544e19da3e2f19824787d",
+        "raw_transcription": "/pɹəpˈɛlɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "propeller",
+        "source_line_number": 44269,
+        "source_line_sha256": "defb952e5896509c05a273425404bacab01ee5c2782544e19da3e2f19824787d",
+        "raw_transcription": "/pɹəpˈɛlɐ/"
+      }
+    },
+    {
+      "lemma": "saline",
+      "dialect": "uk",
+      "before": "/sˈeɪlaɪn/",
+      "after": "/ˈseɪ.laɪn/",
+      "kind": "uk-tagged-archive",
+      "note": "Exact UK-tagged archived IPA.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "source_line_number": 21577,
+        "source_line_sha256": "ef0cb53966e621d86cc5c08de8f60e9d3a046c10f8395a2e73a5fa780163def1",
+        "source_spelling": "saline",
+        "pos": "adj",
+        "sound": {
+          "ipa": "/ˈseɪ.laɪn/",
+          "tags": [
+            "UK"
+          ]
+        },
+        "source_url": "https://simple.wiktionary.org/wiki/saline"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "saline",
+        "source_line_number": 49253,
+        "source_line_sha256": "726f12b94ba14729a5964136797fc2bb763b9d6a02d09740227ce6d435a70397",
+        "raw_transcription": "/sˈeɪlaɪn/"
+      }
+    },
+    {
+      "lemma": "smoky",
+      "dialect": "uk",
+      "before": "/smˈəʊki/",
+      "after": "/ˈsməʊki/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "smoky",
+        "source_line_number": 52745,
+        "source_line_sha256": "fda9c02f2f5b62ca71462850f17a2ae04c2b3f396ff823dc35132c11e3e7cf1f",
+        "raw_transcription": "/smˈəʊki/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "smoky",
+        "source_line_number": 52745,
+        "source_line_sha256": "fda9c02f2f5b62ca71462850f17a2ae04c2b3f396ff823dc35132c11e3e7cf1f",
+        "raw_transcription": "/smˈəʊki/"
+      }
+    },
+    {
+      "lemma": "thematic",
+      "dialect": "uk",
+      "before": "/θiːmˈætɪk/",
+      "after": "/θiːˈmætɪk/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "thematic",
+        "source_line_number": 57838,
+        "source_line_sha256": "cd8a5d89b6ad23912e344a70bbb2d5286d47500dbaf4df204668ad8efc5d4c10",
+        "raw_transcription": "/θiːmˈætɪk/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "thematic",
+        "source_line_number": 57838,
+        "source_line_sha256": "cd8a5d89b6ad23912e344a70bbb2d5286d47500dbaf4df204668ad8efc5d4c10",
+        "raw_transcription": "/θiːmˈætɪk/"
+      }
+    },
+    {
+      "lemma": "treble",
+      "dialect": "uk",
+      "before": "/tɹˈɛbəl/",
+      "after": "/ˈtɹɛbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "treble",
+        "source_line_number": 59369,
+        "source_line_sha256": "3fc90f67b06fa20fd96bf1c033da4b4443197f931602e7431b78fafde1eb6861",
+        "raw_transcription": "/tɹˈɛbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "treble",
+        "source_line_number": 59369,
+        "source_line_sha256": "3fc90f67b06fa20fd96bf1c033da4b4443197f931602e7431b78fafde1eb6861",
+        "raw_transcription": "/tɹˈɛbəl/"
+      }
+    },
+    {
+      "lemma": "ultraviolet",
+      "dialect": "uk",
+      "before": "/ˌʊltɹɐvˈaɪələt/",
+      "after": "/ˌʊltɹɐˈvaɪələt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "ultraviolet",
+        "source_line_number": 60249,
+        "source_line_sha256": "06e2e456c3b7cb733dc60621a5d9543d9d9d5a7b2f53a3e0476c39f427ab7c33",
+        "raw_transcription": "/ˌʊltɹɐvˈaɪələt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "ultraviolet",
+        "source_line_number": 60249,
+        "source_line_sha256": "06e2e456c3b7cb733dc60621a5d9543d9d9d5a7b2f53a3e0476c39f427ab7c33",
+        "raw_transcription": "/ˌʊltɹɐvˈaɪələt/"
+      }
+    },
+    {
+      "lemma": "uncanny",
+      "dialect": "uk",
+      "before": "/ʌnkˈæni/",
+      "after": "/ʌnˈkæni/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "uncanny",
+        "source_line_number": 60422,
+        "source_line_sha256": "e40c3c4b5e5acd6e3b4a3d21e203179b1af2305b55389ba0d4fdca5ec42c111b",
+        "raw_transcription": "/ʌnkˈæni/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "uncanny",
+        "source_line_number": 60422,
+        "source_line_sha256": "e40c3c4b5e5acd6e3b4a3d21e203179b1af2305b55389ba0d4fdca5ec42c111b",
+        "raw_transcription": "/ʌnkˈæni/"
+      }
+    },
+    {
+      "lemma": "ungrateful",
+      "dialect": "uk",
+      "before": "/ʌnɡɹˈeɪtfəl/",
+      "after": "/ʌnˈɡɹeɪtfəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "ungrateful",
+        "source_line_number": 61022,
+        "source_line_sha256": "012910effb7f990f340bdbc86ea1a7b205acd11d15cc8aadc8971475450618f3",
+        "raw_transcription": "/ʌnɡɹˈeɪtfəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "ungrateful",
+        "source_line_number": 61022,
+        "source_line_sha256": "012910effb7f990f340bdbc86ea1a7b205acd11d15cc8aadc8971475450618f3",
+        "raw_transcription": "/ʌnɡɹˈeɪtfəl/"
+      }
+    },
+    {
+      "lemma": "wrongful",
+      "dialect": "uk",
+      "before": "/ɹˈɒŋfəl/",
+      "after": "/ˈɹɒŋfəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wrongful",
+        "source_line_number": 64752,
+        "source_line_sha256": "83ccad122ccb03ff3073cbe4c24773c8e8e90b9e4dfb4ee50255d16c084998e7",
+        "raw_transcription": "/ɹˈɒŋfəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wrongful",
+        "source_line_number": 64752,
+        "source_line_sha256": "83ccad122ccb03ff3073cbe4c24773c8e8e90b9e4dfb4ee50255d16c084998e7",
+        "raw_transcription": "/ɹˈɒŋfəl/"
+      }
+    },
+    {
+      "lemma": "alligator",
+      "dialect": "uk",
+      "before": "/ˈælɪɡˌeɪtɐ/",
+      "after": "/ˈælɪˌɡeɪtɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "alligator",
+        "source_line_number": 1394,
+        "source_line_sha256": "b366e51de972539723a8f6dcdb4595c94b9d3b37eee91ef3c992cbac9400d675",
+        "raw_transcription": "/ˈælɪɡˌeɪtɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "alligator",
+        "source_line_number": 1394,
+        "source_line_sha256": "b366e51de972539723a8f6dcdb4595c94b9d3b37eee91ef3c992cbac9400d675",
+        "raw_transcription": "/ˈælɪɡˌeɪtɐ/"
+      }
+    },
+    {
+      "lemma": "antagonist",
+      "dialect": "uk",
+      "before": "/æntˈæɡənˌɪst/",
+      "after": "/ænˈtæɡəˌnɪst/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "antagonist",
+        "source_line_number": 2023,
+        "source_line_sha256": "18eda4aa889cf233180767e9ad3c52cddd38e7900a548760b32605f90321ee2f",
+        "raw_transcription": "/æntˈæɡənˌɪst/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "antagonist",
+        "source_line_number": 2023,
+        "source_line_sha256": "18eda4aa889cf233180767e9ad3c52cddd38e7900a548760b32605f90321ee2f",
+        "raw_transcription": "/æntˈæɡənˌɪst/"
+      }
+    },
+    {
+      "lemma": "aromatic",
+      "dialect": "uk",
+      "before": "/ɐɹəʊmˈætɪk/",
+      "after": "/ɐɹəʊˈmætɪk/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "aromatic",
+        "source_line_number": 2669,
+        "source_line_sha256": "3ac7b44bffc0bba632ab477de0d001c255fd85b50dfce8539d805ab901aa65ea",
+        "raw_transcription": "/ɐɹəʊmˈætɪk/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "aromatic",
+        "source_line_number": 2669,
+        "source_line_sha256": "3ac7b44bffc0bba632ab477de0d001c255fd85b50dfce8539d805ab901aa65ea",
+        "raw_transcription": "/ɐɹəʊmˈætɪk/"
+      }
+    },
+    {
+      "lemma": "celery",
+      "dialect": "uk",
+      "before": "/sˈɛləɹi/",
+      "after": "/ˈsɛləɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "celery",
+        "source_line_number": 8739,
+        "source_line_sha256": "e78e565a7826623bbf124f6706971765970494ffefe7e4858b78b6405af48ccf",
+        "raw_transcription": "/sˈɛləɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "celery",
+        "source_line_number": 8739,
+        "source_line_sha256": "e78e565a7826623bbf124f6706971765970494ffefe7e4858b78b6405af48ccf",
+        "raw_transcription": "/sˈɛləɹi/"
+      }
+    },
+    {
+      "lemma": "couture",
+      "dialect": "uk",
+      "before": "/kuːtˈɔː/",
+      "after": "/kuːˈtɔː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "couture",
+        "source_line_number": 12781,
+        "source_line_sha256": "542339cd6b7a33056ae9e44d79647b11a4e7dffd7ed55ccf5cf5ec0579fad138",
+        "raw_transcription": "/kuːtˈɔː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "couture",
+        "source_line_number": 12781,
+        "source_line_sha256": "542339cd6b7a33056ae9e44d79647b11a4e7dffd7ed55ccf5cf5ec0579fad138",
+        "raw_transcription": "/kuːtˈɔː/"
+      }
+    },
+    {
+      "lemma": "foundry",
+      "dialect": "uk",
+      "before": "/fˈaʊndɹi/",
+      "after": "/ˈfaʊndɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "foundry",
+        "source_line_number": 22710,
+        "source_line_sha256": "efbfc1a64a4febc14c0894056fdb387bc18afc9c3af87a8aa9c70755b3ff33bd",
+        "raw_transcription": "/fˈaʊndɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "foundry",
+        "source_line_number": 22710,
+        "source_line_sha256": "efbfc1a64a4febc14c0894056fdb387bc18afc9c3af87a8aa9c70755b3ff33bd",
+        "raw_transcription": "/fˈaʊndɹi/"
+      }
+    },
+    {
+      "lemma": "hinge",
+      "dialect": "uk",
+      "before": "/hˈɪndʒ/",
+      "after": "/ˈhɪndʒ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "hinge",
+        "source_line_number": 27008,
+        "source_line_sha256": "414745d480bb72eb1d4ffb15a52d29ad3d16718a6272522b3cac866111a4c9fc",
+        "raw_transcription": "/hˈɪndʒ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "hinge",
+        "source_line_number": 27008,
+        "source_line_sha256": "414745d480bb72eb1d4ffb15a52d29ad3d16718a6272522b3cac866111a4c9fc",
+        "raw_transcription": "/hˈɪndʒ/"
+      }
+    },
+    {
+      "lemma": "measurable",
+      "dialect": "uk",
+      "before": "/mˈɛʒəɹəbəl/",
+      "after": "/ˈmɛʒəɹəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "measurable",
+        "source_line_number": 34825,
+        "source_line_sha256": "be48cc34795bab2d5a65c776d12efc1aeb87b26b6113c6a86f7c36b7ca725700",
+        "raw_transcription": "/mˈɛʒəɹəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "measurable",
+        "source_line_number": 34825,
+        "source_line_sha256": "be48cc34795bab2d5a65c776d12efc1aeb87b26b6113c6a86f7c36b7ca725700",
+        "raw_transcription": "/mˈɛʒəɹəbəl/"
+      }
+    },
+    {
+      "lemma": "miscarriage",
+      "dialect": "uk",
+      "before": "/mɪskˈæɹɪdʒ/",
+      "after": "/mɪsˈkæɹɪdʒ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "miscarriage",
+        "source_line_number": 35831,
+        "source_line_sha256": "bec97daca1f72e993b7fd913a7658584f58b896cca979ce5b2d5a71e0edc0ebd",
+        "raw_transcription": "/mɪskˈæɹɪdʒ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "miscarriage",
+        "source_line_number": 35831,
+        "source_line_sha256": "bec97daca1f72e993b7fd913a7658584f58b896cca979ce5b2d5a71e0edc0ebd",
+        "raw_transcription": "/mɪskˈæɹɪdʒ/"
+      }
+    },
+    {
+      "lemma": "narration",
+      "dialect": "uk",
+      "before": "/nɐɹˈeɪʃən/",
+      "after": "/nɐˈɹeɪʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "narration",
+        "source_line_number": 37289,
+        "source_line_sha256": "d8a1c763a502d436c72b4a1763a21137551de723aef41729ea6663a7466b0c38",
+        "raw_transcription": "/nɐɹˈeɪʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "narration",
+        "source_line_number": 37289,
+        "source_line_sha256": "d8a1c763a502d436c72b4a1763a21137551de723aef41729ea6663a7466b0c38",
+        "raw_transcription": "/nɐɹˈeɪʃən/"
+      }
+    },
+    {
+      "lemma": "nip",
+      "dialect": "uk",
+      "before": "/nˈɪp/",
+      "after": "/ˈnɪp/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "nip",
+        "source_line_number": 37867,
+        "source_line_sha256": "77235abf10585ada803f06bfc9098c2833d7b54aa9c6d369de8cfd7afc1e9bc2",
+        "raw_transcription": "/nˈɪp/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "nip",
+        "source_line_number": 37867,
+        "source_line_sha256": "77235abf10585ada803f06bfc9098c2833d7b54aa9c6d369de8cfd7afc1e9bc2",
+        "raw_transcription": "/nˈɪp/"
+      }
+    },
+    {
+      "lemma": "perish",
+      "dialect": "uk",
+      "before": "/pˈɛɹɪʃ/",
+      "after": "/ˈpɛɹɪʃ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "perish",
+        "source_line_number": 41278,
+        "source_line_sha256": "5943bf9c39134d8e1d857e17777af29cc8ba0d295a5cda608bf9b6636f532784",
+        "raw_transcription": "/pˈɛɹɪʃ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "perish",
+        "source_line_number": 41278,
+        "source_line_sha256": "5943bf9c39134d8e1d857e17777af29cc8ba0d295a5cda608bf9b6636f532784",
+        "raw_transcription": "/pˈɛɹɪʃ/"
+      }
+    },
+    {
+      "lemma": "perpetrator",
+      "dialect": "uk",
+      "before": "/pˈɜːpɪtɹˌeɪtɐ/",
+      "after": "/ˈpɜːpɪˌtɹeɪtɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "perpetrator",
+        "source_line_number": 41339,
+        "source_line_sha256": "8d2843f265ca195128855fb7296a0bac356226a35e0c1469d6a14e379d983203",
+        "raw_transcription": "/pˈɜːpɪtɹˌeɪtɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "perpetrator",
+        "source_line_number": 41339,
+        "source_line_sha256": "8d2843f265ca195128855fb7296a0bac356226a35e0c1469d6a14e379d983203",
+        "raw_transcription": "/pˈɜːpɪtɹˌeɪtɐ/"
+      }
+    },
+    {
+      "lemma": "pharaoh",
+      "dialect": "uk",
+      "before": "/fˈeəɹəʊ/",
+      "after": "/ˈfeəɹəʊ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "pharaoh",
+        "source_line_number": 41565,
+        "source_line_sha256": "a98f64b19b8fdf7c7dcbb573707fa104ba5c94a67d845062311b598cc93c8978",
+        "raw_transcription": "/fˈeəɹəʊ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "pharaoh",
+        "source_line_number": 41565,
+        "source_line_sha256": "a98f64b19b8fdf7c7dcbb573707fa104ba5c94a67d845062311b598cc93c8978",
+        "raw_transcription": "/fˈeəɹəʊ/"
+      }
+    },
+    {
+      "lemma": "philanthropy",
+      "dialect": "uk",
+      "before": "/fɪlˈænθɹəpi/",
+      "after": "/fɪˈlænθɹəpi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "philanthropy",
+        "source_line_number": 41618,
+        "source_line_sha256": "164d4e6ee76d3fea1061dea983f9689e665523da456e2283965e61b0cc56f7e9",
+        "raw_transcription": "/fɪlˈænθɹəpi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "philanthropy",
+        "source_line_number": 41618,
+        "source_line_sha256": "164d4e6ee76d3fea1061dea983f9689e665523da456e2283965e61b0cc56f7e9",
+        "raw_transcription": "/fɪlˈænθɹəpi/"
+      }
+    },
+    {
+      "lemma": "potion",
+      "dialect": "uk",
+      "before": "/pˈəʊʃən/",
+      "after": "/ˈpəʊʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "potion",
+        "source_line_number": 43241,
+        "source_line_sha256": "92cec1a4e260a6db4b0ce6aca992ccb93ad4d2c6524b6811718fd4f24d3e2d64",
+        "raw_transcription": "/pˈəʊʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "potion",
+        "source_line_number": 43241,
+        "source_line_sha256": "92cec1a4e260a6db4b0ce6aca992ccb93ad4d2c6524b6811718fd4f24d3e2d64",
+        "raw_transcription": "/pˈəʊʃən/"
+      }
+    },
+    {
+      "lemma": "reindeer",
+      "dialect": "uk",
+      "before": "/ɹˈeɪndiə/",
+      "after": "/ˈɹeɪndiə/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "reindeer",
+        "source_line_number": 46917,
+        "source_line_sha256": "755018b3f99e8853d4572ff65316eac535e51aeae3c79eb57a4bf8d72eae4f95",
+        "raw_transcription": "/ɹˈeɪndiə/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "reindeer",
+        "source_line_number": 46917,
+        "source_line_sha256": "755018b3f99e8853d4572ff65316eac535e51aeae3c79eb57a4bf8d72eae4f95",
+        "raw_transcription": "/ɹˈeɪndiə/"
+      }
+    },
+    {
+      "lemma": "reversible",
+      "dialect": "uk",
+      "before": "/ɹɪvˈɜːsəbəl/",
+      "after": "/ɹɪˈvɜːsəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "reversible",
+        "source_line_number": 48080,
+        "source_line_sha256": "839db80231ac10402d1b0b0b5251402c91ec68d268f72dcc5c56e8d16567ecd2",
+        "raw_transcription": "/ɹɪvˈɜːsəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "reversible",
+        "source_line_number": 48080,
+        "source_line_sha256": "839db80231ac10402d1b0b0b5251402c91ec68d268f72dcc5c56e8d16567ecd2",
+        "raw_transcription": "/ɹɪvˈɜːsəbəl/"
+      }
+    },
+    {
+      "lemma": "sideline",
+      "dialect": "uk",
+      "before": "/sˈaɪdlaɪn/",
+      "after": "/ˈsaɪdlaɪn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sideline",
+        "source_line_number": 51697,
+        "source_line_sha256": "cfa60eebf32f41ca02286b93a2829babce3fc0d640537bd04b81487d7d79a1ff",
+        "raw_transcription": "/sˈaɪdlaɪn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sideline",
+        "source_line_number": 51697,
+        "source_line_sha256": "cfa60eebf32f41ca02286b93a2829babce3fc0d640537bd04b81487d7d79a1ff",
+        "raw_transcription": "/sˈaɪdlaɪn/"
+      }
+    },
+    {
+      "lemma": "simplistic",
+      "dialect": "uk",
+      "before": "/sɪmplˈɪstɪk/",
+      "after": "/sɪmˈplɪstɪk/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "simplistic",
+        "source_line_number": 51909,
+        "source_line_sha256": "b6d69224c499e8a7df2d27f58ebd4b3182f89df0d43fff57308b97fe82ddd2b0",
+        "raw_transcription": "/sɪmplˈɪstɪk/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "simplistic",
+        "source_line_number": 51909,
+        "source_line_sha256": "b6d69224c499e8a7df2d27f58ebd4b3182f89df0d43fff57308b97fe82ddd2b0",
+        "raw_transcription": "/sɪmplˈɪstɪk/"
+      }
+    },
+    {
+      "lemma": "volt",
+      "dialect": "uk",
+      "before": "/vˈəʊlt/",
+      "after": "/ˈvəʊlt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "volt",
+        "source_line_number": 62859,
+        "source_line_sha256": "5a038f9cfb9fde3c748879c784b6a6d2de63602f68f69bd45a13b1a2bf90b7de",
+        "raw_transcription": "/vˈəʊlt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "volt",
+        "source_line_number": 62859,
+        "source_line_sha256": "5a038f9cfb9fde3c748879c784b6a6d2de63602f68f69bd45a13b1a2bf90b7de",
+        "raw_transcription": "/vˈəʊlt/"
+      }
+    },
+    {
+      "lemma": "chunky",
+      "dialect": "uk",
+      "before": "/tʃˈʌŋki/",
+      "after": "/ˈtʃʌŋki/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "chunky",
+        "source_line_number": 9754,
+        "source_line_sha256": "f08cbcf1da49fab8ac482f1bc92ffae18d305ee857a6258cd6f424ccd8b3a58c",
+        "raw_transcription": "/tʃˈʌŋki/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "chunky",
+        "source_line_number": 9754,
+        "source_line_sha256": "f08cbcf1da49fab8ac482f1bc92ffae18d305ee857a6258cd6f424ccd8b3a58c",
+        "raw_transcription": "/tʃˈʌŋki/"
+      }
+    },
+    {
+      "lemma": "cohesive",
+      "dialect": "uk",
+      "before": "/kəʊhˈiːsɪv/",
+      "after": "/kəʊˈhiːsɪv/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "cohesive",
+        "source_line_number": 10647,
+        "source_line_sha256": "c12d28ea8d579c22cd44693c84e050f1299081b967d7367641e6a0cb51a4416b",
+        "raw_transcription": "/kəʊhˈiːsɪv/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "cohesive",
+        "source_line_number": 10647,
+        "source_line_sha256": "c12d28ea8d579c22cd44693c84e050f1299081b967d7367641e6a0cb51a4416b",
+        "raw_transcription": "/kəʊhˈiːsɪv/"
+      }
+    },
+    {
+      "lemma": "dehydration",
+      "dialect": "uk",
+      "before": "/dˌiːhaɪdɹˈeɪʃən/",
+      "after": "/ˌdiːhaɪˈdɹeɪʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "dehydration",
+        "source_line_number": 14769,
+        "source_line_sha256": "373b7a1824abdc61521ab81b708df574a08cd1f9b84d62dd04950bc07dbfe298",
+        "raw_transcription": "/dˌiːhaɪdɹˈeɪʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "dehydration",
+        "source_line_number": 14769,
+        "source_line_sha256": "373b7a1824abdc61521ab81b708df574a08cd1f9b84d62dd04950bc07dbfe298",
+        "raw_transcription": "/dˌiːhaɪdɹˈeɪʃən/"
+      }
+    },
+    {
+      "lemma": "digestion",
+      "dialect": "uk",
+      "before": "/daɪdʒˈɛstʃən/",
+      "after": "/daɪˈdʒɛstʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "digestion",
+        "source_line_number": 15807,
+        "source_line_sha256": "47a28ca302b5c3d9c052f03d923f385cfd463b838fbf880d76fb066d3630fcab",
+        "raw_transcription": "/daɪdʒˈɛstʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "digestion",
+        "source_line_number": 15807,
+        "source_line_sha256": "47a28ca302b5c3d9c052f03d923f385cfd463b838fbf880d76fb066d3630fcab",
+        "raw_transcription": "/daɪdʒˈɛstʃən/"
+      }
+    },
+    {
+      "lemma": "filtration",
+      "dialect": "uk",
+      "before": "/fɪltɹˈeɪʃən/",
+      "after": "/fɪlˈtɹeɪʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "filtration",
+        "source_line_number": 21382,
+        "source_line_sha256": "e678a56465059579a5db148b79fb797a5e90f61dd946be26a7ed2f7427cc171b",
+        "raw_transcription": "/fɪltɹˈeɪʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "filtration",
+        "source_line_number": 21382,
+        "source_line_sha256": "e678a56465059579a5db148b79fb797a5e90f61dd946be26a7ed2f7427cc171b",
+        "raw_transcription": "/fɪltɹˈeɪʃən/"
+      }
+    },
+    {
+      "lemma": "fungal",
+      "dialect": "uk",
+      "before": "/fˈʌŋɡəl/",
+      "after": "/ˈfʌŋɡəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "fungal",
+        "source_line_number": 23271,
+        "source_line_sha256": "45b558b1b7f67cb1d5c46238ac549648bb0e3efbb720dc1c8f381f0eade979bb",
+        "raw_transcription": "/fˈʌŋɡəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "fungal",
+        "source_line_number": 23271,
+        "source_line_sha256": "45b558b1b7f67cb1d5c46238ac549648bb0e3efbb720dc1c8f381f0eade979bb",
+        "raw_transcription": "/fˈʌŋɡəl/"
+      }
+    },
+    {
+      "lemma": "gloom",
+      "dialect": "uk",
+      "before": "/ɡlˈuːm/",
+      "after": "/ˈɡluːm/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "gloom",
+        "source_line_number": 24406,
+        "source_line_sha256": "f749159429351c687a1b15e59deac3d420dbb5024324f3255540cc8cd0f6ce86",
+        "raw_transcription": "/ɡlˈuːm/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "gloom",
+        "source_line_number": 24406,
+        "source_line_sha256": "f749159429351c687a1b15e59deac3d420dbb5024324f3255540cc8cd0f6ce86",
+        "raw_transcription": "/ɡlˈuːm/"
+      }
+    },
+    {
+      "lemma": "goblin",
+      "dialect": "uk",
+      "before": "/ɡˈɒblɪn/",
+      "after": "/ˈɡɒblɪn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "goblin",
+        "source_line_number": 24550,
+        "source_line_sha256": "e81af2050dd3b3e5bd0897018f731781a4f0887dc06fee234fe90e625596f7c8",
+        "raw_transcription": "/ɡˈɒblɪn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "goblin",
+        "source_line_number": 24550,
+        "source_line_sha256": "e81af2050dd3b3e5bd0897018f731781a4f0887dc06fee234fe90e625596f7c8",
+        "raw_transcription": "/ɡˈɒblɪn/"
+      }
+    },
+    {
+      "lemma": "hamster",
+      "dialect": "uk",
+      "before": "/hˈæmstɐ/",
+      "after": "/ˈhæmstɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "hamster",
+        "source_line_number": 25918,
+        "source_line_sha256": "714a1d56895b91b4f9e35b7452da48b84b731ab54a982f571884c4aa9f1abffa",
+        "raw_transcription": "/hˈæmstɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "hamster",
+        "source_line_number": 25918,
+        "source_line_sha256": "714a1d56895b91b4f9e35b7452da48b84b731ab54a982f571884c4aa9f1abffa",
+        "raw_transcription": "/hˈæmstɐ/"
+      }
+    },
+    {
+      "lemma": "indigo",
+      "dialect": "uk",
+      "before": "/ˈɪndɪɡˌəʊ/",
+      "after": "/ˈɪndɪˌɡəʊ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "indigo",
+        "source_line_number": 29116,
+        "source_line_sha256": "9d93b560ed077922c8fe87501d606e495f7c5a860b2aae829fbe628f138f8629",
+        "raw_transcription": "/ˈɪndɪɡˌəʊ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "indigo",
+        "source_line_number": 29116,
+        "source_line_sha256": "9d93b560ed077922c8fe87501d606e495f7c5a860b2aae829fbe628f138f8629",
+        "raw_transcription": "/ˈɪndɪɡˌəʊ/"
+      }
+    },
+    {
+      "lemma": "intimidate",
+      "dialect": "uk",
+      "before": "/ɪntˈɪmɪdˌeɪt/",
+      "after": "/ɪnˈtɪmɪˌdeɪt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "intimidate",
+        "source_line_number": 30177,
+        "source_line_sha256": "96468cba30d48cc8764c9f3f123e379ad562dda03962d85cadf5a6218b933b04",
+        "raw_transcription": "/ɪntˈɪmɪdˌeɪt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "intimidate",
+        "source_line_number": 30177,
+        "source_line_sha256": "96468cba30d48cc8764c9f3f123e379ad562dda03962d85cadf5a6218b933b04",
+        "raw_transcription": "/ɪntˈɪmɪdˌeɪt/"
+      }
+    },
+    {
+      "lemma": "labyrinth",
+      "dialect": "uk",
+      "before": "/lˈæbəɹˌɪnθ/",
+      "after": "/ˈlæbəˌɹɪnθ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "labyrinth",
+        "source_line_number": 31751,
+        "source_line_sha256": "c0c0ba72cb654011abfce13826f7f5b3cb55f28a4b8c791265257f42639786eb",
+        "raw_transcription": "/lˈæbəɹˌɪnθ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "labyrinth",
+        "source_line_number": 31751,
+        "source_line_sha256": "c0c0ba72cb654011abfce13826f7f5b3cb55f28a4b8c791265257f42639786eb",
+        "raw_transcription": "/lˈæbəɹˌɪnθ/"
+      }
+    },
+    {
+      "lemma": "mammal",
+      "dialect": "uk",
+      "before": "/mˈæməl/",
+      "after": "/ˈmæməl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mammal",
+        "source_line_number": 34096,
+        "source_line_sha256": "639c8d51b61758b1cd86809d1eb4f3414be364d2fc51d30980e35c0412e4d425",
+        "raw_transcription": "/mˈæməl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mammal",
+        "source_line_number": 34096,
+        "source_line_sha256": "639c8d51b61758b1cd86809d1eb4f3414be364d2fc51d30980e35c0412e4d425",
+        "raw_transcription": "/mˈæməl/"
+      }
+    },
+    {
+      "lemma": "muzzle",
+      "dialect": "uk",
+      "before": "/mˈʌzəl/",
+      "after": "/ˈmʌzəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "muzzle",
+        "source_line_number": 37120,
+        "source_line_sha256": "0f6a6ae1e85637876e2560a57ca902934718b69e33ce7d6d3ee75de24f027857",
+        "raw_transcription": "/mˈʌzəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "muzzle",
+        "source_line_number": 37120,
+        "source_line_sha256": "0f6a6ae1e85637876e2560a57ca902934718b69e33ce7d6d3ee75de24f027857",
+        "raw_transcription": "/mˈʌzəl/"
+      }
+    },
+    {
+      "lemma": "overt",
+      "dialect": "uk",
+      "before": "/əʊvˈɜːt/",
+      "after": "/əʊˈvɜːt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "overt",
+        "source_line_number": 39824,
+        "source_line_sha256": "88f4276ac467a64361101df46f5f7542529c3d3a505a840e634f8c3b2ffb8d5c",
+        "raw_transcription": "/əʊvˈɜːt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "overt",
+        "source_line_number": 39824,
+        "source_line_sha256": "88f4276ac467a64361101df46f5f7542529c3d3a505a840e634f8c3b2ffb8d5c",
+        "raw_transcription": "/əʊvˈɜːt/"
+      }
+    },
+    {
+      "lemma": "perjury",
+      "dialect": "uk",
+      "before": "/pˈɜːdʒəɹi/",
+      "after": "/ˈpɜːdʒəɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "perjury",
+        "source_line_number": 41292,
+        "source_line_sha256": "46eee0f48424ab1473c46638befe67f59de8169fad4d54fa6fe5e6b715637426",
+        "raw_transcription": "/pˈɜːdʒəɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "perjury",
+        "source_line_number": 41292,
+        "source_line_sha256": "46eee0f48424ab1473c46638befe67f59de8169fad4d54fa6fe5e6b715637426",
+        "raw_transcription": "/pˈɜːdʒəɹi/"
+      }
+    },
+    {
+      "lemma": "proprietor",
+      "dialect": "uk",
+      "before": "/pɹəpɹˈaɪətɐ/",
+      "after": "/pɹəˈpɹaɪətɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "proprietor",
+        "source_line_number": 44333,
+        "source_line_sha256": "c4c9c8b31de81cdeb97cc5f48f441b30a99322bab4e04e88c55557f1a152344f",
+        "raw_transcription": "/pɹəpɹˈaɪətɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "proprietor",
+        "source_line_number": 44333,
+        "source_line_sha256": "c4c9c8b31de81cdeb97cc5f48f441b30a99322bab4e04e88c55557f1a152344f",
+        "raw_transcription": "/pɹəpɹˈaɪətɐ/"
+      }
+    },
+    {
+      "lemma": "rooster",
+      "dialect": "uk",
+      "before": "/ɹˈuːstɐ/",
+      "after": "/ˈɹuːstɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "rooster",
+        "source_line_number": 48687,
+        "source_line_sha256": "039462ca74f035734b98a9c9eb2c64de19592430abb458f6d73f707467dc25a9",
+        "raw_transcription": "/ɹˈuːstɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "rooster",
+        "source_line_number": 48687,
+        "source_line_sha256": "039462ca74f035734b98a9c9eb2c64de19592430abb458f6d73f707467dc25a9",
+        "raw_transcription": "/ɹˈuːstɐ/"
+      }
+    },
+    {
+      "lemma": "shoreline",
+      "dialect": "uk",
+      "before": "/ʃˈɔːlaɪn/",
+      "after": "/ˈʃɔːlaɪn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "shoreline",
+        "source_line_number": 51420,
+        "source_line_sha256": "d52ef2d580f31e0a69135cdce831bb47898966287ff1fbcb6e51694ef11a07b3",
+        "raw_transcription": "/ʃˈɔːlaɪn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "shoreline",
+        "source_line_number": 51420,
+        "source_line_sha256": "d52ef2d580f31e0a69135cdce831bb47898966287ff1fbcb6e51694ef11a07b3",
+        "raw_transcription": "/ʃˈɔːlaɪn/"
+      }
+    },
+    {
+      "lemma": "silhouette",
+      "dialect": "uk",
+      "before": "/sˌɪlʊwˈɛt/",
+      "after": "/ˌsɪlʊˈwɛt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "silhouette",
+        "source_line_number": 51827,
+        "source_line_sha256": "9dc05e0b31310f98138ba062ac5e5cc1eaf932d1f77d726a0d0d948fbf1c214f",
+        "raw_transcription": "/sˌɪlʊwˈɛt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "silhouette",
+        "source_line_number": 51827,
+        "source_line_sha256": "9dc05e0b31310f98138ba062ac5e5cc1eaf932d1f77d726a0d0d948fbf1c214f",
+        "raw_transcription": "/sˌɪlʊwˈɛt/"
+      }
+    },
+    {
+      "lemma": "slug",
+      "dialect": "uk",
+      "before": "/slˈʌɡ/",
+      "after": "/ˈslʌɡ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "slug",
+        "source_line_number": 52595,
+        "source_line_sha256": "f1c822478875cae92c56fc8b7a527291e47650be2b77746518f4b4a3c07081a8",
+        "raw_transcription": "/slˈʌɡ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "slug",
+        "source_line_number": 52595,
+        "source_line_sha256": "f1c822478875cae92c56fc8b7a527291e47650be2b77746518f4b4a3c07081a8",
+        "raw_transcription": "/slˈʌɡ/"
+      }
+    },
+    {
+      "lemma": "smug",
+      "dialect": "uk",
+      "before": "/smˈʌɡ/",
+      "after": "/ˈsmʌɡ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "smug",
+        "source_line_number": 52791,
+        "source_line_sha256": "da558c8182fe59ff8ba0afc531c3c0b12f6aea0f53c0ff8b185f5a7e79ec88c2",
+        "raw_transcription": "/smˈʌɡ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "smug",
+        "source_line_number": 52791,
+        "source_line_sha256": "da558c8182fe59ff8ba0afc531c3c0b12f6aea0f53c0ff8b185f5a7e79ec88c2",
+        "raw_transcription": "/smˈʌɡ/"
+      }
+    },
+    {
+      "lemma": "soprano",
+      "dialect": "uk",
+      "before": "/səpɹˈɑːnəʊ/",
+      "after": "/səˈpɹɑːnəʊ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "soprano",
+        "source_line_number": 53351,
+        "source_line_sha256": "6dcde317abdcdc98bfddb48de40eb4d0bcac276501316798e7bc9c133fb51ae1",
+        "raw_transcription": "/səpɹˈɑːnəʊ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "soprano",
+        "source_line_number": 53351,
+        "source_line_sha256": "6dcde317abdcdc98bfddb48de40eb4d0bcac276501316798e7bc9c133fb51ae1",
+        "raw_transcription": "/səpɹˈɑːnəʊ/"
+      }
+    },
+    {
+      "lemma": "stagnant",
+      "dialect": "uk",
+      "before": "/stˈæɡnənt/",
+      "after": "/ˈstæɡnənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "stagnant",
+        "source_line_number": 54399,
+        "source_line_sha256": "222719924b402db6bc47f2841bc5d896f1491950b8ce802febd905e6f0c6dce4",
+        "raw_transcription": "/stˈæɡnənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "stagnant",
+        "source_line_number": 54399,
+        "source_line_sha256": "222719924b402db6bc47f2841bc5d896f1491950b8ce802febd905e6f0c6dce4",
+        "raw_transcription": "/stˈæɡnənt/"
+      }
+    },
+    {
+      "lemma": "tendon",
+      "dialect": "uk",
+      "before": "/tˈɛndən/",
+      "after": "/ˈtɛndən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "tendon",
+        "source_line_number": 57576,
+        "source_line_sha256": "32e7b0a1943766e3d870e082398fa8fe3951a3b4a01c1562f5498e65a2b18fb2",
+        "raw_transcription": "/tˈɛndən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "tendon",
+        "source_line_number": 57576,
+        "source_line_sha256": "32e7b0a1943766e3d870e082398fa8fe3951a3b4a01c1562f5498e65a2b18fb2",
+        "raw_transcription": "/tˈɛndən/"
+      }
+    },
+    {
+      "lemma": "urinary",
+      "dialect": "uk",
+      "before": "/jˈɔːɹɪnəɹi/",
+      "after": "/ˈjɔːɹɪnəɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "urinary",
+        "source_line_number": 61925,
+        "source_line_sha256": "732281dfe03e37779a6dba6722ff9cdfd12d8339fd613dd7ee60c625082dd34e",
+        "raw_transcription": "/jˈɔːɹɪnəɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "urinary",
+        "source_line_number": 61925,
+        "source_line_sha256": "732281dfe03e37779a6dba6722ff9cdfd12d8339fd613dd7ee60c625082dd34e",
+        "raw_transcription": "/jˈɔːɹɪnəɹi/"
+      }
+    },
+    {
+      "lemma": "valiant",
+      "dialect": "uk",
+      "before": "/vˈælɪənt/",
+      "after": "/ˈvælɪənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "valiant",
+        "source_line_number": 62084,
+        "source_line_sha256": "2bd5ac73d657d7d0cc328e9ef77c5e7859e552b7ff3f5ab01ce9f56fe0a7155c",
+        "raw_transcription": "/vˈælɪənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "valiant",
+        "source_line_number": 62084,
+        "source_line_sha256": "2bd5ac73d657d7d0cc328e9ef77c5e7859e552b7ff3f5ab01ce9f56fe0a7155c",
+        "raw_transcription": "/vˈælɪənt/"
+      }
+    },
+    {
+      "lemma": "beige",
+      "dialect": "uk",
+      "before": "/bˈeɪʒ/",
+      "after": "/ˈbeɪʒ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "beige",
+        "source_line_number": 4696,
+        "source_line_sha256": "9b8f42143016e67e67ebef77bd8bff1f6cf0b8e49fb68c2a8f3e0a50960bf66a",
+        "raw_transcription": "/bˈeɪʒ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "beige",
+        "source_line_number": 4696,
+        "source_line_sha256": "9b8f42143016e67e67ebef77bd8bff1f6cf0b8e49fb68c2a8f3e0a50960bf66a",
+        "raw_transcription": "/bˈeɪʒ/"
+      }
+    },
+    {
+      "lemma": "blueberry",
+      "dialect": "uk",
+      "before": "/blˈuːbɛɹi/",
+      "after": "/ˈbluːbɛɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "blueberry",
+        "source_line_number": 5778,
+        "source_line_sha256": "02710279701334260523b0859d2daf7a9d64700db34748959edbe670e42b7fda",
+        "raw_transcription": "/blˈuːbɛɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "blueberry",
+        "source_line_number": 5778,
+        "source_line_sha256": "02710279701334260523b0859d2daf7a9d64700db34748959edbe670e42b7fda",
+        "raw_transcription": "/blˈuːbɛɹi/"
+      }
+    },
+    {
+      "lemma": "boar",
+      "dialect": "uk",
+      "before": "/bˈɔː/",
+      "after": "/ˈbɔː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "boar",
+        "source_line_number": 5850,
+        "source_line_sha256": "9d2b8f7b1d771c355d07603d2237bd5ab075a23d269f65f72c7c5542bf65a247",
+        "raw_transcription": "/bˈɔː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "boar",
+        "source_line_number": 5850,
+        "source_line_sha256": "9d2b8f7b1d771c355d07603d2237bd5ab075a23d269f65f72c7c5542bf65a247",
+        "raw_transcription": "/bˈɔː/"
+      }
+    },
+    {
+      "lemma": "bran",
+      "dialect": "uk",
+      "before": "/bɹˈæn/",
+      "after": "/ˈbɹæn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "bran",
+        "source_line_number": 6522,
+        "source_line_sha256": "91456060b64353174549f7e2acde1102a9dc5560818fed5f9bac21b4836618d8",
+        "raw_transcription": "/bɹˈæn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "bran",
+        "source_line_number": 6522,
+        "source_line_sha256": "91456060b64353174549f7e2acde1102a9dc5560818fed5f9bac21b4836618d8",
+        "raw_transcription": "/bɹˈæn/"
+      }
+    },
+    {
+      "lemma": "bulky",
+      "dialect": "uk",
+      "before": "/bˈʌlki/",
+      "after": "/ˈbʌlki/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "bulky",
+        "source_line_number": 7169,
+        "source_line_sha256": "6a02f765d5c48b3cc46d0378f225a3c46dbc3f731f2a15f81dbe78485036736a",
+        "raw_transcription": "/bˈʌlki/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "bulky",
+        "source_line_number": 7169,
+        "source_line_sha256": "6a02f765d5c48b3cc46d0378f225a3c46dbc3f731f2a15f81dbe78485036736a",
+        "raw_transcription": "/bˈʌlki/"
+      }
+    },
+    {
+      "lemma": "coo",
+      "dialect": "uk",
+      "before": "/kˈuː/",
+      "after": "/ˈkuː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "coo",
+        "source_line_number": 12224,
+        "source_line_sha256": "5bb59770d312fe58a61c55b3d0720ccb87259b225971c40d122774a6e3530d2c",
+        "raw_transcription": "/kˈuː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "coo",
+        "source_line_number": 12224,
+        "source_line_sha256": "5bb59770d312fe58a61c55b3d0720ccb87259b225971c40d122774a6e3530d2c",
+        "raw_transcription": "/kˈuː/"
+      }
+    },
+    {
+      "lemma": "descendant",
+      "dialect": "uk",
+      "before": "/dɪsˈɛndənt/",
+      "after": "/dɪˈsɛndənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "descendant",
+        "source_line_number": 15268,
+        "source_line_sha256": "587b3a034e3d35d8059b72120c1380fb10550c95bd49f1de5346ce29977fe29d",
+        "raw_transcription": "/dɪsˈɛndənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "descendant",
+        "source_line_number": 15268,
+        "source_line_sha256": "587b3a034e3d35d8059b72120c1380fb10550c95bd49f1de5346ce29977fe29d",
+        "raw_transcription": "/dɪsˈɛndənt/"
+      }
+    },
+    {
+      "lemma": "disperse",
+      "dialect": "uk",
+      "before": "/dɪspˈɜːs/",
+      "after": "/dɪˈspɜːs/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "disperse",
+        "source_line_number": 16486,
+        "source_line_sha256": "296b4aad04c7f80532bb110758898644600b11889fc669b297b06efc4d505a2e",
+        "raw_transcription": "/dɪspˈɜːs/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "disperse",
+        "source_line_number": 16486,
+        "source_line_sha256": "296b4aad04c7f80532bb110758898644600b11889fc669b297b06efc4d505a2e",
+        "raw_transcription": "/dɪspˈɜːs/"
+      }
+    },
+    {
+      "lemma": "fermentation",
+      "dialect": "uk",
+      "before": "/fɜːmɪntˈeɪʃən/",
+      "after": "/fɜːmɪnˈteɪʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "fermentation",
+        "source_line_number": 21097,
+        "source_line_sha256": "8e02a9105d1337a31457c33dba7f433a03ce5bb7d1b943bbc04104a9005daa0b",
+        "raw_transcription": "/fɜːmɪntˈeɪʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "fermentation",
+        "source_line_number": 21097,
+        "source_line_sha256": "8e02a9105d1337a31457c33dba7f433a03ce5bb7d1b943bbc04104a9005daa0b",
+        "raw_transcription": "/fɜːmɪntˈeɪʃən/"
+      }
+    },
+    {
+      "lemma": "hurtful",
+      "dialect": "uk",
+      "before": "/hˈɜːtfəl/",
+      "after": "/ˈhɜːtfəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "hurtful",
+        "source_line_number": 27921,
+        "source_line_sha256": "4c0ef60e56edf6701830c46f7e8d449e05b86e1b6cf3f5351fd489aefc2bfe52",
+        "raw_transcription": "/hˈɜːtfəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "hurtful",
+        "source_line_number": 27921,
+        "source_line_sha256": "4c0ef60e56edf6701830c46f7e8d449e05b86e1b6cf3f5351fd489aefc2bfe52",
+        "raw_transcription": "/hˈɜːtfəl/"
+      }
+    },
+    {
+      "lemma": "inaccessible",
+      "dialect": "uk",
+      "before": "/ɪnɐksˈɛsəbəl/",
+      "after": "/ɪnɐkˈsɛsəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "inaccessible",
+        "source_line_number": 28782,
+        "source_line_sha256": "abd8d99d15c16746fa3c8224bef796df7246342919342bcda36277c734229b27",
+        "raw_transcription": "/ɪnɐksˈɛsəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "inaccessible",
+        "source_line_number": 28782,
+        "source_line_sha256": "abd8d99d15c16746fa3c8224bef796df7246342919342bcda36277c734229b27",
+        "raw_transcription": "/ɪnɐksˈɛsəbəl/"
+      }
+    },
+    {
+      "lemma": "inferno",
+      "dialect": "uk",
+      "before": "/ɪnfˈɜːnəʊ/",
+      "after": "/ɪnˈfɜːnəʊ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "inferno",
+        "source_line_number": 29297,
+        "source_line_sha256": "186155229e9486512c94637e34de8110ba5ea20f62677510d352b9ce232cc032",
+        "raw_transcription": "/ɪnfˈɜːnəʊ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "inferno",
+        "source_line_number": 29297,
+        "source_line_sha256": "186155229e9486512c94637e34de8110ba5ea20f62677510d352b9ce232cc032",
+        "raw_transcription": "/ɪnfˈɜːnəʊ/"
+      }
+    },
+    {
+      "lemma": "leafy",
+      "dialect": "uk",
+      "before": "/lˈiːfi/",
+      "after": "/ˈliːfi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "leafy",
+        "source_line_number": 32268,
+        "source_line_sha256": "d1cfe0998378707d2c05aa8f9a604296aff979f428c102d850d0ccb832760538",
+        "raw_transcription": "/lˈiːfi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "leafy",
+        "source_line_number": 32268,
+        "source_line_sha256": "d1cfe0998378707d2c05aa8f9a604296aff979f428c102d850d0ccb832760538",
+        "raw_transcription": "/lˈiːfi/"
+      }
+    },
+    {
+      "lemma": "loo",
+      "dialect": "uk",
+      "before": "/lˈuː/",
+      "after": "/ˈluː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "loo",
+        "source_line_number": 33340,
+        "source_line_sha256": "78d56b4df591d6dcc9d1d1e0a9c4d881204a942dcf4b9b2fccba2adbe2015bea",
+        "raw_transcription": "/lˈuː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "loo",
+        "source_line_number": 33340,
+        "source_line_sha256": "78d56b4df591d6dcc9d1d1e0a9c4d881204a942dcf4b9b2fccba2adbe2015bea",
+        "raw_transcription": "/lˈuː/"
+      }
+    },
+    {
+      "lemma": "omission",
+      "dialect": "uk",
+      "before": "/əʊmˈɪʃən/",
+      "after": "/əʊˈmɪʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "omission",
+        "source_line_number": 38775,
+        "source_line_sha256": "1fa054c76855f4ce63c1a292e6cc13874a94058d94dab722093862c572c41cd0",
+        "raw_transcription": "/əʊmˈɪʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "omission",
+        "source_line_number": 38775,
+        "source_line_sha256": "1fa054c76855f4ce63c1a292e6cc13874a94058d94dab722093862c572c41cd0",
+        "raw_transcription": "/əʊmˈɪʃən/"
+      }
+    },
+    {
+      "lemma": "peat",
+      "dialect": "uk",
+      "before": "/pˈiːt/",
+      "after": "/ˈpiːt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "peat",
+        "source_line_number": 40875,
+        "source_line_sha256": "ef2b8cb875e532d0e0948806c6c982c377b0acd40832b10a74a5f071b3f0dfc3",
+        "raw_transcription": "/pˈiːt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "peat",
+        "source_line_number": 40875,
+        "source_line_sha256": "ef2b8cb875e532d0e0948806c6c982c377b0acd40832b10a74a5f071b3f0dfc3",
+        "raw_transcription": "/pˈiːt/"
+      }
+    },
+    {
+      "lemma": "periphery",
+      "dialect": "uk",
+      "before": "/pəɹˈɪfəɹi/",
+      "after": "/pəˈɹɪfəɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "periphery",
+        "source_line_number": 41268,
+        "source_line_sha256": "f6e064591e66a8276f076998768105e3ddb21240d4af7e01d2fa85c68bd1db7d",
+        "raw_transcription": "/pəɹˈɪfəɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "periphery",
+        "source_line_number": 41268,
+        "source_line_sha256": "f6e064591e66a8276f076998768105e3ddb21240d4af7e01d2fa85c68bd1db7d",
+        "raw_transcription": "/pəɹˈɪfəɹi/"
+      }
+    },
+    {
+      "lemma": "remnant",
+      "dialect": "uk",
+      "before": "/ɹˈɛmnənt/",
+      "after": "/ˈɹɛmnənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "remnant",
+        "source_line_number": 47193,
+        "source_line_sha256": "b4aa36a4d76063cdaa9e1b2cd9674e7cb024ada935d8abafb9153bf59429fa67",
+        "raw_transcription": "/ɹˈɛmnənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "remnant",
+        "source_line_number": 47193,
+        "source_line_sha256": "b4aa36a4d76063cdaa9e1b2cd9674e7cb024ada935d8abafb9153bf59429fa67",
+        "raw_transcription": "/ɹˈɛmnənt/"
+      }
+    },
+    {
+      "lemma": "toxin",
+      "dialect": "uk",
+      "before": "/tˈɒksɪn/",
+      "after": "/ˈtɒksɪn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "toxin",
+        "source_line_number": 58961,
+        "source_line_sha256": "f0d34a0a64d39a0c744bca4e284b3e3d8d07d01eab4f5c0ace4ca3b5edfc5b91",
+        "raw_transcription": "/tˈɒksɪn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "toxin",
+        "source_line_number": 58961,
+        "source_line_sha256": "f0d34a0a64d39a0c744bca4e284b3e3d8d07d01eab4f5c0ace4ca3b5edfc5b91",
+        "raw_transcription": "/tˈɒksɪn/"
+      }
+    },
+    {
+      "lemma": "typo",
+      "dialect": "uk",
+      "before": "/tˈaɪpəʊ/",
+      "after": "/ˈtaɪpəʊ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "typo",
+        "source_line_number": 60188,
+        "source_line_sha256": "5a92cdce81e60caf654e85ab985575b4b66f68be9bcbe24b156a53eedb4a26b5",
+        "raw_transcription": "/tˈaɪpəʊ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "typo",
+        "source_line_number": 60188,
+        "source_line_sha256": "5a92cdce81e60caf654e85ab985575b4b66f68be9bcbe24b156a53eedb4a26b5",
+        "raw_transcription": "/tˈaɪpəʊ/"
+      }
+    },
+    {
+      "lemma": "winery",
+      "dialect": "uk",
+      "before": "/wˈaɪnəɹi/",
+      "after": "/ˈwaɪnəɹi/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "winery",
+        "source_line_number": 64192,
+        "source_line_sha256": "866bc29dbc294d37b0e5e58642e7c7eb7494683a7f1d1c27a59086f8224789bc",
+        "raw_transcription": "/wˈaɪnəɹi/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "winery",
+        "source_line_number": 64192,
+        "source_line_sha256": "866bc29dbc294d37b0e5e58642e7c7eb7494683a7f1d1c27a59086f8224789bc",
+        "raw_transcription": "/wˈaɪnəɹi/"
+      }
+    },
+    {
+      "lemma": "writ",
+      "dialect": "uk",
+      "before": "/ɹˈɪt/",
+      "after": "/ˈɹɪt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "writ",
+        "source_line_number": 64742,
+        "source_line_sha256": "8bd624ae8231c28e9fa232d9d5f56127869359dff61b2127595265c6017aa7b6",
+        "raw_transcription": "/ɹˈɪt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "writ",
+        "source_line_number": 64742,
+        "source_line_sha256": "8bd624ae8231c28e9fa232d9d5f56127869359dff61b2127595265c6017aa7b6",
+        "raw_transcription": "/ɹˈɪt/"
+      }
+    },
+    {
+      "lemma": "zipper",
+      "dialect": "uk",
+      "before": "/zˈɪpɐ/",
+      "after": "/ˈzɪpɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "zipper",
+        "source_line_number": 65068,
+        "source_line_sha256": "55012c594524bc10daa9e689c60f83644ffb85400e193ca062869701518cb5c3",
+        "raw_transcription": "/zˈɪpɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "zipper",
+        "source_line_number": 65068,
+        "source_line_sha256": "55012c594524bc10daa9e689c60f83644ffb85400e193ca062869701518cb5c3",
+        "raw_transcription": "/zˈɪpɐ/"
+      }
+    },
+    {
+      "lemma": "ascertain",
+      "dialect": "uk",
+      "before": "/ˌæsətˈeɪn/",
+      "after": "/ˌæsəˈteɪn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "ascertain",
+        "source_line_number": 2811,
+        "source_line_sha256": "45edf10efad0258a66b0cd1f2238aa056e4b9b3af1a0c0d93e34929c8a43f93f",
+        "raw_transcription": "/ˌæsətˈeɪn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "ascertain",
+        "source_line_number": 2811,
+        "source_line_sha256": "45edf10efad0258a66b0cd1f2238aa056e4b9b3af1a0c0d93e34929c8a43f93f",
+        "raw_transcription": "/ˌæsətˈeɪn/"
+      }
+    },
+    {
+      "lemma": "believable",
+      "dialect": "uk",
+      "before": "/bɪlˈiːvəbəl/",
+      "after": "/bɪˈliːvəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "believable",
+        "source_line_number": 4725,
+        "source_line_sha256": "040d3fd60f19cd34d0f24a1f9e45bedad4b11a06e2b37ccfee1238ae8aaff7e9",
+        "raw_transcription": "/bɪlˈiːvəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "believable",
+        "source_line_number": 4725,
+        "source_line_sha256": "040d3fd60f19cd34d0f24a1f9e45bedad4b11a06e2b37ccfee1238ae8aaff7e9",
+        "raw_transcription": "/bɪlˈiːvəbəl/"
+      }
+    },
+    {
+      "lemma": "collide",
+      "dialect": "uk",
+      "before": "/kəlˈaɪd/",
+      "after": "/kəˈlaɪd/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "collide",
+        "source_line_number": 10770,
+        "source_line_sha256": "32851ea8347578302f5dcc111b609ce16ef74a1acb446ca391a7d8842ba23a5a",
+        "raw_transcription": "/kəlˈaɪd/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "collide",
+        "source_line_number": 10770,
+        "source_line_sha256": "32851ea8347578302f5dcc111b609ce16ef74a1acb446ca391a7d8842ba23a5a",
+        "raw_transcription": "/kəlˈaɪd/"
+      }
+    },
+    {
+      "lemma": "compulsive",
+      "dialect": "uk",
+      "before": "/kəmpˈʌlsɪv/",
+      "after": "/kəmˈpʌlsɪv/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "compulsive",
+        "source_line_number": 11303,
+        "source_line_sha256": "d4e5c3036c05ee5eb2a8d45bdc2e5453cbc590676cbcaad0d00d86d1c3120124",
+        "raw_transcription": "/kəmpˈʌlsɪv/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "compulsive",
+        "source_line_number": 11303,
+        "source_line_sha256": "d4e5c3036c05ee5eb2a8d45bdc2e5453cbc590676cbcaad0d00d86d1c3120124",
+        "raw_transcription": "/kəmpˈʌlsɪv/"
+      }
+    },
+    {
+      "lemma": "crumble",
+      "dialect": "uk",
+      "before": "/kɹˈʌmbəl/",
+      "after": "/ˈkɹʌmbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "crumble",
+        "source_line_number": 13437,
+        "source_line_sha256": "5729cc8d2ced1be53ff31e8efa089b15d1319846d9c034190cefc978ed660070",
+        "raw_transcription": "/kɹˈʌmbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "crumble",
+        "source_line_number": 13437,
+        "source_line_sha256": "5729cc8d2ced1be53ff31e8efa089b15d1319846d9c034190cefc978ed660070",
+        "raw_transcription": "/kɹˈʌmbəl/"
+      }
+    },
+    {
+      "lemma": "doodle",
+      "dialect": "uk",
+      "before": "/dˈuːdəl/",
+      "after": "/ˈduːdəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "doodle",
+        "source_line_number": 17063,
+        "source_line_sha256": "ae73da1e4a950824066ab494b2a490ef21f56b3d8fb5f7a87026606573471e4a",
+        "raw_transcription": "/dˈuːdəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "doodle",
+        "source_line_number": 17063,
+        "source_line_sha256": "ae73da1e4a950824066ab494b2a490ef21f56b3d8fb5f7a87026606573471e4a",
+        "raw_transcription": "/dˈuːdəl/"
+      }
+    },
+    {
+      "lemma": "dossier",
+      "dialect": "uk",
+      "before": "/dˈɒsɪˌeɪ/",
+      "after": "/ˈdɒsɪˌeɪ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "dossier",
+        "source_line_number": 17144,
+        "source_line_sha256": "d063b1d9a991d9c46e750aa65bc1c32729a79966e2a0d388aef2f5e55ec2b6f8",
+        "raw_transcription": "/dˈɒsɪˌeɪ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "dossier",
+        "source_line_number": 17144,
+        "source_line_sha256": "d063b1d9a991d9c46e750aa65bc1c32729a79966e2a0d388aef2f5e55ec2b6f8",
+        "raw_transcription": "/dˈɒsɪˌeɪ/"
+      }
+    },
+    {
+      "lemma": "extortion",
+      "dialect": "uk",
+      "before": "/ɛkstˈɔːʃən/",
+      "after": "/ɛkˈstɔːʃən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "extortion",
+        "source_line_number": 20335,
+        "source_line_sha256": "21933371d2a8f5a413a618663589ed474db2237f6b912078e15707807dd5a54d",
+        "raw_transcription": "/ɛkstˈɔːʃən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "extortion",
+        "source_line_number": 20335,
+        "source_line_sha256": "21933371d2a8f5a413a618663589ed474db2237f6b912078e15707807dd5a54d",
+        "raw_transcription": "/ɛkstˈɔːʃən/"
+      }
+    },
+    {
+      "lemma": "husky",
+      "dialect": "uk",
+      "before": "/hˈʌski/",
+      "after": "/ˈhʌski/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "husky",
+        "source_line_number": 27947,
+        "source_line_sha256": "b11eb40993eb918a15a385165366738f4c07bd1a49cb1b71bf18cb2a6ec3c6c1",
+        "raw_transcription": "/hˈʌski/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "husky",
+        "source_line_number": 27947,
+        "source_line_sha256": "b11eb40993eb918a15a385165366738f4c07bd1a49cb1b71bf18cb2a6ec3c6c1",
+        "raw_transcription": "/hˈʌski/"
+      }
+    },
+    {
+      "lemma": "infusion",
+      "dialect": "uk",
+      "before": "/ɪnfjˈuːʒən/",
+      "after": "/ɪnˈfjuːʒən/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "infusion",
+        "source_line_number": 29426,
+        "source_line_sha256": "4da96f00d2f7205ba1b97656c3e7ef11673613f863dbe9035193b00366b5e7a3",
+        "raw_transcription": "/ɪnfjˈuːʒən/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "infusion",
+        "source_line_number": 29426,
+        "source_line_sha256": "4da96f00d2f7205ba1b97656c3e7ef11673613f863dbe9035193b00366b5e7a3",
+        "raw_transcription": "/ɪnfjˈuːʒən/"
+      }
+    },
+    {
+      "lemma": "keyword",
+      "dialect": "uk",
+      "before": "/kˈiːwɜːd/",
+      "after": "/ˈkiːwɜːd/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "keyword",
+        "source_line_number": 31329,
+        "source_line_sha256": "fe283a554eb3eb0be87bdc1a1a6dfc5a0d09e450072e59310cacdd0fdb9b1950",
+        "raw_transcription": "/kˈiːwɜːd/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "keyword",
+        "source_line_number": 31329,
+        "source_line_sha256": "fe283a554eb3eb0be87bdc1a1a6dfc5a0d09e450072e59310cacdd0fdb9b1950",
+        "raw_transcription": "/kˈiːwɜːd/"
+      }
+    },
+    {
+      "lemma": "lipid",
+      "dialect": "uk",
+      "before": "/lˈɪpɪd/",
+      "after": "/ˈlɪpɪd/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "lipid",
+        "source_line_number": 32951,
+        "source_line_sha256": "03405a6403d45f9f738c19955efd023015cf41aa8b2201dd48213e4a8e7e2ebc",
+        "raw_transcription": "/lˈɪpɪd/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "lipid",
+        "source_line_number": 32951,
+        "source_line_sha256": "03405a6403d45f9f738c19955efd023015cf41aa8b2201dd48213e4a8e7e2ebc",
+        "raw_transcription": "/lˈɪpɪd/"
+      }
+    },
+    {
+      "lemma": "mahogany",
+      "dialect": "uk",
+      "before": "/məhˈɒɡəni/",
+      "after": "/məˈhɒɡəni/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mahogany",
+        "source_line_number": 33927,
+        "source_line_sha256": "c96f8ddd8e0add237e27c61cd820326521477b55e9a98e30e05f318776f46494",
+        "raw_transcription": "/məhˈɒɡəni/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mahogany",
+        "source_line_number": 33927,
+        "source_line_sha256": "c96f8ddd8e0add237e27c61cd820326521477b55e9a98e30e05f318776f46494",
+        "raw_transcription": "/məhˈɒɡəni/"
+      }
+    },
+    {
+      "lemma": "mediator",
+      "dialect": "uk",
+      "before": "/mˈiːdɪˌeɪtɐ/",
+      "after": "/ˈmiːdɪˌeɪtɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mediator",
+        "source_line_number": 34887,
+        "source_line_sha256": "1ce7c21c03aecfad51b4d5cf98dc6d7e84085e0c622129fe01df7282ccfad3ec",
+        "raw_transcription": "/mˈiːdɪˌeɪtɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "mediator",
+        "source_line_number": 34887,
+        "source_line_sha256": "1ce7c21c03aecfad51b4d5cf98dc6d7e84085e0c622129fe01df7282ccfad3ec",
+        "raw_transcription": "/mˈiːdɪˌeɪtɐ/"
+      }
+    },
+    {
+      "lemma": "navigator",
+      "dialect": "uk",
+      "before": "/nˈævɪɡˌeɪtɐ/",
+      "after": "/ˈnævɪˌɡeɪtɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "navigator",
+        "source_line_number": 37402,
+        "source_line_sha256": "2a3606c2b648fdea29c6b208cf802b315481b7d8d0d51ae6d9f9a751ee2e559c",
+        "raw_transcription": "/nˈævɪɡˌeɪtɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "navigator",
+        "source_line_number": 37402,
+        "source_line_sha256": "2a3606c2b648fdea29c6b208cf802b315481b7d8d0d51ae6d9f9a751ee2e559c",
+        "raw_transcription": "/nˈævɪɡˌeɪtɐ/"
+      }
+    },
+    {
+      "lemma": "removable",
+      "dialect": "uk",
+      "before": "/ɹɪmˈuːvəbəl/",
+      "after": "/ɹɪˈmuːvəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "removable",
+        "source_line_number": 47223,
+        "source_line_sha256": "bde78bab83378135e9b34c7942363e3457f93f0cbf66175ada5def65c8498079",
+        "raw_transcription": "/ɹɪmˈuːvəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "removable",
+        "source_line_number": 47223,
+        "source_line_sha256": "bde78bab83378135e9b34c7942363e3457f93f0cbf66175ada5def65c8498079",
+        "raw_transcription": "/ɹɪmˈuːvəbəl/"
+      }
+    },
+    {
+      "lemma": "sequential",
+      "dialect": "uk",
+      "before": "/siːkwˈɛnʃəl/",
+      "after": "/siːˈkwɛnʃəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sequential",
+        "source_line_number": 50754,
+        "source_line_sha256": "7bc872baff77a2d5981b7d9faca927093284c0c5489257e37698bbca059a7633",
+        "raw_transcription": "/siːkwˈɛnʃəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sequential",
+        "source_line_number": 50754,
+        "source_line_sha256": "7bc872baff77a2d5981b7d9faca927093284c0c5489257e37698bbca059a7633",
+        "raw_transcription": "/siːkwˈɛnʃəl/"
+      }
+    },
+    {
+      "lemma": "sporadic",
+      "dialect": "uk",
+      "before": "/spɔːɹˈædɪk/",
+      "after": "/spɔːˈɹædɪk/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sporadic",
+        "source_line_number": 54048,
+        "source_line_sha256": "e0fb4baa1aabe9ba9271b4d3603d3b58935029ab7887352213420baa8489b6b0",
+        "raw_transcription": "/spɔːɹˈædɪk/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "sporadic",
+        "source_line_number": 54048,
+        "source_line_sha256": "e0fb4baa1aabe9ba9271b4d3603d3b58935029ab7887352213420baa8489b6b0",
+        "raw_transcription": "/spɔːɹˈædɪk/"
+      }
+    },
+    {
+      "lemma": "tofu",
+      "dialect": "uk",
+      "before": "/tˈəʊfuː/",
+      "after": "/ˈtəʊfuː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "tofu",
+        "source_line_number": 58566,
+        "source_line_sha256": "e46a0469df97b616ef75229cab4fd5346788b72e88513f56bbbc3b4b35121ffd",
+        "raw_transcription": "/tˈəʊfuː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "tofu",
+        "source_line_number": 58566,
+        "source_line_sha256": "e46a0469df97b616ef75229cab4fd5346788b72e88513f56bbbc3b4b35121ffd",
+        "raw_transcription": "/tˈəʊfuː/"
+      }
+    },
+    {
+      "lemma": "undue",
+      "dialect": "uk",
+      "before": "/ʌndjˈuː/",
+      "after": "/ʌnˈdjuː/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "undue",
+        "source_line_number": 60844,
+        "source_line_sha256": "fa92df69da82d16fe198a7ede107d19c306938023b4d9f8f295f5d54d1c6d14b",
+        "raw_transcription": "/ʌndjˈuː/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "undue",
+        "source_line_number": 60844,
+        "source_line_sha256": "fa92df69da82d16fe198a7ede107d19c306938023b4d9f8f295f5d54d1c6d14b",
+        "raw_transcription": "/ʌndjˈuː/"
+      }
+    },
+    {
+      "lemma": "wacky",
+      "dialect": "uk",
+      "before": "/wˈæki/",
+      "after": "/ˈwæki/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wacky",
+        "source_line_number": 62951,
+        "source_line_sha256": "9a1c7199a659138b7aba63d1c004797de6706b4fa42debe1f7052dd00cf482fa",
+        "raw_transcription": "/wˈæki/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wacky",
+        "source_line_number": 62951,
+        "source_line_sha256": "9a1c7199a659138b7aba63d1c004797de6706b4fa42debe1f7052dd00cf482fa",
+        "raw_transcription": "/wˈæki/"
+      }
+    },
+    {
+      "lemma": "wearable",
+      "dialect": "uk",
+      "before": "/wˈeəɹəbəl/",
+      "after": "/ˈweəɹəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wearable",
+        "source_line_number": 63453,
+        "source_line_sha256": "0b912bbf499509ad88315facd7e07251c551a95760269ee5eef88268dc4e781f",
+        "raw_transcription": "/wˈeəɹəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wearable",
+        "source_line_number": 63453,
+        "source_line_sha256": "0b912bbf499509ad88315facd7e07251c551a95760269ee5eef88268dc4e781f",
+        "raw_transcription": "/wˈeəɹəbəl/"
+      }
+    },
+    {
+      "lemma": "wreckage",
+      "dialect": "uk",
+      "before": "/ɹˈɛkɪdʒ/",
+      "after": "/ˈɹɛkɪdʒ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wreckage",
+        "source_line_number": 64674,
+        "source_line_sha256": "5eff066b921b024b62bc8aa16526ad8818ff1ac53e7b4f98ebc8c528bfa5532f",
+        "raw_transcription": "/ɹˈɛkɪdʒ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "wreckage",
+        "source_line_number": 64674,
+        "source_line_sha256": "5eff066b921b024b62bc8aa16526ad8818ff1ac53e7b4f98ebc8c528bfa5532f",
+        "raw_transcription": "/ɹˈɛkɪdʒ/"
+      }
+    },
+    {
+      "lemma": "bedrock",
+      "dialect": "uk",
+      "before": "/bˈɛdɹɒk/",
+      "after": "/ˈbɛdɹɒk/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "bedrock",
+        "source_line_number": 4534,
+        "source_line_sha256": "2c227be13b3d88c5b07d3c4b5ad8fa09549b3920c0241a153ff661db261afd80",
+        "raw_transcription": "/bˈɛdɹɒk/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "bedrock",
+        "source_line_number": 4534,
+        "source_line_sha256": "2c227be13b3d88c5b07d3c4b5ad8fa09549b3920c0241a153ff661db261afd80",
+        "raw_transcription": "/bˈɛdɹɒk/"
+      }
+    },
+    {
+      "lemma": "boardwalk",
+      "dialect": "uk",
+      "before": "/bˈɔːdwɔːk/",
+      "after": "/ˈbɔːdwɔːk/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "boardwalk",
+        "source_line_number": 5860,
+        "source_line_sha256": "c4b1769f1e298038803173b25205f18bdb8154f24fba3574f7e94789fd3c6f6e",
+        "raw_transcription": "/bˈɔːdwɔːk/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "boardwalk",
+        "source_line_number": 5860,
+        "source_line_sha256": "c4b1769f1e298038803173b25205f18bdb8154f24fba3574f7e94789fd3c6f6e",
+        "raw_transcription": "/bˈɔːdwɔːk/"
+      }
+    },
+    {
+      "lemma": "conveyor",
+      "dialect": "uk",
+      "before": "/kənvˈeɪɐ/",
+      "after": "/kənˈveɪɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "conveyor",
+        "source_line_number": 12179,
+        "source_line_sha256": "8eb1fff2dd16b544d708beec82be2d5d0c5945dcef89009e6709537f0a23f746",
+        "raw_transcription": "/kənvˈeɪɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "conveyor",
+        "source_line_number": 12179,
+        "source_line_sha256": "8eb1fff2dd16b544d708beec82be2d5d0c5945dcef89009e6709537f0a23f746",
+        "raw_transcription": "/kənvˈeɪɐ/"
+      }
+    },
+    {
+      "lemma": "defunct",
+      "dialect": "uk",
+      "before": "/dɪfˈʌŋkt/",
+      "after": "/dɪˈfʌŋkt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "defunct",
+        "source_line_number": 14736,
+        "source_line_sha256": "173ed26b3a747c13bc5c30f07bcab07305c0602cdafab78fb15b1470729f4202",
+        "raw_transcription": "/dɪfˈʌŋkt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "defunct",
+        "source_line_number": 14736,
+        "source_line_sha256": "173ed26b3a747c13bc5c30f07bcab07305c0602cdafab78fb15b1470729f4202",
+        "raw_transcription": "/dɪfˈʌŋkt/"
+      }
+    },
+    {
+      "lemma": "dune",
+      "dialect": "uk",
+      "before": "/djˈuːn/",
+      "after": "/ˈdjuːn/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "dune",
+        "source_line_number": 17749,
+        "source_line_sha256": "02a0e9798b190a107964e32c1c6b2acd6ad3ca9d4032eb3138cb53307039af22",
+        "raw_transcription": "/djˈuːn/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "dune",
+        "source_line_number": 17749,
+        "source_line_sha256": "02a0e9798b190a107964e32c1c6b2acd6ad3ca9d4032eb3138cb53307039af22",
+        "raw_transcription": "/djˈuːn/"
+      }
+    },
+    {
+      "lemma": "fray",
+      "dialect": "uk",
+      "before": "/fɹˈeɪ/",
+      "after": "/ˈfɹeɪ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "fray",
+        "source_line_number": 22848,
+        "source_line_sha256": "61c07a4a25c1b5e0ebb8b8fafe552ff862fe4c8f257b31a592e2d87d9428407e",
+        "raw_transcription": "/fɹˈeɪ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "fray",
+        "source_line_number": 22848,
+        "source_line_sha256": "61c07a4a25c1b5e0ebb8b8fafe552ff862fe4c8f257b31a592e2d87d9428407e",
+        "raw_transcription": "/fɹˈeɪ/"
+      }
+    },
+    {
+      "lemma": "goldfish",
+      "dialect": "uk",
+      "before": "/ɡˈəʊldfɪʃ/",
+      "after": "/ˈɡəʊldfɪʃ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "goldfish",
+        "source_line_number": 24613,
+        "source_line_sha256": "7249ea5043d16b2021e2f371fb1baee5ff8266567941cc06d60d8ca7d600c906",
+        "raw_transcription": "/ɡˈəʊldfɪʃ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "goldfish",
+        "source_line_number": 24613,
+        "source_line_sha256": "7249ea5043d16b2021e2f371fb1baee5ff8266567941cc06d60d8ca7d600c906",
+        "raw_transcription": "/ɡˈəʊldfɪʃ/"
+      }
+    },
+    {
+      "lemma": "horrid",
+      "dialect": "uk",
+      "before": "/hˈɒɹɪd/",
+      "after": "/ˈhɒɹɪd/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "horrid",
+        "source_line_number": 27503,
+        "source_line_sha256": "99ed9bbc02ccc5e8f41b7c23b716700387d0848e3ca244a8141fef31d8c7baa6",
+        "raw_transcription": "/hˈɒɹɪd/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "horrid",
+        "source_line_number": 27503,
+        "source_line_sha256": "99ed9bbc02ccc5e8f41b7c23b716700387d0848e3ca244a8141fef31d8c7baa6",
+        "raw_transcription": "/hˈɒɹɪd/"
+      }
+    },
+    {
+      "lemma": "interchangeable",
+      "dialect": "uk",
+      "before": "/ˌɪntətʃˈeɪndʒəbəl/",
+      "after": "/ˌɪntəˈtʃeɪndʒəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "interchangeable",
+        "source_line_number": 29958,
+        "source_line_sha256": "b04ff197f439dc2b6a773065073c9b1fc97ed53c69d82c469f454e914ffeb1ad",
+        "raw_transcription": "/ˌɪntətʃˈeɪndʒəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "interchangeable",
+        "source_line_number": 29958,
+        "source_line_sha256": "b04ff197f439dc2b6a773065073c9b1fc97ed53c69d82c469f454e914ffeb1ad",
+        "raw_transcription": "/ˌɪntətʃˈeɪndʒəbəl/"
+      }
+    },
+    {
+      "lemma": "irreversible",
+      "dialect": "uk",
+      "before": "/ɪɹɪvˈɜːsəbəl/",
+      "after": "/ɪɹɪˈvɜːsəbəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "irreversible",
+        "source_line_number": 30473,
+        "source_line_sha256": "de62a8e9f50937b3858fd1cc507dab4ccd7e1fe0555f88d6add4824f774e6523",
+        "raw_transcription": "/ɪɹɪvˈɜːsəbəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "irreversible",
+        "source_line_number": 30473,
+        "source_line_sha256": "de62a8e9f50937b3858fd1cc507dab4ccd7e1fe0555f88d6add4824f774e6523",
+        "raw_transcription": "/ɪɹɪvˈɜːsəbəl/"
+      }
+    },
+    {
+      "lemma": "predominant",
+      "dialect": "uk",
+      "before": "/pɹɪdˈɒmɪnənt/",
+      "after": "/pɹɪˈdɒmɪnənt/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "predominant",
+        "source_line_number": 43493,
+        "source_line_sha256": "573bf987649756f93feb3ecde97ed11e4d61e4fee976e711ef2a7c0e744c92a7",
+        "raw_transcription": "/pɹɪdˈɒmɪnənt/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "predominant",
+        "source_line_number": 43493,
+        "source_line_sha256": "573bf987649756f93feb3ecde97ed11e4d61e4fee976e711ef2a7c0e744c92a7",
+        "raw_transcription": "/pɹɪdˈɒmɪnənt/"
+      }
+    },
+    {
+      "lemma": "recital",
+      "dialect": "uk",
+      "before": "/ɹɪsˈaɪtəl/",
+      "after": "/ɹɪˈsaɪtəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "recital",
+        "source_line_number": 46193,
+        "source_line_sha256": "1a25baab69b64a67a843dede43c712f1e37e80cb185320aded0d620ebb4c00f8",
+        "raw_transcription": "/ɹɪsˈaɪtəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "recital",
+        "source_line_number": 46193,
+        "source_line_sha256": "1a25baab69b64a67a843dede43c712f1e37e80cb185320aded0d620ebb4c00f8",
+        "raw_transcription": "/ɹɪsˈaɪtəl/"
+      }
+    },
+    {
+      "lemma": "splinter",
+      "dialect": "uk",
+      "before": "/splˈɪntɐ/",
+      "after": "/ˈsplɪntɐ/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "splinter",
+        "source_line_number": 53952,
+        "source_line_sha256": "6f81197a311f623791f4732246c058430032e60f1cf39ceb98871abb67782e83",
+        "raw_transcription": "/splˈɪntɐ/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "splinter",
+        "source_line_number": 53952,
+        "source_line_sha256": "6f81197a311f623791f4732246c058430032e60f1cf39ceb98871abb67782e83",
+        "raw_transcription": "/splˈɪntɐ/"
+      }
+    },
+    {
+      "lemma": "symmetrical",
+      "dialect": "uk",
+      "before": "/sɪmˈɛtɹɪkəl/",
+      "after": "/sɪˈmɛtɹɪkəl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "symmetrical",
+        "source_line_number": 56692,
+        "source_line_sha256": "77cb7ab9d650b23f48b0e9ea1bb5b3a31efe5ad711ec79a093b2139ca3649ed3",
+        "raw_transcription": "/sɪmˈɛtɹɪkəl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "symmetrical",
+        "source_line_number": 56692,
+        "source_line_sha256": "77cb7ab9d650b23f48b0e9ea1bb5b3a31efe5ad711ec79a093b2139ca3649ed3",
+        "raw_transcription": "/sɪmˈɛtɹɪkəl/"
+      }
+    },
+    {
+      "lemma": "zeal",
+      "dialect": "uk",
+      "before": "/zˈiːl/",
+      "after": "/ˈziːl/",
+      "kind": "stress-notation",
+      "note": "Stress mark before syllable onset; source phonemes and stressed vowel unchanged.",
+      "receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "zeal",
+        "source_line_number": 65018,
+        "source_line_sha256": "b4f0d9ed1e9f987e315d10bf4938433689ce15ee01dc467f8ce1790f5ddbe1e8",
+        "raw_transcription": "/zˈiːl/"
+      },
+      "original_raw_receipt": {
+        "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "source_spelling": "zeal",
+        "source_line_number": 65018,
+        "source_line_sha256": "b4f0d9ed1e9f987e315d10bf4938433689ce15ee01dc467f8ce1790f5ddbe1e8",
+        "raw_transcription": "/zˈiːl/"
+      }
+    }
+  ],
+  "residual_limitations": [
+    {
+      "lemma": "gastric",
+      "status": "retained",
+      "note": "Existing /ˈɡæs.trɪk/ uses prior indexed Cambridge editorial corroboration; local Kaikki IPA is US-tagged only. No fresh UK-labelled receipt."
+    },
+    {
+      "lemma": "saline",
+      "status": "US retained",
+      "note": "Source US variant retained; UK exact tagged form selected."
+    }
+  ],
+  "scope": "Stress notation changes preserve source phonemes and stressed vowel. Competing lexical pronunciations and CEFR estimates are not independently validated. No DB or seed."
+}

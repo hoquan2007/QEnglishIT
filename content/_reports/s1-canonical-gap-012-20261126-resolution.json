@@ -1,0 +1,273 @@
+{
+  "status": "strict_local_pass",
+  "scope": "Gap012 authoring + supplemental CEFR investigation, no live DB or seed.",
+  "counts": {
+    "new_words": 22,
+    "exact_cefrj_pos_level": {
+      "A1": 0,
+      "A2": 0,
+      "B1": 3,
+      "B2": 19
+    },
+    "original_bilingual_pairs": 44,
+    "dialect_ipa_observations": {
+      "total": 44,
+      "pinned_wiktionary": 2,
+      "cambridge_indexed_text": 42
+    },
+    "estimated_cefr_or_ipa": 0,
+    "human_reviewed": 0,
+    "expanded_before": 10643,
+    "expanded_after": 10665,
+    "remaining_absent_exact_before": {
+      "A1": 32,
+      "A2": 11,
+      "B1": 25,
+      "B2": 66,
+      "C1": 433,
+      "null": 6
+    },
+    "remaining_absent_exact_after": {
+      "A1": 32,
+      "A2": 11,
+      "B1": 22,
+      "B2": 47,
+      "C1": 433,
+      "null": 6
+    },
+    "remaining_absent_normalized_before": {
+      "A1": 32,
+      "A2": 9,
+      "B1": 23,
+      "B2": 66,
+      "C1": 431,
+      "null": 6
+    },
+    "remaining_absent_normalized_after": {
+      "A1": 32,
+      "A2": 9,
+      "B1": 20,
+      "B2": 47,
+      "C1": 431,
+      "null": 6
+    },
+    "canonical_headwords_without_expanded": 1705
+  },
+  "disjointness": {
+    "prior_expanded_legacy_cached_db_exact": 0,
+    "normalized_space_hyphen": 0,
+    "duplicate_english_examples_prior_expanded": 0,
+    "within_batch_example_duplicates": 0,
+    "cache_snapshot_path": "scripts/vocab/.cache/s1-db-headwords-20261126.json",
+    "cache_snapshot_sha256": "dc3cee076f8a77fcc9ce0dfc2c412d05e18b8a92c061d3a6cb5b969363cb6749",
+    "live_database_checked": false
+  },
+  "canonical": {
+    "stored_deficits": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "exact_cefrj_only_deficits": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "curriculum_compiled_allocation": {
+      "A1": 741,
+      "A2": 1117,
+      "B1": 2011,
+      "B2": 2673,
+      "C1": 1780,
+      "specialty": 548
+    },
+    "new_canonical_assignments": 0,
+    "policy_report": "content/_reports/s1-gap-012-cefr-source-policy.json"
+  },
+  "lexical_decisions": {
+    "hanging": "Lexical adjective suspended, not a second verb lemma for hang.",
+    "bio": "Lexicalized informal noun clipping; biography exists but independent dictionary headword and distinct usage.",
+    "grown-up": "Lexical adjective adult; no extra noun record.",
+    "second-hand / semi-final / woodcarving": "Exact CEFR-J spellings, normalized alternative forms absent from prior inventory.",
+    "balky / italicize": "British spelling variants baulky/italicise absent.",
+    "A1/A2": "No eligible new entry selected. Remaining candidates include inflected be/do/have, spelling variants, POS mismatches, and o'clock excluded by existing shared regex. No padding.",
+    "handicapped": "Deferred because current usage can be offensive and requires contextual labeling.",
+    "repaint": "Deferred because explicit noun stress and both dialect attestations not yet confirmed.",
+    "well-organized": "Deferred because indexed learner entry lacks US IPA.",
+    "other_candidates": "Deferred where exact dialect or independent headword evidence remains incomplete."
+  },
+  "validation": {
+    "gap012_compile_check": "PASS byte-for-byte",
+    "strict_single_file": "0 errors / 1 db_skipped warning",
+    "strict_all_expanded": "77 files / 10665 unique words / 0 errors / 1 db_skipped warning",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_raw_cache": "PASS",
+    "gap010_survey_overlay_reproducibility": "PASS"
+  },
+  "source_limitations": "Bio IPA explicitly tagged in pinned Wiktionary revision. Other IPA observations from actual indexed Cambridge text with US and UK values; twelve attempted direct page openings returned HTTP 403, so indexed observations are preserved rather than claiming full-page capture. Second-hand and semi-final are spelling variants of secondhand/semifinal; normalized collision checks required. CEFR-J attests word/POS, not individual sense. No Cambridge dictionary-content license claimed. Definitions and bilingual examples are original.",
+  "entries": [
+    {
+      "lemma": "hanging",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˈhæŋ.ɪŋ/",
+      "ipa_uk": "/ˈhæŋ.ɪŋ/"
+    },
+    {
+      "lemma": "second-hand",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌsek.əndˈhænd/",
+      "ipa_uk": "/ˌsek.əndˈhænd/"
+    },
+    {
+      "lemma": "washbowl",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈwɑːʃ.boʊl/",
+      "ipa_uk": "/ˈwɒʃ.bəʊl/"
+    },
+    {
+      "lemma": "bio",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈbaɪoʊ/",
+      "ipa_uk": "/ˈbaɪəʊ/"
+    },
+    {
+      "lemma": "grown-up",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌɡroʊn ˈʌp/",
+      "ipa_uk": "/ˌɡrəʊn ˈʌp/"
+    },
+    {
+      "lemma": "last-minute",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌlæstˈmɪn.ɪt/",
+      "ipa_uk": "/ˌlɑːstˈmɪn.ɪt/"
+    },
+    {
+      "lemma": "antistatic",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌæn.t̬iˈstæt̬.ɪk/",
+      "ipa_uk": "/ˌæn.tiˈstæt.ɪk/"
+    },
+    {
+      "lemma": "housemaster",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈhaʊsˌmæs.tɚ/",
+      "ipa_uk": "/ˈhaʊsˌmɑː.stə/"
+    },
+    {
+      "lemma": "moonscape",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈmuːn.skeɪp/",
+      "ipa_uk": "/ˈmuːn.skeɪp/"
+    },
+    {
+      "lemma": "walkabout",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈwɑː.kə.baʊt/",
+      "ipa_uk": "/ˈwɔː.kə.baʊt/"
+    },
+    {
+      "lemma": "tortoiseshell",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈtɔːr.t̬əs.ʃel/",
+      "ipa_uk": "/ˈtɔː.təʃ.ʃel/"
+    },
+    {
+      "lemma": "reprove",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/rɪˈpruːv/",
+      "ipa_uk": "/rɪˈpruːv/"
+    },
+    {
+      "lemma": "predicate",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ˈpred.ɪ.keɪt/",
+      "ipa_uk": "/ˈpred.ɪ.keɪt/"
+    },
+    {
+      "lemma": "layabout",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈleɪ.əˌbaʊt/",
+      "ipa_uk": "/ˈleɪ.əˌbaʊt/"
+    },
+    {
+      "lemma": "unworldly",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈwɝːld.li/",
+      "ipa_uk": "/ʌnˈwɜːld.li/"
+    },
+    {
+      "lemma": "nonprofessional",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌnɑːn.prəˈfeʃ.ən.əl/",
+      "ipa_uk": "/ˌnɒn.prəˈfeʃ.ən.əl/"
+    },
+    {
+      "lemma": "wallboard",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈwɑːl.bɔːrd/",
+      "ipa_uk": "/ˈwɔːl.bɔːd/"
+    },
+    {
+      "lemma": "semi-final",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˌsem.iˈfaɪ.nəl/",
+      "ipa_uk": "/ˌsem.iˈfaɪ.nəl/"
+    },
+    {
+      "lemma": "woodcarving",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈwʊdˌkɑːr.vɪŋ/",
+      "ipa_uk": "/ˈwʊdˌkɑː.vɪŋ/"
+    },
+    {
+      "lemma": "worktable",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈwɝːkˌteɪ.bəl/",
+      "ipa_uk": "/ˈwɜːkˌteɪ.bəl/"
+    },
+    {
+      "lemma": "italicize",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ɪˈtæl.ə.saɪz/",
+      "ipa_uk": "/ɪˈtæl.ɪ.saɪz/"
+    },
+    {
+      "lemma": "balky",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˈbɑː.ki/",
+      "ipa_uk": "/ˈbɔː.ki/"
+    }
+  ],
+  "sha256": {
+    "scripts/vocab/curated/s1-gap-012.json": "829d313362ec9612acd41470e04d6d914c7f7f2e4ba14616a14f4e2a071a94f3",
+    "scripts/vocab/s1-gap-012-ipa-receipts.json": "5a4e318062866efc74a12ef4b0f20908e56f14077d2ed3a2f7e9c6359d155f0a",
+    "scripts/vocab/s1-gap-012-compile.py": "dc42a5922c3a4e3bcefcbba643159b6e093e9d3ca0067164f8d6a9a48d5e6d59",
+    "scripts/vocab/s1-gap-012-evidence.json": "43bef1c1f3a07b543372ac74ce709abf139fc9ea7de8d76b1e529b8eb2628bf4",
+    "content/vocab/words/words-s1-gap-012.json": "d93700bb1071c68ff7877f4cecac85bef826d9d1920e5c4c699f30f1880cfd80",
+    "content/_reports/s1-gap-012-cefr-source-policy.json": "ca04a4700e5efb7142d0ce21f46309d976f0bfab1998ae543f4f6f56b853777a"
+  }
+}

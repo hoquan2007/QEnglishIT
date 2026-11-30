@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-26",
+  "scope": "Deferred A1–B2 candidates from prior exact normalized absence screen; no addition claimed",
+  "status": "unresolved",
+  "canonical_deficit_baseline": {
+    "A2": 59,
+    "B1": 97,
+    "B2": 201,
+    "total": 357
+  },
+  "screening": [
+    {
+      "level": "A1",
+      "candidates": [
+        "is",
+        "was",
+        "are",
+        "has",
+        "were",
+        "had",
+        "did",
+        "am",
+        "does",
+        "doing",
+        "having"
+      ],
+      "blocker": "Inflections of existing lemmas."
+    },
+    {
+      "level": "A1",
+      "candidates": [
+        "pm",
+        "o'clock",
+        "tee-shirt"
+      ],
+      "blocker": "Abbreviation, lexical format restriction, spelling variant respectively; require independent-headword and normalized duplicate policy."
+    },
+    {
+      "level": "A2",
+      "candidates": [
+        "been",
+        "done"
+      ],
+      "blocker": "Inflection/POS mismatch; no independently supported suitable sense established."
+    },
+    {
+      "level": "B1",
+      "candidates": [
+        "hearted",
+        "eco",
+        "ness",
+        "furthest",
+        "aborigine",
+        "first-floor"
+      ],
+      "blocker": "Respectively combining form; source POS/sense mismatch; rare geographic noun; superlative; dated/offensive usage and missing UK IPA; missing dialect IPA and exact adjective receipt."
+    },
+    {
+      "level": "B2",
+      "candidates": [
+        "ow",
+        "nano",
+        "tropic",
+        "repaint",
+        "anticancer",
+        "referent",
+        "recommendable",
+        "glocal",
+        "habitant",
+        "prehuman",
+        "wornout",
+        "unusualness",
+        "antipollution",
+        "cyberaddict",
+        "cyberpet",
+        "cyberschool",
+        "netsurfer",
+        "well-organized"
+      ],
+      "blocker": "Mixed POS/sense mismatch, independent lemma or spelling uncertainty, missing dialect IPA, and stress mismatch. Require per-lemma evidence before admission."
+    }
+  ],
+  "new_observations": [
+    {
+      "lemma": "tropic",
+      "url": "https://dictionary.cambridge.org/us/pronunciation/english/tropic",
+      "uk": "/ˈtrɒp.ɪk/",
+      "us": "/ˈtrɑː.pɪk/",
+      "blocker": "Pronunciation observed but source noun sense does not establish exact CEFR-J adjective sense."
+    },
+    {
+      "lemma": "first-floor",
+      "url": "https://dictionary.cambridge.org/dictionary/english/first-floor",
+      "blocker": "Source describes noun and dialect-dependent floor numbering; exact adjective pronunciation and POS receipt still required."
+    },
+    {
+      "lemma": "well-organized",
+      "url": "https://dictionary.cambridge.org/dictionary/english/organized",
+      "blocker": "Related headword organized and phrase usage observed; exact compound dialect IPA not established."
+    }
+  ],
+  "c1": "Six exact absent Octanove C1 headword/POS candidates with both manifest dialect IPA and compatible catalog POS identified and delivered. Other catalog C1 estimates require independent source intersection; no canonical relabeling.",
+  "notes": "Prior screening counts are retained as historical observations; remaining candidate investigation is separate from the verified six-word shard. No database writes."
+}

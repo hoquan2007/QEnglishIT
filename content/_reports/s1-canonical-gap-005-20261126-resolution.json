@@ -1,0 +1,1212 @@
+{
+  "status": "local_increment_complete",
+  "scope": "31 independent headwords with source-supported substantive senses and two bilingual examples each; no live DB access or writes.",
+  "counts": {
+    "new_words": 31,
+    "bilingual_example_pairs": 62,
+    "cefr": {
+      "C1": 27,
+      "B2": 3,
+      "B1": 1
+    },
+    "exact_cefrj_pos_level": {},
+    "rank_estimate": {
+      "C1": 27,
+      "B2": 3,
+      "B1": 1
+    },
+    "source_backed_both_ipa": 31,
+    "new_ipa_estimates": 0,
+    "human_reviewed": 0,
+    "expanded_before": 10493,
+    "expanded_after": 10524,
+    "absent_from_db_and_expanded_before": 723,
+    "absent_from_db_and_expanded_after": 692,
+    "remaining_absent_by_cefr": {
+      "C1": 433,
+      "B1": 57,
+      "B2": 136,
+      "A2": 26,
+      "A1": 34,
+      "None": 6
+    }
+  },
+  "disjointness": {
+    "prior_expanded": 0,
+    "legacy": 0,
+    "cached_db": 0,
+    "within_batch_duplicate_lemmas": 0,
+    "within_batch_duplicate_english_examples": 0,
+    "normalized_english_example_duplicates_with_prior_expanded": 0
+  },
+  "canonical_deficits": {
+    "A2": 59,
+    "B1": 97,
+    "B2": 201,
+    "total": 357,
+    "note": "Canonical headword counts A2=1241/B1=2203/B2=2799 unchanged; new expanded content fills existing headwords only. Source-attested CEFR-J headwords A2=1200/B1=2080/B2=2370, while remaining canonical assignments include rank estimates; no estimated relabeling."
+  },
+  "unknowns": {
+    "annualize": {
+      "prior_evidence": "No exact CEFR-J or wordfreq rank for annualize/annualise. Inflected annualized rank is not the headword rank.",
+      "exact_cefrj_rows": [],
+      "decision": "No newly verified exact CEFR level; retain null."
+    },
+    "dissatisfy": {
+      "prior_evidence": "No exact CEFR-J or wordfreq headword rank. Dissatisfied is a distinct inflected/adjectival form.",
+      "exact_cefrj_rows": [],
+      "decision": "No newly verified exact CEFR level; retain null."
+    },
+    "housekeep": {
+      "prior_evidence": "No exact CEFR-J or wordfreq headword rank for housekeep/house-keep. Housekeeping is a distinct noun/form.",
+      "exact_cefrj_rows": [],
+      "decision": "No newly verified exact CEFR level; retain null."
+    },
+    "ma'am": {
+      "prior_evidence": "No exact CEFR-J or wordfreq rank. Wiktionary revision 95426245 labels ranked maam proscribed; do not transfer that rank.",
+      "exact_cefrj_rows": [],
+      "decision": "No newly verified exact CEFR level; retain null."
+    },
+    "repairperson": {
+      "prior_evidence": "No exact CEFR-J or wordfreq rank for repairperson/repair-person/repair person.",
+      "exact_cefrj_rows": [],
+      "decision": "No newly verified exact CEFR level; retain null."
+    },
+    "unauthorize": {
+      "prior_evidence": "No exact CEFR-J or wordfreq rank for unauthorize/unauthorise. Unauthorized is a separate form.",
+      "exact_cefrj_rows": [],
+      "decision": "No newly verified exact CEFR level; retain null."
+    }
+  },
+  "source_receipts": {
+    "cefrj_archive": {
+      "file": "D:\\QEnglishIT\\scripts\\vocab\\.cache\\cefrj-1.6.zip",
+      "sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a"
+    },
+    "kaikki_archive": {
+      "file": "D:\\QEnglishIT\\scripts\\vocab\\.cache\\kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1"
+    },
+    "pos_overlay": {
+      "file": "scripts\\vocab\\s1-pos-evidence-20261126.json",
+      "sha256": "8c8c32c8701d9b39cc8e844219d8e696b81ee6b8e450e8818a2473ee68cc81f4"
+    },
+    "database_snapshot": {
+      "file": "scripts\\vocab\\.cache\\s1-db-headwords-20261126.json",
+      "sha256": "dc3cee076f8a77fcc9ce0dfc2c412d05e18b8a92c061d3a6cb5b969363cb6749",
+      "unique_lemmas": 11659
+    },
+    "ipa_manifest": {
+      "file": "D:\\QEnglishIT\\scripts\\vocab\\coverage-ipa.json",
+      "sha256": "f7509acce1ba0e38066f2a1da9d3b6c316706d0e7dcf376f574d5a4fb5a32dcc"
+    }
+  },
+  "source_archive_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+  "entries": [
+    {
+      "lemma": "attacker",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 25241,
+          "sha256": "c728bcf7cbf5528dc52bdfaf562f24ae7373493334e986b5f6420185e271a422",
+          "raw_pos": "noun",
+          "glosses": [
+            "An attacker is someone who attacks someone else, usually out of violence.",
+            "An attacker is a player who tries to score goals or points for their own team."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/əˈtækɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07001-07500.json",
+          "batch_sha256": "2a00805cd5a922e1d691457543e7d30e39a780a14439547507933b8814060355"
+        },
+        "uk": {
+          "value": "/ɐtˈækɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-06501-07000.json",
+          "batch_sha256": "4a43f6029e302138f032049ba1843439a0cd31eeafdbfd0d0a71fae404f9c90a"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "brewer",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 33294,
+          "sha256": "39967f7ed1b33b53ddcfe5d82303e0b080f5001b50e0b627eecd8717b9654bc9",
+          "raw_pos": "noun",
+          "glosses": [
+            "A brewer is someone who brews, especially liquor."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈbɹuɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07501-08000.json",
+          "batch_sha256": "0108edabe910b6e4d64f9d06f6906bc30201a0b2bbac976218886c0f8671d761"
+        },
+        "uk": {
+          "value": "/bɹˈuːɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07001-07500.json",
+          "batch_sha256": "347e1f0369510a9306a84b092bf3318c873d12870451c9cb07e602b753b4890b"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "catcher",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 25758,
+          "sha256": "d6a7219f2a2f42c5cff6951665eaf8d7f28261bd57a3f550e59fad8d5812ad0b",
+          "raw_pos": "noun",
+          "glosses": [
+            "A catcher is a person or thing that catches something."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈkæˌtʃɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07501-08000.json",
+          "batch_sha256": "0108edabe910b6e4d64f9d06f6906bc30201a0b2bbac976218886c0f8671d761"
+        },
+        "uk": {
+          "value": "/kˈætʃɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07001-07500.json",
+          "batch_sha256": "347e1f0369510a9306a84b092bf3318c873d12870451c9cb07e602b753b4890b"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "characterization",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29307,
+          "sha256": "99ecfa67e13c8ba63fa75d48866a5c7632fb139843b3f0d24e1fb22c29f3a8bd",
+          "raw_pos": "noun",
+          "glosses": [
+            "Your characterization of someone or something is the way you describe them, especially when that description suggests an evaluation."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˌkɛɹəktɝɪˈzeɪʃən/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07501-08000.json",
+          "batch_sha256": "0108edabe910b6e4d64f9d06f6906bc30201a0b2bbac976218886c0f8671d761"
+        },
+        "uk": {
+          "value": "/ˌkæɹəktəɹaɪˈzeɪʃən/",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "batch_file": "scripts/vocab/ipa/wiktionary-en/s1-coverage-20261126-uk.json",
+          "batch_sha256": "0cb21ca53d4e00f96ec45ea14cbf75e367ac1a9e2bdba6be8840ab42e0df5088"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "bowler",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 30432,
+          "sha256": "a315b216dfa0c575fa68ec89ab82c09faeee5c326eef2573c5d9eb89895a6d34",
+          "raw_pos": "noun",
+          "glosses": [
+            "A bowler is a role in cricket which involves bowling the ball to the batsman.",
+            "A bowler is the player who rolls the ball in a game of bowls.",
+            "A bowler is the player in a game of bowling."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈboʊɫɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08001-08500.json",
+          "batch_sha256": "f3d918964827d64da1a2dbdd69f88559bf8703bc131ba1b54747e467d06bd734"
+        },
+        "uk": {
+          "value": "/bˈəʊlɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07501-08000.json",
+          "batch_sha256": "3245af848a89893f69a921c3a35d4f3e788a4b83b4f9affaf26ab9e4f0d09ae1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "changer",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29301,
+          "sha256": "b7edc536b622c94d3654e2cf8a231680c2cbd8a7f1bc85974df31df7913fae70",
+          "raw_pos": "noun",
+          "glosses": [
+            "A changer is a person who changes things.",
+            "A changer is a device that changes things."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈtʃeɪndʒɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08001-08500.json",
+          "batch_sha256": "f3d918964827d64da1a2dbdd69f88559bf8703bc131ba1b54747e467d06bd734"
+        },
+        "uk": {
+          "value": "/tʃˈeɪndʒɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07501-08000.json",
+          "batch_sha256": "3245af848a89893f69a921c3a35d4f3e788a4b83b4f9affaf26ab9e4f0d09ae1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "sleeper",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 45374,
+          "sha256": "43b617ddd7ffda1a5887bffb1c1a575570e43297436d78596d79c784584d41a9",
+          "raw_pos": "noun",
+          "glosses": [
+            "A sleeper is a person who sleeps.",
+            "A sleeper is a train that carries sleeping cars.",
+            "A sleeper is someone or something that looks ordinary but has a secret function that will be used at a much later time."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈsɫipɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08001-08500.json",
+          "batch_sha256": "f3d918964827d64da1a2dbdd69f88559bf8703bc131ba1b54747e467d06bd734"
+        },
+        "uk": {
+          "value": "/slˈiːpɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07501-08000.json",
+          "batch_sha256": "3245af848a89893f69a921c3a35d4f3e788a4b83b4f9affaf26ab9e4f0d09ae1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "stalker",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29356,
+          "sha256": "56f325495fdde82014e11abf3f293e271820460ac25c4078380439e9842a6353",
+          "raw_pos": "noun",
+          "glosses": [
+            "A stalker is a person that regularly follows another person in a way that is not welcome."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈstɔkɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08001-08500.json",
+          "batch_sha256": "f3d918964827d64da1a2dbdd69f88559bf8703bc131ba1b54747e467d06bd734"
+        },
+        "uk": {
+          "value": "/stˈɔːkɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07501-08000.json",
+          "batch_sha256": "3245af848a89893f69a921c3a35d4f3e788a4b83b4f9affaf26ab9e4f0d09ae1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "bearer",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29195,
+          "sha256": "2a55d4b79bb11f4eecd7cac234dffa7a2d5eae2c58de4f918a95dcbba43e546e",
+          "raw_pos": "noun",
+          "glosses": [
+            "A bearer is a person who bears or carries people or things.",
+            "A bearer is an item used to carry people or things."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈbɛɹɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08001-08500.json",
+          "batch_sha256": "f3d918964827d64da1a2dbdd69f88559bf8703bc131ba1b54747e467d06bd734"
+        },
+        "uk": {
+          "value": "/bˈeəɹɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "eater",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 3692,
+          "sha256": "d2b8129b02592480d352b5ee6db343a6a45eca444abb530623a28dfa7ba8f626",
+          "raw_pos": "noun",
+          "glosses": [
+            "An eater eats something. An eater of x, eats mostly x."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈitɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+          "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+        },
+        "uk": {
+          "value": "/ˈiːtɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "kicker",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 17387,
+          "sha256": "dd73a88bdd56820f0f71ba5608ea705b4eadbed63cb7101353db13d03a62b9e6",
+          "raw_pos": "noun",
+          "glosses": [
+            "A kicker is someone who kicks something, especially in American football."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈkɪkɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+          "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+        },
+        "uk": {
+          "value": "/kˈɪkɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "customize",
+      "pos": "v",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 35142,
+          "sha256": "4e8b14dea75f7016a2c313a39ffb4cc15cf6a097c823aa1b7740d3fbf781d97c",
+          "raw_pos": "verb",
+          "glosses": [
+            "If you customize something, you modify it to suit a particular individual or task."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈkəstəˌmaɪz/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+          "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+        },
+        "uk": {
+          "value": "/ˈkʌs.tə.maɪ̯z/",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "batch_file": "scripts/vocab/ipa/wiktionary-en/s1-coverage-20261126-uk.json",
+          "batch_sha256": "0cb21ca53d4e00f96ec45ea14cbf75e367ac1a9e2bdba6be8840ab42e0df5088"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "bacterium",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 19530,
+          "sha256": "42e1b90b508e9bf63f04721670918712f408b6f592f52c5a35af8ccf41adca7f",
+          "raw_pos": "noun",
+          "glosses": [
+            "Bacterium are organisms (living things) that have one cell."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/bækˈtɪɹiəm/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09501-10000.json",
+          "batch_sha256": "83a372df555531c9d8d171c5f79405efb1e688e62bea61736506dc0bd1f48e1f"
+        },
+        "uk": {
+          "value": "/bæktˈiəɹɪəm/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09001-09500.json",
+          "batch_sha256": "a3d63cbc92205ae4c26636328b942f0b47553642c3a123cb95e3d6a8bb032ce1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "standardize",
+      "pos": "v",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 36640,
+          "sha256": "445fe3c7759059d6178ac182a8465edd7069223f751f8d7d7d4494bf0b0819f5",
+          "raw_pos": "verb",
+          "glosses": [
+            "If you standardize something, you make something conform to a standard."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈstændɝˌdaɪz/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+          "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+        },
+        "uk": {
+          "value": "/ˈstæn.də.daɪz/",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "batch_file": "scripts/vocab/ipa/wiktionary-en/s1-coverage-20261126-uk.json",
+          "batch_sha256": "0cb21ca53d4e00f96ec45ea14cbf75e367ac1a9e2bdba6be8840ab42e0df5088"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "destroyer",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 4846,
+          "sha256": "97d772d681e06abfecb1e9e0891f9131b95ea14f15bb94ec93319d540d13bff1",
+          "raw_pos": "noun",
+          "glosses": [
+            "Someone or something that destroys.",
+            "A small, fast ship used in war."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/dɪˈstɹɔɪɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07501-08000.json",
+          "batch_sha256": "0108edabe910b6e4d64f9d06f6906bc30201a0b2bbac976218886c0f8671d761"
+        },
+        "uk": {
+          "value": "/dɪstɹˈɔɪɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07501-08000.json",
+          "batch_sha256": "3245af848a89893f69a921c3a35d4f3e788a4b83b4f9affaf26ab9e4f0d09ae1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "odor",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 24561,
+          "sha256": "a330a9ed82bee477d4f883cdbd2a63b85a999f884074c9d5d553026917c90fa9",
+          "raw_pos": "noun",
+          "glosses": [
+            "Something's odor is its smell, usually a bad smell."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈoʊdɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08001-08500.json",
+          "batch_sha256": "f3d918964827d64da1a2dbdd69f88559bf8703bc131ba1b54747e467d06bd734"
+        },
+        "uk": {
+          "value": "/ˈəʊ.də/",
+          "source": "kaikki-simple",
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+          "batch_file": "scripts/vocab/ipa/kaikki-simple/uk-00001-00230.json",
+          "batch_sha256": "c4e9a188e3d8d0b7a00f909bd45ad7c96244cf08a01fe345f03c9090f65b1843"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "fuller",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 15082,
+          "sha256": "8e17d504442caa77eff9902c83b979c2d983fe8d4fce518f34e37c6496c6899f",
+          "raw_pos": "noun",
+          "glosses": [
+            "A fuller is a convex, rounded, or grooved tool that is used by blacksmiths to shape metal.",
+            "A fuller is a groove made by the tool."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈfʊɫɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-05501-06000.json",
+          "batch_sha256": "a0b596b60e47a43534557e8d1006cc176bc738fcdeafcad7b855c020022ff260"
+        },
+        "uk": {
+          "value": "/fˈʊlɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-05001-05500.json",
+          "batch_sha256": "6008232de076039495e9e2a92a1b2b0a9db4fc92018edefa9c93d24490904053"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "trooper",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 53287,
+          "sha256": "aa592e187b581359d4abfafd41d62ce98d0789dd6ac20c129b0d121fcc877ae4",
+          "raw_pos": "noun",
+          "glosses": [
+            "A trooper is a soldier of private rank in cavalry or armour."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈtɹupɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+          "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+        },
+        "uk": {
+          "value": "/tɹˈuːpɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "aft",
+      "pos": "prep",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 30601,
+          "sha256": "957eaa54ea3e2a82cb90869846aebf4f57946bb0cd4d6729bd154eabc7f91c4b",
+          "raw_pos": "prep",
+          "glosses": [
+            "At, close to, or towards the rear of a boat or plane."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈæft/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+          "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+        },
+        "uk": {
+          "value": "/ˈɑːft/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "asteroid",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 7380,
+          "sha256": "09cdf57a89e1c01ca4261030503d338ef4cafb510e7d496c91dac019700764f0",
+          "raw_pos": "noun",
+          "glosses": [
+            "An asteroid is an object that is smaller than a planet that most often orbits a star, but it can sometimes orbit big planets."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈæstɝˌɔɪd/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07001-07500.json",
+          "batch_sha256": "2a00805cd5a922e1d691457543e7d30e39a780a14439547507933b8814060355"
+        },
+        "uk": {
+          "value": "/ˈɑːstəɹˌɔɪd/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07001-07500.json",
+          "batch_sha256": "347e1f0369510a9306a84b092bf3318c873d12870451c9cb07e602b753b4890b"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "remake",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 34090,
+          "sha256": "7be25b7d61ae06af4d7b404ebea7a4595e2cd26fcaf1a32dfacd450586d35ea4",
+          "raw_pos": "noun",
+          "glosses": [
+            "A remake is a new version of a recording or film."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈɹiˈmeɪk/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-05501-06000.json",
+          "batch_sha256": "a0b596b60e47a43534557e8d1006cc176bc738fcdeafcad7b855c020022ff260"
+        },
+        "uk": {
+          "value": "/ˈɹiːmeɪk/",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "batch_file": "scripts/vocab/ipa/wiktionary-en/s1-coverage-20261126-uk-enpr.json",
+          "batch_sha256": "e3732618da719cd39bd453aa68343472824a0875a09c37646753640a2c51589b"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "fury",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 21438,
+          "sha256": "88aa8e0209cfdaf3d4bf75ff7a8ac111939e6127fb20df191d7de95d057cfb80",
+          "raw_pos": "noun",
+          "glosses": [
+            "Fury is when a person is more than angry and usually is at the level of putting it to act."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈfjʊɹi/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-04501-05000.json",
+          "batch_sha256": "9c5ed8d3a4889b00eb1f62bf17d701298f70aef7c4f24a77b9e6a17bbd2aac41"
+        },
+        "uk": {
+          "value": "/fjˈɔːɹi/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-04501-05000.json",
+          "batch_sha256": "1992b95589d7d572e39b9198fb14d97ea9a4c18e5043979e98fdb314c26b951e"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "cos",
+      "pos": "n",
+      "cefr": "B2",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29198,
+          "sha256": "7869d626bcbf5084bfc44a401e4230ee2a83736dddff312f722e9db64f7dd796",
+          "raw_pos": "noun",
+          "glosses": [
+            "Cos is a kind of lettuce with long, crisp leaves."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈkɔs/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-04001-04500.json",
+          "batch_sha256": "c19dd00982e504bf298c3c6c3fe9f174c04d2c7576195e4008f27f2290983962"
+        },
+        "uk": {
+          "value": "/kɒs/",
+          "source": "kaikki-simple",
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+          "batch_file": "scripts/vocab/ipa/kaikki-simple/uk-00001-00230.json",
+          "batch_sha256": "c4e9a188e3d8d0b7a00f909bd45ad7c96244cf08a01fe345f03c9090f65b1843"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "heavens",
+      "pos": "interj",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 8612,
+          "sha256": "1bfdc6b970a58a308d1d01e812f68381793b8d9971937f676655f4c36d4c67fd",
+          "raw_pos": "intj",
+          "glosses": [
+            "You use heavens to show that you are surprised about something."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈhɛvənz/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-06001-06500.json",
+          "batch_sha256": "127f17a8cfda9d4b119e9cbff9c32893518e69bb449d6dba898196ccf7e92ab4"
+        },
+        "uk": {
+          "value": "/hˈɛvənz/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-05501-06000.json",
+          "batch_sha256": "e57a834f151ef9b36463a71f19c55c750d2b804a911e6664bccaaeb529b5e9fd"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "bananas",
+      "pos": "adj",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 7368,
+          "sha256": "234979f8f4b0f7728e9e1763f02d463183aec864b741ee0009addb1af1e69084",
+          "raw_pos": "adj",
+          "glosses": [
+            "Bananas means crazy or mad."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/bəˈnænəz/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-06001-06500.json",
+          "batch_sha256": "127f17a8cfda9d4b119e9cbff9c32893518e69bb449d6dba898196ccf7e92ab4"
+        },
+        "uk": {
+          "value": "/bɐnˈɑːnəz/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-06001-06500.json",
+          "batch_sha256": "1174433b9bec237d84b5952849767e346a23dfba3f6f7e3401c8baf774ba34bc"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "reborn",
+      "pos": "adj",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29189,
+          "sha256": "f2175979f2e6801f7a06ea10f4f2823abf23ead80c027a88fed4de5f6e6f124a",
+          "raw_pos": "adj",
+          "glosses": [
+            "If a person is reborn, he is reincarnated.",
+            "If a person is reborn, he becomes alive spiritually again."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈɹiˈbɔɹn/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+          "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+        },
+        "uk": {
+          "value": "/ɹɪbˈɔːn/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "tucker",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 41094,
+          "sha256": "11723b888cd7d422a275a4ee43cb3725ca63a95d5c44b1db31147bb6929dd7f5",
+          "raw_pos": "noun",
+          "glosses": [
+            "Tucker is food."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈtəkɝ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-05501-06000.json",
+          "batch_sha256": "a0b596b60e47a43534557e8d1006cc176bc738fcdeafcad7b855c020022ff260"
+        },
+        "uk": {
+          "value": "/tˈʌkɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-05001-05500.json",
+          "batch_sha256": "6008232de076039495e9e2a92a1b2b0a9db4fc92018edefa9c93d24490904053"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "semi",
+      "pos": "n",
+      "cefr": "B1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 26810,
+          "sha256": "58e87debe2c449aa351a8154511fe1f9434fa06fd740336b211dc191b75138f9",
+          "raw_pos": "noun",
+          "glosses": [
+            "A semi is a kind of trailer that has no front wheels. Also, a truck pulling this kind of trailer.",
+            "A semi is a semi-final.",
+            "A semi is a semi-detached house.",
+            "A semi is a partial erection."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈsɛmaɪ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/s1-allocation-20261126-us.json",
+          "batch_sha256": "3267556f8fcbf0f170ded8d4a9482b28b170176c52e3a804886a811451a1eb33"
+        },
+        "uk": {
+          "value": "/sˈɛmi/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/s1-allocation-20261126-uk.json",
+          "batch_sha256": "fd1ec0529d8a9a90ac63392b1270f78cd86f1e52bfe34a37bb8b9e02aa486bd1"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "baroness",
+      "pos": "n",
+      "cefr": "C1",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 35320,
+          "sha256": "5564016cae5cb235971da40c3e4df0394a43edb5acbe5ae16d7e52ed02d1e55e",
+          "raw_pos": "noun",
+          "glosses": [
+            "A baroness is the wife of a baron.",
+            "A baroness is a woman holding the rank of baron in her own right."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈbɛɹənɪs/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+          "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+        },
+        "uk": {
+          "value": "/bˈæɹəʊnəs/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+          "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "yea",
+      "pos": "adv",
+      "cefr": "B2",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 5841,
+          "sha256": "47d13c327a5258c0d2f97b0b83c74e05898e5afff4c338952564ca719fd24ce0",
+          "raw_pos": "adv",
+          "glosses": [
+            "An old word for yes.",
+            "Yea can be used to tell how much. In this way it can either mean about or exactly \"this much.\" (Often while by a showing how much with your hands.)"
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈjeɪ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-03001-03500.json",
+          "batch_sha256": "0c8123cb06ed335af4742d416a8c2ad44cb1664dd2a9aadb362a48eb51d070db"
+        },
+        "uk": {
+          "value": "/jˈeɪ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-02501-03000.json",
+          "batch_sha256": "2ded3888fb495011b186a4edf251a633fd20174da8c01666193790bf387642cd"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    },
+    {
+      "lemma": "demo",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefr_basis": "rank-estimate",
+      "cefr_j_exact_pos_level": [],
+      "semantic_source_receipts": [
+        {
+          "line": 29744,
+          "sha256": "cb94afe06c7d1c97781389f623fe04be0f8bbf53b1bf5523288b1972f8f813cf",
+          "raw_pos": "adj",
+          "glosses": [
+            "A demo version of software can be used for free for a limited time."
+          ]
+        }
+      ],
+      "ipa": {
+        "us": {
+          "value": "/ˈdɛmoʊ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-04001-04500.json",
+          "batch_sha256": "c19dd00982e504bf298c3c6c3fe9f174c04d2c7576195e4008f27f2290983962"
+        },
+        "uk": {
+          "value": "/dˈɛməʊ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-03501-04000.json",
+          "batch_sha256": "efbeef008d5468280f183a5cc1f416cd3c580c3128aa343f6d38df16820ac9c9"
+        }
+      },
+      "sense_note": "Original editorial Vietnamese meaning, English definition and two bilingual examples; matching dictionary POS and substantive gloss, source-specific IPA notation."
+    }
+  ],
+  "selection_notes": [
+    "Prioritize independent lexical headwords with substantive source glosses and usable dual IPA.",
+    "Do not count inflection-only or alternate-spelling duplicates. Fuller is a blacksmith tool, heavens is an interjection, bananas is an informal adjective, and reborn is a dictionary adjective.",
+    "CEFR source-backed exact POS/level and rank estimates remain separate.",
+    "Gap005 is a smaller continuation batch; no target completion claim."
+  ],
+  "verification": {
+    "strict_content": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "words": 10524,
+      "lemmas": 10524,
+      "files": 70
+    },
+    "compiler_check_gap_001_002_003_004_005": "PASS",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_allocation_verify_cache": "PASS; raw_cache_verified=true",
+    "live_db": "not accessed"
+  },
+  "files_sha256": {
+    "scripts/vocab/curated/s1-gap-005.json": "97d8141cf3542b9b3a450e7da9d51e4b419e0c9859f4199cb4ab9307e5756a4c",
+    "content/vocab/words/words-s1-gap-005.json": "0cbe5227e3d1d143913c41efb73acc51272d879ffbcf22f32fd45b7eb9e8c54e",
+    "scripts/vocab/curated/s1-gap-004.json": "31f209bfaa3483dce19bf91fc569ea08254b9d0a1e122dc7cb6ed0ac6983dd1c",
+    "content/vocab/words/words-s1-gap-004.json": "177738c3e85c25cc507e8a4ae995d6669a609c78a4eab9cbef368abdb9d489c9",
+    "content/_reports/s1-canonical-gap-004-20261126-resolution.json": "f1e350bc354de3218272e33bacf7c69f805549a77976bb5364a691a5ed5a0bc2",
+    "content/vocab/headwords.json": "6fde540df5cd23feaa42552570f1719bb479b622f82de16c00b3d6637d5659e6",
+    "scripts/vocab/.cache/s1-db-headwords-20261126.json": "dc3cee076f8a77fcc9ce0dfc2c412d05e18b8a92c061d3a6cb5b969363cb6749"
+  },
+  "limitations": [
+    "No new exact canonical CEFR allocation evidence; six unknowns and 357 deficits persist.",
+    "Source-backed IPA is not independent pronunciation review.",
+    "No audio or human review. Cached DB snapshot disjointness only."
+  ]
+}

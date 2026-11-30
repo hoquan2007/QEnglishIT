@@ -1,0 +1,25 @@
+{
+  "mode": "dry-run",
+  "paths": [
+    "D:\\QEnglishIT\\content\\tests\\toeic_reading\\qe-reading-012.json"
+  ],
+  "only": null,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "db_skipped",
+      "file": "D:\\QEnglishIT\\content",
+      "path": "$",
+      "message": "Database duplicate checks not requested; only local duplicates checked"
+    }
+  ],
+  "counts": {
+    "files": 1,
+    "tests": 1,
+    "questions": 100,
+    "exercise_questions": 0,
+    "reading_questions": 0,
+    "words": 0,
+    "lemmas": 0
+  }
+}

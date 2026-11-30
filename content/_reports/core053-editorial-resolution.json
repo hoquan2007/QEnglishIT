@@ -1,0 +1,2508 @@
+{
+  "batch": "core-053",
+  "status": "author_corrected_pending_independent_review",
+  "human_reviewed": false,
+  "independent_editorial_certification": false,
+  "original_report": "content/_reports/core053-editorial-review.json",
+  "original_report_sha256": "e61eca3ca514219ac02ae831a9596ee076c30015ff6714a033871fb8c2665567",
+  "old_hashes": {
+    "scripts/vocab/curated/core-053.json": "9ac217f306d433a198680f9ccc83b5283d52199062fd96edcbea6a576628833d",
+    "content/vocab/words/words-core-053.json": "7f6e263fb58a0b6035bb44f23a28f67b816ef3438cef4b93dba7d75c0ea7902a",
+    "scripts/vocab/core-053-evidence.json": "4c81de70b72f8fb4a6de12c63c30fa8b6b9636cd054bcf637e289ea19ade438c"
+  },
+  "new_hashes": {
+    "scripts/vocab/curated/core-053.json": "3b8f027f75cbd5ae8decc2b2d7cd8dec793b7328d6c66203fded772561637448",
+    "content/vocab/words/words-core-053.json": "f98e9df925552c7f7c411f4af12c1b7db05e3228b73cacb077e5031c402af3c4",
+    "scripts/vocab/core-053-evidence.json": "a774584658f503b4d3401d11425c4f06d76435d2d7c2324e2e5dae4ae64f3321",
+    "scripts/vocab/ipa/wiktionary-en/core053-editorial.json": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c"
+  },
+  "counts": {
+    "findings": 61,
+    "affected_lemmas": 57,
+    "findings_by_severity": {
+      "P1": 10,
+      "P2": 23,
+      "P3": 28
+    },
+    "words": 150,
+    "unique_en_examples": 300,
+    "unique_vi_examples": 300,
+    "raw_ipa_receipts_verified": 300,
+    "old_raw_ipa_receipts_reverified": 300,
+    "permanent_revisions_verified": 15,
+    "local_lemma_overlap": 0,
+    "candidate_lemma_overlap": 0,
+    "local_example_overlap": 0,
+    "latest_existing_live_snapshot_overlap": 0,
+    "latest_existing_live_snapshot_rows": 10978
+  },
+  "findings": [
+    {
+      "id": "C053-001",
+      "lemma": "misconduct",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "Noun has US /mɪˈskɑndəkt/ and UK /mɪsˈkɒndʌkt/, both with verb-like stress. Local Kaikki noun record explicitly gives the same UK variant, so source integrity does not settle suitability.",
+      "disposition": "corrected_and_source_confirmed",
+      "resolution": "US noun transcription replaced with explicitly General American variant; UK second-syllable stress confirmed by noun-specific Received Pronunciation/Standard Southern British section. Requested first-syllable stress is not adopted because the licensed noun-specific source supports the existing stress.",
+      "curated_changes": {},
+      "ipa_changes": {
+        "us": {
+          "before": "/mɪˈskɑndəkt/",
+          "after": "/mɪsˈkɑndʌkt/",
+          "source_evidence": {
+            "ipa": "/mɪsˈkɑndʌkt/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=misconduct&oldid=94562787",
+            "raw_receipt": {
+              "lemma": "misconduct",
+              "url": "https://en.wiktionary.org/w/index.php?title=misconduct&oldid=94562787",
+              "revision_id": 94562787,
+              "file": "scripts/vocab/.cache/core053-permanent/misconduct.html",
+              "sha256": "618f91a3f18b967ce0c9bf8f8c0f63047862a4af80d7bb51c8f5c73c5157dd6b",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/misconduct.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( General American , Atlantic Canada ) IPA ( key ) : /mɪsˈkɑndʌkt/",
+              "excerpt_sha256": "56d1f53c7de0c77e9198d030d2576776e5f99d5df378525499693031d9515a56",
+              "pos": "n",
+              "dialect": "us",
+              "raw_transcription": "/mɪsˈkɑndʌkt/",
+              "pos_context": {
+                "lemma": "misconduct",
+                "url": "https://en.wiktionary.org/w/index.php?title=misconduct&oldid=94562787",
+                "revision_id": 94562787,
+                "file": "scripts/vocab/.cache/core053-permanent/misconduct.html",
+                "sha256": "618f91a3f18b967ce0c9bf8f8c0f63047862a4af80d7bb51c8f5c73c5157dd6b",
+                "archived_file": "content/_reports/core053-original-revision/permanent-sources/misconduct.html",
+                "source": "wiktionary-en",
+                "license": "CC BY-SA 4.0",
+                "excerpt": "From mis- +‎ conduct ( noun sense ) . Pronunciation [ edit ]",
+                "excerpt_sha256": "bc5373b2ea1cf8185f3d69ea53851ea35e685abb7dbd03dfee9512c936c72d1e"
+              }
+            }
+          }
+        },
+        "uk": {
+          "before": "/mɪsˈkɒndʌkt/",
+          "after": "/mɪsˈkɒndʌkt/",
+          "source_evidence": {
+            "ipa": "/mɪsˈkɒndʌkt/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=misconduct&oldid=94562787",
+            "raw_receipt": {
+              "lemma": "misconduct",
+              "url": "https://en.wiktionary.org/w/index.php?title=misconduct&oldid=94562787",
+              "revision_id": 94562787,
+              "file": "scripts/vocab/.cache/core053-permanent/misconduct.html",
+              "sha256": "618f91a3f18b967ce0c9bf8f8c0f63047862a4af80d7bb51c8f5c73c5157dd6b",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/misconduct.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( Received Pronunciation , Standard Southern British ) IPA ( key ) : /mɪsˈkɒndʌkt/",
+              "excerpt_sha256": "7b99df627935af1e20125cde5f6fe24359d7950791acd75ecdac53604840fa33",
+              "pos": "n",
+              "dialect": "uk",
+              "raw_transcription": "/mɪsˈkɒndʌkt/",
+              "pos_context": {
+                "lemma": "misconduct",
+                "url": "https://en.wiktionary.org/w/index.php?title=misconduct&oldid=94562787",
+                "revision_id": 94562787,
+                "file": "scripts/vocab/.cache/core053-permanent/misconduct.html",
+                "sha256": "618f91a3f18b967ce0c9bf8f8c0f63047862a4af80d7bb51c8f5c73c5157dd6b",
+                "archived_file": "content/_reports/core053-original-revision/permanent-sources/misconduct.html",
+                "source": "wiktionary-en",
+                "license": "CC BY-SA 4.0",
+                "excerpt": "From mis- +‎ conduct ( noun sense ) . Pronunciation [ edit ]",
+                "excerpt_sha256": "bc5373b2ea1cf8185f3d69ea53851ea35e685abb7dbd03dfee9512c936c72d1e"
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-002",
+      "lemma": "kilo",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "US /ˈkɪˌɫoʊ/ uses KIT vowel. Local Kaikki noun record supplies explicitly US-tagged /ˈkiloʊ/ and UK-tagged /ˈkiːləʊ/.",
+      "disposition": "resolved_by_author",
+      "resolution": "Selected primary General American and Received Pronunciation FLEECE variants from the frozen English Wiktionary revision; prior KIT variant attested as less common.",
+      "curated_changes": {},
+      "ipa_changes": {
+        "us": {
+          "before": "/ˈkɪˌɫoʊ/",
+          "after": "/ˈkiloʊ/",
+          "source_evidence": {
+            "ipa": "/ˈkiloʊ/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=kilo&oldid=95768722",
+            "raw_receipt": {
+              "lemma": "kilo",
+              "url": "https://en.wiktionary.org/w/index.php?title=kilo&oldid=95768722",
+              "revision_id": 95768722,
+              "file": "scripts/vocab/.cache/core053-permanent/kilo.html",
+              "sha256": "e6343283397fbe394e60382844bde7748b93149105e170a4f1d7c1d45227be72",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/kilo.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "IPA ( key ) : /ˈkiloʊ/ ( General American )",
+              "excerpt_sha256": "6a21710aa1633bfdcfa98422c1b2ae6533a7c402e1a5079eb6976fd3d5ae9871",
+              "pos": "n",
+              "dialect": "us",
+              "raw_transcription": "/ˈkiloʊ/"
+            }
+          }
+        },
+        "uk": {
+          "before": "/kˈiːləʊ/",
+          "after": "/ˈkiːləʊ/",
+          "source_evidence": {
+            "ipa": "/ˈkiːləʊ/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=kilo&oldid=95768722",
+            "raw_receipt": {
+              "lemma": "kilo",
+              "url": "https://en.wiktionary.org/w/index.php?title=kilo&oldid=95768722",
+              "revision_id": 95768722,
+              "file": "scripts/vocab/.cache/core053-permanent/kilo.html",
+              "sha256": "e6343283397fbe394e60382844bde7748b93149105e170a4f1d7c1d45227be72",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/kilo.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "IPA ( key ) : /ˈkiːləʊ/ ( Received Pronunciation )",
+              "excerpt_sha256": "b4bc9126de53b0745ccda3788367d5f7989f71284e7d4d675228b6fdf8dc6a3c",
+              "pos": "n",
+              "dialect": "uk",
+              "raw_transcription": "/ˈkiːləʊ/"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-003",
+      "lemma": "feverishly",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "US /ˈfɛvɝˌɪʃɫi/ has a questionable first vowel for feverishly. UK /fˈiːvəɹɪʃli/ is consistent with fever. No alternate sound in the inspected Simple dictionary extract.",
+      "disposition": "resolved_by_author",
+      "resolution": "Replaced US initial vowel with exact US FLEECE transcription and used explicitly UK-tagged transcription.",
+      "curated_changes": {},
+      "ipa_changes": {
+        "us": {
+          "before": "/ˈfɛvɝˌɪʃɫi/",
+          "after": "/ˈfi.vɚ.ɪʃ.li/",
+          "source_evidence": {
+            "ipa": "/ˈfi.vɚ.ɪʃ.li/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=feverishly&oldid=94555332",
+            "raw_receipt": {
+              "lemma": "feverishly",
+              "url": "https://en.wiktionary.org/w/index.php?title=feverishly&oldid=94555332",
+              "revision_id": 94555332,
+              "file": "scripts/vocab/.cache/core053-permanent/feverishly.html",
+              "sha256": "e0dc12998dff4c8098898ff8f10773cbbaca57fdb3afb3fc061cedf486b41945",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/feverishly.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( US ) IPA ( key ) : /ˈfi.vɚ.ɪʃ.li/",
+              "excerpt_sha256": "051c297c97eac90158e3d294d9bc9566ff3aebf6a8f0d3742f78070a21a394be",
+              "pos": "adv",
+              "dialect": "us",
+              "raw_transcription": "/ˈfi.vɚ.ɪʃ.li/"
+            }
+          }
+        },
+        "uk": {
+          "before": "/fˈiːvəɹɪʃli/",
+          "after": "/ˈfiː.və.ɹɪʃ.li/",
+          "source_evidence": {
+            "ipa": "/ˈfiː.və.ɹɪʃ.li/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=feverishly&oldid=94555332",
+            "raw_receipt": {
+              "lemma": "feverishly",
+              "url": "https://en.wiktionary.org/w/index.php?title=feverishly&oldid=94555332",
+              "revision_id": 94555332,
+              "file": "scripts/vocab/.cache/core053-permanent/feverishly.html",
+              "sha256": "e0dc12998dff4c8098898ff8f10773cbbaca57fdb3afb3fc061cedf486b41945",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/feverishly.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( UK ) IPA ( key ) : /ˈfiː.və.ɹɪʃ.li/",
+              "excerpt_sha256": "4d58c16ac215d223986946637af2d860cd5ebf37886f45ad83d0233c1796776a",
+              "pos": "adv",
+              "dialect": "uk",
+              "raw_transcription": "/ˈfiː.və.ɹɪʃ.li/"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-004",
+      "lemma": "gymnastic",
+      "severity": "P2",
+      "field": "ipa",
+      "finding": "UK /dʒɪmnˈɑːstɪk/ has a broad vowel differing from US /dʒɪmˈnæstɪk/. A regional variant is possible; no corroborating Simple dictionary sound was found.",
+      "disposition": "corrected_with_dialect_context_caveat",
+      "resolution": "Selected English IPA with TRAP vowel adjacent to Southern England audio; evidence is regional audio context, not an explicitly UK-tagged IPA.",
+      "curated_changes": {},
+      "ipa_changes": {
+        "us": {
+          "before": "/dʒɪmˈnæstɪk/",
+          "after": "/dʒɪmˈnæstɪk/",
+          "source_evidence": {
+            "ipa": "/dʒɪmˈnæstɪk/",
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb",
+            "raw_receipt": {
+              "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+              "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+              "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+              "source_spelling": "gymnastic",
+              "source_line_number": 47839,
+              "source_line_sha256": "d5c05a6336694121dda3c9cf3fb700528ed3333c153741c1955fb5bb10015df5",
+              "raw_transcription": "/dʒɪmˈnæstɪk/"
+            }
+          }
+        },
+        "uk": {
+          "before": "/dʒɪmnˈɑːstɪk/",
+          "after": "/d͡ʒɪmˈnæstɪk/",
+          "source_evidence": {
+            "ipa": "/d͡ʒɪmˈnæstɪk/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=gymnastic&oldid=92493825",
+            "raw_receipt": {
+              "lemma": "gymnastic",
+              "url": "https://en.wiktionary.org/w/index.php?title=gymnastic&oldid=92493825",
+              "revision_id": 92493825,
+              "file": "scripts/vocab/.cache/core053-permanent/gymnastic.html",
+              "sha256": "0d1d476aecc0bccf955c821f3af42a94e8d16ffa80b3272758dc6615bab4e214",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/gymnastic.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "IPA ( key ) : /d͡ʒɪmˈnæstɪk/ Audio ( Southern England )",
+              "excerpt_sha256": "0335c6cee1845f38e6c693fc1ef2a3bd703ad1ce7ab0616e3703b28f31a1d68c",
+              "pos": "adj",
+              "dialect": "uk",
+              "raw_transcription": "/d͡ʒɪmˈnæstɪk/",
+              "dialect_scope": "Unqualified English IPA adjacent to Southern England audio; supports UK usage, not a separately UK-tagged transcription."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-005",
+      "lemma": "diphtheria",
+      "severity": "P2",
+      "field": "ipa",
+      "finding": "US /dɪfˈθɪɹiɑ/ has an atypical full final vowel; UK /dɪfθˈiəɹɪɐ/. No alternate Simple dictionary sound found.",
+      "disposition": "resolved_by_author",
+      "resolution": "Selected exact General American and Received Pronunciation variants with schwa final vowel.",
+      "curated_changes": {},
+      "ipa_changes": {
+        "us": {
+          "before": "/dɪfˈθɪɹiɑ/",
+          "after": "/dɪfˈθɪɹ.i.ə/",
+          "source_evidence": {
+            "ipa": "/dɪfˈθɪɹ.i.ə/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=diphtheria&oldid=93585916",
+            "raw_receipt": {
+              "lemma": "diphtheria",
+              "url": "https://en.wiktionary.org/w/index.php?title=diphtheria&oldid=93585916",
+              "revision_id": 93585916,
+              "file": "scripts/vocab/.cache/core053-permanent/diphtheria.html",
+              "sha256": "bdfff831458f89dfa052c3a39150f879703ad35323626129dd0566ed69f5414c",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/diphtheria.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( General American ) IPA ( key ) : /dɪfˈθɪɹ.i.ə/",
+              "excerpt_sha256": "67983b84d6f933e49c073d74db1f5dec292ced35485a50f4b5a20513b3897bcb",
+              "pos": "n",
+              "dialect": "us",
+              "raw_transcription": "/dɪfˈθɪɹ.i.ə/"
+            }
+          }
+        },
+        "uk": {
+          "before": "/dɪfθˈiəɹɪɐ/",
+          "after": "/dɪfˈθɪə.ɹi.ə/",
+          "source_evidence": {
+            "ipa": "/dɪfˈθɪə.ɹi.ə/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=diphtheria&oldid=93585916",
+            "raw_receipt": {
+              "lemma": "diphtheria",
+              "url": "https://en.wiktionary.org/w/index.php?title=diphtheria&oldid=93585916",
+              "revision_id": 93585916,
+              "file": "scripts/vocab/.cache/core053-permanent/diphtheria.html",
+              "sha256": "bdfff831458f89dfa052c3a39150f879703ad35323626129dd0566ed69f5414c",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/diphtheria.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( Received Pronunciation ) IPA ( key ) : /dɪfˈθɪə.ɹi.ə/",
+              "excerpt_sha256": "24b28cf80c033b0a0486c3a096c4c37ffa916544cd662afa28787b58713ac97c",
+              "pos": "n",
+              "dialect": "uk",
+              "raw_transcription": "/dɪfˈθɪə.ɹi.ə/"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-006",
+      "lemma": "whiskey",
+      "severity": "P3",
+      "field": "ipa",
+      "finding": "US /ˈhwɪski/ is an attested wine-whine distinction variant. The pinned ipa-dict raw entry also contains /ˈwɪski/.",
+      "disposition": "resolved_by_author",
+      "resolution": "Selected mainstream /ˈwɪski/ from the existing raw line; previous /ˈhwɪski/ retained in prior receipt.",
+      "curated_changes": {
+        "ipa_selection": {
+          "before": null,
+          "after": {
+            "us": "/ˈwɪski/"
+          }
+        }
+      },
+      "ipa_changes": {
+        "us": {
+          "before": "/ˈhwɪski/",
+          "after": "/ˈwɪski/",
+          "source_evidence": {
+            "ipa": "/ˈwɪski/",
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-05501-06000.json",
+            "batch_sha256": "a0b596b60e47a43534557e8d1006cc176bc738fcdeafcad7b855c020022ff260",
+            "source_variants": [
+              "/ˈhwɪski/",
+              "/ˈwɪski/"
+            ],
+            "raw_receipt": {
+              "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+              "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+              "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+              "source_spelling": "whiskey",
+              "source_line_number": 122346,
+              "source_line_sha256": "834f63cb8aa24e13691d75a3fa6e6b127abcf7c8348a23178a5048bc394ca42e",
+              "raw_transcription": "/ˈhwɪski/, /ˈwɪski/"
+            }
+          }
+        },
+        "uk": {
+          "before": "/wˈɪski/",
+          "after": "/wˈɪski/",
+          "source_evidence": {
+            "ipa": "/wˈɪski/",
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-05501-06000.json",
+            "batch_sha256": "e57a834f151ef9b36463a71f19c55c750d2b804a911e6664bccaaeb529b5e9fd",
+            "raw_receipt": {
+              "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+              "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+              "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+              "source_spelling": "whiskey",
+              "source_line_number": 63873,
+              "source_line_sha256": "1ba14be6ee3d5ba1e0abd74f58610488235def78a3e306d80510de0fec8b30ab",
+              "raw_transcription": "/wˈɪski/"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-007",
+      "lemma": "smack",
+      "severity": "P1",
+      "field": "sense_evidence",
+      "finding": "Selected verb definition and examples are natural, but the raw gloss is nominal: An act of slapping someone hard.",
+      "disposition": "resolved_by_author",
+      "resolution": "Attached direct verb glosses for striking and making a slapping sound; example and collocation now match those senses.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "smack against",
+              "vi": "đập mạnh vào"
+            }
+          ],
+          "after": [
+            {
+              "en": "smack the desk",
+              "vi": "đập mạnh vào bàn"
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "To strike someone or something with a sharp impact.",
+          "after": "To hit sharply or make a loud slapping sound."
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The loose shutter would smack against the wall in strong wind.",
+              "vi": "Cánh chớp lỏng đập mạnh vào tường khi có gió lớn."
+            },
+            {
+              "en": "Please don't smack the desk during the recording.",
+              "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm."
+            }
+          ],
+          "after": [
+            {
+              "en": "The loose shutter would smack loudly whenever the wind gusted.",
+              "vi": "Cánh chớp lỏng phát ra tiếng đập mạnh mỗi khi gió thổi giật."
+            },
+            {
+              "en": "Please don't smack the desk during the recording.",
+              "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm."
+            }
+          ]
+        }
+      },
+      "sense_evidence": {
+        "lemma": "smack",
+        "url": "https://en.wiktionary.org/w/index.php?title=smack&oldid=95739393",
+        "revision_id": 95739393,
+        "file": "scripts/vocab/.cache/core053-permanent/smack.html",
+        "sha256": "88b007dc28d3d7989ef4ea05c56536d7bd8d50ab2f709df86b4e1a08e1cae640",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/smack.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "To slap or hit someone. To make a smacking sound.",
+        "excerpt_sha256": "007e647b93aa3b30ad7447eea41aac172758cde33c83a0d92e7393d391e9ecfd",
+        "pos": "v",
+        "scope": "Verb senses support sharp striking and the intransitive production of a slapping sound. The first example teaches the sound explicitly."
+      }
+    },
+    {
+      "id": "C053-008",
+      "lemma": "bombard",
+      "severity": "P1",
+      "field": "sense_evidence",
+      "finding": "Both examples and definition teach figurative inundation with questions/messages; raw gloss only describes literal attack.",
+      "disposition": "resolved_by_author",
+      "resolution": "Attached figurative verb sense and verb-specific accent pronunciations.",
+      "curated_changes": {
+        "cefr_override": {
+          "before": null,
+          "after": "B2"
+        }
+      },
+      "ipa_changes": {
+        "us": {
+          "before": "/bɑmˈbɑɹd/",
+          "after": "/ˌbɑmˈbɑɹd/",
+          "source_evidence": {
+            "ipa": "/ˌbɑmˈbɑɹd/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=bombard&oldid=93956418",
+            "raw_receipt": {
+              "lemma": "bombard",
+              "url": "https://en.wiktionary.org/w/index.php?title=bombard&oldid=93956418",
+              "revision_id": 93956418,
+              "file": "scripts/vocab/.cache/core053-permanent/bombard.html",
+              "sha256": "0db5181bda50479bd2cb00c3d57e87ba35a1e36f0622bbdc0c6a615f58e3c769",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/bombard.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "( US ) IPA ( key ) : /ˌbɑmˈbɑɹd/",
+              "excerpt_sha256": "b1540b50accb4c4629b21b8fde32d78f3165d6af8898004958707b982e5b7261",
+              "pos": "v",
+              "dialect": "us",
+              "raw_transcription": "/ˌbɑmˈbɑɹd/"
+            }
+          }
+        },
+        "uk": {
+          "before": "/bəmbˈɑːd/",
+          "after": "/ˌbɒmˈbɑːd/",
+          "source_evidence": {
+            "ipa": "/ˌbɒmˈbɑːd/",
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/core053-editorial.json",
+            "batch_sha256": "8cf9005d1c23fdb9e3943773bdcc5776bcd3f609e927f78a6331d3e73533d12c",
+            "source_url": "https://en.wiktionary.org/w/index.php?title=bombard&oldid=93956418",
+            "raw_receipt": {
+              "lemma": "bombard",
+              "url": "https://en.wiktionary.org/w/index.php?title=bombard&oldid=93956418",
+              "revision_id": 93956418,
+              "file": "scripts/vocab/.cache/core053-permanent/bombard.html",
+              "sha256": "0db5181bda50479bd2cb00c3d57e87ba35a1e36f0622bbdc0c6a615f58e3c769",
+              "archived_file": "content/_reports/core053-original-revision/permanent-sources/bombard.html",
+              "source": "wiktionary-en",
+              "license": "CC BY-SA 4.0",
+              "excerpt": "Verb: ( UK ) IPA ( key ) : /ˌbɒmˈbɑːd/",
+              "excerpt_sha256": "6025cece75e0d6a4da9b921efdb4b58b656a55ed1886e0ba4cc2938b8c708ccd",
+              "pos": "v",
+              "dialect": "uk",
+              "raw_transcription": "/ˌbɒmˈbɑːd/"
+            }
+          }
+        }
+      },
+      "sense_evidence": {
+        "lemma": "bombard",
+        "url": "https://en.wiktionary.org/w/index.php?title=bombard&oldid=93956418",
+        "revision_id": 93956418,
+        "file": "scripts/vocab/.cache/core053-permanent/bombard.html",
+        "sha256": "0db5181bda50479bd2cb00c3d57e87ba35a1e36f0622bbdc0c6a615f58e3c769",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/bombard.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( figuratively ) To continuously send or direct (at someone)",
+        "excerpt_sha256": "688f1c54c0104f2c5a775b204cdf9789e128709b21fd6a46b783e72ea000d5a0",
+        "pos": "v",
+        "scope": "Figurative verb sense supports messages and questions."
+      }
+    },
+    {
+      "id": "C053-009",
+      "lemma": "godly",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Devout/pious is taught; raw glosses refer to being like God or gloriously good.",
+      "disposition": "resolved_by_author",
+      "resolution": "Attached explicit devout adjective sense.",
+      "curated_changes": {},
+      "sense_evidence": {
+        "lemma": "godly",
+        "url": "https://en.wiktionary.org/w/index.php?title=godly&oldid=92960404",
+        "revision_id": 92960404,
+        "file": "scripts/vocab/.cache/core053-permanent/godly.html",
+        "sha256": "024e67bb7cc1f639b9a19a60e72b33cd29f7511a4cedff785189d6b5eb55401e",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/godly.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "Devoted to a god or God ; devout ; holy ; righteous .",
+        "excerpt_sha256": "58813fbcabcf875fdba92209a393cdaefaf487fef038e8c8f5afc176332aebe8",
+        "pos": "adj",
+        "scope": "Explicit devout adjective sense."
+      }
+    },
+    {
+      "id": "C053-010",
+      "lemma": "java",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Generic informal American coffee is taught; source gloss only describes coffee imported from Java.",
+      "disposition": "resolved_by_author",
+      "resolution": "Attached explicit US colloquial generic coffee sense.",
+      "curated_changes": {},
+      "sense_evidence": {
+        "lemma": "java",
+        "url": "https://en.wiktionary.org/w/index.php?title=java&oldid=94579163",
+        "revision_id": 94579163,
+        "file": "scripts/vocab/.cache/core053-permanent/java.html",
+        "sha256": "630d707249009b10c9f16fdf9cda6e8a2e0997caaa4a25cef9bf6daae3195276",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/java.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( US , colloquial ) Coffee in general.",
+        "excerpt_sha256": "cd561db27153f868d511e536b7d49a53e1eb307a16a2c8e49d2a01021ac0d01d",
+        "pos": "n",
+        "scope": "Explicit generic American colloquial coffee sense."
+      }
+    },
+    {
+      "id": "C053-011",
+      "lemma": "mover",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Removal worker/company sense is more specific than the raw gloss someone or something that moves.",
+      "disposition": "resolved_by_author",
+      "resolution": "Narrowed to individual household mover and aligned both examples with worker sense.",
+      "curated_changes": {
+        "definition_en": {
+          "before": "A person or business that transports household belongings.",
+          "after": "A worker who helps transport belongings when people move home."
+        },
+        "meaning_vi": {
+          "before": "người hoặc công ty chuyển đồ",
+          "after": "nhân viên chuyển nhà"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "A professional mover wrapped the antique mirror carefully.",
+              "vi": "Nhân viên chuyển nhà chuyên nghiệp bọc chiếc gương cổ cẩn thận."
+            },
+            {
+              "en": "The mover gave us an estimate based on the number of boxes.",
+              "vi": "Công ty chuyển đồ báo giá dựa trên số lượng thùng."
+            }
+          ],
+          "after": [
+            {
+              "en": "A professional mover wrapped the antique mirror carefully.",
+              "vi": "Nhân viên chuyển nhà chuyên nghiệp bọc chiếc gương cổ cẩn thận."
+            },
+            {
+              "en": "The mover carried our boxes down three flights of stairs.",
+              "vi": "Nhân viên chuyển nhà mang các thùng đồ của chúng tôi xuống ba tầng cầu thang."
+            }
+          ]
+        }
+      },
+      "sense_evidence": {
+        "lemma": "mover",
+        "url": "https://en.wiktionary.org/w/index.php?title=mover&oldid=93600291",
+        "revision_id": 93600291,
+        "file": "scripts/vocab/.cache/core053-permanent/mover.html",
+        "sha256": "e637d682e7233c4562aa386ff5f8b6297a09c31f17c23c97c682a508b6af6f01",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/mover.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "A person employed to help people move their possessions from one residence to another.",
+        "excerpt_sha256": "d243b0027be383fa7fb66bb3c93a5d118635941313613c0b99609154750b0992",
+        "pos": "n",
+        "scope": "Personal removal worker sense, definition and example narrowed accordingly."
+      }
+    },
+    {
+      "id": "C053-012",
+      "lemma": "thirdly",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Discourse marker introducing the third point is taught; raw gloss describes being in third place.",
+      "disposition": "resolved_by_author",
+      "resolution": "Attached ordering adverb gloss and attested clause-initial citation.",
+      "curated_changes": {},
+      "sense_evidence": {
+        "lemma": "thirdly",
+        "url": "https://en.wiktionary.org/w/index.php?title=thirdly&oldid=93764791",
+        "revision_id": 93764791,
+        "file": "scripts/vocab/.cache/core053-permanent/thirdly.html",
+        "sha256": "1d618e53599e94540e2f95208c81d6e32358474ba63a892a6a227c38ea235091",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/thirdly.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "In the third place; third in a row.",
+        "excerpt_sha256": "0dbd5b2f8369bd06c80942696ba6b9484821575b1973c591159af47ccc7cfda4",
+        "pos": "adv",
+        "scope": "Adverb sense, with a separate citation demonstrating clause-initial ordering.",
+        "additional_usage_evidence": {
+          "lemma": "thirdly",
+          "url": "https://en.wiktionary.org/w/index.php?title=thirdly&oldid=93764791",
+          "revision_id": 93764791,
+          "file": "scripts/vocab/.cache/core053-permanent/thirdly.html",
+          "sha256": "1d618e53599e94540e2f95208c81d6e32358474ba63a892a6a227c38ea235091",
+          "archived_file": "content/_reports/core053-original-revision/permanent-sources/thirdly.html",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "excerpt": "Thirdly , because Hope includes Desire",
+          "excerpt_sha256": "e965b7a370062ad595d7a7629759cdf85fef4cab2bebb9368e4635c29f196ce9"
+        }
+      }
+    },
+    {
+      "id": "C053-013",
+      "lemma": "freak",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Definition says usually with out, and both examples and collocation teach freak out; receipt is CEFR-J POS-only.",
+      "disposition": "resolved_by_author",
+      "resolution": "Attached direct slang verb sense and derived freak out form; examples teach bare verb and phrasal usage.",
+      "curated_changes": {
+        "definition_en": {
+          "before": "To become extremely anxious or upset, usually with out.",
+          "after": "To react with extreme anxiety or distress, often in the expression freak out."
+        },
+        "meaning_vi": {
+          "before": "hoảng hốt, mất bình tĩnh",
+          "after": "hoảng hốt, mất bình tĩnh (thường dùng freak out)"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "Please don't freak out when you see the repair bill.",
+              "vi": "Đừng hoảng lên khi bạn thấy hóa đơn sửa chữa."
+            },
+            {
+              "en": "My brother tends to freak out before exams.",
+              "vi": "Anh tôi hay hoảng hốt trước kỳ thi."
+            }
+          ],
+          "after": [
+            {
+              "en": "Please don't freak out when you see the repair bill.",
+              "vi": "Đừng hoảng lên khi bạn thấy hóa đơn sửa chữa."
+            },
+            {
+              "en": "My brother tends to freak before important exams.",
+              "vi": "Anh tôi hay hoảng hốt trước các kỳ thi quan trọng."
+            }
+          ]
+        }
+      },
+      "sense_evidence": {
+        "lemma": "freak",
+        "url": "https://en.wiktionary.org/w/index.php?title=freak&oldid=95720268",
+        "revision_id": 95720268,
+        "file": "scripts/vocab/.cache/core053-permanent/freak.html",
+        "sha256": "440a580953ac5364e8a7db7cc63226aa2c727b14154932d262430a799ff27366",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/freak.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( intransitive , slang ) To react extremely or irrationally , usually under distress or discomposure .",
+        "excerpt_sha256": "93495c05a14a1998ce9e6f213d88525f2496d22b5cf911ee3aae6bbb28a2ede0",
+        "pos": "v",
+        "scope": "Direct verb sense; examples now cover both bare freak and freak out.",
+        "additional_usage_evidence": {
+          "lemma": "freak",
+          "url": "https://en.wiktionary.org/w/index.php?title=freak&oldid=95720268",
+          "revision_id": 95720268,
+          "file": "scripts/vocab/.cache/core053-permanent/freak.html",
+          "sha256": "440a580953ac5364e8a7db7cc63226aa2c727b14154932d262430a799ff27366",
+          "archived_file": "content/_reports/core053-original-revision/permanent-sources/freak.html",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "excerpt": "Derived terms [ edit ] freak off freak out",
+          "excerpt_sha256": "19b008f120ae6f1b97330bf0395471da420a12ba08a902b84d9e70bf931b1ccb"
+        }
+      }
+    },
+    {
+      "id": "C053-014",
+      "lemma": "piercing",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "Vietnamese includes jewellery itself, but the English definition and both examples teach the hole only. Both senses exist in the dictionary receipt.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "lỗ xỏ khuyên; khuyên trang sức",
+          "after": "lỗ xỏ khuyên"
+        }
+      }
+    },
+    {
+      "id": "C053-015",
+      "lemma": "ware",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "English extends to manufactured objects generally; Vietnamese, raw gloss and examples only teach pottery.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "definition_en": {
+          "before": "Pottery or manufactured objects of a particular kind.",
+          "after": "Pottery of a particular type."
+        }
+      }
+    },
+    {
+      "id": "C053-016",
+      "lemma": "psychotic",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Definition describes a person experiencing psychosis, while both examples and collocation describe symptoms/episodes related to psychosis.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "definition_en": {
+          "before": "Experiencing psychosis, which can impair a person's perception of reality.",
+          "after": "Experiencing or relating to psychosis, a condition that can impair perception of reality."
+        },
+        "meaning_vi": {
+          "before": "có triệu chứng loạn thần",
+          "after": "bị loạn thần; liên quan đến loạn thần"
+        }
+      }
+    },
+    {
+      "id": "C053-017",
+      "lemma": "autistic",
+      "severity": "P2",
+      "field": "meaning_vi/examples",
+      "finding": "Có đặc điểm tự kỷ is broader than having autism; khả năng tiếp cận cảm giác is an unnatural rendering of sensory accessibility.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "thuộc phổ tự kỷ, có đặc điểm tự kỷ",
+          "after": "thuộc phổ tự kỷ"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The autistic student requested a quieter place to study.",
+              "vi": "Học sinh tự kỷ đề nghị một nơi học yên tĩnh hơn."
+            },
+            {
+              "en": "The library consulted autistic visitors about sensory accessibility.",
+              "vi": "Thư viện tham vấn khách tự kỷ về khả năng tiếp cận cảm giác."
+            }
+          ],
+          "after": [
+            {
+              "en": "The autistic student requested a quieter place to study.",
+              "vi": "Học sinh tự kỷ đề nghị một nơi học yên tĩnh hơn."
+            },
+            {
+              "en": "The library consulted autistic visitors about sensory accessibility.",
+              "vi": "Thư viện tham khảo ý kiến khách thuộc phổ tự kỷ về cách đáp ứng nhu cầu cảm giác của họ."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-018",
+      "lemma": "housewife",
+      "severity": "P2",
+      "field": "meaning_vi/register",
+      "finding": "Vietnamese gloss and examples omit the married qualification explicitly present in the English definition. The term has a traditional gendered usage.",
+      "disposition": "resolved_by_author",
+      "resolution": "Existing traditional register retained; gloss, examples and collocation explicitly include married woman.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "full-time housewife",
+              "vi": "người nội trợ nữ toàn thời gian"
+            }
+          ],
+          "after": [
+            {
+              "en": "full-time housewife",
+              "vi": "phụ nữ đã kết hôn làm nội trợ toàn thời gian"
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "người nội trợ nữ",
+          "after": "người phụ nữ đã kết hôn làm nội trợ"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The memoir follows a housewife who founded a small bakery.",
+              "vi": "Hồi ký kể về một người nội trợ đã lập một tiệm bánh nhỏ."
+            },
+            {
+              "en": "The survey included a retired teacher and a housewife.",
+              "vi": "Khảo sát có một giáo viên nghỉ hưu và một người nội trợ nữ."
+            }
+          ],
+          "after": [
+            {
+              "en": "The memoir follows a housewife who founded a small bakery.",
+              "vi": "Hồi ký kể về một phụ nữ đã kết hôn làm nội trợ, sau đó lập một tiệm bánh nhỏ."
+            },
+            {
+              "en": "The survey included a retired teacher and a housewife.",
+              "vi": "Khảo sát có một giáo viên nghỉ hưu và một phụ nữ đã kết hôn làm nội trợ."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-019",
+      "lemma": "armful",
+      "severity": "P2",
+      "field": "meaning_vi/examples/collocations",
+      "finding": "Một ôm and một ôm hoa/chăn/sách sound unnatural in Vietnamese.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "an armful of books",
+              "vi": "một ôm sách"
+            }
+          ],
+          "after": [
+            {
+              "en": "an armful of books",
+              "vi": "một chồng sách ôm đầy tay"
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "một ôm, lượng đồ đầy hai tay",
+          "after": "lượng đồ có thể ôm bằng một hoặc hai tay"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "She arrived with an armful of fresh flowers.",
+              "vi": "Cô đến với một ôm hoa tươi."
+            },
+            {
+              "en": "The volunteer carried an armful of blankets upstairs.",
+              "vi": "Tình nguyện viên mang một ôm chăn lên tầng."
+            }
+          ],
+          "after": [
+            {
+              "en": "She arrived with an armful of fresh flowers.",
+              "vi": "Cô đến với một bó hoa tươi ôm đầy tay."
+            },
+            {
+              "en": "The volunteer carried an armful of blankets upstairs.",
+              "vi": "Tình nguyện viên ôm đầy tay chăn mang lên tầng."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-020",
+      "lemma": "adverbial",
+      "severity": "P2",
+      "field": "definition_en/collocations",
+      "finding": "A word or phrase excludes clauses functioning as adverbials. Example/collocation of time/place are usable but less direct for learners.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "an adverbial of place",
+              "vi": "trạng ngữ chỉ nơi chốn"
+            }
+          ],
+          "after": [
+            {
+              "en": "place adverbial",
+              "vi": "trạng ngữ chỉ nơi chốn"
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "A word or phrase that functions like an adverb.",
+          "after": "A word, phrase or clause that functions like an adverb."
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The teacher asked us to underline the adverbial of time.",
+              "vi": "Giáo viên yêu cầu chúng tôi gạch chân trạng ngữ chỉ thời gian."
+            },
+            {
+              "en": "In this sentence, the adverbial modifies the whole clause.",
+              "vi": "Trong câu này, trạng ngữ bổ nghĩa cho toàn bộ mệnh đề."
+            }
+          ],
+          "after": [
+            {
+              "en": "The teacher asked us to underline the time adverbial.",
+              "vi": "Giáo viên yêu cầu chúng tôi gạch chân trạng ngữ chỉ thời gian."
+            },
+            {
+              "en": "In this sentence, the adverbial modifies the whole clause.",
+              "vi": "Trong câu này, trạng ngữ bổ nghĩa cho toàn bộ mệnh đề."
+            }
+          ]
+        },
+        "cefr_override": {
+          "before": null,
+          "after": "B1"
+        }
+      }
+    },
+    {
+      "id": "C053-021",
+      "lemma": "midland",
+      "severity": "P2",
+      "field": "examples/meaning_vi",
+      "finding": "In the midland and crossed the midland are stilted singular uses; vùng trung du implies a specific landform.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "vùng đất ở giữa một quốc gia",
+          "after": "vùng nội địa trung tâm"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The survey compared coastal villages with towns in the midland.",
+              "vi": "Khảo sát so sánh các làng ven biển với thị trấn ở vùng trung du."
+            },
+            {
+              "en": "Several ancient trade routes crossed the midland.",
+              "vi": "Một số tuyến thương mại cổ đi qua vùng nội địa trung tâm."
+            }
+          ],
+          "after": [
+            {
+              "en": "The survey compared coastal villages with towns in the midland region.",
+              "vi": "Khảo sát so sánh các làng ven biển với thị trấn ở vùng nội địa trung tâm."
+            },
+            {
+              "en": "Several ancient trade routes crossed the midland region.",
+              "vi": "Một số tuyến thương mại cổ đi qua vùng nội địa trung tâm."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-022",
+      "lemma": "rue",
+      "severity": "P2",
+      "field": "register/examples/collocations",
+      "finding": "Noun sense is rare/literary. With rue and quiet rue of an old mistake are awkward general-learning examples.",
+      "disposition": "resolved_by_author",
+      "resolution": "Retained rare noun sense with direct archaic/dialectal evidence and revised literary examples.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "with rue",
+              "vi": "với nỗi tiếc nuối"
+            }
+          ],
+          "after": [
+            {
+              "en": "endless rue",
+              "vi": "nỗi ân hận khôn nguôi"
+            }
+          ]
+        },
+        "register": {
+          "before": "literary",
+          "after": "archaic"
+        },
+        "definition_en": {
+          "before": "A feeling of sorrow or regret.",
+          "after": "Sorrow or regret, in archaic or dialectal usage."
+        },
+        "meaning_vi": {
+          "before": "nỗi hối tiếc, ân hận",
+          "after": "nỗi hối tiếc, ân hận (cổ, văn chương)"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "He recalled the lost opportunity with rue.",
+              "vi": "Ông nhớ lại cơ hội đã mất với nỗi tiếc nuối."
+            },
+            {
+              "en": "Her poem captures the quiet rue of an old mistake.",
+              "vi": "Bài thơ của cô khắc họa nỗi ân hận thầm lặng về một sai lầm cũ."
+            }
+          ],
+          "after": [
+            {
+              "en": "In the ballad, the king lives in endless rue.",
+              "vi": "Trong bài ca cổ, nhà vua sống trong nỗi ân hận khôn nguôi."
+            },
+            {
+              "en": "The elegy speaks of rue after a farewell.",
+              "vi": "Bài bi ca nói về nỗi tiếc nuối sau lời từ biệt."
+            }
+          ]
+        }
+      },
+      "sense_evidence": {
+        "lemma": "rue",
+        "url": "https://en.wiktionary.org/w/index.php?title=rue&oldid=95644007",
+        "revision_id": 95644007,
+        "file": "scripts/vocab/.cache/core053-permanent/rue.html",
+        "sha256": "b429516cf2cf2b2928d7f4b077f721cb4c0d194b7f99dc31cbfa8a09d4b5bcd6",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/rue.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( archaic or dialectal ) Sorrow ; repentance ; regret .",
+        "excerpt_sha256": "c7485f33fef9dc920badc8eb7540c4dc547b278caccbb9365f843d19066504dd",
+        "pos": "n",
+        "scope": "Noun sense explicitly archaic or dialectal; revised register and literary contexts."
+      }
+    },
+    {
+      "id": "C053-023",
+      "lemma": "lynch",
+      "severity": "P2",
+      "field": "meaning_vi/register",
+      "finding": "Hành hình can imply formal execution, while the act is unlawful mob killing; historical register alone is overly narrow.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "a mob threatens to lynch",
+              "vi": "đám đông đe dọa hành hình trái phép"
+            }
+          ],
+          "after": [
+            {
+              "en": "a mob threatens to lynch",
+              "vi": "đám đông đe dọa giết người trái pháp luật"
+            }
+          ]
+        },
+        "register": {
+          "before": "historical",
+          "after": "neutral"
+        },
+        "meaning_vi": {
+          "before": "hành hình trái pháp luật bởi đám đông",
+          "after": "giết người trái pháp luật bởi đám đông"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The mob threatened to lynch the prisoner.",
+              "vi": "Đám đông đe dọa hành hình trái phép người tù."
+            },
+            {
+              "en": "The historian documented attempts to lynch innocent citizens.",
+              "vi": "Nhà sử học ghi lại các vụ mưu toan hành hình trái phép dân thường vô tội."
+            }
+          ],
+          "after": [
+            {
+              "en": "The mob threatened to lynch the prisoner.",
+              "vi": "Đám đông đe dọa giết người tù một cách trái pháp luật."
+            },
+            {
+              "en": "The historian documented attempts to lynch innocent citizens.",
+              "vi": "Nhà sử học ghi lại những vụ đám đông định giết hại dân thường vô tội trái pháp luật."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-024",
+      "lemma": "kris",
+      "severity": "P3",
+      "field": "register",
+      "finding": "Historical register alone may imply an obsolete object, despite continued cultural use.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "register": {
+          "before": "historical",
+          "after": "neutral"
+        }
+      }
+    },
+    {
+      "id": "C053-025",
+      "lemma": "cocaine",
+      "severity": "P3",
+      "field": "register",
+      "finding": "Medical register alone is too narrow for general/legal contexts.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "register": {
+          "before": "medical",
+          "after": "neutral"
+        }
+      }
+    },
+    {
+      "id": "C053-026",
+      "lemma": "gore",
+      "severity": "P2",
+      "field": "definition_en/collocations",
+      "finding": "Examples teach graphic violence in media, while English defines physical blood. Raw gloss supports both dried blood and depicted violence. Cảnh máu me rõ nét is awkward.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "graphic gore",
+              "vi": "cảnh máu me rõ nét"
+            }
+          ],
+          "after": [
+            {
+              "en": "graphic gore",
+              "vi": "cảnh máu me ghê rợn"
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "Blood from serious wounds, particularly when described graphically.",
+          "after": "Blood from serious wounds or graphic depictions of bloodshed."
+        },
+        "meaning_vi": {
+          "before": "máu me",
+          "after": "máu me; cảnh máu me ghê rợn"
+        }
+      }
+    },
+    {
+      "id": "C053-027",
+      "lemma": "recess",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "Gloss is school-break-oriented, while examples also cover a meeting adjournment.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "giờ giải lao",
+          "after": "giờ giải lao; thời gian tạm nghỉ trong cuộc họp hoặc phiên họp"
+        }
+      }
+    },
+    {
+      "id": "C053-028",
+      "lemma": "thickly",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Definition restricts density to a layer, while example 2 describes dense tree growth.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "definition_en": {
+          "before": "In a manner that forms a dense or substantial layer.",
+          "after": "Densely or in a substantial layer."
+        }
+      }
+    },
+    {
+      "id": "C053-029",
+      "lemma": "fantastically",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Degree-only definition does not cover performed fantastically (manner).",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "definition_en": {
+          "before": "To an extraordinary or impressive degree.",
+          "after": "To an extraordinary degree or extremely well."
+        }
+      }
+    },
+    {
+      "id": "C053-030",
+      "lemma": "bulimia",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "Chứng ăn vô độ tâm thần may be confused with binge-eating disorder; English definition correctly includes compensatory behaviour.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "bulimia treatment",
+              "vi": "điều trị chứng ăn vô độ tâm thần"
+            }
+          ],
+          "after": [
+            {
+              "en": "bulimia treatment",
+              "vi": "điều trị chứng cuồng ăn (bulimia nervosa)"
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "chứng ăn vô độ tâm thần",
+          "after": "chứng cuồng ăn (bulimia nervosa): ăn vô độ tái diễn kèm hành vi bù trừ"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The clinic offers specialist support for people with bulimia.",
+              "vi": "Phòng khám cung cấp hỗ trợ chuyên môn cho người mắc chứng ăn vô độ tâm thần."
+            },
+            {
+              "en": "The training session covers early signs of bulimia.",
+              "vi": "Buổi đào tạo đề cập dấu hiệu sớm của chứng ăn vô độ tâm thần."
+            }
+          ],
+          "after": [
+            {
+              "en": "The clinic offers specialist support for people with bulimia.",
+              "vi": "Phòng khám hỗ trợ chuyên môn cho người mắc chứng cuồng ăn (bulimia nervosa)."
+            },
+            {
+              "en": "The training session covers early signs of bulimia.",
+              "vi": "Buổi đào tạo đề cập các dấu hiệu sớm của chứng cuồng ăn (bulimia nervosa)."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-031",
+      "lemma": "brother-in-law",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Visit a brother-in-law sounds less natural than a possessive construction; relation gloss can be clarified for spouse's brother versus sibling's husband.",
+      "disposition": "resolved_by_author",
+      "resolution": "Existing gloss identifies both relationships; collocation uses possessive and gives both translations.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "visit a brother-in-law",
+              "vi": "thăm anh hoặc em rể"
+            }
+          ],
+          "after": [
+            {
+              "en": "visit one's brother-in-law",
+              "vi": "thăm anh/em rể hoặc anh/em trai của vợ/chồng"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-032",
+      "lemma": "sister-in-law",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Visit a sister-in-law sounds less natural than a possessive construction; ensure the two main family relationships are transparent.",
+      "disposition": "resolved_by_author",
+      "resolution": "Existing gloss identifies both relationships; collocation uses possessive and gives both translations.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "visit a sister-in-law",
+              "vi": "thăm chị hoặc em dâu"
+            }
+          ],
+          "after": [
+            {
+              "en": "visit one's sister-in-law",
+              "vi": "thăm chị/em dâu hoặc chị/em gái của vợ/chồng"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-033",
+      "lemma": "collocation",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Strong tea is a common English collocation uses an unmarked mentioned phrase; Vietnamese lacks a gloss for strong tea.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "Strong tea is a common English collocation.",
+              "vi": "Strong tea là một cụm từ kết hợp thường gặp trong tiếng Anh."
+            },
+            {
+              "en": "The dictionary illustrates each collocation with a short sentence.",
+              "vi": "Từ điển minh họa mỗi cụm từ kết hợp bằng một câu ngắn."
+            }
+          ],
+          "after": [
+            {
+              "en": "'Strong tea' is a common English collocation.",
+              "vi": "'Strong tea' (trà đậm) là một cụm từ kết hợp thường gặp trong tiếng Anh."
+            },
+            {
+              "en": "The dictionary illustrates each collocation with a short sentence.",
+              "vi": "Từ điển minh họa mỗi cụm từ kết hợp bằng một câu ngắn."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-034",
+      "lemma": "moth",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Vietnamese wording bướm đêm bay ban đêm is redundant.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "night-flying moth",
+              "vi": "bướm đêm bay ban đêm"
+            }
+          ],
+          "after": [
+            {
+              "en": "night-flying moth",
+              "vi": "loài ngài hoạt động ban đêm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-035",
+      "lemma": "selfie",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Chụp ảnh tự chụp is redundant.",
+      "disposition": "resolved_by_author",
+      "resolution": "Collocation was already corrected in original revision; example translation corrected.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The climbers took a selfie at the summit.",
+              "vi": "Những người leo núi chụp ảnh tự chụp trên đỉnh núi."
+            },
+            {
+              "en": "Please avoid taking a selfie near the busy road.",
+              "vi": "Xin tránh tự chụp ảnh gần con đường đông xe."
+            }
+          ],
+          "after": [
+            {
+              "en": "The climbers took a selfie at the summit.",
+              "vi": "Những người leo núi tự chụp ảnh trên đỉnh núi."
+            },
+            {
+              "en": "Please avoid taking a selfie near the busy road.",
+              "vi": "Xin tránh tự chụp ảnh gần con đường đông xe."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-036",
+      "lemma": "roach",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Gián xâm nhập nhiều is awkward for roach infestation.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "roach infestation",
+              "vi": "gián xâm nhập nhiều"
+            }
+          ],
+          "after": [
+            {
+              "en": "roach infestation",
+              "vi": "tình trạng gián hoành hành"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-037",
+      "lemma": "torpedo",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Sau kính is unnatural in the museum display context.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The museum displays a decommissioned torpedo behind glass.",
+              "vi": "Bảo tàng trưng bày một ngư lôi đã ngừng sử dụng sau kính."
+            },
+            {
+              "en": "The documentary explains the historical development of the torpedo.",
+              "vi": "Phim tài liệu giải thích lịch sử phát triển của ngư lôi."
+            }
+          ],
+          "after": [
+            {
+              "en": "The museum displays a decommissioned torpedo behind glass.",
+              "vi": "Bảo tàng trưng bày một quả ngư lôi đã ngừng sử dụng trong tủ kính."
+            },
+            {
+              "en": "The documentary explains the historical development of the torpedo.",
+              "vi": "Phim tài liệu giải thích lịch sử phát triển của ngư lôi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-038",
+      "lemma": "doc",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Nhận lịch khám is unclear for the availability/appointment context.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The doc examined my swollen ankle this morning.",
+              "vi": "Bác sĩ kiểm tra mắt cá chân bị sưng của tôi sáng nay."
+            },
+            {
+              "en": "Our local doc offers appointments on Saturdays.",
+              "vi": "Bác sĩ địa phương nhận lịch khám vào thứ Bảy."
+            }
+          ],
+          "after": [
+            {
+              "en": "The doc examined my swollen ankle this morning.",
+              "vi": "Bác sĩ kiểm tra mắt cá chân bị sưng của tôi sáng nay."
+            },
+            {
+              "en": "Our local doc offers appointments on Saturdays.",
+              "vi": "Bác sĩ địa phương có lịch khám vào thứ Bảy."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-039",
+      "lemma": "heroin",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Phục hồi sau nghiện sounds compressed.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The documentary follows people recovering from heroin addiction.",
+              "vi": "Phim tài liệu theo chân những người đang phục hồi sau nghiện hê-rô-in."
+            },
+            {
+              "en": "Heroin can dangerously suppress a person's breathing.",
+              "vi": "Hê-rô-in có thể ức chế hô hấp ở mức nguy hiểm."
+            }
+          ],
+          "after": [
+            {
+              "en": "The documentary follows people recovering from heroin addiction.",
+              "vi": "Phim tài liệu theo chân những người đang hồi phục sau thời gian nghiện hê-rô-in."
+            },
+            {
+              "en": "Heroin can dangerously suppress a person's breathing.",
+              "vi": "Hê-rô-in có thể ức chế hô hấp ở mức nguy hiểm."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-040",
+      "lemma": "lockdown",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Khuôn viên trường hạn chế đi lại makes a place the actor.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The campus entered lockdown following a security alert.",
+              "vi": "Khuôn viên trường hạn chế đi lại sau cảnh báo an ninh."
+            },
+            {
+              "en": "The museum lifted its lockdown once police confirmed the area was safe.",
+              "vi": "Bảo tàng dỡ bỏ tình trạng phong tỏa khi cảnh sát xác nhận khu vực an toàn."
+            }
+          ],
+          "after": [
+            {
+              "en": "The campus entered lockdown following a security alert.",
+              "vi": "Nhà trường áp dụng biện pháp hạn chế ra vào khuôn viên sau cảnh báo an ninh."
+            },
+            {
+              "en": "The museum lifted its lockdown once police confirmed the area was safe.",
+              "vi": "Bảo tàng dỡ bỏ tình trạng phong tỏa khi cảnh sát xác nhận khu vực an toàn."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-041",
+      "lemma": "inbox",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Hộp thư điện tử đến is unnatural.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "email inbox",
+              "vi": "hộp thư điện tử đến"
+            }
+          ],
+          "after": [
+            {
+              "en": "email inbox",
+              "vi": "hộp thư đến của email"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-042",
+      "lemma": "converse",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Các sinh viên trao đổi trò chuyện is ambiguous in Vietnamese.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The exchange students converse in English over lunch.",
+              "vi": "Các sinh viên trao đổi trò chuyện bằng tiếng Anh trong bữa trưa."
+            },
+            {
+              "en": "I enjoy opportunities to converse with local artists.",
+              "vi": "Tôi thích những dịp trò chuyện với nghệ sĩ địa phương."
+            }
+          ],
+          "after": [
+            {
+              "en": "The exchange students converse in English over lunch.",
+              "vi": "Các sinh viên của chương trình trao đổi trò chuyện bằng tiếng Anh trong bữa trưa."
+            },
+            {
+              "en": "I enjoy opportunities to converse with local artists.",
+              "vi": "Tôi thích những dịp trò chuyện với nghệ sĩ địa phương."
+            }
+          ]
+        },
+        "cefr_override": {
+          "before": null,
+          "after": "B2"
+        }
+      }
+    },
+    {
+      "id": "C053-043",
+      "lemma": "anchorman",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Nam người dẫn... is unnatural word order.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "television anchorman",
+              "vi": "nam người dẫn bản tin truyền hình"
+            }
+          ],
+          "after": [
+            {
+              "en": "television anchorman",
+              "vi": "nam MC dẫn bản tin truyền hình"
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "nam người dẫn chương trình tin tức",
+          "after": "nam MC dẫn bản tin"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The anchorman introduced the report from the city council meeting.",
+              "vi": "Nam người dẫn chương trình giới thiệu phóng sự về cuộc họp hội đồng thành phố."
+            },
+            {
+              "en": "The station appointed a new anchorman for its evening bulletin.",
+              "vi": "Đài bổ nhiệm nam người dẫn mới cho bản tin tối."
+            }
+          ],
+          "after": [
+            {
+              "en": "The anchorman introduced the report from the city council meeting.",
+              "vi": "Nam MC dẫn bản tin giới thiệu phóng sự về cuộc họp hội đồng thành phố."
+            },
+            {
+              "en": "The station appointed a new anchorman for its evening bulletin.",
+              "vi": "Đài bổ nhiệm một nam MC mới cho bản tin tối."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-044",
+      "lemma": "unmistakably",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Unmistakably familiar and unmistakably clear are weak pedagogical combinations; rõ ràng quen thuộc is stilted.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "unmistakably clear",
+              "vi": "rõ ràng không thể nhầm lẫn"
+            }
+          ],
+          "after": [
+            {
+              "en": "unmistakably modern",
+              "vi": "hiện đại rõ rệt"
+            }
+          ]
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The melody was unmistakably familiar to the audience.",
+              "vi": "Giai điệu rõ ràng quen thuộc với khán giả."
+            },
+            {
+              "en": "The building's facade is unmistakably modern.",
+              "vi": "Mặt tiền tòa nhà mang phong cách hiện đại rõ rệt không thể nhầm lẫn."
+            }
+          ],
+          "after": [
+            {
+              "en": "The opening melody was unmistakably that of the national anthem.",
+              "vi": "Giai điệu mở đầu rõ ràng là của bài quốc ca, không thể nhầm lẫn."
+            },
+            {
+              "en": "The building's facade is unmistakably modern.",
+              "vi": "Mặt tiền tòa nhà mang phong cách hiện đại rõ rệt không thể nhầm lẫn."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-045",
+      "lemma": "articulated",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Articulated joint is less instructive than a standard mechanical collocation.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "articulated joint",
+              "vi": "khớp nối chuyển động"
+            }
+          ],
+          "after": [
+            {
+              "en": "articulated bus",
+              "vi": "xe buýt có khớp nối"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-046",
+      "lemma": "unto",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Inscription example lacks quotation marks around the cited words.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The inscription reads, Peace be unto all who enter.",
+              "vi": "Dòng chữ ghi rằng bình an đến với mọi người bước vào."
+            },
+            {
+              "en": "The ancient prayer asks for mercy unto the weary.",
+              "vi": "Lời cầu nguyện cổ xin lòng thương xót dành cho người mệt mỏi."
+            }
+          ],
+          "after": [
+            {
+              "en": "The inscription reads, \"Peace be unto all who enter.\"",
+              "vi": "Dòng chữ ghi: “Bình an đến với mọi người bước vào.”"
+            },
+            {
+              "en": "The ancient prayer asks for mercy unto the weary.",
+              "vi": "Lời cầu nguyện cổ xin lòng thương xót dành cho người mệt mỏi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-047",
+      "lemma": "monsieur",
+      "severity": "P3",
+      "field": "examples/register",
+      "finding": "French direct address requires clear quotation punctuation and borrowing context.",
+      "disposition": "resolved_by_author",
+      "resolution": "Existing French-address register and gloss retained; both examples explicitly quote French address.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "Bonjour, monsieur, said the receptionist with a smile.",
+              "vi": "Xin chào ông, nhân viên lễ tân mỉm cười nói."
+            },
+            {
+              "en": "The clerk addressed the French visitor as monsieur.",
+              "vi": "Nhân viên gọi vị khách Pháp là ông."
+            }
+          ],
+          "after": [
+            {
+              "en": "\"Bonjour, monsieur,\" said the receptionist with a smile.",
+              "vi": "“Xin chào ông,” nhân viên lễ tân mỉm cười nói."
+            },
+            {
+              "en": "The clerk addressed the French visitor as \"monsieur\".",
+              "vi": "Nhân viên dùng cách xưng hô tiếng Pháp “monsieur” (ông/ngài) với vị khách."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-048",
+      "lemma": "gaiety",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Colorful banners rendered cờ may be imprecise.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "Music filled the courtyard with gaiety.",
+              "vi": "Âm nhạc làm sân trong tràn ngập không khí vui vẻ."
+            },
+            {
+              "en": "The colourful banners added gaiety to the procession.",
+              "vi": "Những lá cờ nhiều màu làm đoàn rước thêm vui tươi."
+            }
+          ],
+          "after": [
+            {
+              "en": "Music filled the courtyard with gaiety.",
+              "vi": "Âm nhạc làm sân trong tràn ngập không khí vui vẻ."
+            },
+            {
+              "en": "The colourful banners added gaiety to the procession.",
+              "vi": "Những băng rôn nhiều màu làm đoàn rước thêm vui tươi."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-049",
+      "lemma": "whack",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Vồ cao su is less familiar than búa cao su in the rubber-mallet context.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The falling branch could whack the garden fence in strong wind.",
+              "vi": "Cành cây rơi có thể đập mạnh vào hàng rào vườn khi gió lớn."
+            },
+            {
+              "en": "He used a rubber mallet to whack the stubborn lid loose.",
+              "vi": "Anh dùng vồ cao su đập mạnh cho chiếc nắp bị kẹt bật ra."
+            }
+          ],
+          "after": [
+            {
+              "en": "The falling branch could whack the garden fence in strong wind.",
+              "vi": "Cành cây rơi có thể đập mạnh vào hàng rào vườn khi gió lớn."
+            },
+            {
+              "en": "He used a rubber mallet to whack the stubborn lid loose.",
+              "vi": "Anh dùng búa cao su đập mạnh cho chiếc nắp bị kẹt bật ra."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-050",
+      "lemma": "overwork",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Tự làm việc quá sức is unnecessarily literal for overwork yourself.",
+      "disposition": "resolved_by_author",
+      "resolution": "Example translation was already natural; collocation corrected.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "overwork yourself",
+              "vi": "tự làm việc quá sức"
+            }
+          ],
+          "after": [
+            {
+              "en": "overwork yourself",
+              "vi": "làm việc quá sức"
+            }
+          ]
+        },
+        "cefr_override": {
+          "before": null,
+          "after": "B1"
+        }
+      }
+    },
+    {
+      "id": "C053-051",
+      "lemma": "harrow",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Bừa đất may be read as an action rather than a noun.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "bừa đất",
+          "after": "cái bừa (nông cụ)"
+        }
+      }
+    },
+    {
+      "id": "C053-052",
+      "lemma": "ecologically",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Có trách nhiệm với môi trường sinh thái is cumbersome.",
+      "disposition": "resolved_by_author",
+      "resolution": "Existing collocation was already natural; example translation corrected.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The wetland is ecologically important for migrating birds.",
+              "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư."
+            },
+            {
+              "en": "The architect chose materials that are ecologically responsible.",
+              "vi": "Kiến trúc sư chọn vật liệu có trách nhiệm với môi trường sinh thái."
+            }
+          ],
+          "after": [
+            {
+              "en": "The wetland is ecologically important for migrating birds.",
+              "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư."
+            },
+            {
+              "en": "The architect chose materials that are ecologically responsible.",
+              "vi": "Kiến trúc sư chọn vật liệu có trách nhiệm với hệ sinh thái."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-053",
+      "lemma": "lingerie",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Mỏng nhẹ may not convey delicate garments requiring gentle care.",
+      "disposition": "resolved_by_author",
+      "resolution": "Applied the recommended editorial correction to the fields shown.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The shop expanded its lingerie section last spring.",
+              "vi": "Cửa hàng mở rộng khu đồ lót nữ mùa xuân năm ngoái."
+            },
+            {
+              "en": "These drawers are designed for delicate lingerie.",
+              "vi": "Những ngăn kéo này được thiết kế để đựng đồ lót nữ mỏng nhẹ."
+            }
+          ],
+          "after": [
+            {
+              "en": "The shop expanded its lingerie section last spring.",
+              "vi": "Cửa hàng mở rộng khu đồ lót nữ mùa xuân năm ngoái."
+            },
+            {
+              "en": "These drawers are designed for delicate lingerie.",
+              "vi": "Những ngăn kéo này được thiết kế để đựng đồ lót nữ mỏng manh cần được bảo quản cẩn thận."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-054",
+      "lemma": "bamboo",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Măng tre non is slightly redundant.",
+      "disposition": "resolved_by_author",
+      "resolution": "Example translation corrected; existing bamboo stems collocation retained.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The carpenter built a lightweight shelf from bamboo.",
+              "vi": "Thợ mộc làm một kệ nhẹ bằng tre."
+            },
+            {
+              "en": "Young bamboo shoots appeared after the rain.",
+              "vi": "Măng tre non xuất hiện sau cơn mưa."
+            }
+          ],
+          "after": [
+            {
+              "en": "The carpenter built a lightweight shelf from bamboo.",
+              "vi": "Thợ mộc làm một kệ nhẹ bằng tre."
+            },
+            {
+              "en": "Young bamboo shoots appeared after the rain.",
+              "vi": "Măng tre xuất hiện sau cơn mưa."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "C053-055",
+      "lemma": "twitter",
+      "severity": "P2",
+      "field": "cefr",
+      "finding": "A2 rank-estimate is likely influenced by the platform name rather than the selected bird-call verb. No sense-specific level is verified.",
+      "disposition": "resolved_by_author",
+      "resolution": "Editorial B2 estimate for the relatively specialized bird-call verb. The frequency rank mixes senses and may include the platform name; no verified sense-level CEFR rating.",
+      "curated_changes": {
+        "cefr_override": {
+          "before": null,
+          "after": "B2"
+        }
+      },
+      "sense_evidence": {
+        "lemma": "twitter",
+        "url": "https://en.wiktionary.org/w/index.php?title=twitter&oldid=93729839",
+        "revision_id": 93729839,
+        "file": "scripts/vocab/.cache/core053-permanent/twitter.html",
+        "sha256": "a34f68b71081f87e40f3a74e342ac6b99298c7392c4f6d18f1968829c9a2d133",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/twitter.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( intransitive ) To utter a succession of chirps .",
+        "excerpt_sha256": "6045177cb703df7b21b9932b7e70ccc453c415aa955f9a18eec74910322a2a89",
+        "pos": "v",
+        "scope": "Bird-call verb; source supplies sense, no CEFR level."
+      },
+      "cefr_change": {
+        "before": {
+          "level": "A2",
+          "basis": "rank-estimate",
+          "frequency_rank": 1598,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B2",
+          "basis": "editorial-sense-estimate",
+          "frequency_rank": 1598,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [],
+          "scope": "Editorial B2 estimate for the relatively specialized bird-call verb. The frequency rank mixes senses and may include the platform name; no verified sense-level CEFR rating."
+        }
+      }
+    },
+    {
+      "id": "C053-056",
+      "lemma": "ma",
+      "severity": "P3",
+      "field": "cefr",
+      "finding": "Informal mother address has a rank-based B1 estimate; frequency and pedagogical level may diverge.",
+      "disposition": "retained_with_explicit_estimate_caveat",
+      "resolution": "Retained B1 rank estimate. Colloquial address is verified, but frequency does not establish its sense-specific CEFR level.",
+      "curated_changes": {},
+      "sense_evidence": {
+        "lemma": "ma",
+        "url": "https://en.wiktionary.org/w/index.php?title=ma&oldid=95836096",
+        "revision_id": 95836096,
+        "file": "scripts/vocab/.cache/core053-permanent/ma.html",
+        "sha256": "02806a17ea9bf7b49135979d73a7e6277afdd1915cdf54b05606ba325d6c64b4",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/ma.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( colloquial , and in direct address ) mother , mama",
+        "excerpt_sha256": "0e7498bc95cc9370372beff92de49329208c0e5926f85fb57200f376684f893e",
+        "pos": "n",
+        "scope": "Informal mother address; source supplies sense and register, no CEFR level."
+      },
+      "cefr_change": {
+        "before": {
+          "level": "B1",
+          "basis": "rank-estimate",
+          "frequency_rank": 2368,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B1",
+          "basis": "rank-estimate",
+          "frequency_rank": 2368,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [],
+          "scope": "Retained B1 rank estimate. Colloquial address is verified, but frequency does not establish its sense-specific CEFR level."
+        }
+      }
+    },
+    {
+      "id": "C053-057",
+      "lemma": "overthrow",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B2 cefrj-1.6 label for n; the only exact lower-case CEFR-J row is v B2. No exact selected-POS row.",
+      "disposition": "resolved_by_author",
+      "resolution": "B2 retained as an editorial estimate for the noun meaning removal from power; only verb B2 exists in CEFR-J.",
+      "curated_changes": {
+        "cefr_override": {
+          "before": null,
+          "after": "B2"
+        }
+      },
+      "cefr_change": {
+        "before": {
+          "level": "B2",
+          "basis": "cefrj-1.6",
+          "frequency_rank": 12865,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B2",
+          "basis": "editorial-sense-estimate",
+          "frequency_rank": 12865,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [
+            [
+              "overthrow",
+              "verb",
+              "B2"
+            ]
+          ],
+          "scope": "B2 retained as an editorial estimate for the noun meaning removal from power; only verb B2 exists in CEFR-J."
+        }
+      }
+    },
+    {
+      "id": "C053-058",
+      "lemma": "converse",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B2 cefrj-1.6 label for v; the only exact lower-case CEFR-J row is n B2. No exact selected-POS row.",
+      "disposition": "resolved_by_author",
+      "resolution": "B2 retained as an editorial estimate for the formal verb meaning talk; only noun B2 exists in CEFR-J.",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The exchange students converse in English over lunch.",
+              "vi": "Các sinh viên trao đổi trò chuyện bằng tiếng Anh trong bữa trưa."
+            },
+            {
+              "en": "I enjoy opportunities to converse with local artists.",
+              "vi": "Tôi thích những dịp trò chuyện với nghệ sĩ địa phương."
+            }
+          ],
+          "after": [
+            {
+              "en": "The exchange students converse in English over lunch.",
+              "vi": "Các sinh viên của chương trình trao đổi trò chuyện bằng tiếng Anh trong bữa trưa."
+            },
+            {
+              "en": "I enjoy opportunities to converse with local artists.",
+              "vi": "Tôi thích những dịp trò chuyện với nghệ sĩ địa phương."
+            }
+          ]
+        },
+        "cefr_override": {
+          "before": null,
+          "after": "B2"
+        }
+      },
+      "cefr_change": {
+        "before": {
+          "level": "B2",
+          "basis": "cefrj-1.6",
+          "frequency_rank": 15433,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B2",
+          "basis": "editorial-sense-estimate",
+          "frequency_rank": 15433,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [
+            [
+              "converse",
+              "noun",
+              "B2"
+            ]
+          ],
+          "scope": "B2 retained as an editorial estimate for the formal verb meaning talk; only noun B2 exists in CEFR-J."
+        }
+      }
+    },
+    {
+      "id": "C053-059",
+      "lemma": "overwork",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B1 cefrj-1.6 label for v; the only exact lower-case CEFR-J row is n B1. No exact selected-POS row.",
+      "disposition": "resolved_by_author",
+      "resolution": "B1 retained as an editorial estimate for the verb meaning work excessively; only noun B1 exists in CEFR-J.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "overwork yourself",
+              "vi": "tự làm việc quá sức"
+            }
+          ],
+          "after": [
+            {
+              "en": "overwork yourself",
+              "vi": "làm việc quá sức"
+            }
+          ]
+        },
+        "cefr_override": {
+          "before": null,
+          "after": "B1"
+        }
+      },
+      "cefr_change": {
+        "before": {
+          "level": "B1",
+          "basis": "cefrj-1.6",
+          "frequency_rank": 46286,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B1",
+          "basis": "editorial-sense-estimate",
+          "frequency_rank": 46286,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [
+            [
+              "overwork",
+              "noun",
+              "B1"
+            ]
+          ],
+          "scope": "B1 retained as an editorial estimate for the verb meaning work excessively; only noun B1 exists in CEFR-J."
+        }
+      }
+    },
+    {
+      "id": "C053-060",
+      "lemma": "adverbial",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B1 cefrj-1.6 label for n; the only exact lower-case CEFR-J row is adj B1. No exact selected-POS row.",
+      "disposition": "resolved_by_author",
+      "resolution": "B1 retained as an editorial estimate for the grammatical noun; only adjective B1 exists in CEFR-J.",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "an adverbial of place",
+              "vi": "trạng ngữ chỉ nơi chốn"
+            }
+          ],
+          "after": [
+            {
+              "en": "place adverbial",
+              "vi": "trạng ngữ chỉ nơi chốn"
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "A word or phrase that functions like an adverb.",
+          "after": "A word, phrase or clause that functions like an adverb."
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The teacher asked us to underline the adverbial of time.",
+              "vi": "Giáo viên yêu cầu chúng tôi gạch chân trạng ngữ chỉ thời gian."
+            },
+            {
+              "en": "In this sentence, the adverbial modifies the whole clause.",
+              "vi": "Trong câu này, trạng ngữ bổ nghĩa cho toàn bộ mệnh đề."
+            }
+          ],
+          "after": [
+            {
+              "en": "The teacher asked us to underline the time adverbial.",
+              "vi": "Giáo viên yêu cầu chúng tôi gạch chân trạng ngữ chỉ thời gian."
+            },
+            {
+              "en": "In this sentence, the adverbial modifies the whole clause.",
+              "vi": "Trong câu này, trạng ngữ bổ nghĩa cho toàn bộ mệnh đề."
+            }
+          ]
+        },
+        "cefr_override": {
+          "before": null,
+          "after": "B1"
+        }
+      },
+      "cefr_change": {
+        "before": {
+          "level": "B1",
+          "basis": "cefrj-1.6",
+          "frequency_rank": 81391,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B1",
+          "basis": "editorial-sense-estimate",
+          "frequency_rank": 81391,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [
+            [
+              "adverbial",
+              "adjective",
+              "B1"
+            ]
+          ],
+          "scope": "B1 retained as an editorial estimate for the grammatical noun; only adjective B1 exists in CEFR-J."
+        }
+      }
+    },
+    {
+      "id": "C053-061",
+      "lemma": "bombard",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B2 cefrj-1.6 label for v; the only exact lower-case CEFR-J row is n B2. No exact selected-POS row.",
+      "disposition": "resolved_by_author",
+      "resolution": "B2 retained as an editorial estimate for the figurative verb; only noun B2 exists in CEFR-J.",
+      "curated_changes": {
+        "cefr_override": {
+          "before": null,
+          "after": "B2"
+        }
+      },
+      "cefr_change": {
+        "before": {
+          "level": "B2",
+          "basis": "cefrj-1.6",
+          "frequency_rank": 39882,
+          "raw_cefrj_pos_rows": [],
+          "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+        },
+        "after": {
+          "level": "B2",
+          "basis": "editorial-sense-estimate",
+          "frequency_rank": 39882,
+          "raw_cefrj_pos_rows": [],
+          "excluded_other_pos_rows": [
+            [
+              "bombard",
+              "noun",
+              "B2"
+            ]
+          ],
+          "scope": "B2 retained as an editorial estimate for the figurative verb; only noun B2 exists in CEFR-J."
+        }
+      }
+    }
+  ],
+  "verification": {
+    "compiler_check": "PASS (150 words, exact compiled bytes)",
+    "strict_batch": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "words": 150,
+      "lemmas": 150
+    },
+    "strict_global_word_batches": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "files": 60,
+      "words": 9725,
+      "lemmas": 9725
+    },
+    "git_diff_check": "PASS",
+    "database_check": "No fresh database query; local uniqueness and existing 10978-row snapshot checked. No DB writes."
+  }
+}

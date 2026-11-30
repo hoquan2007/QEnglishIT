@@ -1,0 +1,129 @@
+{
+  "date": "2026-11-26",
+  "scope": "S1 follow-up UK source receipts and scoped broad IPA fallback",
+  "manifest_sha256": "72ae887f330070bb9940d30fb1968ab96f249519cb22988bd588bf5c7bc42a69",
+  "headword_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+  "new_batches": [
+    {
+      "file": "wiktionary-en/s1-coverage-20261126-uk-lexical-senses.json",
+      "sha256": "f76d081928fdc4eeb369113d8e74316524bce230ec96ac4b8e097bf7bdc30663",
+      "rows": 3,
+      "source": "wiktionary-en",
+      "dialect": "uk"
+    },
+    {
+      "file": "llm-fallback/s1-coverage-20261126-us-scoped.json",
+      "sha256": "725d9fb610945d8eded741e9d3f807b2672bfaf30d3bca17c17178c2f2190049",
+      "rows": 5,
+      "source": "llm-ipa-fallback",
+      "dialect": "us",
+      "status": "estimated"
+    },
+    {
+      "file": "llm-fallback/s1-coverage-20261126-uk-scoped.json",
+      "sha256": "c4dcc5fc48c50691c35827c4069f8a0426451045516efeea95a387b02c33641c",
+      "rows": 20,
+      "source": "llm-ipa-fallback",
+      "dialect": "uk",
+      "status": "estimated"
+    }
+  ],
+  "source_counts": {
+    "us": 10467,
+    "uk": 10307
+  },
+  "source_both": 10257,
+  "estimated_counts": {
+    "us": 88,
+    "uk": 193
+  },
+  "combined_counts": {
+    "us": 10555,
+    "uk": 10500
+  },
+  "combined_both": 10499,
+  "headwords": 10560,
+  "remaining": {
+    "us": [
+      "ordinate",
+      "habitant",
+      "wornout",
+      "housekeep",
+      "unauthorize"
+    ],
+    "uk": [
+      "house",
+      "lead",
+      "increase",
+      "impact",
+      "address",
+      "update",
+      "et",
+      "affect",
+      "multi",
+      "aged",
+      "discount",
+      "estimate",
+      "bass",
+      "upgrade",
+      "blessed",
+      "implement",
+      "thou",
+      "rebel",
+      "intimate",
+      "insult",
+      "aggregate",
+      "refund",
+      "overhead",
+      "relay",
+      "exploit",
+      "inland",
+      "outright",
+      "replay",
+      "invalid",
+      "initiate",
+      "digest",
+      "confederate",
+      "addict",
+      "defect",
+      "downhill",
+      "gill",
+      "alloy",
+      "windy",
+      "misuse",
+      "nana",
+      "recreate",
+      "tao",
+      "recap",
+      "inverse",
+      "rampage",
+      "dino",
+      "reprint",
+      "imprint",
+      "intrigue",
+      "incense",
+      "incline",
+      "compress",
+      "stingy",
+      "predicate",
+      "indent",
+      "habitant",
+      "wornout",
+      "outdate",
+      "housekeep",
+      "unauthorize"
+    ]
+  },
+  "validation": {
+    "all_active_batch_hashes_and_counts": "pass",
+    "latest_three_pinned_revisions_and_archived_lines": "pass",
+    "fallback_disjoint_and_manifest_counts": "pass",
+    "pipeline_tests": "11/11 pass",
+    "compiler_check_source_only_and_opt_in": "pass (default 39-word batch, unchanged byte-for-byte)",
+    "strict_content_validation": "0 errors, db_skipped warning, targeted 39-word batch"
+  },
+  "limitations": [
+    "The 25 scoped fallback records are LLM estimates, reviewed=false, without dialect source receipts. Scope is stated in method; compound stress is estimated. The compiler currently does not enforce scope beyond the curated headword POS contract. No content batch has been regenerated.",
+    "Remaining multi-sense and rare/nonstandard headwords require sense-specific selection or evidence; source coverage is independent of estimated coverage. No DB writes."
+  ]
+}

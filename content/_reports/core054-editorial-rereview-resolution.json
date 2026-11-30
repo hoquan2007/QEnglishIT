@@ -1,0 +1,189 @@
+{
+  "batch": "core-054",
+  "report_type": "editorial_rereview_resolution",
+  "created_date": "2026-11-25",
+  "status": "author_revised_pending_independent_human_review",
+  "independently_reviewed": false,
+  "scope": {
+    "findings": [
+      "C054-R001",
+      "C054-R002",
+      "C054-R003"
+    ],
+    "source_policy": "Existing offline cached sources only. No DNS lookup, network retrieval, database write, seed operation, or live write was performed.",
+    "owned_artifacts": [
+      "scripts/vocab/curated/core-054.json",
+      "content/vocab/words/words-core-054.json",
+      "scripts/vocab/core-054-evidence.json",
+      "Core054 provenance and QA receipts"
+    ]
+  },
+  "baseline": {
+    "snapshot_manifest": "content/_reports/core054-rereview-original-revision/manifest.json",
+    "snapshot_manifest_sha256": "c5c8456b52a44ad9523206d1d180f4926326031b2b4edf7603124bd399175f80",
+    "snapshot_files_verified": 6,
+    "curated_before_sha256": "87e4a42524b98cbc5cf901c71d4939c32ff877599873e9212d9e2711086f4ed4",
+    "compiled_before_sha256": "798e1684c4b19023ac012d739316ea1c8c8aaf8dcc382d6506d8fd7aab4675f8"
+  },
+  "findings": [
+    {
+      "id": "C054-R001",
+      "prior_id": "C054-003",
+      "lemma": "registrar",
+      "field": "ipa_uk / learner-facing meaning",
+      "status": "partially_resolved",
+      "before": {
+        "meaning_vi": "viên chức đăng ký, người phụ trách hồ sơ",
+        "ipa_uk": "/ɹˈɛdʒɪstɹˌɑː/"
+      },
+      "after": {
+        "meaning_vi": "viên chức đăng ký, người phụ trách hồ sơ (IPA UK theo nguồn, trọng âm chuẩn Anh chưa xác minh)",
+        "ipa_uk": "/ɹˈɛdʒɪstɹˌɑː/"
+      },
+      "verified_source": {
+        "name": "ipa-dict UK cached source",
+        "file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "line_number": 46807,
+        "raw_line": "registrar\t/ɹˈɛdʒɪstɹˌɑː/",
+        "line_sha256": "7ec490d780f95b3250e3a44eddf21fb0e5f8644595095f2a0ffe86cae67aecd1"
+      },
+      "permanent_dictionary_context": {
+        "source": "Wiktionary",
+        "revision_id": 93154357,
+        "url": "https://en.wiktionary.org/w/index.php?title=registrar&oldid=93154357",
+        "file": "content/_reports/core054-original-revision/permanent-sources/registrar.html",
+        "sha256": "2dab26429c4969ae7bb913a791a124efb37d354abd25a813730aed12c81a1400",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "IPA ( key ) : /ˈɹɛd͡ʒ.ɪsˌtɹɑɹ/ Audio ( Southern England ) : ( file )",
+        "excerpt_sha256": "6ad6b964c2eb95ccbf1551b520d28a11463f2efad71846f77c635df717eca9d6",
+        "scope": "The archived generic transcription has first-syllable stress. The Southern England audio label does not independently establish an exact UK transcription."
+      },
+      "remaining_evidence_gap": "An independently archived UK dictionary transcription for the official-records sense with primary stress on the final syllable. No such attestation exists in the verified offline sources inspected."
+    },
+    {
+      "id": "C054-R002",
+      "prior_id": "C054-032",
+      "lemma": "charisma",
+      "field": "ipa_uk / provenance / learner-facing meaning",
+      "status": "partially_resolved",
+      "before": {
+        "meaning_vi": "sức hút cá nhân",
+        "ipa_uk": "/kəˈɹɪzmə/"
+      },
+      "after": {
+        "meaning_vi": "sức hút cá nhân (IPA tiếng Anh chung dùng tạm, chưa xác minh riêng giọng Anh)",
+        "ipa_uk": "/kəˈɹɪzmə/"
+      },
+      "verified_sources": [
+        {
+          "name": "Wiktionary archived revision",
+          "revision_id": 95607225,
+          "url": "https://en.wiktionary.org/w/index.php?title=charisma&oldid=95607225",
+          "file": "content/_reports/core054-original-revision/permanent-sources/charisma.html",
+          "sha256": "78e9ed4f764dc94e6a6e5e7a75a09df4734e154b81da5357519b348020d3ecd8",
+          "license": "CC BY-SA 4.0",
+          "excerpt": "IPA ( key ) : /kəˈɹɪzmə/ Audio ( Texas ) : ( file ) Audio ( US ) : ( file )",
+          "excerpt_sha256": "0c8f3bf457cc89d845a27302805ef2ff481d7d6f6cab97b8824e223e2622272f",
+          "scope": "The IPA is unqualified English. The adjacent audio labels are Texas and US, so this source supports the voiced /z/ transcription but does not establish UK-specific usage."
+        },
+        {
+          "name": "ipa-dict US cached source",
+          "file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "line_number": 19072,
+          "raw_line": "charisma\t/kɝˈɪzmə/",
+          "line_sha256": "db1a790521a7c6ee77cbe18dfbb4ac3d7024eb481e77f6e8107dccabdaa92aa2"
+        }
+      ],
+      "historical_conflicting_receipt": {
+        "file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "line_number": 9114,
+        "raw_line": "charisma\t/kəɹˈɪsmɐ/",
+        "line_sha256": "68c7589124a7cbe8e3fdfb75d5cecfa3480c0f0f8f32dd7bd71f7a9d3e0745a3",
+        "disposition": "Retained in previous_ipa_receipts only because its /s/ conflicts with the independently supported voiced /z/ form."
+      },
+      "remaining_evidence_gap": "A UK-tagged dictionary transcription or UK-labeled audio corroborating /z/ and the current stress pattern. The offline archive has no such UK-specific attestation."
+    },
+    {
+      "id": "C054-R003",
+      "prior_id": "C054-021",
+      "lemma": "catfish",
+      "field": "definition_en / meaning_vi / bilingual examples",
+      "status": "resolved",
+      "before": {
+        "meaning_vi": "cá da trơn có râu",
+        "definition_en": "A fish of the catfish group, typically with whisker-like barbels and often found in freshwater.",
+        "second_example": {
+          "en": "We watched a catfish search for food near the bottom.",
+          "vi": "Chúng tôi quan sát một con cá da trơn tìm thức ăn gần đáy nước."
+        }
+      },
+      "after": {
+        "meaning_vi": "cá da trơn (thuộc bộ Siluriformes)",
+        "definition_en": "A fish of the order Siluriformes, found mainly in freshwater.",
+        "examples": [
+          {
+            "en": "A catfish hid beneath the muddy bank.",
+            "vi": "Một con cá da trơn trốn dưới bờ bùn."
+          },
+          {
+            "en": "A freshwater catfish rested on the sandy bottom of the aquarium.",
+            "vi": "Một con cá da trơn nước ngọt nằm nghỉ trên đáy cát của bể cá."
+          }
+        ]
+      },
+      "verified_source": {
+        "name": "Kaikki Simple English Wiktionary cached JSONL source",
+        "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "line_number": 53570,
+        "line_sha256": "e9ce4c138bfaad049ffedffa919d710dad11011417d45ce07e91ee9ec8bd4698",
+        "selected_raw_gloss": "A catfish is a order Siluriformes, mainly found in freshwater.",
+        "selected_raw_gloss_sha256": "5f13d65ac093354a30c79aef49ef117d3636571ae8983b540c858d806ec22711",
+        "selection": "Noun sense 1, the taxonomic fish belonging to order Siluriformes."
+      },
+      "resolution": "The English definition now identifies the taxonomic order and qualified habitat. The Vietnamese gloss no longer implies that all specimens have conspicuous barbels. The bilingual examples remain original authored examples."
+    }
+  ],
+  "content_integrity": {
+    "curated_word_count": 150,
+    "compiled_word_count": 150,
+    "curated_identity_and_order_preserved": true,
+    "compiled_identity_and_order_preserved": true,
+    "changed_fields": {
+      "registrar": [
+        "meaning_vi"
+      ],
+      "charisma": [
+        "meaning_vi"
+      ],
+      "catfish": [
+        "meaning_vi",
+        "definition_en",
+        "examples"
+      ]
+    },
+    "bilingual_example_count": 300,
+    "english_examples_unique": true,
+    "vietnamese_examples_unique": true,
+    "all_compiled_examples_source_original": true,
+    "cross_batch_collisions": {
+      "other_core_batches_checked": 37,
+      "lemma": 0,
+      "english_example": 0,
+      "vietnamese_example": 0
+    }
+  },
+  "limitations": [
+    "C054-R001 remains partially resolved pending independent UK final-stress evidence.",
+    "C054-R002 remains partially resolved pending UK-specific /z/ and stress evidence.",
+    "C054-R003 is author-resolved using the cached taxonomic source, pending independent human review."
+  ]
+}

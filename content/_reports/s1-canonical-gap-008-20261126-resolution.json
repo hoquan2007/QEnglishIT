@@ -1,0 +1,536 @@
+{
+  "status": "local_increment_verified_canonical_deficit_unresolved",
+  "scope": "Gap008 only; no live DB access or writes",
+  "counts": {
+    "new_words": 26,
+    "bilingual_example_pairs": 52,
+    "exact_cefrj_pos_level": {
+      "B1": 8,
+      "B2": 11,
+      "A2": 7
+    },
+    "rank_estimates": 0,
+    "source_backed_both_ipa": 26,
+    "new_ipa_estimates": 0,
+    "human_reviewed": 0,
+    "dialect_receipts": {
+      "existing-verified-manifest": 6,
+      "editorial-corroboration": 46
+    },
+    "expanded_before": 10569,
+    "expanded_after": 10595,
+    "absent_from_cached_db_and_expanded_before": 647,
+    "absent_from_cached_db_and_expanded_after": 621,
+    "remaining_absent_by_cefr": {
+      "A1": 34,
+      "A2": 13,
+      "B1": 36,
+      "B2": 99,
+      "C1": 433,
+      "null": 6
+    }
+  },
+  "disjointness": {
+    "prior_expanded": 0,
+    "legacy": 0,
+    "cached_db": 0,
+    "within_batch_duplicate_lemmas": 0,
+    "within_batch_duplicate_english_examples": 0,
+    "within_batch_duplicate_vietnamese_examples": 0,
+    "normalized_english_example_duplicates_with_prior_expanded": 0,
+    "normalized_spacing_matches_distinct_pos": [
+      {
+        "new": "pullover",
+        "existing": "pull over",
+        "reason": "garment noun versus vehicle-stop phrasal verb"
+      },
+      {
+        "new": "check-in",
+        "existing": "check in",
+        "reason": "registration noun versus phrasal verb"
+      }
+    ]
+  },
+  "canonical_deficits": {
+    "targets": {
+      "A2": 1300,
+      "B1": 2300,
+      "B2": 3000
+    },
+    "headword_levels": {
+      "A2": 1241,
+      "B1": 2203,
+      "B2": 2799
+    },
+    "deficit": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "total": 357,
+    "source_cefrj_headwords": {
+      "A2": 1200,
+      "B1": 2080,
+      "B2": 2370
+    },
+    "source_only_deficit": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "source_only_total": 950,
+    "note": "26 authored records enrich existing canonical headwords; canonical headword counts do not change. No estimated level counted as CEFR-J evidence. Cambridge ma'am B1 is separate proposed evidence."
+  },
+  "canonical_source_audit": {
+    "archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+    "raw_lowercase_single_spelling_absent": 147,
+    "categories": {
+      "canonical_spelling_already_present": 136,
+      "requires_review": 9,
+      "editorial_blocklist": 2
+    },
+    "unresolved_rows": [
+      {
+        "word": "bum",
+        "rows": [
+          {
+            "word": "bum",
+            "raw_pos": "noun",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "cripple",
+        "rows": [
+          {
+            "word": "cripple",
+            "raw_pos": "noun",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "dumb",
+        "rows": [
+          {
+            "word": "dumb",
+            "raw_pos": "adjective",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "gook",
+        "rows": [
+          {
+            "word": "gook",
+            "raw_pos": "noun",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "idiot",
+        "rows": [
+          {
+            "word": "idiot",
+            "raw_pos": "noun",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "insane",
+        "rows": [
+          {
+            "word": "insane",
+            "raw_pos": "adjective",
+            "level": "B1"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "prick",
+        "rows": [
+          {
+            "word": "prick",
+            "raw_pos": "noun",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "queer",
+        "rows": [
+          {
+            "word": "queer",
+            "raw_pos": "adjective",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "rape",
+        "rows": [
+          {
+            "word": "rape",
+            "raw_pos": "noun",
+            "level": "B2"
+          },
+          {
+            "word": "rape",
+            "raw_pos": "verb",
+            "level": "B2"
+          }
+        ],
+        "category": "editorial_blocklist",
+        "spelling_evidence": null
+      },
+      {
+        "word": "retard",
+        "rows": [
+          {
+            "word": "retard",
+            "raw_pos": "verb",
+            "level": "B2"
+          }
+        ],
+        "category": "requires_review",
+        "spelling_evidence": null
+      },
+      {
+        "word": "suicide",
+        "rows": [
+          {
+            "word": "suicide",
+            "raw_pos": "noun",
+            "level": "B1"
+          }
+        ],
+        "category": "editorial_blocklist",
+        "spelling_evidence": null
+      }
+    ],
+    "decision": "No safe new canonical A2/B1/B2 headword established from this licensed CEFR-J archive; remaining rows are sensitive, unsuitable for general learner inclusion under plan exclusions or need a different source. No estimate relabeling."
+  },
+  "curriculum": {
+    "allocation": {
+      "A1": 917,
+      "A2": 1300,
+      "B1": 2300,
+      "B2": 3000,
+      "C1": 2252,
+      "specialty": 800,
+      "null": 6
+    },
+    "move_basis": {
+      "cefrj-1.6-exact-pos": 138,
+      "osf-imputed-cefr-estimate": 201,
+      "bonkey-computed-cefr-estimate": 22
+    },
+    "alternate_senses": 76,
+    "compiled_allocation": {
+      "A1": 739,
+      "A2": 1115,
+      "B1": 1997,
+      "B2": 2621,
+      "C1": 1780,
+      "specialty": 548
+    },
+    "compiled_deficits_against_allocation": {
+      "A1": 178,
+      "A2": 185,
+      "B1": 303,
+      "B2": 379,
+      "C1": 472,
+      "specialty": 252
+    },
+    "headwords_without_compiled_record": 1775
+  },
+  "unknowns": {
+    "annualize": {
+      "cefr": null,
+      "exact_cefrj_rows": [],
+      "decision": "Retain null; no exact CEFR-J row.",
+      "external_search": "No exact explicit CEFR level located in targeted Cambridge indexed results; related derivatives or pronunciation are insufficient."
+    },
+    "dissatisfy": {
+      "cefr": null,
+      "exact_cefrj_rows": [],
+      "decision": "Retain null; no exact CEFR-J row.",
+      "external_search": "No exact explicit CEFR level located in targeted Cambridge indexed results; related derivatives or pronunciation are insufficient."
+    },
+    "housekeep": {
+      "cefr": null,
+      "exact_cefrj_rows": [],
+      "decision": "Retain null; no exact CEFR-J row.",
+      "external_search": "No exact explicit CEFR level located in targeted Cambridge indexed results; related derivatives or pronunciation are insufficient."
+    },
+    "ma'am": {
+      "cefr": null,
+      "exact_cefrj_rows": [],
+      "decision": "Propose external B1 sense-level receipt; retain current null pending canonical source-policy and provenance update; never count as CEFR-J.",
+      "external_evidence": {
+        "level": "B1",
+        "pos": "noun (form of address)",
+        "source": "Cambridge Advanced Learner dictionary indexed result",
+        "url": "https://dictionary.cambridge.org/dictionary/english/ma-am?topic=royalty-aristocracy-and-titles",
+        "observed_on": "2026-11-26",
+        "direct_fetch": "HTTP 403 on alternate query URL",
+        "license": "no redistribution license established"
+      }
+    },
+    "repairperson": {
+      "cefr": null,
+      "exact_cefrj_rows": [],
+      "decision": "Retain null; no exact CEFR-J row.",
+      "external_search": "No exact explicit CEFR level located in targeted Cambridge indexed results; related derivatives or pronunciation are insufficient."
+    },
+    "unauthorize": {
+      "cefr": null,
+      "exact_cefrj_rows": [],
+      "decision": "Retain null; no exact CEFR-J row.",
+      "external_search": "No exact explicit CEFR level located in targeted Cambridge indexed results; related derivatives or pronunciation are insufficient."
+    }
+  },
+  "entries": [
+    {
+      "lemma": "grave",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈɡɹeɪv/",
+      "ipa_uk": "/ɡreɪv/"
+    },
+    {
+      "lemma": "sue",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ˈsu/",
+      "ipa_uk": "/suː/"
+    },
+    {
+      "lemma": "rebel",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈreb.əl/",
+      "ipa_uk": "/ˈreb.əl/"
+    },
+    {
+      "lemma": "intimate",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˈɪn.tə.mət/",
+      "ipa_uk": "/ˈɪn.tɪ.mət/"
+    },
+    {
+      "lemma": "insult",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈɪn.sʌlt/",
+      "ipa_uk": "/ˈɪn.sʌlt/"
+    },
+    {
+      "lemma": "relay",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈriː.leɪ/",
+      "ipa_uk": "/ˈriː.leɪ/"
+    },
+    {
+      "lemma": "reprint",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈriː.prɪnt/",
+      "ipa_uk": "/ˈriː.prɪnt/"
+    },
+    {
+      "lemma": "incense",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈɪn.sens/",
+      "ipa_uk": "/ˈɪn.sens/"
+    },
+    {
+      "lemma": "redo",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ɹiˈdu/",
+      "ipa_uk": "/ˌriːˈduː/"
+    },
+    {
+      "lemma": "rejoin",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ˌriːˈdʒɔɪn/",
+      "ipa_uk": "/ˌriːˈdʒɔɪn/"
+    },
+    {
+      "lemma": "stingy",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˈstɪndʒi/",
+      "ipa_uk": "/ˈstɪn.dʒi/"
+    },
+    {
+      "lemma": "repress",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ɹiˈpɹɛs/",
+      "ipa_uk": "/rɪˈpres/"
+    },
+    {
+      "lemma": "webcam",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈwɛbˌkæm/",
+      "ipa_uk": "/ˈweb.kæm/"
+    },
+    {
+      "lemma": "motorway",
+      "pos": "n",
+      "cefr": "A2",
+      "ipa_us": "/ˈmoʊ.t̬ɚ.weɪ/",
+      "ipa_uk": "/ˈməʊ.tə.weɪ/"
+    },
+    {
+      "lemma": "duvet",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/duːˈveɪ/",
+      "ipa_uk": "/ˈduː.veɪ/"
+    },
+    {
+      "lemma": "headteacher",
+      "pos": "n",
+      "cefr": "A2",
+      "ipa_us": "/ˈhedˌtiː.tʃɚ/",
+      "ipa_uk": "/ˌhedˈtiː.tʃə/"
+    },
+    {
+      "lemma": "pullover",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈpʊlˌoʊ.vɚ/",
+      "ipa_uk": "/ˈpʊlˌəʊ.və/"
+    },
+    {
+      "lemma": "penfriend",
+      "pos": "n",
+      "cefr": "A2",
+      "ipa_us": "/ˈpen.frend/",
+      "ipa_uk": "/ˈpen.frend/"
+    },
+    {
+      "lemma": "good-looking",
+      "pos": "adj",
+      "cefr": "A2",
+      "ipa_us": "/ˌɡʊdˈlʊk.ɪŋ/",
+      "ipa_uk": "/ˌɡʊdˈlʊk.ɪŋ/"
+    },
+    {
+      "lemma": "half-price",
+      "pos": "adj",
+      "cefr": "A2",
+      "ipa_us": "/ˌhæfˈpraɪs/",
+      "ipa_uk": "/ˌhɑːfˈpraɪs/"
+    },
+    {
+      "lemma": "left-hand",
+      "pos": "adj",
+      "cefr": "A2",
+      "ipa_us": "/ˈleft.hænd/",
+      "ipa_uk": "/ˈleft.hænd/"
+    },
+    {
+      "lemma": "right-hand",
+      "pos": "adj",
+      "cefr": "A2",
+      "ipa_us": "/ˈraɪt.hænd/",
+      "ipa_uk": "/ˈraɪt.hænd/"
+    },
+    {
+      "lemma": "hairdryer",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈherˌdraɪ.ɚ/",
+      "ipa_uk": "/ˈheəˌdraɪ.ə/"
+    },
+    {
+      "lemma": "noticeboard",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈnoʊ.t̬ɪs.bɔːrd/",
+      "ipa_uk": "/ˈnəʊ.tɪs.bɔːd/"
+    },
+    {
+      "lemma": "check-in",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈtʃek.ɪn/",
+      "ipa_uk": "/ˈtʃek.ɪn/"
+    },
+    {
+      "lemma": "duty-free",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌduː.t̬iˈfriː/",
+      "ipa_uk": "/ˌdʒuː.tiˈfriː/"
+    }
+  ],
+  "source_receipts": {
+    "cefrj_archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+    "wiktionary_archives": {
+      "s1-gap-007-wiktionary-revisions.json": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "s1-gap-007-wiktionary-revisions-02.json": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "s1-gap-007-wiktionary-revisions-03.json": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343"
+    },
+    "ipa_evidence": "scripts/vocab/s1-gap-008-evidence.json",
+    "capture": "Actual indexed Cambridge results observed 2026-11-26; factual transcriptions only; no Cambridge content redistribution license claimed. Remaining six dialect forms from verified existing manifest."
+  },
+  "verification": {
+    "strict_content": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "words": 10595,
+      "lemmas": 10595,
+      "files": 73
+    },
+    "compiler_check": "PASS byte-for-byte",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_allocation_verify_cache": "PASS raw_cache_verified=true",
+    "live_db": "not accessed"
+  },
+  "files_sha256": {
+    "content/vocab/words/words-s1-gap-008.json": "92de1eeee391cca3261efec0a816484366a753c1c9f9d2a28cfa2926194e1675",
+    "scripts/vocab/curated/s1-gap-008.json": "54df258aa943e70dd3a9e28ff4cc2fd3f69cf6c6724ce49d60cf6e31658e0390",
+    "scripts/vocab/s1-gap-008-ipa-receipts.json": "e9fa9e40b4364484d07445004f560a8f30c7fe3c13bdf967f731880c375a0e1d",
+    "scripts/vocab/s1-gap-008-compile.py": "5766479e88a90abeb312f7020ba8c9ca2ef5ac057f27bb8d66b2d61801c103e0",
+    "scripts/vocab/s1-gap-008-evidence.json": "766ac472ad18b37ec80d18715d99e28815d03b866df5e9706236fe94f0e7e2a6"
+  },
+  "limitations": [
+    "Canonical 357 mixed-basis and 950 exact CEFR-J-only deficit remains. Prior source audit shows CEFR-J-only candidate pool outside canonical list is nearly exhausted; a new licensed level source or sense-aware canonical policy is needed. No canonical relabeling performed.",
+    "Cambridge IPA indexed evidence is not a pinned licensed dictionary dump. Human review remains false.",
+    "Cached DB snapshot is historical; live duplicate check intentionally skipped.",
+    "Noticeboard sense receipt is spelling-variant reference to notice board; Cambridge meaning result confirms bulletin board equivalent."
+  ]
+}

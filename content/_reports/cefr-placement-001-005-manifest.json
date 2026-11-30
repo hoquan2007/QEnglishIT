@@ -1,0 +1,530 @@
+{
+  "plan": "Plandataenglish.md §5.1: 5 tests, 60 questions, 40 minutes, increasing difficulty 1–5",
+  "completed_tests": 5,
+  "questions": 300,
+  "question_type": "mcq",
+  "duration_minutes_per_test": 40,
+  "tiers": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+  ],
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "reading",
+    "listening"
+  ],
+  "entries": [
+    {
+      "slug": "qe-placement-001",
+      "path": "content/tests/placement/qe-placement-001.json",
+      "sha256": "04abe135f8d1d401cac71a90e621729872191759427f67134bd79c3ef62737af",
+      "blind_path": "content/_reviews/qe-placement-001.blind.json",
+      "blind_sha256": "40a622242a492d8dbed535424b7d2c046a32b57f0c1e9f34f9a1312f0b95f32d",
+      "blind_revision": "c0b03c1fc6e98545d4e21f40b0435beb78256818bf9fa772da76135f101d25bb",
+      "questions": 60,
+      "duration_minutes": 40,
+      "tier_counts": {
+        "A1": 12,
+        "A2": 12,
+        "B1": 12,
+        "B2": 12,
+        "C1": 12
+      },
+      "skill_counts": {
+        "grammar": 15,
+        "vocabulary": 15,
+        "reading": 15,
+        "listening": 15
+      },
+      "reading_passages": 5,
+      "listening_transcripts": 5,
+      "independent_review": "pending",
+      "scoring": {
+        "all_correct": "C1",
+        "first_tier_only": "A1",
+        "recommended_next": "A2",
+        "practice_level": null
+      },
+      "revision_history": {
+        "previous_revision": "518716bf8ea7c91f0f21681da5bf70f682e8d132211e0362dd6d076642eb0b90",
+        "previous_answers": "content/_reviews/_archive/qe-placement-001.518716bf8ea7c91f0f21681da5bf70f682e8d132211e0362dd6d076642eb0b90.answers.json",
+        "previous_blind": "content/_reviews/_archive/qe-placement-001.518716bf8ea7c91f0f21681da5bf70f682e8d132211e0362dd6d076642eb0b90.blind.json",
+        "previous_answer_agreement": "60/60",
+        "changed_questions": [
+          3,
+          14,
+          39,
+          40,
+          41,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "changed_contexts": [
+          {
+            "part": 4,
+            "section": "listening",
+            "questions": [
+              46,
+              47,
+              48
+            ],
+            "words_before": 62,
+            "words_after": 106
+          },
+          {
+            "part": 5,
+            "section": "listening",
+            "questions": [
+              58,
+              59,
+              60
+            ],
+            "words_before": 79,
+            "words_after": 155
+          }
+        ],
+        "reason": "Resolve Q3 time reference, Q39 dialect-sensitive mandative and Q52 contextual ambiguity; refine upper-level discrimination and extend both listening dialogues.",
+        "strict_errors": 0,
+        "strict_warnings": [
+          "db_skipped"
+        ]
+      }
+    },
+    {
+      "slug": "qe-placement-002",
+      "path": "content/tests/placement/qe-placement-002.json",
+      "sha256": "73dd397bbe29531e3ca4a067e131b697ac0523876f951923fb155039d5a3ffb1",
+      "blind_path": "content/_reviews/qe-placement-002.blind.json",
+      "blind_sha256": "9e16879b7de05d927db1842d432c91cea1e5dcf710d9c21ccdde89e1f9743913",
+      "blind_revision": "47decaf191133986889835ad69a2dd2d221cdd40cb0c030fe85b9c628ad8e5ad",
+      "questions": 60,
+      "duration_minutes": 40,
+      "tier_counts": {
+        "A1": 12,
+        "A2": 12,
+        "B1": 12,
+        "B2": 12,
+        "C1": 12
+      },
+      "skill_counts": {
+        "grammar": 15,
+        "vocabulary": 15,
+        "reading": 15,
+        "listening": 15
+      },
+      "reading_passages": 5,
+      "listening_transcripts": 5,
+      "independent_review": "pending",
+      "scoring": {
+        "all_correct": "C1",
+        "first_tier_only": "A1",
+        "recommended_next": "A2",
+        "practice_level": null
+      },
+      "revision_history": {
+        "previous_revision": "41ba34bc3d4304dd582416f8c265b0351a083a45d7b86de0d5c485270e197ece",
+        "previous_answers": "content/_reviews/_archive/qe-placement-002.41ba34bc3d4304dd582416f8c265b0351a083a45d7b86de0d5c485270e197ece.answers.json",
+        "previous_blind": "content/_reviews/_archive/qe-placement-002.41ba34bc3d4304dd582416f8c265b0351a083a45d7b86de0d5c485270e197ece.blind.json",
+        "previous_answer_agreement": "60/60",
+        "changed_questions": [
+          36,
+          37,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          50,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "changed_contexts": [
+          {
+            "part": 4,
+            "section": "listening",
+            "questions": [
+              46,
+              47,
+              48
+            ],
+            "words_before": 55,
+            "words_after": 121
+          },
+          {
+            "part": 5,
+            "section": "listening",
+            "questions": [
+              58,
+              59,
+              60
+            ],
+            "words_before": 66,
+            "words_after": 156
+          }
+        ],
+        "reason": "Align Q36 with practical inference and Q45 with sampling evidence; strengthen distractors including Q52; extend higher-level listening.",
+        "strict_errors": 0,
+        "strict_warnings": [
+          "db_skipped"
+        ]
+      }
+    },
+    {
+      "slug": "qe-placement-003",
+      "path": "content/tests/placement/qe-placement-003.json",
+      "sha256": "2511cbb382827653bb3e282514b1babdc000222de68a5966836ea3242edd6033",
+      "blind_path": "content/_reviews/qe-placement-003.blind.json",
+      "blind_sha256": "7c6999579a1e7d6ecbba477a7a1d313ab6f75837dadb1a33e38f8b5ed6efb15d",
+      "blind_revision": "5888deca60c3f2828707affdf1dfc62a6df98f9c8a8c2bc2a1ca7f66f4e1015b",
+      "questions": 60,
+      "duration_minutes": 40,
+      "tier_counts": {
+        "A1": 12,
+        "A2": 12,
+        "B1": 12,
+        "B2": 12,
+        "C1": 12
+      },
+      "skill_counts": {
+        "grammar": 15,
+        "vocabulary": 15,
+        "reading": 15,
+        "listening": 15
+      },
+      "reading_passages": 5,
+      "listening_transcripts": 5,
+      "independent_review": "pending",
+      "scoring": {
+        "all_correct": "C1",
+        "first_tier_only": "A1",
+        "recommended_next": "A2",
+        "practice_level": null
+      },
+      "revision_history": {
+        "previous_revision": "750c06aaa275f8e876e4217cb64c76856042949852a28b4bd109087b4e02f58a",
+        "previous_answers": "content/_reviews/_archive/qe-placement-003.750c06aaa275f8e876e4217cb64c76856042949852a28b4bd109087b4e02f58a.answers.json",
+        "previous_blind": "content/_reviews/_archive/qe-placement-003.750c06aaa275f8e876e4217cb64c76856042949852a28b4bd109087b4e02f58a.blind.json",
+        "previous_answer_agreement": "60/60",
+        "changed_questions": [
+          16,
+          37,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          60
+        ],
+        "changed_contexts": [
+          {
+            "part": 4,
+            "section": "listening",
+            "questions": [
+              46,
+              47,
+              48
+            ],
+            "words_before": 62,
+            "words_after": 115
+          },
+          {
+            "part": 5,
+            "section": "listening",
+            "questions": [
+              58,
+              59,
+              60
+            ],
+            "words_before": 65,
+            "words_after": 159
+          }
+        ],
+        "reason": "Disambiguate Q16 and remove dialect-sensitive alternative in Q51; improve upper-level distractors and listening length.",
+        "strict_errors": 0,
+        "strict_warnings": [
+          "db_skipped"
+        ]
+      }
+    },
+    {
+      "slug": "qe-placement-004",
+      "path": "content/tests/placement/qe-placement-004.json",
+      "sha256": "09baa212c03e0c654fff6a1dfc8d4bc0c102a81a52906dfdd4497480466546ff",
+      "blind_path": "content/_reviews/qe-placement-004.blind.json",
+      "blind_sha256": "92e64cb858b60653a2dc2d74dfd9320ebc82b9859318d67f5027520a3d114296",
+      "blind_revision": "6ef8ea4765f13b1ce3cf055b48dab3662c1e6880c29a47e3fb50f4b0e8fdcc75",
+      "questions": 60,
+      "duration_minutes": 40,
+      "tier_counts": {
+        "A1": 12,
+        "A2": 12,
+        "B1": 12,
+        "B2": 12,
+        "C1": 12
+      },
+      "skill_counts": {
+        "grammar": 15,
+        "vocabulary": 15,
+        "reading": 15,
+        "listening": 15
+      },
+      "reading_passages": 5,
+      "listening_transcripts": 5,
+      "independent_review": "pending",
+      "scoring": {
+        "all_correct": "C1",
+        "first_tier_only": "A1",
+        "recommended_next": "A2",
+        "practice_level": null
+      },
+      "revision_history": {
+        "previous_revision": "30f7a5f6f5bf7803870076f4676f75600435bd56d9f5cb14a8185661323104a5",
+        "previous_answers": "content/_reviews/_archive/qe-placement-004.30f7a5f6f5bf7803870076f4676f75600435bd56d9f5cb14a8185661323104a5.answers.json",
+        "previous_blind": "content/_reviews/_archive/qe-placement-004.30f7a5f6f5bf7803870076f4676f75600435bd56d9f5cb14a8185661323104a5.blind.json",
+        "previous_answer_agreement": "60/60",
+        "changed_questions": [
+          27,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "changed_contexts": [
+          {
+            "part": 4,
+            "section": "listening",
+            "questions": [
+              46,
+              47,
+              48
+            ],
+            "words_before": 83,
+            "words_after": 120
+          },
+          {
+            "part": 5,
+            "section": "listening",
+            "questions": [
+              58,
+              59,
+              60
+            ],
+            "words_before": 105,
+            "words_after": 156
+          }
+        ],
+        "reason": "Clarify Q27 timing, Q43 interpretation and Q52 evaluative context; improve higher-level distractors and listening depth.",
+        "strict_errors": 0,
+        "strict_warnings": [
+          "db_skipped"
+        ]
+      }
+    },
+    {
+      "slug": "qe-placement-005",
+      "path": "content/tests/placement/qe-placement-005.json",
+      "sha256": "3439cb500a1041a33ff302a126647eff17100da50d4481ec7ead8a517fd2308e",
+      "blind_path": "content/_reviews/qe-placement-005.blind.json",
+      "blind_sha256": "323162ecb792982502bb3b182313748b0774ebe0735c8d7ff9fe83f879d2da14",
+      "blind_revision": "2c7a203fd262bbe5021e962f8b669d9a6f523968bd75c48e60d8b2f3a59d4d65",
+      "questions": 60,
+      "duration_minutes": 40,
+      "tier_counts": {
+        "A1": 12,
+        "A2": 12,
+        "B1": 12,
+        "B2": 12,
+        "C1": 12
+      },
+      "skill_counts": {
+        "grammar": 15,
+        "vocabulary": 15,
+        "reading": 15,
+        "listening": 15
+      },
+      "reading_passages": 5,
+      "listening_transcripts": 5,
+      "independent_review": "pending",
+      "scoring": {
+        "all_correct": "C1",
+        "first_tier_only": "A1",
+        "recommended_next": "A2",
+        "practice_level": null
+      },
+      "revision_history": {
+        "previous_revision": "9b5c98ec5d8341c1fb0c561d708041f793c77fcf5268556099ce5e136197cb1c",
+        "previous_answers": "content/_reviews/_archive/qe-placement-005.9b5c98ec5d8341c1fb0c561d708041f793c77fcf5268556099ce5e136197cb1c.answers.json",
+        "previous_blind": "content/_reviews/_archive/qe-placement-005.9b5c98ec5d8341c1fb0c561d708041f793c77fcf5268556099ce5e136197cb1c.blind.json",
+        "previous_answer_agreement": "60/60",
+        "changed_questions": [
+          2,
+          6,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          50,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59,
+          60
+        ],
+        "changed_contexts": [
+          {
+            "part": 4,
+            "section": "listening",
+            "questions": [
+              46,
+              47,
+              48
+            ],
+            "words_before": 86,
+            "words_after": 120
+          },
+          {
+            "part": 5,
+            "section": "listening",
+            "questions": [
+              58,
+              59,
+              60
+            ],
+            "words_before": 130,
+            "words_after": 170
+          }
+        ],
+        "reason": "Resolve Q2 pronoun alternative and clarify Q6 auditory cue; strengthen upper-level distractors and both listening dialogues.",
+        "strict_errors": 0,
+        "strict_warnings": [
+          "db_skipped"
+        ]
+      }
+    }
+  ],
+  "overlap": {
+    "local_test_files": 230,
+    "local_exam_questions": 10670,
+    "other_exam_questions": 10370,
+    "fingerprint_collisions": 0,
+    "normalized_prompt_collisions": 0,
+    "placement_slug_collisions": 0
+  },
+  "validation": {
+    "placement": {
+      "counts": {
+        "files": 5,
+        "tests": 5,
+        "questions": 300,
+        "exercise_questions": 0,
+        "reading_questions": 0,
+        "words": 0,
+        "lemmas": 0
+      },
+      "errors": 0,
+      "warnings": [
+        "db_skipped"
+      ]
+    },
+    "all_tests": {
+      "counts": {
+        "files": 230,
+        "tests": 222,
+        "questions": 10670,
+        "exercise_questions": 0,
+        "reading_questions": 0,
+        "words": 0,
+        "lemmas": 0
+      },
+      "errors": 0,
+      "warnings": [
+        "db_skipped"
+      ]
+    },
+    "qa_regression": {
+      "passed": 14,
+      "failed": 0
+    },
+    "hash_blind_archive_scoring": "pass"
+  },
+  "review": "Revised blind packs require fresh independent answers and admin approval; prior answers archived by revision.",
+  "limitations": [
+    "Original placement estimates are not externally calibrated CEFR certification.",
+    "Grammar, vocabulary, reading and listening only; no speaking or writing assessment.",
+    "Listening transcripts use existing runner TTS fallback; no recorded audio.",
+    "Local duplicate check only; no DB access or seed."
+  ],
+  "revision_summary": {
+    "changed_questions": 104,
+    "extended_listening_contexts": 10,
+    "prior_reviews_archived": 5,
+    "fresh_blind_packs": 5,
+    "independent_review": "pending"
+  }
+}

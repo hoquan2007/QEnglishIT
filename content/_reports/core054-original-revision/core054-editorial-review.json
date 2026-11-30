@@ -1,0 +1,1828 @@
+{
+  "batch": "core-054",
+  "review_type": "independent vocabulary editorial QA",
+  "reviewedAt": "2026-11-25T01:29:27.349Z",
+  "status": "revision_required",
+  "humanReviewed": false,
+  "curatedSha256": "60367898aac7670bff7560129913098d8196b24b9f69202c5fac1098310f1609",
+  "sha256": "b51b49cf442e1d3ef9eb260c14c50d530a0a8bbd26e87a3dc8b5540074aaed2d",
+  "compiledSha256": "b51b49cf442e1d3ef9eb260c14c50d530a0a8bbd26e87a3dc8b5540074aaed2d",
+  "evidenceSha256": "b1e6abfcb0e87913f4cd07ca258988b8b72f11aeeb6b2064dc568a2481da6c11",
+  "inputs": {
+    "scripts/vocab/curated/core-054.json": "60367898aac7670bff7560129913098d8196b24b9f69202c5fac1098310f1609",
+    "content/vocab/words/words-core-054.json": "b51b49cf442e1d3ef9eb260c14c50d530a0a8bbd26e87a3dc8b5540074aaed2d",
+    "scripts/vocab/core-054-evidence.json": "b1e6abfcb0e87913f4cd07ca258988b8b72f11aeeb6b2064dc568a2481da6c11"
+  },
+  "scope": "Individually reviewed all 150 compiled entries against curated content and dictionary gloss/IPA evidence, including definitions, Vietnamese meanings, POS, both IPA values, two original bilingual examples, collocations, register, estimated level and sense alignment. No vocabulary edits performed.",
+  "counts": {
+    "wordsReviewed": 150,
+    "englishExamplesReviewed": 300,
+    "vietnameseExamplesReviewed": 300,
+    "collocationsReviewed": 150,
+    "ipaReceiptsChecked": 300,
+    "dictionaryGlossesReviewed": 215,
+    "findingCount": 57,
+    "findingsBySeverity": {
+      "P2": 19,
+      "P3": 37,
+      "P1": 1
+    },
+    "findingsByField": {
+      "definition_en/meaning_vi": 2,
+      "examples": 19,
+      "ipa": 4,
+      "register": 4,
+      "definition_en/examples": 2,
+      "meaning_vi/register": 2,
+      "meaning_vi/examples": 4,
+      "definition_en": 1,
+      "register/meaning_vi": 1,
+      "collocations": 4,
+      "sense_evidence/meaning_vi": 2,
+      "examples/collocations": 1,
+      "meaning_vi": 4,
+      "meaning_vi/definition_en": 2,
+      "sense_evidence": 4,
+      "meaning_vi/sense_evidence": 1
+    },
+    "affectedLemmas": 55,
+    "noSpecificFindingLemmas": 95,
+    "uniqueEnglishExamples": 300,
+    "uniqueVietnameseExamples": 300
+  },
+  "technical_verification": {
+    "curatedCompiledEvidenceAlignment": 150,
+    "posCatalogMatches": 150,
+    "rawIpaReceiptLinksChecked": 300,
+    "dictionaryGlossesReviewed": 215,
+    "sourceFileHashesVerified": {
+      "scripts/vocab/core-054-headwords.json": "8c654e69b89b7d0dcfa665a58911f460c19be5215ffaccb688de25194c6a819b",
+      "scripts/vocab/.cache/kaikki-simple.jsonl.gz": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "scripts/vocab/ipa/ipa-dict-us/core054-supplement.json": "875b9212b66f64dfa048a24732f885564a4bcea2ccc3ec907e57ec9f4192a290",
+      "scripts/vocab/.cache/ipa-dict-us.txt": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "scripts/vocab/ipa/ipa-dict-uk/core054-supplement.json": "76ac02568b7be47d6dc0f195a50f12e7e6fbf71b040a58d13a3e7396b913a04a",
+      "scripts/vocab/.cache/ipa-dict-uk.txt": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77"
+    },
+    "levelCounts": {
+      "C1": 150
+    },
+    "levelBasisCounts": {
+      "rank-estimate": 150
+    },
+    "posCounts": {
+      "n": 92,
+      "v": 14,
+      "adj": 36,
+      "adv": 8
+    },
+    "parentRawVerification": {
+      "report": "content/_reports/core054-provenance-verified.json",
+      "sha256": "39c02e0af3cd5a5089ad91e3eb60d8cf45d37427af7663af151412a02ff50536",
+      "exactInputHashesMatched": true,
+      "rawIpaReceiptsVerifiedByParent": 300,
+      "rawGlossesVerifiedByParent": 215,
+      "errors": []
+    },
+    "overlapEvidence": {
+      "local": 0,
+      "candidate": 0,
+      "liveSnapshot": 0,
+      "priorEnglishExamples": 0,
+      "source": "Recorded evidence coverage; no new live query or independent cross-corpus scan in this review."
+    }
+  },
+  "severity_definition": {
+    "P1": "Correct or verify before accepting exact revision.",
+    "P2": "Substantive pedagogical/sense/register or evidence gap to resolve in revision.",
+    "P3": "Minor naturalness, usage or optional refinement; not independently a release blocker."
+  },
+  "batch_notes": [
+    {
+      "field": "cefr",
+      "note": "All 150 levels are C1 rank-estimate, explicitly labeled. This is a frequency-derived estimate and not a CEFR sense-level assessment. Everyday concrete items such as cupcake, muffin, watermelon, hairstyle, otter, toad, fang, latch, wrench and bungalow warrant review if a calibrated pedagogical progression is intended. No unsupported alternative levels assigned."
+    },
+    {
+      "field": "ipa",
+      "note": "Both dialects use exact ipa-dict receipts, with systematic UK onset-internal stress notation. This is a transcription convention, not itself an error. Same-pronunciation homographs such as tart, maroon, catfish, bonnet, latch, sling, fudge, jab and ridicule were checked against selected POS and sense. The report flags specific suspect pronunciations and an attested reduced variant; source integrity is distinct from phonetic suitability."
+    },
+    {
+      "field": "sense_evidence",
+      "note": "150 dictionary entries and 215 glosses reviewed; specific selected-sense gaps are listed individually. Malformed or oversimplified source glosses do not automatically invalidate an otherwise correct definition."
+    },
+    {
+      "field": "limitations",
+      "note": "Parent independently verified raw IPA lines and dictionary gloss receipts for these exact hashes. This review rechecked source file hashes, receipt links, selected variants and editorial suitability; did not repeat the parent raw-line extraction, query the live database or independently adjudicate licensing. Human review remains pending."
+    }
+  ],
+  "findings": [
+    {
+      "id": "C054-001",
+      "lemma": "opaque",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "definition_en/meaning_vi",
+      "finding": "The definition 'preventing light from passing through clearly enough to see objects' can include translucent material; Vietnamese 'đục' can also imply translucency.",
+      "recommended_action": "Distinguish opaque (not transparent, cannot be seen through) from translucent; use 'không trong suốt, không nhìn xuyên qua được'."
+    },
+    {
+      "id": "C054-002",
+      "lemma": "opaque",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 Vietnamese 'che khu vực thay đồ khỏi tầm nhìn' is a calque.",
+      "recommended_action": "Use 'Tấm chắn không trong suốt giúp che kín khu vực thay đồ.'"
+    },
+    {
+      "id": "C054-003",
+      "lemma": "registrar",
+      "pos": "n",
+      "severity": "P2",
+      "field": "ipa",
+      "finding": "The UK receipt has first-syllable primary stress /ɹˈɛdʒɪstɹˌɑː/; common UK pronunciation has primary stress on the final syllable. US first-syllable stress is plausible.",
+      "recommended_action": "Verify a UK dictionary pronunciation for the official-records sense and use an attested licensed variant or explicitly document this stress variant.",
+      "current_ipa": {
+        "us": "/ˈɹɛdʒɪˌstɹɑɹ/",
+        "uk": "/ɹˈɛdʒɪstɹˌɑː/"
+      },
+      "source_receipts": {
+        "us": {
+          "ipa": "/ˈɹɛdʒɪˌstɹɑɹ/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/core054-supplement.json",
+          "batch_sha256": "875b9212b66f64dfa048a24732f885564a4bcea2ccc3ec907e57ec9f4192a290",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "registrar",
+            "source_line_number": 93211,
+            "source_line_sha256": "f373979c9be22ce5e24f5b63c5b81656b9caeed34cb8241d6fbcf6bdde9a74f1",
+            "raw_transcription": "/ˈɹɛdʒɪˌstɹɑɹ/"
+          }
+        },
+        "uk": {
+          "ipa": "/ɹˈɛdʒɪstɹˌɑː/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core054-supplement.json",
+          "batch_sha256": "76ac02568b7be47d6dc0f195a50f12e7e6fbf71b040a58d13a3e7396b913a04a",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "registrar",
+            "source_line_number": 46807,
+            "source_line_sha256": "7ec490d780f95b3250e3a44eddf21fb0e5f8644595095f2a0ffe86cae67aecd1",
+            "raw_transcription": "/ɹˈɛdʒɪstɹˌɑː/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C054-004",
+      "lemma": "saturation",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'measured the saturation of water with dissolved salt' is awkward as a measurable quantity; the Vietnamese mirrors that awkwardness.",
+      "recommended_action": "Use 'The solution reached saturation when no more salt would dissolve.' with corresponding Vietnamese."
+    },
+    {
+      "id": "C054-005",
+      "lemma": "triumphant",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 does not explicitly show a victory; Vietnamese 'hân hoan' loses the success nuance.",
+      "recommended_action": "Make the victory explicit, e.g. 'The triumphant runners raised their arms after winning the relay.' Translate the triumph."
+    },
+    {
+      "id": "C054-006",
+      "lemma": "wrench",
+      "pos": "n",
+      "severity": "P3",
+      "field": "register",
+      "finding": "The tool sense is especially American; British learners commonly encounter spanner for a nut/bolt tool. Both wrench and adjustable wrench occur in British use.",
+      "recommended_action": "Add a dialect usage note distinguishing typical US wrench and UK spanner (especially the fixed-size tool)."
+    },
+    {
+      "id": "C054-007",
+      "lemma": "wretched",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "definition_en/examples",
+      "finding": "Definition is framed as feeling unhappy/uncomfortable, whereas E2 'a wretched night' uses the terrible/very unpleasant sense. The source supports both.",
+      "recommended_action": "Expand definition to cover extremely unpleasant situations as well as unhappy people, or use two person-focused examples."
+    },
+    {
+      "id": "C054-008",
+      "lemma": "archaic",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'bản phiên âm kỹ thuật số' implies phonetic transcription, whereas the archaic spelling is preserved in a written digital transcription.",
+      "recommended_action": "Use 'bản chép lại dạng số' or 'bản chuyển văn bản sang dạng số'."
+    },
+    {
+      "id": "C054-009",
+      "lemma": "attribution",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 'Proper attribution identifies the photographer beneath each image' is understandable but the Vietnamese 'Việc ghi nguồn đúng cách xác định...' is unnatural.",
+      "recommended_action": "Use 'Ghi nguồn đúng cách nghĩa là ghi tên nhiếp ảnh gia bên dưới mỗi ảnh.'"
+    },
+    {
+      "id": "C054-010",
+      "lemma": "centennial",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi/register",
+      "finding": "Definition and gloss cover the anniversary itself; 'lễ kỷ niệm' narrows it to a ceremony. Centennial is especially US; centenary is usual British usage.",
+      "recommended_action": "Use 'dịp/kỷ niệm một trăm năm' and add the US/UK usage note."
+    },
+    {
+      "id": "C054-011",
+      "lemma": "diagonal",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 tells the learner to draw a diagonal from a lower corner but omits the destination, weakening the spatial demonstration.",
+      "recommended_action": "Specify from the lower-left corner to the upper-right corner and translate both endpoints."
+    },
+    {
+      "id": "C054-012",
+      "lemma": "dysfunctional",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "meaning_vi/examples",
+      "finding": "For the dysfunctional approval system, 'hoạt động kém hiệu quả' only implies inefficiency; dysfunctional indicates serious failure to function properly. 'Hoạt động bất thường' is also weaker in the main gloss.",
+      "recommended_action": "Use 'hoạt động không đúng chức năng, vận hành trục trặc' and make the first example show the actual malfunction."
+    },
+    {
+      "id": "C054-013",
+      "lemma": "hump",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'Con đường nhô lên một gò nhỏ' is unnatural; the path goes over a raised area.",
+      "recommended_action": "Use 'Con đường đi qua một gò nhỏ rồi dốc xuống phía con suối.'"
+    },
+    {
+      "id": "C054-014",
+      "lemma": "pasture",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'a narrow fence' is odd for separating land parcels; the narrowness of the fence is not informative.",
+      "recommended_action": "Use 'A low fence separates...' and translate 'hàng rào thấp'."
+    },
+    {
+      "id": "C054-015",
+      "lemma": "rarity",
+      "pos": "n",
+      "severity": "P3",
+      "field": "ipa",
+      "finding": "UK raw transcription /ɹˈeəɹətˌi/ gives secondary stress on final /i/, an unusual pedagogical representation for rarity.",
+      "recommended_action": "Check a licensed standard UK dictionary variant without final secondary stress; retain the exact sourced form until verified.",
+      "current_ipa": {
+        "us": "/ˈɹɛɹəti/",
+        "uk": "/ɹˈeəɹətˌi/"
+      },
+      "source_receipts": {
+        "us": {
+          "ipa": "/ˈɹɛɹəti/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/core054-supplement.json",
+          "batch_sha256": "875b9212b66f64dfa048a24732f885564a4bcea2ccc3ec907e57ec9f4192a290",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "rarity",
+            "source_line_number": 91785,
+            "source_line_sha256": "fe4323f2e8ffc516307db012bd72f0eaf748c63988ec2669e8a601a52f191049",
+            "raw_transcription": "/ˈɹɛɹəti/, /ˈɹɛɹɪti/"
+          }
+        },
+        "uk": {
+          "ipa": "/ɹˈeəɹətˌi/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core054-supplement.json",
+          "batch_sha256": "76ac02568b7be47d6dc0f195a50f12e7e6fbf71b040a58d13a3e7396b913a04a",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "rarity",
+            "source_line_number": 45716,
+            "source_line_sha256": "1ca81ea12129c718179ecd9646ffaa0be35c63cd8f0f4626167a0fd273e2c07d",
+            "raw_transcription": "/ɹˈeəɹətˌi/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C054-016",
+      "lemma": "revisit",
+      "pos": "v",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'returned to revisit' is redundant; 'locations from her first exhibition' is vague about locations depicted or visited.",
+      "recommended_action": "Use 'The photographer revisited the locations featured in her first exhibition.'"
+    },
+    {
+      "id": "C054-017",
+      "lemma": "supplementary",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "ipa",
+      "finding": "US /ˌsəpɫəˈmɛnɝi/ is a sourced reduced pronunciation; the very same raw line also includes /ˌsəpɫəˈmɛntɝi/ with /t/, clearer for a learner.",
+      "recommended_action": "Prefer the attested unreduced variant if the project wants a single teaching pronunciation, updating the receipt accurately; the current variant is not fabricated.",
+      "current_ipa": {
+        "us": "/ˌsəpɫəˈmɛnɝi/",
+        "uk": "/sˌʌplɪmˈɛntəɹi/"
+      },
+      "source_receipts": {
+        "us": {
+          "ipa": "/ˌsəpɫəˈmɛnɝi/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/core054-supplement.json",
+          "batch_sha256": "875b9212b66f64dfa048a24732f885564a4bcea2ccc3ec907e57ec9f4192a290",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "supplementary",
+            "source_line_number": 110157,
+            "source_line_sha256": "28db504c4452b5fc71b9a8eca9753acae4cd85d6402a040ee88348c3badbc52c",
+            "raw_transcription": "/ˌsəpɫəˈmɛnɝi/, /ˌsəpɫəˈmɛntɝi/, /ˌsəpɫəˈmɛntɹi/, /ˌsəpɫəˈmɛntʃɹi/"
+          }
+        },
+        "uk": {
+          "ipa": "/sˌʌplɪmˈɛntəɹi/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core054-supplement.json",
+          "batch_sha256": "76ac02568b7be47d6dc0f195a50f12e7e6fbf71b040a58d13a3e7396b913a04a",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "supplementary",
+            "source_line_number": 56188,
+            "source_line_sha256": "e47de21ad5b9580088e5159b56f861eac5b42e60c6eb4c6891fdfcaea8053203",
+            "raw_transcription": "/sˌʌplɪmˈɛntəɹi/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C054-018",
+      "lemma": "undesirable",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 'mùi không mong muốn' and E2 'côn trùng không mong muốn' are literal and unnatural in Vietnamese.",
+      "recommended_action": "Use 'mùi khó chịu' and 'côn trùng gây hại/phiền toái' where context supports them."
+    },
+    {
+      "id": "C054-019",
+      "lemma": "awaken",
+      "pos": "v",
+      "severity": "P3",
+      "field": "register",
+      "finding": "Literal awaken is more formal/literary than everyday wake up, particularly 'I often awaken before the alarm rings'.",
+      "recommended_action": "Label this usage or add a note that wake up is the ordinary conversational counterpart."
+    },
+    {
+      "id": "C054-020",
+      "lemma": "bonnet",
+      "pos": "n",
+      "severity": "P3",
+      "field": "register",
+      "finding": "The tied-under-chin hat sense is historical/old-fashioned for adults and still common for babies; UK bonnet also commonly means car hood, which is a different sense.",
+      "recommended_action": "Add an explicit hat-sense usage note to avoid misrepresenting its current everyday frequency."
+    },
+    {
+      "id": "C054-021",
+      "lemma": "catfish",
+      "pos": "n",
+      "severity": "P3",
+      "field": "definition_en",
+      "finding": "A fish with whisker-like structures is not sufficient to identify the taxonomic group; some other fish have barbels and not all catfish have conspicuous ones.",
+      "recommended_action": "Define as a fish of the catfish group, typically with whisker-like barbels, often freshwater."
+    },
+    {
+      "id": "C054-022",
+      "lemma": "crackdown",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi/examples",
+      "finding": "The gloss 'đợt trấn áp' and E2 'đợt siết chặt xử lý vé giả' are awkward for enforcement against fraud; the latter targets the tickets rather than the activity.",
+      "recommended_action": "Use 'đợt tăng cường trấn áp/siết chặt thực thi' and translate E2 as 'đợt truy quét nạn làm/bán vé giả'."
+    },
+    {
+      "id": "C054-023",
+      "lemma": "craze",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 'miniature puzzles' is vague and 'trò đố thu nhỏ' is an awkward rendering.",
+      "recommended_action": "Specify 'miniature jigsaw puzzles' and translate 'trò ghép hình cỡ nhỏ'."
+    },
+    {
+      "id": "C054-024",
+      "lemma": "hostess",
+      "pos": "n",
+      "severity": "P3",
+      "field": "register/meaning_vi",
+      "finding": "The restaurant sense uses a gendered occupational title; 'nữ tiếp viên đón khách' may suggest a flight attendant. The source has a separate airline sense that is not taught.",
+      "recommended_action": "Use 'nữ nhân viên đón khách tại nhà hàng' and note the gender-neutral role title host in modern contexts."
+    },
+    {
+      "id": "C054-025",
+      "lemma": "ignite",
+      "pos": "v",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "'ignite a flame' is less idiomatic than ignite a fire or ignite fuel because a flame is already burning.",
+      "recommended_action": "Replace with 'ignite dry grass' or 'ignite fuel' and accurate Vietnamese."
+    },
+    {
+      "id": "C054-026",
+      "lemma": "masonry",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence/meaning_vi",
+      "finding": "Both glosses describe the craft or work of a mason; they do not clearly identify the physical construction/material sense used in both examples. 'Kết cấu gạch đá lịch sử' is also a literal collocation translation.",
+      "recommended_action": "Obtain explicit evidence for masonry as brick/stone construction or built fabric; translate the collocation 'kết cấu gạch đá có giá trị lịch sử'.",
+      "raw_glosses": [
+        "Masonry is the art or occupation of a mason.",
+        "Masonry is the work or performance of a mason."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/masonry"
+    },
+    {
+      "id": "C054-027",
+      "lemma": "mechanically",
+      "pos": "adv",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 sensor-triggered opening highlights automation rather than the mechanical means; 'bằng cơ chế máy móc' is cumbersome.",
+      "recommended_action": "Use a mechanism-specific example such as 'The gate is mechanically operated by a chain and pulley.' Translate 'bằng cơ cấu cơ khí'."
+    },
+    {
+      "id": "C054-028",
+      "lemma": "pedigree",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Vietnamese 'người gây giống' and 'phả hệ có hồ sơ' are unnatural for breeder and documented pedigree.",
+      "recommended_action": "Use 'người nhân giống chó' and 'phả hệ được ghi chép/xác nhận'."
+    },
+    {
+      "id": "C054-029",
+      "lemma": "senseless",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "The selected definition and examples concern lack of reasonable purpose. 'Thiếu lý trí' can imply a person lacks mental judgment, a different use, and the source separately describes unconsciousness.",
+      "recommended_action": "Narrow to 'vô nghĩa, vô lý, không có mục đích chính đáng' or explicitly teach the distinct sense with examples."
+    },
+    {
+      "id": "C054-030",
+      "lemma": "shortcut",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/definition_en",
+      "finding": "English definition covers both route and method; Vietnamese gives only 'đường tắt' and both examples cover physical routes.",
+      "recommended_action": "Either restrict to physical route or add 'cách làm nhanh hơn/lối tắt' and an example of a method."
+    },
+    {
+      "id": "C054-031",
+      "lemma": "watermelon",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 'Người bán cắt một quả dưa hấu cho chúng tôi' loses the sense of slicing.",
+      "recommended_action": "Use 'Người bán thái dưa hấu thành lát cho chúng tôi.'"
+    },
+    {
+      "id": "C054-032",
+      "lemma": "charisma",
+      "pos": "n",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "UK /kəɹˈɪsmɐ/ has voiceless /s/, while standard charisma has voiced /z/; US receipt has /z/. Raw source agreement does not establish phonetic correctness.",
+      "recommended_action": "Obtain a licensed UK noun-specific pronunciation with /z/ or reliable confirmation for the current variant; update the receipt, never silently alter the IPA.",
+      "current_ipa": {
+        "us": "/kɝˈɪzmə/",
+        "uk": "/kəɹˈɪsmɐ/"
+      },
+      "source_receipts": {
+        "us": {
+          "ipa": "/kɝˈɪzmə/",
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/core054-supplement.json",
+          "batch_sha256": "875b9212b66f64dfa048a24732f885564a4bcea2ccc3ec907e57ec9f4192a290",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "charisma",
+            "source_line_number": 19072,
+            "source_line_sha256": "db1a790521a7c6ee77cbe18dfbb4ac3d7024eb481e77f6e8107dccabdaa92aa2",
+            "raw_transcription": "/kɝˈɪzmə/"
+          }
+        },
+        "uk": {
+          "ipa": "/kəɹˈɪsmɐ/",
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core054-supplement.json",
+          "batch_sha256": "76ac02568b7be47d6dc0f195a50f12e7e6fbf71b040a58d13a3e7396b913a04a",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "charisma",
+            "source_line_number": 9114,
+            "source_line_sha256": "68c7589124a7cbe8e3fdfb75d5cecfa3480c0f0f8f32dd7bd71f7a9d3e0745a3",
+            "raw_transcription": "/kəɹˈɪsmɐ/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C054-033",
+      "lemma": "embryo",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Source glosses focus on development after fertilization and before emerging from an egg. The definition explicitly includes plant embryos and E1 is a seed example; the plant-specific usage is not explicitly established by these glosses.",
+      "recommended_action": "Add a reliable source explicitly supporting plant embryos or narrow to animal examples; the botanical sense itself is valid.",
+      "raw_glosses": [
+        "In the reproductive cycle, the embryo is the stage after the egg if fertilized.",
+        "An embryo is an organism in the early stages of development before it emerges from the egg."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/embryo"
+    },
+    {
+      "id": "C054-034",
+      "lemma": "foreseeable",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "collocations",
+      "finding": "'The foreseeable future' is a fixed expression for the future period one can reasonably predict; 'tương lai có thể dự đoán được' is an overly literal translation.",
+      "recommended_action": "Use 'trong tương lai có thể dự liệu được/trong thời gian sắp tới có thể dự kiến' for 'for the foreseeable future', with a contextual sentence if possible."
+    },
+    {
+      "id": "C054-035",
+      "lemma": "infirmary",
+      "pos": "n",
+      "severity": "P3",
+      "field": "register",
+      "finding": "School/institution infirmary is valid but often traditional usage; in British hospital names infirmary may mean a hospital rather than a small sick bay.",
+      "recommended_action": "Add a context/usage note for institutional sick rooms and the UK hospital-name usage, keeping the selected sense clear."
+    },
+    {
+      "id": "C054-036",
+      "lemma": "inflict",
+      "pos": "v",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Bare 'gây ra; giáng xuống' fails to signal the required negative outcome and common inflict X on Y pattern.",
+      "recommended_action": "Use 'gây (tổn hại/đau đớn/khó khăn) cho; giáng (đòn, hình phạt) lên'."
+    },
+    {
+      "id": "C054-037",
+      "lemma": "libel",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/definition_en",
+      "finding": "Vietnamese 'bằng văn bản' narrows English 'published' and may miss other permanent published forms. Legal meaning varies by jurisdiction; the source gloss does not distinguish libel from slander explicitly.",
+      "recommended_action": "Use a careful gloss such as 'sự phỉ báng bằng nội dung công bố dưới dạng văn bản hoặc dạng lưu giữ khác' and cite a legal dictionary for the selected general distinction."
+    },
+    {
+      "id": "C054-038",
+      "lemma": "ligament",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 'ra sân chạy' is less natural for a track athlete and 'dây chằng bị thương' is awkward.",
+      "recommended_action": "Use 'Chấn thương dây chằng khiến vận động viên không thể ra đường chạy.'"
+    },
+    {
+      "id": "C054-039",
+      "lemma": "maize",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en/examples",
+      "finding": "The definition covers the plant, but E2 processes maize as the grain; the raw source supports both.",
+      "recommended_action": "Define both the cereal plant and its kernels, and note UK maize versus US corn where relevant."
+    },
+    {
+      "id": "C054-040",
+      "lemma": "maize",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "'a maize crop' can mean the crop of maize rather than the growing season; 'vụ ngô' is context-dependent.",
+      "recommended_action": "Use 'cây/ngô thu hoạch được trong một vụ' or select 'grow maize' = 'trồng ngô' to avoid conflating crop and season."
+    },
+    {
+      "id": "C054-041",
+      "lemma": "myrtle",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "In Vietnamese 'cây sim' often refers to Rhodomyrtus tomentosa, not Myrtus. The qualifier '(chi Myrtus)' helps but the ordinary common name can still mislead.",
+      "recommended_action": "Keep scientific genus explicit; confirm the Vietnamese botanical name (e.g. sim Địa Trung Hải when specifically M. communis), avoiding equivalence with native sim."
+    },
+    {
+      "id": "C054-042",
+      "lemma": "rector",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi/register",
+      "finding": "The church meaning is correctly selected, but 'cha quản nhiệm' is denomination-specific and 'người đứng đầu giáo xứ' lacks the ordained-clergy detail.",
+      "recommended_action": "Specify 'linh mục/mục sư phụ trách giáo xứ (trong một số giáo hội Kitô giáo)' and maintain consistent terms in examples."
+    },
+    {
+      "id": "C054-043",
+      "lemma": "sheen",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi/examples",
+      "finding": "'Ánh bóng nhẹ' is not natural Vietnamese; E1 repeats it.",
+      "recommended_action": "Use 'độ bóng nhẹ' or 'ánh óng nhẹ' depending on context."
+    },
+    {
+      "id": "C054-044",
+      "lemma": "sinful",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "meaning_vi/examples",
+      "finding": "'Trái với giáo lý đạo đức' is awkward, and 'lòng tham là có tội' incorrectly suggests the abstract noun itself is legally guilty.",
+      "recommended_action": "Use 'tội lỗi; trái với chuẩn mực đạo đức/tôn giáo'; translate E1 'Bài giảng xem lòng tham là một tội lỗi.'"
+    },
+    {
+      "id": "C054-045",
+      "lemma": "slander",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence/meaning_vi",
+      "finding": "The raw gloss calls slander a crime, which is not universally accurate. The compiled definition avoids that claim but 'vu khống' can carry criminal-law or accusation-specific connotations in Vietnamese.",
+      "recommended_action": "Use general 'sự phỉ báng bằng lời nói', and verify the civil/defamation distinction using a suitable legal dictionary without universal criminal-law claims.",
+      "raw_glosses": [
+        "A slander is the crime of making a false spoken statement damaging to a person's reputation."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/slander"
+    },
+    {
+      "id": "C054-046",
+      "lemma": "toad",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "'A common toad' may name the species Bufo bufo; 'con cóc thường' is unnatural and ambiguous.",
+      "recommended_action": "Use an unambiguous collocation 'a garden toad' = 'một con cóc trong vườn', or identify species if intended."
+    },
+    {
+      "id": "C054-047",
+      "lemma": "vigilant",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'Keep vigilant' is possible but less conventional than 'Stay vigilant' or 'Remain vigilant'.",
+      "recommended_action": "Use 'Stay vigilant when checking unexpected payment requests.'"
+    },
+    {
+      "id": "C054-048",
+      "lemma": "agility",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en/meaning_vi",
+      "finding": "Definition includes rapid adaptation (figurative agility) but Vietnamese and both examples only cover physical quickness; raw gloss is also physical.",
+      "recommended_action": "Restrict to physical sense or add evidence and Vietnamese 'sự linh hoạt/khả năng thích ứng nhanh' with a matching example."
+    },
+    {
+      "id": "C054-049",
+      "lemma": "cheerleader",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "'Người cổ vũ thể thao' can mean any spectator/fan, missing the defining role of organized cheers and routines.",
+      "recommended_action": "Use 'thành viên đội cổ vũ (biểu diễn động tác, dẫn dắt cổ vũ)' and retain that distinction in examples/collocation."
+    },
+    {
+      "id": "C054-050",
+      "lemma": "disdain",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 'nhìn lời đề nghị' is a literal translation of regarded.",
+      "recommended_action": "Use 'Cô ấy tỏ thái độ khinh thường trước lời đề nghị thiếu trung thực.'"
+    },
+    {
+      "id": "C054-051",
+      "lemma": "disgraceful",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Raw gloss is malformed ('A disgraceful is someone...') and describes a person, while compiled adjective covers unacceptable acts/treatment. The intended adjective is valid, but this is weak selected-sense evidence.",
+      "recommended_action": "Add an authoritative adjective gloss covering shameful or unacceptable conduct; keep POS adj.",
+      "raw_glosses": [
+        "A disgraceful is someone who brings disgrace or is shameful."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/disgraceful"
+    },
+    {
+      "id": "C054-052",
+      "lemma": "eerie",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "sense_evidence",
+      "finding": "Raw gloss 'weird or unusual' misses the fear/unease component distinguishing eerie from merely odd.",
+      "recommended_action": "Add a gloss confirming the unsettling or frightening nuance if available; the teaching definition is sound.",
+      "raw_glosses": [
+        "If something is eerie, it is weird or unusual."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/eerie"
+    },
+    {
+      "id": "C054-053",
+      "lemma": "farce",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/sense_evidence",
+      "finding": "'Hài kịch trào phúng' implies satire, not necessary to farce. Raw gloss describes a style of humor; the examples teach a countable theatrical play.",
+      "recommended_action": "Use 'hài kịch tình huống lố bịch/phóng đại' and obtain a source explicitly covering a farcical play.",
+      "raw_glosses": [
+        "Farce is a style of humor that shows a very enlarged and unlikely-to-happen situation."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/farce"
+    },
+    {
+      "id": "C054-054",
+      "lemma": "fatally",
+      "pos": "adv",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'fatally exposed to toxic fumes' is awkward and Vietnamese is a calque.",
+      "recommended_action": "Use 'A worker was fatally poisoned by toxic fumes during the accident.' and translate 'Một công nhân tử vong do ngộ độc khí độc trong vụ tai nạn.'"
+    },
+    {
+      "id": "C054-055",
+      "lemma": "fling",
+      "pos": "v",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 Vietnamese 'viên ngói lỏng' and 'qua sân' are unnatural for loose roof tiles flung across a courtyard.",
+      "recommended_action": "Use 'Gió có thể hất văng những viên ngói bị long ra khắp sân.'"
+    },
+    {
+      "id": "C054-056",
+      "lemma": "fudge",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "The sole raw gloss calls fudge a kind of chocolate, whereas the selected broader confection definition and maple example explicitly cover non-chocolate fudge. The compiled sense is legitimate but not supported adequately by this evidence.",
+      "recommended_action": "Obtain a confectionery/dictionary gloss covering non-chocolate fudge, rather than narrowing to the misleading chocolate-only source.",
+      "raw_glosses": [
+        "Fudge is a kind of chocolate that usually comes in squares."
+      ],
+      "dictionary_page": "https://simple.wiktionary.org/wiki/fudge"
+    },
+    {
+      "id": "C054-057",
+      "lemma": "grudge",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 'keeping a grudge' is less idiomatic than holding/bearing a grudge; Vietnamese 'giữ mối ác cảm' sounds translated.",
+      "recommended_action": "Use 'without holding a grudge' and 'không còn để bụng/oán giận'."
+    }
+  ],
+  "entry_review": [
+    {
+      "lemma": "legality",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "lifespan",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "loosen",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "moan",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "motherhood",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "opaque",
+      "pos": "adj",
+      "findings": [
+        "C054-001",
+        "C054-002"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "otter",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "percussion",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pigment",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "porous",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "registrar",
+      "pos": "n",
+      "findings": [
+        "C054-003"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "roadway",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "saturation",
+      "pos": "n",
+      "findings": [
+        "C054-004"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "scarcity",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "scorpion",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "surpass",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "tart",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "triumphant",
+      "pos": "adj",
+      "findings": [
+        "C054-005"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "umpire",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "vicar",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wrench",
+      "pos": "n",
+      "findings": [
+        "C054-006"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "wretched",
+      "pos": "adj",
+      "findings": [
+        "C054-007"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "adolescence",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "analogous",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "anarchist",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "archaic",
+      "pos": "adj",
+      "findings": [
+        "C054-008"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "attribution",
+      "pos": "n",
+      "findings": [
+        "C054-009"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "burr",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "centennial",
+      "pos": "n",
+      "findings": [
+        "C054-010"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "coyote",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "diagonal",
+      "pos": "adj",
+      "findings": [
+        "C054-011"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "dysfunctional",
+      "pos": "adj",
+      "findings": [
+        "C054-012"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "elm",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "equitable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fleece",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fodder",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fumble",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "gourmet",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "hefty",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "herbal",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "hump",
+      "pos": "n",
+      "findings": [
+        "C054-013"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "incarceration",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "lattice",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "mastermind",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "noticeably",
+      "pos": "adv",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "oncology",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pasture",
+      "pos": "n",
+      "findings": [
+        "C054-014"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "pertinent",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "plentiful",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "rarity",
+      "pos": "n",
+      "findings": [
+        "C054-015"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "revisit",
+      "pos": "v",
+      "findings": [
+        "C054-016"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "soften",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "suction",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "supplementary",
+      "pos": "adj",
+      "findings": [
+        "C054-017"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "surveyor",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "temperament",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "understatement",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "undesirable",
+      "pos": "adj",
+      "findings": [
+        "C054-018"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "unification",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wildfire",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wreath",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "awaken",
+      "pos": "v",
+      "findings": [
+        "C054-019"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "bonnet",
+      "pos": "n",
+      "findings": [
+        "C054-020"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "catfish",
+      "pos": "n",
+      "findings": [
+        "C054-021"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "collage",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "conjecture",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "crackdown",
+      "pos": "n",
+      "findings": [
+        "C054-022"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "craze",
+      "pos": "n",
+      "findings": [
+        "C054-023"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "cupcake",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "deli",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "excessively",
+      "pos": "adv",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fiercely",
+      "pos": "adv",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "hostess",
+      "pos": "n",
+      "findings": [
+        "C054-024"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "iceberg",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "ignite",
+      "pos": "v",
+      "findings": [
+        "C054-025"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "jab",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "maroon",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "masonry",
+      "pos": "n",
+      "findings": [
+        "C054-026"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "mechanically",
+      "pos": "adv",
+      "findings": [
+        "C054-027"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "muffin",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "ostensibly",
+      "pos": "adv",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "palate",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pedestal",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pedigree",
+      "pos": "n",
+      "findings": [
+        "C054-028"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "pinpoint",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "revert",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "saliva",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "senseless",
+      "pos": "adj",
+      "findings": [
+        "C054-029"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "shortcut",
+      "pos": "n",
+      "findings": [
+        "C054-030"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "treadmill",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "unavoidable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "watermelon",
+      "pos": "n",
+      "findings": [
+        "C054-031"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "amnesia",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "bog",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "borderline",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "bungalow",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "calibration",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "charisma",
+      "pos": "n",
+      "findings": [
+        "C054-032"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "cylindrical",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "devout",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "disproportionate",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "ebony",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "embryo",
+      "pos": "n",
+      "findings": [
+        "C054-033"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "erratic",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fang",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fiesta",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "foreseeable",
+      "pos": "adj",
+      "findings": [
+        "C054-034"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "infirmary",
+      "pos": "n",
+      "findings": [
+        "C054-035"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "inflict",
+      "pos": "v",
+      "findings": [
+        "C054-036"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "interstellar",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "involuntary",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "latch",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "libel",
+      "pos": "n",
+      "findings": [
+        "C054-037"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "ligament",
+      "pos": "n",
+      "findings": [
+        "C054-038"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "ludicrous",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "maize",
+      "pos": "n",
+      "findings": [
+        "C054-039",
+        "C054-040"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "malice",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "myrtle",
+      "pos": "n",
+      "findings": [
+        "C054-041"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "ornamental",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pricey",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "radiator",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "rector",
+      "pos": "n",
+      "findings": [
+        "C054-042"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "ridicule",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "sculptor",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "sheen",
+      "pos": "n",
+      "findings": [
+        "C054-043"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "sinful",
+      "pos": "adj",
+      "findings": [
+        "C054-044"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "slander",
+      "pos": "n",
+      "findings": [
+        "C054-045"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "sling",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "socioeconomic",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "spontaneously",
+      "pos": "adv",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "toad",
+      "pos": "n",
+      "findings": [
+        "C054-046"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "undeniable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "vigilant",
+      "pos": "adj",
+      "findings": [
+        "C054-047"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "wick",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "additive",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "advantageous",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "agility",
+      "pos": "n",
+      "findings": [
+        "C054-048"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "alteration",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "canine",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "centrally",
+      "pos": "adv",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "cheerleader",
+      "pos": "n",
+      "findings": [
+        "C054-049"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "disdain",
+      "pos": "n",
+      "findings": [
+        "C054-050"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "disgraceful",
+      "pos": "adj",
+      "findings": [
+        "C054-051"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "eerie",
+      "pos": "adj",
+      "findings": [
+        "C054-052"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "farce",
+      "pos": "n",
+      "findings": [
+        "C054-053"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "fatally",
+      "pos": "adv",
+      "findings": [
+        "C054-054"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "fling",
+      "pos": "v",
+      "findings": [
+        "C054-055"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "fudge",
+      "pos": "n",
+      "findings": [
+        "C054-056"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "grudge",
+      "pos": "n",
+      "findings": [
+        "C054-057"
+      ],
+      "status": "findings_recorded"
+    },
+    {
+      "lemma": "hairstyle",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    }
+  ]
+}

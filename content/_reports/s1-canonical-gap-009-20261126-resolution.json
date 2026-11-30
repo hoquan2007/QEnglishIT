@@ -1,0 +1,226 @@
+{
+  "status": "local_strict_pass_canonical_deficit_unresolved",
+  "scope": "Gap009 local only; no seed or DB access",
+  "counts": {
+    "new_words": 14,
+    "bilingual_example_pairs": 28,
+    "exact_cefrj_pos_level": {
+      "A2": 1,
+      "B2": 11,
+      "B1": 2
+    },
+    "human_reviewed": 0,
+    "new_cefr_or_ipa_estimates": 0,
+    "explicit_dialect_ipa_observations": 28,
+    "expanded_before": 10595,
+    "expanded_after": 10609,
+    "remaining_absent_by_cefr": {
+      "A1": 34,
+      "A2": 12,
+      "B1": 34,
+      "B2": 88,
+      "C1": 433,
+      "null": 6
+    },
+    "remaining_absent_total": 607
+  },
+  "disjointness": {
+    "exact_prior_expanded_legacy_cached_db": 0,
+    "spacing_hyphen_normalized_collisions": 0,
+    "within_batch_duplicate_lemmas": 0,
+    "duplicate_english_or_vietnamese_examples_within_batch": 0,
+    "english_examples_duplicate_prior": 0
+  },
+  "canonical_deficits": {
+    "targets": {
+      "A2": 1300,
+      "B1": 2300,
+      "B2": 3000
+    },
+    "headword_levels": {
+      "A2": 1241,
+      "B1": 2203,
+      "B2": 2799
+    },
+    "deficit": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "total": 357,
+    "source_cefrj_headwords": {
+      "A2": 1200,
+      "B1": 2080,
+      "B2": 2370
+    },
+    "source_only_deficit": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "source_only_total": 950,
+    "note": "Gap009 enriches existing headwords; no canonical level changes. Sense-level proposal is separate."
+  },
+  "curriculum": {
+    "compiled_allocation": {
+      "A1": 739,
+      "A2": 1116,
+      "B1": 1999,
+      "B2": 2632,
+      "C1": 1780,
+      "specialty": 548
+    },
+    "compiled_deficits_against_allocation": {
+      "A1": 178,
+      "A2": 184,
+      "B1": 301,
+      "B2": 368,
+      "C1": 472,
+      "specialty": 252
+    },
+    "headwords_without_compiled_record": 1761,
+    "estimates_in_allocation": 223
+  },
+  "source_policy_report": "content/_reports/s1-gap-009-cefr-source-policy.json",
+  "sense_screen_counts": {
+    "A2": 37,
+    "B1": 52,
+    "B2": 57
+  },
+  "six_unclassified": {
+    "annualize": "No exact CEFR-J row; retained null, no new source-level verification in this batch.",
+    "dissatisfy": "No exact CEFR-J row; retained null, no new source-level verification in this batch.",
+    "housekeep": "No exact CEFR-J row; retained null, no new source-level verification in this batch.",
+    "ma'am": "No exact CEFR-J row; retained null, no new source-level verification in this batch.",
+    "repairperson": "No exact CEFR-J row; retained null, no new source-level verification in this batch.",
+    "unauthorize": "No exact CEFR-J row; retained null, no new source-level verification in this batch."
+  },
+  "entries": [
+    {
+      "lemma": "aged",
+      "pos": "adj",
+      "cefr": "A2",
+      "ipa_us": "/eɪdʒd/",
+      "ipa_uk": "/eɪdʒd/"
+    },
+    {
+      "lemma": "underestimate",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ˌʌn.dɚˈes.tə.meɪt/",
+      "ipa_uk": "/ˌʌn.dəˈres.tɪ.meɪt/"
+    },
+    {
+      "lemma": "unselfish",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈsel.fɪʃ/",
+      "ipa_uk": "/ʌnˈsel.fɪʃ/"
+    },
+    {
+      "lemma": "waistcoat",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈweɪs.koʊt/",
+      "ipa_uk": "/ˈweɪs.kəʊt/"
+    },
+    {
+      "lemma": "windsurfing",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈwɪndˌsɝː.fɪŋ/",
+      "ipa_uk": "/ˈwɪndˌsɜː.fɪŋ/"
+    },
+    {
+      "lemma": "pawnbroker",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈpɑːnˌbroʊ.kɚ/",
+      "ipa_uk": "/ˈpɔːnˌbrəʊ.kə/"
+    },
+    {
+      "lemma": "stonework",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈstoʊn.wɝːk/",
+      "ipa_uk": "/ˈstəʊn.wɜːk/"
+    },
+    {
+      "lemma": "daughter-in-law",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈdɑː.t̬ɚ.ɪn.lɑː/",
+      "ipa_uk": "/ˈdɔː.tər.ɪn.lɔː/"
+    },
+    {
+      "lemma": "father-in-law",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈfɑː.ðɚ.ɪn.lɑː/",
+      "ipa_uk": "/ˈfɑː.ðər.ɪn.lɔː/"
+    },
+    {
+      "lemma": "son-in-law",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈsʌn.ɪn.lɑː/",
+      "ipa_uk": "/ˈsʌn.ɪn.lɔː/"
+    },
+    {
+      "lemma": "middle-aged",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌmɪd.əlˈeɪdʒd/",
+      "ipa_uk": "/ˌmɪd.əlˈeɪdʒd/"
+    },
+    {
+      "lemma": "long-term",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌlɑːŋˈtɝːm/",
+      "ipa_uk": "/ˌlɒŋˈtɜːm/"
+    },
+    {
+      "lemma": "short-term",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˈʃɔːrt.tɝːm/",
+      "ipa_uk": "/ˌʃɔːtˈtɜːm/"
+    },
+    {
+      "lemma": "self-confidence",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˌselfˈkɑːn.fə.dəns/",
+      "ipa_uk": "/ˌselfˈkɒn.fɪ.dəns/"
+    }
+  ],
+  "verification": {
+    "strict_content": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "files": 74,
+      "words": 10609,
+      "lemmas": 10609
+    },
+    "compiler_check": "PASS byte-for-byte",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_cache": "PASS raw_cache_verified=true"
+  },
+  "files_sha256": {
+    "content/vocab/words/words-s1-gap-009.json": "2eaad00ead4ca119e1cfd2dfee6db366c3e6be6b8f5ad5ef814246ef6c0dfcc3",
+    "scripts/vocab/curated/s1-gap-009.json": "8aa888a3af04a349545e8ee0032aafa4946805a1b74a6169d0b39531a8f96df8",
+    "scripts/vocab/s1-gap-009-ipa-receipts.json": "f5262bf0623e4aba9c0173cd1e636887df35f1fb71d4abdb36934ec8ca996412",
+    "scripts/vocab/s1-gap-009-compile.py": "b347fdc7f30ce945cdb167949d834b92115ad365376e4e966cbe23520ae521fd",
+    "scripts/vocab/s1-gap-009-evidence.json": "44b7cc9676af4ab99a7ed36662203a2958e78541b1eee0178f25bd438fd7e497",
+    "content/_reports/s1-gap-009-cefr-source-policy.json": "02465aacee30b63466e7ad62c66830397040a52790998b18b93f495e52be028e"
+  },
+  "limitations": [
+    "Cambridge factual transcriptions observed in indexed snippets for 13 entries and opened page for stonework; dictionary redistribution license not claimed. CEFR-J POS levels do not establish exact sense-level ratings.",
+    "Aged admitted only for the lexical adjective indicating stated age, not the past-tense form; original examples use this construction.",
+    "Canonical and curriculum quotas remain separate. No prior membership or artifacts edited. Cached DB duplicate check is historical."
+  ]
+}

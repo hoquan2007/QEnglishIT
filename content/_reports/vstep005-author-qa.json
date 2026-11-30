@@ -1,0 +1,28 @@
+{
+  "slug": "qe-vstep-005",
+  "revision": "b74d7d564cd1cd296cc16af722e0194b4d40a37ef01c281ba64603ed5dabf0ae",
+  "exam_sha256": "72a316afe48e36bbdab4d0f96c78c7cc1a093bfbf3614423d5186821f4b84635",
+  "spec_sha256": "a2d6329b810795bef5567c5330332342873a95156c823ac30960436a2e544e9b",
+  "blind_sha256": "4c273d58e558ab68ad53cc14c18c7b091aba18b1bdf9db78e70496feba22d4b7",
+  "questions": 75,
+  "groups": 18,
+  "blind_exact_match": true,
+  "local_comparison": {
+    "tests": 292,
+    "questions": 16460,
+    "texts": 4012,
+    "exact_question_duplicates": [],
+    "near_text_overlaps": [],
+    "max_jaccard": 0.014925373134328358,
+    "max_containment": 0.038461538461538464,
+    "thresholds": {
+      "jaccard": 0.25,
+      "containment": 0.5
+    }
+  },
+  "limitations": [
+    "Local corpus only; no database or web comparison.",
+    "Audio recordings and independent human/editorial review pending.",
+    "Lexical overlap is not a semantic originality guarantee."
+  ]
+}

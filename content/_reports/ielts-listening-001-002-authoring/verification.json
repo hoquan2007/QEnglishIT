@@ -1,0 +1,230 @@
+{
+  "verified_at": "2026-11-24T18:15:17.781Z",
+  "tests": [
+    {
+      "slug": "qe-ielts-l-001",
+      "path": "D:\\QEnglishIT\\content\\tests\\ielts\\qe-ielts-l-001.json",
+      "file_sha256": "6d01283fec6438cda5407bb574e29cb6552a54b2be810f43abcf8d0e78b1ed17",
+      "blind_file": "D:\\QEnglishIT\\content\\_reviews\\qe-ielts-l-001.blind.json",
+      "blind_revision": "71d03d5a7497072fd5fcb05ec02019936cacbc87b412a1bcde4da05522db9ecc",
+      "questions": 40,
+      "types": {
+        "gap_fill": 25,
+        "mcq": 10,
+        "matching": 5
+      }
+    },
+    {
+      "slug": "qe-ielts-l-002",
+      "path": "D:\\QEnglishIT\\content\\tests\\ielts\\qe-ielts-l-002.json",
+      "file_sha256": "bfce6f08417047cb83e0dbccfce3922de24ad482ec4e424f9be704bbcab023a7",
+      "blind_file": "D:\\QEnglishIT\\content\\_reviews\\qe-ielts-l-002.blind.json",
+      "blind_revision": "c440ce3fa5b493fdf7385c5f0f9ae4c938ea25d511f772254b89da3027536e81",
+      "questions": 40,
+      "types": {
+        "gap_fill": 20,
+        "mcq": 10,
+        "short_answer": 5,
+        "matching": 5
+      }
+    }
+  ],
+  "strict": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 2,
+      "questions": 80,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local": {
+    "existing_tests": 217,
+    "existing_questions": 10270,
+    "candidate_questions": 80,
+    "collisions": []
+  },
+  "tts": {
+    "input": "D:\\QEnglishIT\\content\\_reports\\ielts-listening-001-002-authoring\\tts-input.json",
+    "input_sha256": "ad05f5b23bc681931554161f7289e8837b88b233e15e154fa9175a6454a194f4",
+    "jobs": [
+      {
+        "path": "tests/qe-ielts-l-001/g1.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-001",
+          "group_order": 1
+        },
+        "turns": 20,
+        "words": 445,
+        "transcript_sha256": "432c89348d83c3fb056e330394fee31205bb5b60b74e30a7d55f517792403a39",
+        "speakers": {
+          "W": {
+            "key": "uk_f",
+            "id": "bf_emma",
+            "locale": "en-GB"
+          },
+          "M": {
+            "key": "us_m",
+            "id": "am_michael",
+            "locale": "en-US"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-001/g2.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-001",
+          "group_order": 2
+        },
+        "turns": 6,
+        "words": 427,
+        "transcript_sha256": "49e88454c947c6d4aa923e8a9868a5da951e36b37ab300c30cf99d81831dd72f",
+        "speakers": {
+          "N": {
+            "key": "uk_m",
+            "id": "bm_george",
+            "locale": "en-GB"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-001/g3.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-001",
+          "group_order": 3
+        },
+        "turns": 15,
+        "words": 435,
+        "transcript_sha256": "92a6b97099f62bf9de26c8ddc610b51aeb4eccd2aee56c9070a44ca7919a88aa",
+        "speakers": {
+          "W1": {
+            "key": "uk_f",
+            "id": "bf_emma",
+            "locale": "en-GB"
+          },
+          "M1": {
+            "key": "uk_m",
+            "id": "bm_george",
+            "locale": "en-GB"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-001/g4.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-001",
+          "group_order": 4
+        },
+        "turns": 5,
+        "words": 451,
+        "transcript_sha256": "59915a4b875d2c2b738bf711946e224d21e1fd7de617e21f2b0c76ff85b0cc9f",
+        "speakers": {
+          "N": {
+            "key": "uk_m",
+            "id": "bm_george",
+            "locale": "en-GB"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-002/g1.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-002",
+          "group_order": 1
+        },
+        "turns": 20,
+        "words": 436,
+        "transcript_sha256": "45383130c5cec888f3d8cf8ba96ad410849019e76dc69ca0bedafcf3cc9472fd",
+        "speakers": {
+          "M": {
+            "key": "us_m",
+            "id": "am_michael",
+            "locale": "en-US"
+          },
+          "W": {
+            "key": "uk_f",
+            "id": "bf_emma",
+            "locale": "en-GB"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-002/g2.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-002",
+          "group_order": 2
+        },
+        "turns": 6,
+        "words": 451,
+        "transcript_sha256": "1853be6e9cab94f875d93b28b5ce5a61056cab1efaf52eecee8e210fd5d527a3",
+        "speakers": {
+          "N": {
+            "key": "uk_m",
+            "id": "bm_george",
+            "locale": "en-GB"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-002/g3.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-002",
+          "group_order": 3
+        },
+        "turns": 15,
+        "words": 432,
+        "transcript_sha256": "2234d50c1a3c04f890ef2c73e92f1e8108d27f080ced01d3bd275022a8ab436b",
+        "speakers": {
+          "M1": {
+            "key": "uk_m",
+            "id": "bm_george",
+            "locale": "en-GB"
+          },
+          "W1": {
+            "key": "uk_f",
+            "id": "bf_emma",
+            "locale": "en-GB"
+          },
+          "M2": {
+            "key": "us_m",
+            "id": "am_michael",
+            "locale": "en-US"
+          }
+        }
+      },
+      {
+        "path": "tests/qe-ielts-l-002/g4.mp3",
+        "owner_key": {
+          "test_slug": "qe-ielts-l-002",
+          "group_order": 4
+        },
+        "turns": 5,
+        "words": 451,
+        "transcript_sha256": "170f6cc34c409f3412b4a0d3c00fccc62070d6c0a605ad9fa692bf70076be638",
+        "speakers": {
+          "N": {
+            "key": "uk_m",
+            "id": "bm_george",
+            "locale": "en-GB"
+          }
+        }
+      }
+    ],
+    "mode": "speech only; question arrays intentionally empty to prevent TOEIC-specific question narration in parts 3/4",
+    "generated": false
+  },
+  "live": {
+    "status": "pending"
+  }
+}

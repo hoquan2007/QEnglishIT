@@ -1,0 +1,903 @@
+{
+  "batch": "Core055",
+  "review_date": "2026-11-26",
+  "review_type": "independent AI editorial and IPA re-review of current exact compiled bytes",
+  "verdict": "HOLD",
+  "human_reviewed": false,
+  "input_sha256": {
+    "content/vocab/words/words-core-055.json": "695e62f2a12563b7d05bec97ae8ffb7b9ea716fad673bd749a5e14140468b4d0",
+    "scripts/vocab/curated/core-055.json": "dd70ced0fa18d054e636156262aae8fdd2eaf24bb7782ba9a3f54553e0cfa5b4",
+    "scripts/vocab/core-055-evidence.json": "afecd2a72a5438c9ff8c969171e004d3890141d1f1f8bb4200405e34ba87e8d7",
+    "scripts/vocab/core-055-source-manifest.json": "509c1e2e078470704edf8c06fb4d0e42cfd28656f4fe1fca366ca3dd0d70b3b7",
+    "content/_reports/core055-editorial-review.json": "33b4964b0d48266972ba048bff84fd534d0b22a1f7446b05e5775b38ed0f1bd8",
+    "content/_reports/core055-editorial-resolution.json": "a003979ddcdd77d555078b3047f8dd5573071a6ee985adeb62977286bc92eece",
+    "content/_reports/core055-editorial-rereview.json": "06a153e5472ce826e053c8bf749c5401ef9285faf6c9f77076360a80ee89fe90",
+    "content/_reports/core055-rereview-resolution-v2.json": "e62c120926c568010d8d50a889eb6f764ba0825174c461317ff8b9e2e7f98e93",
+    "content/_reports/core055-proposed-ipa-evidence-v2.json": "709fdabd8491bc975cd8705039e396cc10d20ff030883aecb7ab6e6885008462",
+    "content/_reports/core055-revised-strict-validation.json": "539cb52645b6ae338e23ea724f28940c4bb66c72848660544057bc70bdef1a6d",
+    "scripts/vocab/compile-curated.py": "7b551108b97252c9cd674c01323b62550e6e6a4e261f7bb93e4db8501a3f8e22"
+  },
+  "coverage": {
+    "headwords_pos_definitions_meanings": 150,
+    "bilingual_examples": 300,
+    "collocations": 151,
+    "display_ipa": 300,
+    "human_reviewed_words": 0,
+    "audio_us": 0,
+    "audio_uk": 0
+  },
+  "checks": {
+    "strict_validator": {
+      "exit": 0,
+      "errors": 0,
+      "warnings": [
+        "db_skipped"
+      ],
+      "words": 150,
+      "lemmas": 150
+    },
+    "compiler_replay": "PASS byte-for-byte (--check)",
+    "curated_definition_meaning_collocation_mismatches": 0,
+    "ipa_legacy_alias_matches_us": true,
+    "raw_sense_records_verified": 150,
+    "raw_selected_evidence_ipa_receipts_verified": 300,
+    "raw_receipt_hash_or_value_errors": 0,
+    "compiled_provenance_batch_file_hash_errors": 0,
+    "evidence_compiled_sha256": "1300e8862291cdc67fbaf0c5807478c8783b5c1c0c3437152d2d72434fc2874f",
+    "evidence_hash_matches_actual_compiled": false,
+    "evidence_display_ipa_mismatches": [
+      {
+        "lemma": "oatmeal",
+        "dialect": "uk",
+        "display": "/ˈəʊtmiːl/",
+        "evidence_selected": "/ˈəʊtmiəl/"
+      },
+      {
+        "lemma": "frantic",
+        "dialect": "uk",
+        "display": "/ˈfræn.tɪk/",
+        "evidence_selected": "/fɹˈɑːntɪk/"
+      },
+      {
+        "lemma": "pristine",
+        "dialect": "uk",
+        "display": "/ˈprɪs.tiːn/",
+        "evidence_selected": "/pɹɪstˈiːn/"
+      },
+      {
+        "lemma": "turquoise",
+        "dialect": "uk",
+        "display": "/ˈtɜː.kwɔɪz/",
+        "evidence_selected": "/tˈɜːkwɔɪs/"
+      },
+      {
+        "lemma": "gastric",
+        "dialect": "uk",
+        "display": "/ˈɡæs.trɪk/",
+        "evidence_selected": "/ɡˈɑːstɹɪk/"
+      },
+      {
+        "lemma": "lipid",
+        "dialect": "us",
+        "display": "/ˈlɪp.ɪd/",
+        "evidence_selected": "/ˈɫaɪpəd/"
+      },
+      {
+        "lemma": "mirage",
+        "dialect": "uk",
+        "display": "/mɪˈrɑːʒ/",
+        "evidence_selected": "/mˈɪɹɑːʒ/"
+      },
+      {
+        "lemma": "perpendicular",
+        "dialect": "uk",
+        "display": "/ˌpɜː.pənˈdɪk.jə.lə/",
+        "evidence_selected": "/pˌɜːpəndˈɪkjʊlɐ/"
+      },
+      {
+        "lemma": "epitome",
+        "dialect": "uk",
+        "display": "/əˈpɪt.ə.mi/",
+        "evidence_selected": "/ɪpˈɪtəmˌi/"
+      }
+    ],
+    "raw_source_sha256": {
+      "kaikki-simple": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "wordfreq": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "ipa-dict-us": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "ipa-dict-uk": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77"
+    },
+    "initial_consonant_cluster_before_primary_stress": {
+      "count": 78,
+      "entries": [
+        {
+          "lemma": "moor",
+          "ipa_uk": "/mˈɔː/"
+        },
+        {
+          "lemma": "phony",
+          "ipa_uk": "/fˈəʊni/"
+        },
+        {
+          "lemma": "sturgeon",
+          "ipa_uk": "/stˈɜːdʒən/"
+        },
+        {
+          "lemma": "kiwi",
+          "ipa_uk": "/kˈiːwiː/"
+        },
+        {
+          "lemma": "mane",
+          "ipa_uk": "/mˈeɪn/"
+        },
+        {
+          "lemma": "mitt",
+          "ipa_uk": "/mˈɪt/"
+        },
+        {
+          "lemma": "montage",
+          "ipa_uk": "/mˈɒntɑːʒ/"
+        },
+        {
+          "lemma": "negligent",
+          "ipa_uk": "/nˈɛɡlɪdʒənt/"
+        },
+        {
+          "lemma": "precedence",
+          "ipa_uk": "/pɹˈɛsɪdəns/"
+        },
+        {
+          "lemma": "saline",
+          "ipa_uk": "/sˈeɪlaɪn/"
+        },
+        {
+          "lemma": "smoky",
+          "ipa_uk": "/smˈəʊki/"
+        },
+        {
+          "lemma": "treble",
+          "ipa_uk": "/tɹˈɛbəl/"
+        },
+        {
+          "lemma": "wrongful",
+          "ipa_uk": "/ɹˈɒŋfəl/"
+        },
+        {
+          "lemma": "celery",
+          "ipa_uk": "/sˈɛləɹi/"
+        },
+        {
+          "lemma": "foundry",
+          "ipa_uk": "/fˈaʊndɹi/"
+        },
+        {
+          "lemma": "hinge",
+          "ipa_uk": "/hˈɪndʒ/"
+        },
+        {
+          "lemma": "measurable",
+          "ipa_uk": "/mˈɛʒəɹəbəl/"
+        },
+        {
+          "lemma": "nip",
+          "ipa_uk": "/nˈɪp/"
+        },
+        {
+          "lemma": "perish",
+          "ipa_uk": "/pˈɛɹɪʃ/"
+        },
+        {
+          "lemma": "perpetrator",
+          "ipa_uk": "/pˈɜːpɪtɹˌeɪtɐ/"
+        },
+        {
+          "lemma": "pharaoh",
+          "ipa_uk": "/fˈeəɹəʊ/"
+        },
+        {
+          "lemma": "potion",
+          "ipa_uk": "/pˈəʊʃən/"
+        },
+        {
+          "lemma": "reindeer",
+          "ipa_uk": "/ɹˈeɪndiə/"
+        },
+        {
+          "lemma": "sideline",
+          "ipa_uk": "/sˈaɪdlaɪn/"
+        },
+        {
+          "lemma": "volt",
+          "ipa_uk": "/vˈəʊlt/"
+        },
+        {
+          "lemma": "chunky",
+          "ipa_uk": "/tʃˈʌŋki/"
+        },
+        {
+          "lemma": "fungal",
+          "ipa_uk": "/fˈʌŋɡəl/"
+        },
+        {
+          "lemma": "gloom",
+          "ipa_uk": "/ɡlˈuːm/"
+        },
+        {
+          "lemma": "goblin",
+          "ipa_uk": "/ɡˈɒblɪn/"
+        },
+        {
+          "lemma": "hamster",
+          "ipa_uk": "/hˈæmstɐ/"
+        },
+        {
+          "lemma": "labyrinth",
+          "ipa_uk": "/lˈæbəɹˌɪnθ/"
+        },
+        {
+          "lemma": "mammal",
+          "ipa_uk": "/mˈæməl/"
+        },
+        {
+          "lemma": "muzzle",
+          "ipa_uk": "/mˈʌzəl/"
+        },
+        {
+          "lemma": "perjury",
+          "ipa_uk": "/pˈɜːdʒəɹi/"
+        },
+        {
+          "lemma": "rooster",
+          "ipa_uk": "/ɹˈuːstɐ/"
+        },
+        {
+          "lemma": "shoreline",
+          "ipa_uk": "/ʃˈɔːlaɪn/"
+        },
+        {
+          "lemma": "slug",
+          "ipa_uk": "/slˈʌɡ/"
+        },
+        {
+          "lemma": "smug",
+          "ipa_uk": "/smˈʌɡ/"
+        },
+        {
+          "lemma": "stagnant",
+          "ipa_uk": "/stˈæɡnənt/"
+        },
+        {
+          "lemma": "tendon",
+          "ipa_uk": "/tˈɛndən/"
+        },
+        {
+          "lemma": "urinary",
+          "ipa_uk": "/jˈɔːɹɪnəɹi/"
+        },
+        {
+          "lemma": "valiant",
+          "ipa_uk": "/vˈælɪənt/"
+        },
+        {
+          "lemma": "beige",
+          "ipa_uk": "/bˈeɪʒ/"
+        },
+        {
+          "lemma": "blueberry",
+          "ipa_uk": "/blˈuːbɛɹi/"
+        },
+        {
+          "lemma": "boar",
+          "ipa_uk": "/bˈɔː/"
+        },
+        {
+          "lemma": "bran",
+          "ipa_uk": "/bɹˈæn/"
+        },
+        {
+          "lemma": "bulky",
+          "ipa_uk": "/bˈʌlki/"
+        },
+        {
+          "lemma": "coo",
+          "ipa_uk": "/kˈuː/"
+        },
+        {
+          "lemma": "hurtful",
+          "ipa_uk": "/hˈɜːtfəl/"
+        },
+        {
+          "lemma": "leafy",
+          "ipa_uk": "/lˈiːfi/"
+        },
+        {
+          "lemma": "loo",
+          "ipa_uk": "/lˈuː/"
+        },
+        {
+          "lemma": "peat",
+          "ipa_uk": "/pˈiːt/"
+        },
+        {
+          "lemma": "remnant",
+          "ipa_uk": "/ɹˈɛmnənt/"
+        },
+        {
+          "lemma": "toxin",
+          "ipa_uk": "/tˈɒksɪn/"
+        },
+        {
+          "lemma": "typo",
+          "ipa_uk": "/tˈaɪpəʊ/"
+        },
+        {
+          "lemma": "winery",
+          "ipa_uk": "/wˈaɪnəɹi/"
+        },
+        {
+          "lemma": "writ",
+          "ipa_uk": "/ɹˈɪt/"
+        },
+        {
+          "lemma": "zipper",
+          "ipa_uk": "/zˈɪpɐ/"
+        },
+        {
+          "lemma": "crumble",
+          "ipa_uk": "/kɹˈʌmbəl/"
+        },
+        {
+          "lemma": "doodle",
+          "ipa_uk": "/dˈuːdəl/"
+        },
+        {
+          "lemma": "dossier",
+          "ipa_uk": "/dˈɒsɪˌeɪ/"
+        },
+        {
+          "lemma": "husky",
+          "ipa_uk": "/hˈʌski/"
+        },
+        {
+          "lemma": "keyword",
+          "ipa_uk": "/kˈiːwɜːd/"
+        },
+        {
+          "lemma": "lipid",
+          "ipa_uk": "/lˈɪpɪd/"
+        },
+        {
+          "lemma": "mediator",
+          "ipa_uk": "/mˈiːdɪˌeɪtɐ/"
+        },
+        {
+          "lemma": "navigator",
+          "ipa_uk": "/nˈævɪɡˌeɪtɐ/"
+        },
+        {
+          "lemma": "tofu",
+          "ipa_uk": "/tˈəʊfuː/"
+        },
+        {
+          "lemma": "wacky",
+          "ipa_uk": "/wˈæki/"
+        },
+        {
+          "lemma": "wearable",
+          "ipa_uk": "/wˈeəɹəbəl/"
+        },
+        {
+          "lemma": "wreckage",
+          "ipa_uk": "/ɹˈɛkɪdʒ/"
+        },
+        {
+          "lemma": "bedrock",
+          "ipa_uk": "/bˈɛdɹɒk/"
+        },
+        {
+          "lemma": "boardwalk",
+          "ipa_uk": "/bˈɔːdwɔːk/"
+        },
+        {
+          "lemma": "dune",
+          "ipa_uk": "/djˈuːn/"
+        },
+        {
+          "lemma": "fray",
+          "ipa_uk": "/fɹˈeɪ/"
+        },
+        {
+          "lemma": "goldfish",
+          "ipa_uk": "/ɡˈəʊldfɪʃ/"
+        },
+        {
+          "lemma": "horrid",
+          "ipa_uk": "/hˈɒɹɪd/"
+        },
+        {
+          "lemma": "splinter",
+          "ipa_uk": "/splˈɪntɐ/"
+        },
+        {
+          "lemma": "zeal",
+          "ipa_uk": "/zˈiːl/"
+        }
+      ],
+      "method": "Literal word-initial consonant(s) followed by primary stress marker; excludes initial vowels and secondary-stress-only matches."
+    }
+  },
+  "limitations": [
+    "AI review does not constitute human review. All reviewed flags are false.",
+    "Raw attestation and checksums establish provenance, not pedagogical correctness. The older UK ipa-dict source uses eSpeak-style notation and needs a syllable-aware, evidence-backed normalization pass. No blanket transformation was tested.",
+    "C1 is a frequency rank estimate for these headwords, not independent CEFR sense assessment.",
+    "Audio is absent; no audio accuracy or UK/US recording coverage was verified. No fresh DB duplicate preflight, seed, or DB access.",
+    "External corroboration is assessed from recorded receipts; no new full-page retrieval was performed. Indexed Cambridge excerpts are weaker than locally archived dialect-labelled source data.",
+    "Kaikki source attribution and CC BY-SA/GFDL obligations remain relevant where source gloss wording is reused or adapted; this review is not a legal/license clearance. Original examples are marked original, but no exhaustive external originality search was performed."
+  ],
+  "prior_review_dispositions": {
+    "original_33_findings": [
+      {
+        "id": "C055-001",
+        "lemma": "moor",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-002",
+        "lemma": "populace",
+        "earlier_disposition": "resolved_dialect_corroboration",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-003",
+        "lemma": "archipelago",
+        "earlier_disposition": "resolved_dialect_corroboration",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-004",
+        "lemma": "causal",
+        "earlier_disposition": "resolved_dialect_corroboration",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-005",
+        "lemma": "frantic",
+        "earlier_disposition": "unresolved_ipa",
+        "current_disposition": "display corrected; evidence synchronization open"
+      },
+      {
+        "id": "C055-006",
+        "lemma": "intrusive",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-007",
+        "lemma": "mitt",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-008",
+        "lemma": "monsoon",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-009",
+        "lemma": "montage",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-010",
+        "lemma": "propeller",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-011",
+        "lemma": "celery",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-012",
+        "lemma": "couture",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-013",
+        "lemma": "narration",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-014",
+        "lemma": "nip",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-015",
+        "lemma": "potion",
+        "earlier_disposition": "partially_resolved_evidence",
+        "current_disposition": "learner wording corrected; supplemental excerpt evidence limited"
+      },
+      {
+        "id": "C055-016",
+        "lemma": "reversible",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-017",
+        "lemma": "sideline",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-018",
+        "lemma": "chunky",
+        "earlier_disposition": "learner_edit_resolved_evidence_gap",
+        "current_disposition": "learner wording corrected; supplemental excerpt evidence limited"
+      },
+      {
+        "id": "C055-019",
+        "lemma": "labyrinth",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-020",
+        "lemma": "perjury",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-021",
+        "lemma": "proprietor",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-022",
+        "lemma": "soprano",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-023",
+        "lemma": "valiant",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-024",
+        "lemma": "disperse",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-025",
+        "lemma": "gastric",
+        "earlier_disposition": "unresolved_ipa",
+        "current_disposition": "display corrected; evidence synchronization open"
+      },
+      {
+        "id": "C055-026",
+        "lemma": "airfield",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-027",
+        "lemma": "husky",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-028",
+        "lemma": "infusion",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-029",
+        "lemma": "keyword",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-030",
+        "lemma": "compulsive",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-031",
+        "lemma": "airspace",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-032",
+        "lemma": "irreversible",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      },
+      {
+        "id": "C055-033",
+        "lemma": "zeal",
+        "earlier_disposition": "resolved_learner_edit",
+        "current_disposition": "prior learner correction retained; no reversal identified"
+      }
+    ],
+    "second_review_16_findings": [
+      {
+        "lemma": "frantic",
+        "prior_disposition": "meaning_fixed_ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "gastric",
+        "prior_disposition": "meaning_fixed_ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "potion",
+        "prior_disposition": "direct_permanent_revision_text_verified_local_full_page_not_archived",
+        "current_disposition": "sense correction retained; excerpt-only archive"
+      },
+      {
+        "lemma": "chunky",
+        "prior_disposition": "direct_permanent_revision_text_verified_local_full_page_not_archived",
+        "current_disposition": "sense correction retained; excerpt-only archive"
+      },
+      {
+        "lemma": "oatmeal",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "lipid",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "turquoise",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "saline",
+        "prior_disposition": "current_variant_corroborated_preference_unverified",
+        "current_disposition": "retained variant; UK tagged vowel /eɪ/ confirmed; notation remains"
+      },
+      {
+        "lemma": "pristine",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "mirage",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "epitome",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "perpendicular",
+        "prior_disposition": "ipa_proposed_pending_overlay",
+        "current_disposition": "display correction integrated; evidence remains stale"
+      },
+      {
+        "lemma": "propeller",
+        "prior_disposition": "learner_fields_corrected",
+        "current_disposition": "learner edit retained"
+      },
+      {
+        "lemma": "boar",
+        "prior_disposition": "learner_fields_corrected",
+        "current_disposition": "learner edit retained"
+      },
+      {
+        "lemma": "*",
+        "prior_disposition": "existing_overlays_reproduced_new_proposals_pending",
+        "current_disposition": "compiler replay passes; evidence synchronization required"
+      },
+      {
+        "lemma": "*",
+        "prior_disposition": "cefr_estimate_limitation_retained",
+        "current_disposition": "rank estimate limitation persists"
+      }
+    ]
+  },
+  "overlay_review": [
+    {
+      "lemma": "frantic",
+      "dialect": "uk",
+      "earlier_proposal": "/ˈfræn.tɪk/",
+      "current_display": "/ˈfræn.tɪk/",
+      "current_source": "kaikki-simple",
+      "assessment": "untagged Kaikki plus recorded Cambridge UK excerpt",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "gastric",
+      "dialect": "uk",
+      "earlier_proposal": "/ˈɡæs.trɪk/",
+      "current_display": "/ˈɡæs.trɪk/",
+      "current_source": "editorial-corroboration",
+      "assessment": "Kaikki US-only; recorded Cambridge UK excerpt is sole UK corroboration, displayed source editorial-corroboration",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "oatmeal",
+      "dialect": "uk",
+      "earlier_proposal": "/ˈəʊtmiːl/",
+      "current_display": "/ˈəʊtmiːl/",
+      "current_source": "kaikki-simple",
+      "assessment": "exact UK-tagged Kaikki",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "lipid",
+      "dialect": "us",
+      "earlier_proposal": "/ˈlɪp.ɪd/",
+      "current_display": "/ˈlɪp.ɪd/",
+      "current_source": "kaikki-simple",
+      "assessment": "untagged Kaikki plus recorded Cambridge US excerpt",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "turquoise",
+      "dialect": "uk",
+      "earlier_proposal": "/ˈtɜː.kwɔɪz/",
+      "current_display": "/ˈtɜː.kwɔɪz/",
+      "current_source": "kaikki-simple",
+      "assessment": "UK-tagged optional segments resolved to non-rhotic /kw/ form",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "pristine",
+      "dialect": "uk",
+      "earlier_proposal": "/ˈprɪs.tiːn/",
+      "current_display": "/ˈprɪs.tiːn/",
+      "current_source": "kaikki-simple",
+      "assessment": "untagged Kaikki plus recorded Cambridge UK excerpt",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "mirage",
+      "dialect": "uk",
+      "earlier_proposal": "/mɪˈrɑːʒ/",
+      "current_display": "/mɪˈrɑːʒ/",
+      "current_source": "kaikki-simple",
+      "assessment": "untagged Kaikki plus recorded Cambridge UK excerpt",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "epitome",
+      "dialect": "uk",
+      "earlier_proposal": "/ɪˈpɪt.ə.mi/",
+      "current_display": "/əˈpɪt.ə.mi/",
+      "current_source": "kaikki-simple",
+      "assessment": "exact Kaikki UK and US tagged form, differs from earlier proposal",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    },
+    {
+      "lemma": "perpendicular",
+      "dialect": "uk",
+      "earlier_proposal": "/ˌpɜː.pənˈdɪk.jə.lə/",
+      "current_display": "/ˌpɜː.pənˈdɪk.jə.lə/",
+      "current_source": "kaikki-simple",
+      "assessment": "UK-tagged optional final r omitted for non-rhotic standalone pronunciation",
+      "local_kaikki_line_hashes_verified": true,
+      "earlier_raw_source_retained": true
+    }
+  ],
+  "evidence_quality": {
+    "earlier_3_uk_overlays": [
+      "populace",
+      "archipelago",
+      "causal"
+    ],
+    "new_overlay_receipts_checked": 9,
+    "directly_tagged_new_uk_or_dual_forms": [
+      "oatmeal",
+      "turquoise",
+      "epitome",
+      "perpendicular"
+    ],
+    "untagged_plus_indexed_corroboration": [
+      "frantic",
+      "lipid",
+      "pristine",
+      "mirage"
+    ],
+    "external_only_for_uk": [
+      "gastric"
+    ],
+    "sense_receipts": {
+      "potion": "Permanent revision 95633007, excerpt only; medicinal, poisonous and magical liquid senses supported.",
+      "chunky": "Permanent revision 90814412, excerpt only; containing chunks supported."
+    },
+    "stale_evidence": "The 9 earlier values are still selected in evidence and described as proposed_not_applied, despite current compiled provenance and successful compiler replay. Evidence source counts and compiled hash describe the pre-overlay artifact."
+  },
+  "findings": [
+    {
+      "lemma": "*",
+      "fields": [
+        "evidence.compiled_sha256",
+        "evidence.entries",
+        "evidence.source_counts"
+      ],
+      "severity": "P1",
+      "assessment": "Evidence declares 1300e8862291cdc67fbaf0c5807478c8783b5c1c0c3437152d2d72434fc2874f while actual reviewed compiled hash is 695e62f2a12563b7d05bec97ae8ffb7b9ea716fad673bd749a5e14140468b4d0. Nine displayed values differ from selected evidence. Epitome uses /əˈpɪt.ə.mi/ (exact dual-tagged raw form) instead of proposed /ɪˈpɪt.ə.mi/; retain it and record actual selected value.",
+      "recommended_action": "Regenerate evidence against current output, retain superseded raw receipts and checksum actual overlays; update statuses, source counts, evidence hash and resolution without overwriting independent reviews. Re-run receipt and compiler checks."
+    },
+    {
+      "lemma": "*",
+      "fields": [
+        "ipa_uk"
+      ],
+      "severity": "P2",
+      "assessment": "78/150 entries show primary stress after an initial consonant or cluster; examples /mˈɔː/ moor, /bˈɔː/ boar, /sˈeɪlaɪn/ saline. Secondary stress and medial consonant placement also merit syllable-aware review.",
+      "recommended_action": "Publish conventional syllable-initial IPA through licensed dialect-backed evidence; retain raw source strings and avoid mechanical blanket rewriting."
+    },
+    {
+      "lemma": "gastric",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "severity": "P2",
+      "assessment": "Displayed /ˈɡæs.trɪk/ corrects the prior source vowel issue; archived Kaikki /ˈɡæstrɪk/ is US-labelled only. UK justification depends on prior indexed Cambridge receipt.",
+      "recommended_action": "Obtain independently archived UK-labelled pronunciation from a permitted source; retain editorial corroboration provenance until then."
+    },
+    {
+      "lemma": "saline",
+      "fields": [
+        "ipa_us",
+        "ipa_uk"
+      ],
+      "severity": "P3",
+      "assessment": "UK /sˈeɪlaɪn/ has a UK-tagged local equivalent /ˈseɪ.laɪn/ (only stress placement needs correction). US /səˈɫin/ is a reported corroborated variant; local US-tagged /ˈseɪliːn/ is a different variant.",
+      "recommended_action": "Retain variant status; verify US pedagogical preferred form using dialect-specific reference; do not mark the UK vowel wrong."
+    },
+    {
+      "lemma": "silhouette",
+      "fields": [
+        "collocations[0].vi"
+      ],
+      "severity": "P3",
+      "assessment": "a dark silhouette is translated as hình bóng tối, which reads like a shadow/darkness rather than a dark outline.",
+      "recommended_action": "Use hình bóng sẫm màu or bóng đen nổi bật trên nền sáng."
+    },
+    {
+      "lemma": "extortion",
+      "fields": [
+        "examples[0].vi",
+        "collocations[0].vi"
+      ],
+      "severity": "P3",
+      "assessment": "Attempted extortion is rendered bất thành, implying an outcome that an attempt alone need not assert.",
+      "recommended_action": "Use hành vi cố tống tiền / âm mưu tống tiền where no outcome is stated."
+    }
+  ],
+  "review_status": "Independent review complete for the listed compiled hash; HOLD pending material findings and pronunciation quality checks. Strict schema validation and replay passed. No human approval or seed readiness asserted."
+}

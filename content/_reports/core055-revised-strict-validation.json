@@ -1,0 +1,71 @@
+{
+  "batch": "core-055",
+  "command": [
+    "node",
+    "scripts/validate/validate-content.mjs",
+    "--strict",
+    "--json",
+    "--no-report",
+    "content/vocab/words/words-core-055.json"
+  ],
+  "exit_code": 0,
+  "passed": true,
+  "result": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 0,
+      "questions": 0,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 150,
+      "lemmas": 150
+    }
+  },
+  "stderr": "",
+  "hashes": {
+    "scripts/vocab/curated/core-055.json": "c083e91f821c9eea23c7c3d600122acd00a9f647962868ab7455ee8a4f01aa5e",
+    "content/vocab/words/words-core-055.json": "d7d9af0eae975622a39f80ad691c2d3a624d8077eb3d1a062a6a38387f5481f9",
+    "scripts/vocab/core-055-evidence.json": "343cafc6262b4dd80ad08ac81f97a80b13b759acd2d158fb06681e68d9ea3903",
+    "scripts/vocab/ipa/kaikki-simple/core055-uk-editorial.json": "c815c36c949832ddd88e2c6bf735a71d13f5d77122b402e88e3f3739c5ac1e4d",
+    "content/_reports/core055-editorial-resolution.json": "a003979ddcdd77d555078b3047f8dd5573071a6ee985adeb62977286bc92eece"
+  },
+  "compiler_check": {
+    "standard_output_matches": false,
+    "differences": {
+      "populace": [
+        "ipa_uk",
+        "ipa_provenance"
+      ],
+      "archipelago": [
+        "ipa_uk",
+        "ipa_provenance"
+      ],
+      "causal": [
+        "ipa_uk",
+        "ipa_provenance"
+      ]
+    },
+    "overlay_reproduction_byte_exact": true
+  },
+  "provenance": {
+    "original_ipa_receipts_verified": 300,
+    "replacement_uk_receipts_verified": 3,
+    "original_dictionary_glosses_verified": 195,
+    "dictionary_entries": 150,
+    "cross_local_compiled_files_checked": 63,
+    "overlap": {},
+    "unique_lemmas": 150,
+    "unique_english_examples": 300,
+    "unique_vietnamese_examples": 300
+  },
+  "db_checks": "skipped; no live database operations"
+}

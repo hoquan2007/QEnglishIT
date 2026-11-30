@@ -1,0 +1,286 @@
+{
+  "status": "strict_local_pass",
+  "scope": "Gap011 local authoring and supplemental CEFR investigation. No DB or seed.",
+  "counts": {
+    "new_words": 23,
+    "bilingual_example_pairs": 46,
+    "exact_cefrj_pos_level": {
+      "A1": 2,
+      "A2": 1,
+      "B1": 8,
+      "B2": 12
+    },
+    "explicit_dialect_ipa_observations": 46,
+    "new_ipa_or_cefr_estimates": 0,
+    "human_reviewed": 0,
+    "expanded_before": 10620,
+    "expanded_after": 10643,
+    "remaining_absent_total": 573,
+    "remaining_absent_by_cefr": {
+      "A1": 32,
+      "A2": 11,
+      "B1": 25,
+      "B2": 66,
+      "C1": 433,
+      "null": 6
+    }
+  },
+  "disjointness": {
+    "exact_prior_expanded_legacy_cached_db": 0,
+    "spacing_hyphen_normalized_collisions": 0,
+    "within_batch_duplicate_lemmas": 0,
+    "duplicate_english_or_vietnamese_examples_within_batch": 0,
+    "english_examples_duplicate_prior_expanded": 0
+  },
+  "canonical": {
+    "eligible_compiled": 49,
+    "changed_level": 32,
+    "stored": {
+      "A1": 1051,
+      "A2": 1241,
+      "B2": 2799,
+      "B1": 2203,
+      "C1": 3275,
+      "null": 6
+    },
+    "proposed_effective": {
+      "A1": 1051,
+      "A2": 1237,
+      "B2": 2810,
+      "B1": 2211,
+      "C1": 3259,
+      "null": 6,
+      "C2": 1
+    },
+    "stored_deficits": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "proposed_effective_deficits": {
+      "A2": 63,
+      "B1": 89,
+      "B2": 190
+    },
+    "exact_cefrj_counts": {
+      "A1": 1022,
+      "A2": 1200,
+      "B2": 2370,
+      "B1": 2080
+    },
+    "exact_cefrj_deficits": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "specialty_members_affected": 8
+  },
+  "curriculum": {
+    "compiled_allocation": {
+      "A1": 741,
+      "A2": 1117,
+      "B1": 2008,
+      "B2": 2654,
+      "C1": 1780,
+      "specialty": 548
+    },
+    "headwords_without_compiled_record": 1727,
+    "estimate_moves": 223,
+    "exact_cefrj_pos_moves": 138
+  },
+  "source_policy_report": "content/_reports/s1-gap-011-cefr-source-policy.json",
+  "entries": [
+    {
+      "lemma": "nineteen",
+      "pos": "num",
+      "cefr": "A1",
+      "ipa_us": "/ˌnaɪnˈtiːn/",
+      "ipa_uk": "/ˌnaɪnˈtiːn/"
+    },
+    {
+      "lemma": "reading",
+      "pos": "n",
+      "cefr": "A1",
+      "ipa_us": "/ˈriː.dɪŋ/",
+      "ipa_uk": "/ˈriː.dɪŋ/"
+    },
+    {
+      "lemma": "max",
+      "pos": "n",
+      "cefr": "A2",
+      "ipa_us": "/mæks/",
+      "ipa_uk": "/mæks/"
+    },
+    {
+      "lemma": "cashpoint",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈkæʃ.pɔɪnt/",
+      "ipa_uk": "/ˈkæʃ.pɔɪnt/"
+    },
+    {
+      "lemma": "brand-new",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌbrænd ˈnuː/",
+      "ipa_uk": "/ˌbrænd ˈnjuː/"
+    },
+    {
+      "lemma": "face-to-face",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌfeɪs.təˈfeɪs/",
+      "ipa_uk": "/ˌfeɪs.təˈfeɪs/"
+    },
+    {
+      "lemma": "hand-held",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌhændˈheld/",
+      "ipa_uk": "/ˌhændˈheld/"
+    },
+    {
+      "lemma": "next-door",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌnekst ˈdɔːr/",
+      "ipa_uk": "/ˌnekst ˈdɔː/"
+    },
+    {
+      "lemma": "well-dressed",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌwel ˈdrest/",
+      "ipa_uk": "/ˌwel ˈdrest/"
+    },
+    {
+      "lemma": "up-to-date",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌʌp.tə ˈdeɪt/",
+      "ipa_uk": "/ˌʌp.tə ˈdeɪt/"
+    },
+    {
+      "lemma": "out-of-date",
+      "pos": "adj",
+      "cefr": "B1",
+      "ipa_us": "/ˌaʊt əv ˈdeɪt/",
+      "ipa_uk": "/ˌaʊt əv ˈdeɪt/"
+    },
+    {
+      "lemma": "bad-tempered",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌbædˈtem.pɚd/",
+      "ipa_uk": "/ˌbædˈtem.pəd/"
+    },
+    {
+      "lemma": "long-distance",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌlɑːŋˈdɪs.təns/",
+      "ipa_uk": "/ˌlɒŋˈdɪs.təns/"
+    },
+    {
+      "lemma": "self-confident",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌselfˈkɑːn.fə.dənt/",
+      "ipa_uk": "/ˌselfˈkɒn.fɪ.dənt/"
+    },
+    {
+      "lemma": "well-paid",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌwel ˈpeɪd/",
+      "ipa_uk": "/ˌwel ˈpeɪd/"
+    },
+    {
+      "lemma": "high-tech",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌhaɪˈtek/",
+      "ipa_uk": "/ˌhaɪˈtek/"
+    },
+    {
+      "lemma": "non-smoking",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌnɑːnˈsmoʊ.kɪŋ/",
+      "ipa_uk": "/ˌnɒnˈsməʊ.kɪŋ/"
+    },
+    {
+      "lemma": "well-balanced",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌwel ˈbæl.ənst/",
+      "ipa_uk": "/ˌwel ˈbæl.ənst/"
+    },
+    {
+      "lemma": "well-built",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˌwel ˈbɪlt/",
+      "ipa_uk": "/ˌwel ˈbɪlt/"
+    },
+    {
+      "lemma": "untalented",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ʌnˈtæl.ən.t̬ɪd/",
+      "ipa_uk": "/ʌnˈtæl.ən.tɪd/"
+    },
+    {
+      "lemma": "invitingly",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ɪnˈvaɪ.t̬ɪŋ.li/",
+      "ipa_uk": "/ɪnˈvaɪ.tɪŋ.li/"
+    },
+    {
+      "lemma": "exactness",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ɪɡˈzækt.nəs/",
+      "ipa_uk": "/ɪɡˈzækt.nəs/"
+    },
+    {
+      "lemma": "statewide",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ˈsteɪt.waɪd/",
+      "ipa_uk": "/ˈsteɪt.waɪd/"
+    }
+  ],
+  "verification": {
+    "compiler_check": "PASS byte-for-byte",
+    "prior_survey_overlay_check": "PASS byte-for-byte",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_cache": "PASS raw_cache_verified=true",
+    "strict_content": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "files": 76,
+      "words": 10643,
+      "lemmas": 10643
+    }
+  },
+  "files_sha256": {
+    "content/vocab/words/words-s1-gap-011.json": "219c4a9cfb16f8a971de692aba019396246deaaf39b0bbab1cca7ba560c9589f",
+    "scripts/vocab/curated/s1-gap-011.json": "0fd44248f470544f51647b0c81185afa530e3947826b4db08a578d63dfb1f293",
+    "scripts/vocab/s1-gap-011-ipa-receipts.json": "5203aad628ad399355d040e20b64048759f123a554e5f3476d965221ceeba05c",
+    "scripts/vocab/s1-gap-011-compile.py": "c0c7589aabf3a12e0251ec0ebb8d07132bd4e62e8a9d7c7731df6592b655f58a",
+    "scripts/vocab/s1-gap-011-evidence.json": "99961c35f693e3438142c4223251f625015c2767d5a5fca568c99867824e4fd2",
+    "scripts/vocab/s1-gap-011-wiktionary-revisions.json": "a21f633fc5f18dffa3b0ef711f8f403a78fb0c6f1ca63b525a8d16910ef91e20",
+    "content/_reports/s1-gap-011-cefr-source-policy.json": "5d3d41211920cbf46002800e47084913bf89f7eeb33b6d6cb099989463be9d04"
+  },
+  "limitations": [
+    "Cambridge factual IPA corroboration only, no dictionary redistribution license claimed. Eight direct page openings returned HTTP 403; indexed text supplied both dialect labels for selected entries. Cashpoint direct page succeeded.",
+    "Local Wiktionary retrieval initially failed DNS [Errno 11001], authorized narrow retrieval succeeded for five pinned pages.",
+    "o'clock deferred because shared compiler lemma regex rejects apostrophes; no shared compiler changes. tee-shirt is spelling variant, deferred.",
+    "Canonical CEFR allocation unchanged. No new external source justified promoting estimated levels to canonical attestation. Cached DB comparison only."
+  ]
+}

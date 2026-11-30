@@ -1,0 +1,667 @@
+{
+  "status": "research_only_no_allocation_change",
+  "date": "2026-11-26",
+  "input_hashes": {
+    "catalog": "6fde540df5cd23feaa42552570f1719bb479b622f82de16c00b3d6637d5659e6",
+    "cefrj": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+    "survey": "1105841fab231920de46c994d1b9df24ad4f25c80adff00e5ec4e05241e897b9",
+    "cached_db_snapshot": "dc3cee076f8a77fcc9ce0dfc2c412d05e18b8a92c061d3a6cb5b969363cb6749"
+  },
+  "targets": {
+    "A1": 900,
+    "A2": 1300,
+    "B1": 2300,
+    "B2": 3000,
+    "C1": 2200
+  },
+  "catalog_total": 10575,
+  "catalog_stored_counts": {
+    "A1": 1051,
+    "A2": 1241,
+    "B1": 2203,
+    "B2": 2799,
+    "C1": 3275,
+    "null": 6
+  },
+  "catalog_stored_deficits": {
+    "A1": 0,
+    "A2": 59,
+    "B1": 97,
+    "B2": 201,
+    "C1": 0
+  },
+  "catalog_cefrj_membership_counts": {
+    "A1": 1022,
+    "A2": 1200,
+    "B1": 2080,
+    "B2": 2370
+  },
+  "catalog_cefrj_membership_deficits": {
+    "A1": 0,
+    "A2": 100,
+    "B1": 220,
+    "B2": 630,
+    "C1": 2200
+  },
+  "compiled_total": 10685,
+  "compiled_counts": {
+    "A1": 875,
+    "A2": 1101,
+    "B1": 2183,
+    "B2": 3056,
+    "C1": 3470
+  },
+  "compiled_deficits": {
+    "A1": 25,
+    "A2": 199,
+    "B1": 117,
+    "B2": 0,
+    "C1": 0
+  },
+  "compiled_exact_raw_cefrj_word_pos_level_counts": {
+    "A1": 785,
+    "A2": 961,
+    "B1": 1744,
+    "B2": 2029
+  },
+  "compiled_cefrj_basis_counts": {
+    "A1": 864,
+    "A2": 1024,
+    "B1": 1810,
+    "B2": 2114
+  },
+  "source_capacity": {
+    "A1": {
+      "source_rows": 1200,
+      "unique_raw_spellings": 1096,
+      "eligible_lowercase_spellings": 1037,
+      "optimistic_minimum_shortfall": 0,
+      "eligible_outside_catalog": [
+        "aeroplane",
+        "colour",
+        "e-mail",
+        "favourite",
+        "grey",
+        "jewellery",
+        "maths",
+        "mommie",
+        "neighbour",
+        "practise",
+        "programme",
+        "storey",
+        "theatre",
+        "yoghourt",
+        "yoghurt"
+      ],
+      "cross_level_catalog_matches": 0
+    },
+    "A2": {
+      "source_rows": 1443,
+      "unique_raw_spellings": 1384,
+      "eligible_lowercase_spellings": 1336,
+      "optimistic_minimum_shortfall": 0,
+      "eligible_outside_catalog": [
+        "apologise",
+        "behaviour",
+        "centimetre",
+        "centre",
+        "chilli",
+        "colourful",
+        "criticise",
+        "favour",
+        "forwards",
+        "gramme",
+        "honour",
+        "kilogramme",
+        "kilometre",
+        "labour",
+        "licence",
+        "litre",
+        "marvellous",
+        "metre",
+        "omelette",
+        "organise",
+        "organised",
+        "realise",
+        "rumour",
+        "towards",
+        "traveller"
+      ],
+      "cross_level_catalog_matches": 111
+    },
+    "B1": {
+      "source_rows": 2486,
+      "unique_raw_spellings": 2394,
+      "eligible_lowercase_spellings": 2331,
+      "optimistic_minimum_shortfall": 0,
+      "eligible_outside_catalog": [
+        "acknowledgement",
+        "advisor",
+        "afterwards",
+        "analyse",
+        "categorise",
+        "characterise",
+        "civilisation",
+        "connexion",
+        "counselling",
+        "defence",
+        "dialogue",
+        "disc",
+        "easy-going",
+        "emphasise",
+        "encyclopaedia",
+        "enquiry",
+        "favourable",
+        "flavour",
+        "gaol",
+        "harbour",
+        "humour",
+        "insane",
+        "instal",
+        "judgement",
+        "memorise",
+        "minimise",
+        "neighbourhood",
+        "organisation",
+        "paralyse",
+        "phenix",
+        "programme",
+        "recognise",
+        "specialise",
+        "summarise",
+        "take-off",
+        "waggon",
+        "westwards"
+      ],
+      "cross_level_catalog_matches": 214
+    },
+    "B2": {
+      "source_rows": 2859,
+      "unique_raw_spellings": 2772,
+      "eligible_lowercase_spellings": 2728,
+      "optimistic_minimum_shortfall": 228,
+      "eligible_outside_catalog": [
+        "agonise",
+        "aluminium",
+        "archeologist",
+        "authorise",
+        "axe",
+        "backwards",
+        "bum",
+        "catalogue",
+        "categorisation",
+        "cosiness",
+        "cosy",
+        "cripple",
+        "crystallise",
+        "dehumanise",
+        "diarrhoea",
+        "disorganised",
+        "draught",
+        "dumb",
+        "eastwards",
+        "endeavour",
+        "enquire",
+        "enrol",
+        "familiarise",
+        "fibre",
+        "fulfil",
+        "furore",
+        "generalisation",
+        "generalise",
+        "glamourous",
+        "gook",
+        "heart-warming",
+        "hi-tech",
+        "honour",
+        "honourable",
+        "hospitalise",
+        "humanise",
+        "idiot",
+        "idolise",
+        "industrialise",
+        "instil",
+        "italicise",
+        "jeopardise",
+        "jeweller",
+        "labourer",
+        "mamma",
+        "mechanise",
+        "mediaeval",
+        "micrometre",
+        "millimetre",
+        "modernisation",
+        "modernise",
+        "mould",
+        "moustache",
+        "neighbouring",
+        "northwards",
+        "offence",
+        "organiser",
+        "overemphasise",
+        "penalise",
+        "popularise",
+        "prick",
+        "programer",
+        "programing",
+        "publicise",
+        "pyjamas",
+        "queer",
+        "realisation",
+        "reorganise",
+        "retard",
+        "revolutionise",
+        "skilful",
+        "skilfully",
+        "skywards",
+        "socialise",
+        "southwards",
+        "sulphur",
+        "sympathise",
+        "tumour",
+        "unauthorised",
+        "utilise",
+        "vigour",
+        "well-organised",
+        "whisky",
+        "worn-out"
+      ],
+      "cross_level_catalog_matches": 274
+    }
+  },
+  "survey_thresholds": {
+    "3": {
+      "unanimous_word_pos_groups": 864,
+      "outside_catalog_exact": 57,
+      "outside_all_normalized_sets": 55
+    },
+    "4": {
+      "unanimous_word_pos_groups": 2,
+      "outside_catalog_exact": 0,
+      "outside_all_normalized_sets": 0
+    },
+    "5": {
+      "unanimous_word_pos_groups": 2,
+      "outside_catalog_exact": 0,
+      "outside_all_normalized_sets": 0
+    }
+  },
+  "shortlist": [
+    {
+      "lemma": "conversational",
+      "pos": "adj",
+      "survey_level": "B2",
+      "teacher_votes": [
+        {
+          "csv_line": 5894,
+          "teacher_id": "6",
+          "level": "B2"
+        },
+        {
+          "csv_line": 5895,
+          "teacher_id": "16",
+          "level": "B2"
+        },
+        {
+          "csv_line": 5896,
+          "teacher_id": "28",
+          "level": "B2"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": {
+        "source_url": "https://www.collinsdictionary.com/dictionary/english/conversational",
+        "capture": "indexed dictionary POS; observed 2026-11-26"
+      },
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "defuse",
+      "pos": "v",
+      "survey_level": "B2",
+      "teacher_votes": [
+        {
+          "csv_line": 6608,
+          "teacher_id": "1",
+          "level": "B2"
+        },
+        {
+          "csv_line": 6609,
+          "teacher_id": "20",
+          "level": "B2"
+        },
+        {
+          "csv_line": 6610,
+          "teacher_id": "23",
+          "level": "B2"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": {
+        "source_url": "https://www.collinsdictionary.com/dictionary/english/defuse",
+        "capture": "indexed dictionary POS; observed 2026-11-26"
+      },
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "exceedingly",
+      "pos": "adv",
+      "survey_level": "B2",
+      "teacher_votes": [
+        {
+          "csv_line": 8159,
+          "teacher_id": "10",
+          "level": "B2"
+        },
+        {
+          "csv_line": 8160,
+          "teacher_id": "17",
+          "level": "B2"
+        },
+        {
+          "csv_line": 8161,
+          "teacher_id": "28",
+          "level": "B2"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": null,
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "fairway",
+      "pos": "n",
+      "survey_level": "B2",
+      "teacher_votes": [
+        {
+          "csv_line": 8459,
+          "teacher_id": "10",
+          "level": "B2"
+        },
+        {
+          "csv_line": 8460,
+          "teacher_id": "17",
+          "level": "B2"
+        },
+        {
+          "csv_line": 8461,
+          "teacher_id": "23",
+          "level": "B2"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": null,
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "famously",
+      "pos": "adv",
+      "survey_level": "B1",
+      "teacher_votes": [
+        {
+          "csv_line": 8483,
+          "teacher_id": "6",
+          "level": "B1"
+        },
+        {
+          "csv_line": 8484,
+          "teacher_id": "20",
+          "level": "B1"
+        },
+        {
+          "csv_line": 8485,
+          "teacher_id": "28",
+          "level": "B1"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": null,
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "funding",
+      "pos": "n",
+      "survey_level": "B2",
+      "teacher_votes": [
+        {
+          "csv_line": 9257,
+          "teacher_id": "4",
+          "level": "B2"
+        },
+        {
+          "csv_line": 9258,
+          "teacher_id": "20",
+          "level": "B2"
+        },
+        {
+          "csv_line": 9259,
+          "teacher_id": "26",
+          "level": "B2"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": null,
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "helplessness",
+      "pos": "n",
+      "survey_level": "B1",
+      "teacher_votes": [
+        {
+          "csv_line": 10079,
+          "teacher_id": "10",
+          "level": "B1"
+        },
+        {
+          "csv_line": 10080,
+          "teacher_id": "17",
+          "level": "B1"
+        },
+        {
+          "csv_line": 10081,
+          "teacher_id": "24",
+          "level": "B1"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": null,
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "hygienic",
+      "pos": "adj",
+      "survey_level": "B1",
+      "teacher_votes": [
+        {
+          "csv_line": 10418,
+          "teacher_id": "1",
+          "level": "B1"
+        },
+        {
+          "csv_line": 10419,
+          "teacher_id": "13",
+          "level": "B1"
+        },
+        {
+          "csv_line": 10420,
+          "teacher_id": "30",
+          "level": "B1"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": {
+        "source_url": "https://www.collinsdictionary.com/dictionary/english/hygienic",
+        "capture": "indexed dictionary POS; observed 2026-11-26"
+      },
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "investigative",
+      "pos": "adj",
+      "survey_level": "B2",
+      "teacher_votes": [
+        {
+          "csv_line": 11054,
+          "teacher_id": "8",
+          "level": "B2"
+        },
+        {
+          "csv_line": 11055,
+          "teacher_id": "20",
+          "level": "B2"
+        },
+        {
+          "csv_line": 11056,
+          "teacher_id": "23",
+          "level": "B2"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": null,
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    },
+    {
+      "lemma": "workstation",
+      "pos": "n",
+      "survey_level": "B1",
+      "teacher_votes": [
+        {
+          "csv_line": 20843,
+          "teacher_id": "6",
+          "level": "B1"
+        },
+        {
+          "csv_line": 20844,
+          "teacher_id": "17",
+          "level": "B1"
+        },
+        {
+          "csv_line": 20845,
+          "teacher_id": "25",
+          "level": "B1"
+        }
+      ],
+      "cefrj_raw_matches": [],
+      "level_basis": "supplemental unanimous three-teacher word/POS survey",
+      "sense_level_attested": false,
+      "compiled": false,
+      "pos_corroboration": {
+        "source_url": "https://www.collinsdictionary.com/dictionary/english/workstation",
+        "capture": "indexed dictionary POS; observed 2026-11-26"
+      },
+      "manifest_ipa_available": {
+        "us": false,
+        "uk": false
+      },
+      "status": "candidate; requires catalog admission, dialect IPA and source-sense review"
+    }
+  ],
+  "public_source_research": [
+    {
+      "name": "CEFR-J official download",
+      "url": "https://cefr-j.org/download_eng.html",
+      "finding": "Official page still lists version 1.6 (2020-03-24); no newer A1-B2 list identified."
+    },
+    {
+      "name": "EFLLex",
+      "url": "https://cental.uclouvain.be/cefrlex/efllex/download/",
+      "finding": "15,280 lemma/POS entries with observed normalized frequencies by textbook CEFR band; CC BY-NC-SA 4.0. No direct single-level assignment and noncommercial limitation. Research signal only."
+    },
+    {
+      "name": "English Vocabulary Profile",
+      "url": "https://englishprofile.org/?menu=contact-us",
+      "finding": "Sense-level resource; publisher explicitly does not license EVP data for commercial purposes. No bulk import."
+    },
+    {
+      "name": "Oxford 3000/5000",
+      "url": "https://www.oxfordlearnersdictionaries.com/us/about/wordlists/oxford3000-5000.html",
+      "finding": "Expert CEFR-aligned wordlists; no open redistribution license established. Public lookup is not evidence of bulk reuse permission."
+    },
+    {
+      "name": "Israeli Ministry curriculum",
+      "url": "https://meyda.education.gov.il/files/Mazkirut_Pedagogit/English/Curriculum2020.pdf",
+      "finding": "Bands I/II/III correspond to A1/A2 and B1/B2 curriculum targets. A band is not automatically a per-sense level. No open redistribution license established."
+    },
+    {
+      "name": "YAKKI",
+      "url": "https://www.yakki.app/en/science/wordlist.html",
+      "finding": "Publisher claims CC BY-SA 4.0 for median of CEFR-J/Octanove, Israel lexical bands and Oxford sources; keyed on spelling, not POS/sense. Oxford-only entries excluded for rights uncertainty. Derived estimate only; underlying rights require review."
+    },
+    {
+      "name": "CEFR-Annotated WordNet",
+      "url": "https://zenodo.org/records/17395388",
+      "finding": "LLM matches WordNet senses to EVP, not independent direct CEFR ratings; upstream EVP rights and model errors prevent canonical import."
+    },
+    {
+      "name": "Guzey et al. expert survey",
+      "url": "https://doi.org/10.5281/zenodo.12501",
+      "finding": "CC BY 4.0 raw individual teacher votes. Exact three-teacher unanimous evidence is supplemental and does not establish individual sense CEFR."
+    }
+  ],
+  "conclusion": "Gap014/015 authoring changes expanded coverage, not stored headword allocation. B2 target exceeds the number of all raw B2 spellings before deduplication or exclusions. New catalog additions or a separately approved supplemental allocation policy are required; do not force a label or count variants twice.",
+  "limitations": "Cached DB snapshot is historical, no live queries. Shortlist is preliminary: no sense-level CEFR attestation, no new catalog entries or compiled records, and no new IPA receipts. No database writes."
+}

@@ -1,0 +1,242 @@
+{
+  "batch": "Core056",
+  "review_date": "2026-11-26",
+  "review_type": "independent exact-revision editorial verification (local archives)",
+  "verdict": "editorial_pass_with_targeted_followups",
+  "human_reviewed": false,
+  "ready_for_unqualified_pronunciation_or_license_certification": false,
+  "inputs_sha256": {
+    "content/vocab/words/words-core-056.json": "1ba262f28c3a51219e202db1533a002aa92fae6cb445199b65ca53a5c6919bb9",
+    "scripts/vocab/curated/core-056.json": "da8c6e27eda1e6e3a05da72310bedddffeb78cb53d53c27c3a4b855249efaf8d",
+    "scripts/vocab/core-056-evidence.json": "a6e532a2523924d8f41dc4ba2a2a43fe1fb0491026b9a671c03b373b580f14cf",
+    "scripts/vocab/core-056-rereview-overlay.json": "e8e4c156aaad180a69f6f9ff77d69b416cee38f52d137453ab12195d0593df58",
+    "scripts/vocab/core-056-compile.py": "b934d3d14c28382f0b89391fdb9d702016a41609d1187ca5e3ef6e59e64ef672",
+    "scripts/vocab/core-056-source-manifest.json": "caea34bda178c1b018c981b3c765a8a9f76d96e2f31059384af8d3f0c56978d2",
+    "scripts/vocab/core-056-headwords.json": "c408e71f2d348b5997b8e27b2aea679fb46b8a14ea7a666b8522ece0684b099f",
+    "content/_reports/core056-editorial-rereview.json": "46716463422b104404c8b408a02f307e9eb74d0d9255422cc68cd7a2d3bc570b",
+    "content/_reports/core056-editorial-rereview-resolution.json": "388449bdcd525cee4486dcdcd870e8c2e5df2251768c67e1d425dca1225d1dcd",
+    "content/_reports/core056-rereview-strict-validation.json": "23a0c4ddd3a50ec60e17dc2e67a047dd882cba94f71d3d47d9e94af33e40f626",
+    "content/sources/sources.json": "75873f8d5abfebddae5dc3f16b45c3ee53cf0ae5fb357f7f2915113dda483154",
+    "Plandataenglish.md": "12f48aabbc92db2afcb155165220de0dafa1a9168e64c66b2fefd3219278cc2e"
+  },
+  "scope": "Read all 150 current compiled rows, both bilingual examples per row, collocations, POS, both dialect IPA, source evidence, overlay and 21 preceding findings. No external fetching, DB, grading, seeding, vocabulary changes or human-review status changes.",
+  "coverage": {
+    "unique_lemmas": 150,
+    "definitions_and_meanings_reviewed": 150,
+    "pos_reviewed": 150,
+    "bilingual_examples_reviewed": 300,
+    "collocations_reviewed": 150,
+    "ipa_displays_reviewed": 300,
+    "raw_ipa_receipts_verified": 300,
+    "raw_sense_records_verified": 150,
+    "headword_catalog_matches": 150,
+    "legacy_supplemental_corroborations_verified": 11,
+    "overlay_receipts_verified_by_compiler": 60,
+    "new_overlay_forms": 48,
+    "new_us_forms": 3,
+    "new_uk_forms": 45,
+    "previous_uk_forms_preserved": 5,
+    "raw_us_remaining": 147,
+    "raw_uk_remaining": 100,
+    "cefr_rank_estimates": 150,
+    "human_reviewed_entries": 0,
+    "prior_findings_reviewed": 21
+  },
+  "verification": {
+    "compiler": {
+      "command": "python -B scripts/vocab/core-056-compile.py --check --verify-sources",
+      "exit_code": 0,
+      "stdout": "Core056 compiler PASS: 48 new dialect forms",
+      "tool_chunk": "e9214d"
+    },
+    "exact_compiled_and_curated_evidence_hashes_match": true,
+    "overlay_and_prior_rereview_hashes_match": true,
+    "raw_receipts": "Recomputed raw file and line SHA256 and exact IPA transcription for 300 raw receipts. Recomputed sense file/line/gloss SHA256 and matched word/POS and archived gloss for 150 records. Verified all 150 evidence display IPA values equal current compiled values; overlay display provenance matches; legacy IPA equals ipa_us throughout.",
+    "supplemental_receipts": "Verified hashes and exact excerpt presence for 10 previous sense receipts and one medical corroboration; overlay compiler verified all 60 current receipts including pinned source revisions and dialect records.",
+    "headwords": "150/150 POS, frequency rank and list assignments match current headword catalog.",
+    "plan_length_checks": "All definitions at most 20 words; both English examples at most 18 words using whitespace tokenization.",
+    "strict_validation": "Existing current rereview strict report records 0 errors, 150 words and 150 lemmas, with db_skipped warning. This run independently reran the requested compiler rather than a new strict validator.",
+    "stress_notation": "Six UK monosyllables (shred, starch, perch, truss, pore, quaint) have no explicit stress marker, consistent with conventional dictionary notation. Not substantive pronunciation errors, although literal plan wording requests stress marks. Raw ipa-dict/eSpeak provenance is explicitly disclosed and permitted as a source by the plan."
+  },
+  "prior_findings": [
+    {
+      "index": 1,
+      "lemma": "beech",
+      "disposition": "resolved",
+      "independent_assessment": "Tree/timber definition, translations and wood example align; permanent Wiktionary timber sense receipt verified."
+    },
+    {
+      "index": 2,
+      "lemma": "whine",
+      "disposition": "resolved",
+      "independent_assessment": "Noun denotes a prolonged high-pitched sound; machine example is supported by the open broad sound sense and Oxford factual corroboration."
+    },
+    {
+      "index": 3,
+      "lemma": "uptake",
+      "disposition": "resolved",
+      "independent_assessment": "E2 now says lượng nước cây hấp thụ; archived absorption sense supports definition and both examples."
+    },
+    {
+      "index": 4,
+      "lemma": "fishy",
+      "disposition": "resolved",
+      "independent_assessment": "Literal fish odor/flavor is supported; both examples and translations teach that sense."
+    },
+    {
+      "index": 5,
+      "lemma": "reassurance",
+      "disposition": "resolved",
+      "independent_assessment": "Current definition and two examples teach giving reassurance; Oxford factual corroboration supports the act sense."
+    },
+    {
+      "index": 6,
+      "lemma": "exponentially",
+      "disposition": "resolved",
+      "independent_assessment": "Constant multiplicative factor over equal intervals is mathematically appropriate; both examples align and open mathematical receipts support it."
+    },
+    {
+      "index": 7,
+      "lemma": "lawless",
+      "disposition": "resolved",
+      "independent_assessment": "Vietnamese meaning and E1 explicitly describe absent enforcement, and E2 matches."
+    },
+    {
+      "index": 8,
+      "lemma": "extremism",
+      "disposition": "resolved",
+      "independent_assessment": "US stressed /i/ and UK /iː/ now align with the dialect-labelled archived receipt; legacy ipa equals US."
+    },
+    {
+      "index": 9,
+      "lemma": "hangar",
+      "disposition": "resolved",
+      "independent_assessment": "UK /ˈhæŋə/ is directly attested and suitable."
+    },
+    {
+      "index": 10,
+      "lemma": "transverse",
+      "disposition": "resolved",
+      "independent_assessment": "UK /s/ is explicitly attested as a variant with correct stress."
+    },
+    {
+      "index": 11,
+      "lemma": "convex",
+      "disposition": "resolved",
+      "independent_assessment": "UK final-stress variant /kɒnˈvɛks/ is attested; initial-stress variation also exists."
+    },
+    {
+      "index": 12,
+      "lemma": "bastion",
+      "disposition": "resolved",
+      "independent_assessment": "Retained US affricate /tʃ/ matches tie-bar transcription; UK /ˈbæsti.ən/ is attested."
+    },
+    {
+      "index": 13,
+      "lemma": "coercion",
+      "disposition": "resolved",
+      "independent_assessment": "US /ʃ/ and UK /ʃ/ have dialect evidence; /ʒ/ is a US alternative."
+    },
+    {
+      "index": 14,
+      "lemma": "ethos",
+      "disposition": "resolved",
+      "independent_assessment": "Current UK /ˈiːθɒs/ is directly supported."
+    },
+    {
+      "index": 15,
+      "lemma": "unborn",
+      "disposition": "resolved",
+      "independent_assessment": "US and UK use secondary initial and primary final stress; archived labels match."
+    },
+    {
+      "index": 16,
+      "lemma": "eyewitness",
+      "disposition": "resolved",
+      "independent_assessment": "US one-primary-stress form now corroborated and synchronized."
+    },
+    {
+      "index": 17,
+      "lemma": "adherence",
+      "disposition": "resolved",
+      "independent_assessment": "UK /ədˈhɪə.ɹəns/ and the rule-following sense are attested."
+    },
+    {
+      "index": 18,
+      "lemma": "*",
+      "disposition": "partially_resolved",
+      "independent_assessment": "50 UK displays have editorial corroboration (45 new, 5 preserved). 100 raw eSpeak-derived UK forms remain permitted source fallback; distinguish noncanonical notation from actual sound conflicts. See targeted checks below."
+    },
+    {
+      "index": 19,
+      "lemma": "*",
+      "disposition": "documented_limitation",
+      "independent_assessment": "All 150 C1 labels are explicitly rank-estimate; no independently assessed CEFR or human review."
+    },
+    {
+      "index": 20,
+      "lemma": "*",
+      "disposition": "open_registry_provenance",
+      "independent_assessment": "Shared registry still describes Kaikki as metadata-only and English Wiktionary as Core032 metadata only although Core056 evidence includes reproduced gloss excerpts and dialect receipts. Update scope/attribution before distribution; Oxford factual corroboration is recorded but not an open-content license."
+    },
+    {
+      "index": 21,
+      "lemma": "*",
+      "disposition": "resolved_for_batch_adapter",
+      "independent_assessment": "Fresh pinned batch compiler --check --verify-sources passed; shared compiler has no Core056 dispatch, so generic invocation is not a verified substitute."
+    }
+  ],
+  "current_findings": [
+    {
+      "id": "C056-R3-01",
+      "lemma": "unison",
+      "severity": "minor",
+      "field": "definition_en",
+      "assessment": "The musical definition is under-specific: singing simultaneously in harmony can be described as sounding together but is not necessarily singing in unison. The archived Kaikki gloss explicitly requires same pitch for notes. Both existing examples and translations are valid.",
+      "recommended_action": "Use a definition such as the state of sounding the same notes together or acting together at the same time. Keep the two examples.",
+      "source": "core-056-evidence.json, unison sense evidence"
+    },
+    {
+      "id": "C056-R3-02",
+      "lemma": "truss",
+      "severity": "minor",
+      "field": "definition_en",
+      "assessment": "A framework of connected beams supporting a structure is overbroad for an engineering truss (it can also describe an ordinary frame). The archived selected sense specifies triangular units. Both existing examples and giàn kết cấu are understandable.",
+      "recommended_action": "Specify a framework of connected members, usually arranged in triangles, supporting a structure. Consider giàn thanh chịu lực for context.",
+      "source": "core-056-evidence.json, truss sense evidence"
+    },
+    {
+      "id": "C056-R3-03",
+      "lemma": "reload",
+      "severity": "needs_corroboration",
+      "field": "ipa_uk",
+      "assessment": "Raw UK /ɹɪlˈəʊd/ differs in the first vowel from the locally archived /riːˈləʊd/. This is a segmental difference in addition to stress-symbol position. The archived IPA is untagged, although an associated audio entry is UK-tagged. A dialect variant cannot be ruled out from these records alone.",
+      "recommended_action": "Seek an explicitly UK-labelled open IPA receipt or verified audio for the initial vowel. Prefer /ˌriːˈləʊd/ or /riːˈləʊd/ if confirmed. Do not claim the raw transcription is categorically wrong on this evidence.",
+      "source": "core-056-evidence.json, reload; raw IPA-dict UK and Kaikki record"
+    },
+    {
+      "id": "C056-R3-04",
+      "lemma": "monologue",
+      "severity": "needs_corroboration",
+      "field": "ipa_uk",
+      "assessment": "Raw UK /mˈɒnəʊlˌɒɡ/ uses /əʊ/ in the medial syllable, whereas the archived /ˈmɒn(ə)lɒɡ/ has optional schwa. This is a vowel distinction, independent of the stress placement format. The archived IPA lacks a dialect tag.",
+      "recommended_action": "Corroborate the conventional UK form /ˈmɒnəlɒɡ/ using an explicitly UK-labelled source before overriding the raw fallback.",
+      "source": "core-056-evidence.json, monologue; raw IPA-dict UK and Kaikki record"
+    },
+    {
+      "id": "C056-R3-05",
+      "lemma": "*",
+      "severity": "provenance_followup",
+      "field": "source_registry",
+      "assessment": "content/sources/sources.json says only lemma/POS/form/label metadata is used for Kaikki and that the English Wiktionary extract is Core032-only metadata. Core056 evidence archives 150 verbatim sense records and additional Wiktionary excerpts and IPA. Batch source evidence is traceable, but shared attribution notes should accurately describe its actual scope.",
+      "recommended_action": "Shared registry owner should correct scope and attribution, preserve applicable upstream licenses and verify distribution obligations. Keep Oxford receipts as factual references only; the review does not certify commercial source licensing.",
+      "source": "content/sources/sources.json; core-056-evidence.json; overlay"
+    }
+  ],
+  "editorial_conclusion": "The previous 17 lemma-specific findings are resolved. No confirmed major learner-facing mistranslation, POS error, or incorrect phoneme remains from those findings. Two definition refinements and two narrowly targeted UK IPA corroboration checks were identified in the full review. Neither raw UK stress-symbol placement alone nor absence of a marker in a monosyllable was counted as a wrong sound. Differences in dialect and conventional notation (including harass stress variants, tie bars, and nonrhoticity) are not automatically errors.",
+  "limitations": [
+    "Local archived evidence only. No human pronunciation or audio verification, no sense-level CEFR assessment, no DB duplicate verification, and no legal certification. Some raw IPA forms are source-attested but not independently accent-corroborated.",
+    "Open-sense evidence and factual corroboration are separate from the distribution rights of copyrighted commercial dictionary pages. Shared source registry and generic compiler integration remain owner follow-ups.",
+    "This report is limited to the hash-pinned exact compiled revision; a later content change requires a new check."
+  ]
+}

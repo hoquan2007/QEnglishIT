@@ -1,0 +1,1124 @@
+{
+  "batch": "core-056",
+  "status": "author_corrected_pending_independent_review",
+  "original_review_sha256": "9ecb32b96e2295f7a9af61ed8f5e438385aec4937f72c263f538e63df4a3017b",
+  "original_artifacts": {
+    "scripts/vocab/curated/core-056.json": "b8fbb6d5964b9ecba5bdd138272e1eb893aa6e626e764c0934d4361460a982d2",
+    "content/vocab/words/words-core-056.json": "2aba144de63ff976f67dd56400bce3a3cf00759a362f04b6f63f8d7a8f8646f4",
+    "scripts/vocab/core-056-evidence.json": "a6870867ef45864ba8a5b58f1afda3d8aaf5e69f0b287d8b4fa923bc9a77ab0a",
+    "content/_reports/core056-independent-review.json": "9ecb32b96e2295f7a9af61ed8f5e438385aec4937f72c263f538e63df4a3017b"
+  },
+  "revised_artifacts": {
+    "scripts/vocab/curated/core-056.json": "fd779bc59eea559f83f530cbd87b661e3762a285d27dad746051f4c15d5c84fb",
+    "content/vocab/words/words-core-056.json": "a41b3104b5c5f606b2237c5b1ec3f49dd83465bedb2ccfbcd9c38e580dc39eda",
+    "scripts/vocab/core-056-evidence.json": "23ef3f3ec06f7f41202b3fa1e2a05f6e99d27284480087e419edd3003e3c5daf",
+    "content/_reports/core056-strict-validation.json": "e32825c01eebbfffa547e2322f14193b8141442c84ba71b70b516f9a74da26d9"
+  },
+  "counts": {
+    "lemmas": 150,
+    "examples_en": 300,
+    "examples_vi": 300,
+    "collocations": 150,
+    "findings": 38,
+    "major": 10,
+    "warning": 28,
+    "direct_sense_proofs": 10,
+    "uk_corrections": 5
+  },
+  "findings": [
+    {
+      "lemma": "adherence",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Only cited gloss concerns physical adhesion; selected definition, both examples and collocation concern compliance with rules. Supply direct licensed sense evidence.",
+      "id": "core056-01",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=adherence&oldid=95667861",
+        "revision_id": 95667861,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/adherence.html",
+        "sha256": "e2a917248020925aaac5787c606a13f97f66eb9a3189b6ba577bb8b708934f25",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "Faithful support for some cause .",
+            "sha256": "f2cc6614609afad5bd57806381780851d8c04ce91e98538fbd45e1228099a42a"
+          },
+          {
+            "text": "Strict adherence to the rules is required.",
+            "sha256": "54501b574d44608758de072e5f60245861e2da8e449082c9af7e04ac529fbf05"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "purification",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Only cited gloss describes a religious ritual removing sin; both examples and collocation teach physical water/laboratory purification.",
+      "id": "core056-02",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=purification&oldid=92436981",
+        "revision_id": 92436981,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/purification.html",
+        "sha256": "012dba4aab6a852c1517669a3ce6d39b43b8f5123c201e63d6ceac9f257b3dc5",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "The act or process of purifying ; the removal of impurities .",
+            "sha256": "f216a21a0573c21908dceebdf63c375b619a54d4297bebf824266c78e9212218"
+          },
+          {
+            "text": "purification of water",
+            "sha256": "bd4638cd42a0d6cee20bf7fa9b9449bdc0a1a38e67af7658154022191b430395"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "mellow",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Cited glosses concern soft fruit pulp or workable materials; examples teach mellow music and flavor. Obtain direct sensory-sense evidence.",
+      "id": "core056-03",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=mellow&oldid=93527499",
+        "revision_id": 93527499,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/mellow.html",
+        "sha256": "c4d4fdd024d1364b39895d3579ca37fad434d5bcc8956b1481691d33c964e8d6",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "( also figuratively , of food or drink , or its flavour ) Matured and smooth , and not acidic , harsh , or sharp .",
+            "sha256": "70d7054987a1a1d02d59f01b9f764d08fff8ea3c462cad700b04709697840c6f"
+          },
+          {
+            "text": "( figuratively ) ( of colour , sound , style , etc. ) Not coarse , brash , harsh, or rough ; delicate , rich , soft, subdued .",
+            "sha256": "3c7893a08ee528231f22aae34ff418686a7f0ef3d5b5d9d0b8cfff11b87b98ff"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "malignant",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Cited gloss merely says causing harm; selected medical sense teaches spreading tumors and malignant cells. Supply direct medical sense evidence.",
+      "id": "core056-04",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "definition_en": {
+          "before": "dangerous and capable of spreading, especially of a tumor",
+          "after": "Describing a cancerous growth or disease that can become life-threatening."
+        }
+      },
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=malignant&oldid=93706325",
+        "revision_id": 93706325,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/malignant.html",
+        "sha256": "79d88b7611df87078b937e4bd2645d7f8bac70dce8a25b173e5c43a755d3f10f",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "( medicine ) Tending to produce death ; threatening a fatal issue.",
+            "sha256": "ef880f42160ed9015ec33729cdb910a47e550e15dcc22d7dde2339bddeda55aa"
+          },
+          {
+            "text": "a malignant tumor",
+            "sha256": "790a1d3708e9b02ae8233a516643d347a8d297a35d8826b625394327935bebfa"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "denomination",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Cited gloss only identifies a class or society of people; selected religious-group sense needs direct attestation.",
+      "id": "core056-05",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=denomination&oldid=92777855",
+        "revision_id": 92777855,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/denomination.html",
+        "sha256": "9b06cce19e47d6adf7bbfe13290bb8e0a3a0850010c4cdd7133f99749e194c88",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "( countable , religion ) A class , or society of individuals, called by the same name ; a subdivision of a religion .",
+            "sha256": "41d1726c5879fd84bf5e1176ae3ac1c161814b6b99d4fe188cef79012fe43e8a"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "incidental",
+      "field": "definition_en",
+      "severity": "major",
+      "evidence": "Definition restricts to minor consequence, but example 2 'An incidental detail helped identify the building' and Vietnamese 'chi tiết tình cờ' suggest chance or secondary relevance. Raw gloss supports chance. Align definition and example.",
+      "id": "core056-06",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "phát sinh kèm theo; thứ yếu",
+          "after": "phát sinh kèm theo; thứ yếu; tình cờ"
+        },
+        "definition_en": {
+          "before": "occurring as a minor consequence of something else",
+          "after": "Happening as a secondary or chance part of something else."
+        }
+      },
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=incidental&oldid=93083264",
+        "revision_id": 93083264,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/incidental.html",
+        "sha256": "1a78de6114618985b1ece0badc1eef5736d11b18df7466eca18f42fbbbe2d791",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "Loosely associated ; of limited relevance except indirectly ; only accidentally related.",
+            "sha256": "fcb3c9f053f4adb1e3c206e54c3485cad77b05cde4420d750be297b43971d71e"
+          },
+          {
+            "text": "Existing tangentially , being a byproduct , a tangent , or a likely consequence .",
+            "sha256": "8573b9e45512f363b35ab427413011bc6a3c7242099e182ff359deb113518603"
+          }
+        ]
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "seamless",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Sole gloss concerns absence of seams; first example and collocation teach figurative continuity between screens. Obtain direct evidence.",
+      "id": "core056-07",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=seamless&oldid=94570959",
+        "revision_id": 94570959,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/seamless.html",
+        "sha256": "ae6a9b6c20cce8169d879928d4332a8c6e3cd277f263b16c216b639814d764e7",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "Without interruption ; coherent .",
+            "sha256": "52f553cdcf826a124d11bf6ee74b7166b9d4e1575c094c5fd5991db4efe83f1d"
+          },
+          {
+            "text": "a seamless transition",
+            "sha256": "6446a6305d20f7685d55fd481e510db77acbb455bf6667203d745b54467522c1"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "minimalist",
+      "field": "sense_evidence",
+      "severity": "warning",
+      "evidence": "Cited adjective gloss describes a person, while examples and collocation teach design/decor; direct stylistic sense evidence would strengthen traceability.",
+      "id": "core056-08",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=minimalist&oldid=91719633",
+        "revision_id": 91719633,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/minimalist.html",
+        "sha256": "4d3f98e9d5a9c717726ef6519f2d9061a13be13a7d4768931e6f34294ba49380",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "Believing in or seeking a minimal state; seeking to minimize or reduce to a minimum.",
+            "sha256": "351b79cd1662889c9b56010052152b8398a7fb42efe67d61ac26382784c3f20d"
+          },
+          {
+            "text": "I am sure such a minimalist style of furniture would never fit well with my packrat nature.",
+            "sha256": "fa4af786d5a13bc27ed2eb74ef7557706bd467386932a5c410403629c4774867"
+          }
+        ]
+      },
+      "resolution": "Added direct permanent-revision sense evidence."
+    },
+    {
+      "lemma": "beech",
+      "field": "definition_en",
+      "severity": "warning",
+      "evidence": "Second example and collocation use wood, whereas definition specifies tree only; add wood sense or replace example.",
+      "id": "core056-09",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "cây dẻ gai",
+          "after": "cây dẻ gai; gỗ dẻ gai"
+        },
+        "definition_en": {
+          "before": "a tree of the genus Fagus",
+          "after": "A tree belonging to the genus Fagus, or timber from that tree."
+        }
+      },
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=beech&oldid=93122746",
+        "revision_id": 93122746,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/beech.html",
+        "sha256": "fb9797b8b5ad42bab43f9801c4eb2b140bca60e6cbe15ca747ff4f4ad3518fa7",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "The wood of the beech tree.",
+            "sha256": "ae9ce89c1bf138b016137cab703b961f905e5c05fbe5a57e8ec19db22557f188"
+          }
+        ]
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "whine",
+      "field": "definition_en",
+      "severity": "warning",
+      "evidence": "Mechanical motor sound in example 2 goes beyond definition and cited gloss of a complaining cry; include that sound sense or replace example.",
+      "id": "core056-10",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "definition_en": {
+          "before": "a long high-pitched complaining sound",
+          "after": "A prolonged, high-pitched sound resembling a cry of complaint, including a sound from a machine."
+        }
+      },
+      "supplemental_evidence": {
+        "source": "wiktionary-en",
+        "url": "https://en.wiktionary.org/w/index.php?title=whine&oldid=93947428",
+        "revision_id": 93947428,
+        "cached_file": "scripts/vocab/.cache/core056-editorial-sources/whine.html",
+        "sha256": "f29e8e7182409a997f3b87845403c46e3bf51389909b200ebbe5f6d9842fd522",
+        "license": "CC BY-SA 4.0",
+        "attribution": "English Wiktionary contributors; see permanent revision and page history",
+        "excerpts": [
+          {
+            "text": "A long-drawn , high-pitched complaining cry or sound .",
+            "sha256": "a7c814e7b730b2dcb8aad09440c9c30122505ff1daeae53a339e0d141fed3899"
+          }
+        ]
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "uptake",
+      "field": "meaning_vi",
+      "severity": "major",
+      "evidence": "Definition includes absorption and example 2 is water uptake by plants; Vietnamese meaning omits sự hấp thụ.",
+      "id": "core056-11",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "sự tiếp nhận; mức độ sử dụng",
+          "after": "sự tiếp nhận; mức độ sử dụng; sự hấp thụ"
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "perch",
+      "field": "examples.vi/collocations.vi",
+      "severity": "major",
+      "evidence": "Definition specifies genus Perca; cá rô alone can designate unrelated climbing perch (Anabas testudineus). Preserve distinction in translations, e.g. cá rô thuộc chi Perca.",
+      "id": "core056-12",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "cá rô châu Âu hoặc cá thuộc chi Perca",
+          "after": "cá rô thuộc chi Perca"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "A perch swam close to the submerged reeds.",
+              "vi": "Một con cá rô bơi sát những cây sậy chìm dưới nước."
+            },
+            {
+              "en": "The fisherman released the small perch into the lake.",
+              "vi": "Người câu cá thả con cá rô nhỏ trở lại hồ."
+            }
+          ],
+          "after": [
+            {
+              "en": "A perch swam close to the submerged reeds.",
+              "vi": "Một con cá rô thuộc chi Perca bơi sát những cây sậy chìm dưới nước."
+            },
+            {
+              "en": "The fisherman released the small perch into the lake.",
+              "vi": "Người câu cá thả con cá rô nhỏ thuộc chi Perca trở lại hồ."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "freshwater perch",
+              "vi": "cá rô nước ngọt"
+            }
+          ],
+          "after": [
+            {
+              "en": "freshwater perch",
+              "vi": "cá rô nước ngọt thuộc chi Perca"
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "waffle",
+      "field": "meaning_vi/examples.vi",
+      "severity": "warning",
+      "evidence": "Bánh quế is ambiguous; use consistent bánh waffle (bánh nướng ô lưới), as the collocation already uses waffle.",
+      "id": "core056-13",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "bánh quế dạng ô lưới",
+          "after": "bánh waffle (bánh nướng ô lưới)"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "She topped her waffle with strawberries.",
+              "vi": "Cô phủ dâu tây lên bánh quế ô lưới."
+            },
+            {
+              "en": "The cafe serves a crispy waffle with yogurt.",
+              "vi": "Quán cà phê phục vụ bánh quế giòn với sữa chua."
+            }
+          ],
+          "after": [
+            {
+              "en": "She topped her waffle with strawberries.",
+              "vi": "Cô phủ dâu tây lên bánh waffle."
+            },
+            {
+              "en": "The cafe serves a crispy waffle with yogurt.",
+              "vi": "Quán cà phê phục vụ bánh waffle giòn với sữa chua."
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "toughness",
+      "field": "meaning_vi/examples[0].vi",
+      "severity": "warning",
+      "evidence": "Material toughness is độ dai, distinct from general độ bền. Align first example with existing material toughness collocation.",
+      "id": "core056-14",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "độ bền; sự dẻo dai",
+          "after": "độ dai (vật liệu); sự dẻo dai, kiên cường"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The engineer tested the toughness of the plastic.",
+              "vi": "Kỹ sư kiểm tra độ bền của nhựa."
+            },
+            {
+              "en": "Mental toughness helped the runner finish the race.",
+              "vi": "Sự dẻo dai về tinh thần giúp vận động viên chạy hết cuộc đua."
+            }
+          ],
+          "after": [
+            {
+              "en": "The engineer tested the toughness of the plastic.",
+              "vi": "Kỹ sư kiểm tra độ dai của nhựa."
+            },
+            {
+              "en": "Mental toughness helped the runner finish the race.",
+              "vi": "Sự dẻo dai về tinh thần giúp vận động viên chạy hết cuộc đua."
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "eureka",
+      "field": "examples[1].vi",
+      "severity": "warning",
+      "evidence": "Cô reo lên tìm ra rồi lacks quotation punctuation. Use Cô reo lên: “Tìm ra rồi!” khi phương trình đã cân bằng.",
+      "id": "core056-15",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "Eureka, I finally found the missing piece!",
+              "vi": "Tìm ra rồi, cuối cùng tôi cũng tìm thấy mảnh ghép bị thiếu!"
+            },
+            {
+              "en": "She shouted eureka when the equation balanced.",
+              "vi": "Cô reo lên tìm ra rồi khi phương trình cân bằng."
+            }
+          ],
+          "after": [
+            {
+              "en": "Eureka, I finally found the missing piece!",
+              "vi": "Tìm ra rồi, cuối cùng tôi cũng tìm thấy mảnh ghép bị thiếu!"
+            },
+            {
+              "en": "She shouted “Eureka!” when the equation balanced.",
+              "vi": "Cô reo lên: “Tìm ra rồi!” khi phương trình đã cân bằng."
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "nil",
+      "field": "examples.vi/register",
+      "severity": "warning",
+      "evidence": "Ba không/hai không are awkward written sports scores; use 3–0 and 2–0. Note chiefly British usage.",
+      "id": "core056-16",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The final score was three to nil.",
+              "vi": "Tỷ số cuối cùng là ba không."
+            },
+            {
+              "en": "Our club won two nil in the semifinal.",
+              "vi": "Câu lạc bộ chúng tôi thắng hai không trong trận bán kết."
+            }
+          ],
+          "after": [
+            {
+              "en": "The final score was three to nil.",
+              "vi": "Tỷ số cuối cùng là 3–0."
+            },
+            {
+              "en": "Our club won two nil in the semifinal.",
+              "vi": "Câu lạc bộ chúng tôi thắng 2–0 trong trận bán kết."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "two nil",
+              "vi": "hai không"
+            }
+          ],
+          "after": [
+            {
+              "en": "two nil",
+              "vi": "2–0"
+            }
+          ]
+        },
+        "register": {
+          "before": "neutral",
+          "after": "chiefly British in sports scores"
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "fishy",
+      "field": "meaning_vi",
+      "severity": "warning",
+      "evidence": "Literal fishy covers taste and smell; có mùi cá omits taste in broth example. Prefer có mùi/vị tanh như cá.",
+      "id": "core056-17",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "có mùi cá",
+          "after": "có mùi hoặc vị tanh như cá"
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "conclusive",
+      "field": "meaning_vi/collocations.vi",
+      "severity": "warning",
+      "evidence": "Bằng chứng có tính kết luận is a calque; prefer bằng chứng mang tính quyết định or đủ sức khẳng định.",
+      "id": "core056-18",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "mang tính kết luận; dứt khoát",
+          "after": "đủ sức khẳng định; mang tính quyết định"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The experiment yielded no conclusive evidence.",
+              "vi": "Thí nghiệm không đưa ra bằng chứng mang tính kết luận."
+            },
+            {
+              "en": "A conclusive result would require a larger sample.",
+              "vi": "Một kết quả có tính kết luận đòi hỏi mẫu lớn hơn."
+            }
+          ],
+          "after": [
+            {
+              "en": "The experiment yielded no conclusive evidence.",
+              "vi": "Thí nghiệm không đưa ra bằng chứng đủ sức khẳng định kết luận."
+            },
+            {
+              "en": "A conclusive result would require a larger sample.",
+              "vi": "Để có kết quả mang tính quyết định, cần một mẫu lớn hơn."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "conclusive evidence",
+              "vi": "bằng chứng có tính kết luận"
+            }
+          ],
+          "after": [
+            {
+              "en": "conclusive evidence",
+              "vi": "bằng chứng mang tính quyết định"
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "defensively",
+      "field": "examples[0].vi",
+      "severity": "warning",
+      "evidence": "Theo cách phòng thủ is awkward for conversation; use với thái độ phòng vệ.",
+      "id": "core056-19",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "He responded defensively to a simple question.",
+              "vi": "Anh đáp lại một câu hỏi đơn giản theo cách phòng thủ."
+            },
+            {
+              "en": "The team played defensively after taking the lead.",
+              "vi": "Đội chơi phòng thủ sau khi dẫn trước."
+            }
+          ],
+          "after": [
+            {
+              "en": "He responded defensively to a simple question.",
+              "vi": "Anh trả lời một câu hỏi đơn giản với thái độ phòng vệ."
+            },
+            {
+              "en": "The team played defensively after taking the lead.",
+              "vi": "Đội chơi phòng thủ sau khi dẫn trước."
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "lawless",
+      "field": "meaning_vi/examples.vi",
+      "severity": "warning",
+      "evidence": "Vô pháp luật is unnatural Vietnamese; use không có luật pháp hoặc trật tự in context.",
+      "id": "core056-20",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "meaning_vi": {
+          "before": "vô pháp luật",
+          "after": "không có luật pháp hoặc trật tự được duy trì"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The novel portrays a lawless frontier town.",
+              "vi": "Cuốn tiểu thuyết khắc họa một thị trấn biên cương vô pháp luật."
+            },
+            {
+              "en": "Residents struggled to restore order in the lawless district.",
+              "vi": "Cư dân cố gắng khôi phục trật tự tại khu vực vô pháp luật."
+            }
+          ],
+          "after": [
+            {
+              "en": "The novel portrays a lawless frontier town.",
+              "vi": "Cuốn tiểu thuyết khắc họa một thị trấn biên cương không có luật pháp và trật tự."
+            },
+            {
+              "en": "Residents struggled to restore order in the lawless district.",
+              "vi": "Cư dân cố gắng khôi phục trật tự tại khu vực không được pháp luật kiểm soát."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "lawless region",
+              "vi": "vùng vô pháp luật"
+            }
+          ],
+          "after": [
+            {
+              "en": "lawless region",
+              "vi": "vùng không có trật tự pháp luật"
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "securely",
+      "field": "collocations.vi",
+      "severity": "warning",
+      "evidence": "Fasten securely translated buộc thật chắc is narrower than fasten; prefer cố định/đóng thật chắc depending on object.",
+      "id": "core056-21",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "fasten securely",
+              "vi": "buộc thật chắc"
+            }
+          ],
+          "after": [
+            {
+              "en": "fasten securely",
+              "vi": "cố định thật chắc"
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "harmonic",
+      "field": "examples[0].vi",
+      "severity": "warning",
+      "evidence": "Mẫu hòa âm is a calque; các mô hình hòa âm or các kiểu hòa âm is more natural.",
+      "id": "core056-22",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The pianist explored harmonic patterns in the final movement.",
+              "vi": "Nghệ sĩ piano khám phá các mẫu hòa âm trong chương cuối."
+            },
+            {
+              "en": "The composer introduced a surprising harmonic change.",
+              "vi": "Nhà soạn nhạc đưa vào một sự thay đổi hòa âm bất ngờ."
+            }
+          ],
+          "after": [
+            {
+              "en": "The pianist explored harmonic patterns in the final movement.",
+              "vi": "Nghệ sĩ piano khám phá các kiểu hòa âm trong chương nhạc cuối."
+            },
+            {
+              "en": "The composer introduced a surprising harmonic change.",
+              "vi": "Nhà soạn nhạc đưa vào một sự thay đổi hòa âm bất ngờ."
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "nighttime",
+      "field": "examples.en/collocations.en",
+      "severity": "warning",
+      "evidence": "During nighttime and throughout nighttime are less idiomatic than at nighttime, during the nighttime and throughout the night. Use natural collocation retaining lemma.",
+      "id": "core056-23",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The park closes its gates during nighttime.",
+              "vi": "Công viên đóng cổng vào ban đêm."
+            },
+            {
+              "en": "The sensor operates throughout nighttime without additional lighting.",
+              "vi": "Cảm biến hoạt động suốt ban đêm mà không cần đèn bổ sung."
+            }
+          ],
+          "after": [
+            {
+              "en": "The park closes its gates at nighttime.",
+              "vi": "Công viên đóng cổng vào ban đêm."
+            },
+            {
+              "en": "The sensor was designed for nighttime use without additional lighting.",
+              "vi": "Cảm biến được thiết kế để sử dụng vào ban đêm mà không cần đèn bổ sung."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "during nighttime",
+              "vi": "vào ban đêm"
+            }
+          ],
+          "after": [
+            {
+              "en": "nighttime use",
+              "vi": "việc sử dụng vào ban đêm"
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "concurrently",
+      "field": "collocations.vi",
+      "severity": "warning",
+      "evidence": "Run concurrently translated chạy đồng thời suits software; diễn ra đồng thời suits workshops. Clarify context.",
+      "id": "core056-24",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "run concurrently",
+              "vi": "chạy đồng thời"
+            }
+          ],
+          "after": [
+            {
+              "en": "workshops run concurrently",
+              "vi": "các hội thảo diễn ra đồng thời"
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "cartilage",
+      "field": "examples[0].vi",
+      "severity": "warning",
+      "evidence": "Sụn giúp đệm các xương is a calque; prefer Sụn giúp giảm chấn động giữa các đầu xương ở nhiều khớp.",
+      "id": "core056-25",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "Cartilage cushions the bones within many joints.",
+              "vi": "Sụn giúp đệm các xương trong nhiều khớp."
+            },
+            {
+              "en": "The injury damaged cartilage near the knee.",
+              "vi": "Chấn thương làm hỏng sụn gần đầu gối."
+            }
+          ],
+          "after": [
+            {
+              "en": "Cartilage cushions the bones within many joints.",
+              "vi": "Sụn giúp giảm chấn động giữa các đầu xương ở nhiều khớp."
+            },
+            {
+              "en": "The injury damaged cartilage near the knee.",
+              "vi": "Chấn thương làm hỏng sụn gần đầu gối."
+            }
+          ]
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "tempest",
+      "field": "register",
+      "severity": "warning",
+      "evidence": "Literal tempest is chiefly literary; formal alone misses usage nuance.",
+      "id": "core056-26",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "register": {
+          "before": "formal",
+          "after": "chiefly literary"
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "idiotic",
+      "field": "register",
+      "severity": "warning",
+      "evidence": "Informal label omits strongly disparaging force; note insulting/disapproving usage if schema permits.",
+      "id": "core056-27",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "register": {
+          "before": "informal",
+          "after": "informal, disparaging"
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "visitation",
+      "field": "register",
+      "severity": "warning",
+      "evidence": "Child-contact sense is legal and especially US usage; note regional/domain usage if schema permits.",
+      "id": "core056-28",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {
+        "register": {
+          "before": "formal",
+          "after": "legal, especially US"
+        }
+      },
+      "resolution": "Updated the relevant learner content as shown."
+    },
+    {
+      "lemma": "preparedness",
+      "field": "ipa_uk",
+      "severity": "major",
+      "evidence": "Raw UK /pɹɪpˈeədnəs/ lacks the expected syllabic -ed vowel in preparedness (e.g. /prɪˈpeərɪdnəs/). Obtain corroborating UK transcription.",
+      "id": "core056-29",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "ipa_uk_change": {
+        "before": "/pɹɪpˈeədnəs/",
+        "after": "/prɪˈpeərɪdnəs/",
+        "proof": {
+          "source": "external corroboration",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/preparedness",
+          "cached_file": "scripts/vocab/.cache/core056-editorial-sources/preparedness-oxford.html",
+          "sha256": "dd639bebcd9b76949bd09ddfc5b9dae0b63edf6176c33ccbf511d289244b8c40",
+          "usage": "Factual corroboration only; third-party page not redistributed",
+          "excerpts": [
+            {
+              "text": " /prɪˈpeərɪdnəs/ /prɪˈperdnəs/ ",
+              "sha256": "3554e1194f68321e7667539911a700c4c1b4d1b300b0aad154c70c9a68546b5f"
+            }
+          ]
+        }
+      },
+      "resolution": "Selected corroborated UK display IPA; original raw receipt retained."
+    },
+    {
+      "lemma": "racially",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /ɹˈeɪʃəlˌi/ assigns secondary stress to final unstressed -ly; standard learner form /ˈreɪʃəli/. Corroborate notation.",
+      "id": "core056-30",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "ipa_uk_change": {
+        "before": "/ɹˈeɪʃəlˌi/",
+        "after": "/ˈreɪʃəli/",
+        "proof": {
+          "source": "external corroboration",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/racially",
+          "cached_file": "scripts/vocab/.cache/core056-editorial-sources/racially-oxford.html",
+          "sha256": "fd52e0372aac77ebb1f10cdf0635017b8b7bf611379a5996b79a4660770cc07c",
+          "usage": "Factual corroboration only; third-party page not redistributed",
+          "excerpts": [
+            {
+              "text": " /ˈreɪʃəli/ /ˈreɪʃəli/ ",
+              "sha256": "5513082f801a4ba7eabb290425e129586f3d3df3b6bc1d07e612ed395070634d"
+            }
+          ]
+        }
+      },
+      "resolution": "Selected corroborated UK display IPA; original raw receipt retained."
+    },
+    {
+      "lemma": "exponentially",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /ˌɛkspənˈɛnʃəlˌi/ gives secondary stress to final -ly, atypical; corroborate.",
+      "id": "core056-31",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "ipa_uk_change": {
+        "before": "/ˌɛkspənˈɛnʃəlˌi/",
+        "after": "/ɛkspəˈnɛnʃəli/",
+        "proof": {
+          "source": "wiktionary-en",
+          "url": "https://en.wiktionary.org/w/index.php?title=exponentially&oldid=93693145",
+          "revision_id": 93693145,
+          "cached_file": "scripts/vocab/.cache/core056-editorial-sources/exponentially.html",
+          "sha256": "488f09e78af579f2d177791d442fa5e998523de542d729937ee88b7ea72c9777",
+          "license": "CC BY-SA 4.0",
+          "attribution": "English Wiktionary contributors; see permanent revision and page history",
+          "excerpts": [
+            {
+              "text": "( UK ) IPA ( key ) : /ɛkspə(ʊ)ˈnɛnʃəli/",
+              "sha256": "07cc365a4a4224f51617e58476ce879a74b8b459a769e5451df87275fd97a1e4"
+            }
+          ]
+        }
+      },
+      "resolution": "UK-tagged Wiktionary source /ɛkspə(ʊ)ˈnɛnʃəli/ explicitly permits omission of optional /ʊ/; selected that variant to satisfy strict IPA syntax and avoid final secondary stress."
+    },
+    {
+      "lemma": "reassurance",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /ɹˌiːəʃjˈɔːɹəns/ has unusual /ʃj/ sequence; standard UK variants generally use /ʃʊə/ or /ʃɔː/. Corroborate.",
+      "id": "core056-32",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "ipa_uk_change": {
+        "before": "/ɹˌiːəʃjˈɔːɹəns/",
+        "after": "/ˌriːəˈʃʊərəns/",
+        "proof": {
+          "source": "external corroboration",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/reassurance",
+          "cached_file": "scripts/vocab/.cache/core056-editorial-sources/reassurance-oxford.html",
+          "sha256": "f180bf07619244a34f63d3e843629578f8dcc2aae042933b402943f2db0560b8",
+          "usage": "Factual corroboration only; third-party page not redistributed",
+          "excerpts": [
+            {
+              "text": " /ˌriːəˈʃʊərəns/ , /ˌriːəˈʃɔːrəns/ ",
+              "sha256": "94d24898632696b99c036f02687c7e42d39a38f6bd1e2b38897fb9d96a095148"
+            }
+          ]
+        }
+      },
+      "resolution": "Selected corroborated UK display IPA; original raw receipt retained."
+    },
+    {
+      "lemma": "patriarch",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /pˈætɹɪˌɑːk/ has /æ/ rather than common /eɪ/; verify regional variant.",
+      "id": "core056-33",
+      "status": "corrected_pending_independent_review",
+      "curated_changes": {},
+      "ipa_uk_change": {
+        "before": "/pˈætɹɪˌɑːk/",
+        "after": "/ˈpeɪtɹɪɑːk/",
+        "proof": {
+          "source": "wiktionary-en",
+          "url": "https://en.wiktionary.org/w/index.php?title=patriarch&oldid=94566354",
+          "revision_id": 94566354,
+          "cached_file": "scripts/vocab/.cache/core056-editorial-sources/patriarch.html",
+          "sha256": "8b60ec81f75cd385ffe16442b49e69bf88116e9752804924e1dfa5eadbbc626e",
+          "license": "CC BY-SA 4.0",
+          "attribution": "English Wiktionary contributors; see permanent revision and page history",
+          "excerpts": [
+            {
+              "text": "( UK ) IPA ( key ) : /ˈpeɪtɹɪɑːk/ , /ˈpætɹiɑːk/",
+              "sha256": "064b4e5c1992f454db6bc20f717799f9dfcce502d752f1499ab0297626472a87"
+            }
+          ]
+        }
+      },
+      "resolution": "Selected corroborated UK display IPA; original raw receipt retained."
+    },
+    {
+      "lemma": "*",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Automated eSpeak-derived source places stress marks inside onsets (e.g. /kəntˈɛnʃəs/); raw source faithfully retained, but normalize pedagogical display only with documented evidence.",
+      "id": "core056-34",
+      "status": "documented_limitation",
+      "resolution": "Five flagged forms individually corroborated. The other 145 raw UK transcriptions remain checksum-pinned automated eSpeak-derived values; onset stress placement may be nonstandard. No batch-wide phonetic normalization without word-specific evidence."
+    },
+    {
+      "lemma": "*",
+      "field": "cefr",
+      "severity": "warning",
+      "evidence": "All 150 C1 labels are frequency-rank estimates, not independently rated sense-level CEFR. Preserve and display the basis.",
+      "id": "core056-35",
+      "status": "documented_limitation",
+      "resolution": "All 150 C1 labels are headword frequency-rank estimates. Every compiled row retains cefr_basis=rank-estimate; each evidence entry documents that sense-level CEFR is unverified. Learner-facing UI and DB display are outside this batch-only change."
+    },
+    {
+      "lemma": "*",
+      "field": "source_attribution",
+      "severity": "warning",
+      "evidence": "Registry states only lemma/POS/form/label metadata used, yet evidence contains verbatim raw glosses. Document evidence-file reuse and retain upstream attribution and applicable share-alike terms; verify actual distribution.",
+      "id": "core056-36",
+      "status": "documented_limitation",
+      "resolution": "Core056 evidence includes verbatim Simple English Wiktionary glosses via Kaikki, not just lemma/POS metadata. Source-specific evidence retains the original CC-BY-SA/GFDL attribution and applicable share-alike terms. English Wiktionary excerpts are CC BY-SA 4.0 with permanent revisions and contributor attribution. All authored learner definitions/examples remain original. Full fetched HTML kept in ignored local cache; no third-party full-page redistribution. Shared registry left untouched because other workers own other batches; deployment/distribution licensing not independently assessed."
+    },
+    {
+      "lemma": "*",
+      "field": "strict_validation_report",
+      "severity": "warning",
+      "evidence": "core056-strict-validation.json contains Markdown, not JSON; it states 0 errors/1 warning and db_skipped. Rename or emit actual JSON for machine consumers.",
+      "id": "core056-37",
+      "status": "corrected_pending_independent_review",
+      "resolution": "Strict CLI JSON emitted with --json --no-report; see report after validation."
+    },
+    {
+      "lemma": "*",
+      "field": "source_license_notice_line_endings",
+      "severity": "warning",
+      "evidence": "Six tracked notice files use CRLF in the working tree. Exact raw-byte hashes differ from upstream receipts, but all six reproduce the expected SHA-256 after CRLF-to-LF normalization. All license notices are present and textually verified. Files: scripts/vocab/notices/ipa-dict-uk-2.txt, scripts/vocab/notices/ipa-dict-uk-3.txt, scripts/vocab/notices/ipa-dict-us-1.txt, scripts/vocab/notices/ipa-dict-us-3.txt, scripts/vocab/notices/wordfreq-1.txt, scripts/vocab/notices/wordfreq-2.txt",
+      "id": "core056-38",
+      "status": "corrected_pending_independent_review",
+      "resolution": "All 10 notices verified; six match upstream after CRLF-to-LF normalization. Shared notice files retained; per-notice raw and normalized hashes recorded."
+    }
+  ],
+  "limitations": {
+    "ipa_uk": "Five flagged forms individually corroborated. The other 145 raw UK transcriptions remain checksum-pinned automated eSpeak-derived values; onset stress placement may be nonstandard. No batch-wide phonetic normalization without word-specific evidence.",
+    "cefr": "All 150 C1 labels are headword frequency-rank estimates. Every compiled row retains cefr_basis=rank-estimate; each evidence entry documents that sense-level CEFR is unverified. Learner-facing UI and DB display are outside this batch-only change.",
+    "source_attribution": "Core056 evidence includes verbatim Simple English Wiktionary glosses via Kaikki, not just lemma/POS metadata. Source-specific evidence retains the original CC-BY-SA/GFDL attribution and applicable share-alike terms. English Wiktionary excerpts are CC BY-SA 4.0 with permanent revisions and contributor attribution. All authored learner definitions/examples remain original. Full fetched HTML kept in ignored local cache; no third-party full-page redistribution. Shared registry left untouched because other workers own other batches; deployment/distribution licensing not independently assessed.",
+    "strict_validation_report": "Strict CLI JSON emitted with --json --no-report; see report after validation.",
+    "source_license_notice_line_endings": "All 10 notices verified; six match upstream after CRLF-to-LF normalization. Shared notice files retained; per-notice raw and normalized hashes recorded."
+  },
+  "validation": {
+    "strict_report": "content/_reports/core056-strict-validation.json",
+    "sha256": "e32825c01eebbfffa547e2322f14193b8141442c84ba71b70b516f9a74da26d9",
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ],
+    "raw_ipa_receipts_reverified": 300,
+    "raw_sense_receipts_reverified": 150,
+    "editorial_uk_receipts_verified": 5,
+    "local_and_candidate_files_scanned": 148,
+    "lemma_collisions": 0,
+    "example_collisions": 0,
+    "raw_source_excerpts_verified": true
+  }
+}
