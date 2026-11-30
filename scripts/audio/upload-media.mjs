@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { options, json, safeName, confined, hash, save, retry, cli } from './lib.mjs';
+import { options, json, safeName, wordMediaName, confined, hash, save, retry, cli } from './lib.mjs';
 
 export function uploadPlan(manifestPath, output) {
   const state = json(manifestPath);
@@ -15,8 +15,9 @@ export function uploadPlan(manifestPath, output) {
     if (!(asset.duration_seconds > 0) || !asset.generator || !asset.voice) throw new Error('Missing generated audio metadata');
     if (!['vocab_words', 'question_groups', 'listening_lessons', 'pronunciation_lessons'].includes(asset.owner_table)) throw new Error('Unsupported owner table');
     if (asset.owner_table === 'vocab_words') {
-      safeName(asset.owner_key?.lemma);
       if (!['audio_us_url', 'audio_uk_url'].includes(asset.url_field)) throw new Error('Invalid vocabulary audio column');
+      const dialect = asset.url_field === 'audio_us_url' ? 'us' : 'uk';
+      if (asset.path !== `words/${dialect}/${wordMediaName(asset.owner_key?.lemma)}.mp3`) throw new Error('Word media path does not match its owner and dialect');
     } else if (asset.owner_table === 'question_groups') {
       safeName(asset.owner_key?.test_slug);
       if (!Number.isInteger(asset.owner_key?.group_order) || asset.owner_key.group_order < 1 || asset.url_field !== 'audio_url') throw new Error('Invalid group owner');

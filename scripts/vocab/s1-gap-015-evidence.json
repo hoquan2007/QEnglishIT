@@ -1,0 +1,157 @@
+{
+  "cefrj_archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+  "archives": {
+    "s1-gap-007-wiktionary-revisions-02.json": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+    "s1-gap-007-wiktionary-revisions-03.json": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343"
+  },
+  "scope": "Exact CEFR-J headword/POS/level, not individual sense level. Pinned Wiktionary lexical evidence (CC BY-SA); opened Collins dialect transcriptions as factual IPA corroboration. Rare usage explicitly marked. Original definitions/examples; human review pending.",
+  "entries": [
+    {
+      "lemma": "ness",
+      "pos": "n",
+      "cefr": "B1",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "ness",
+          "raw_pos": "noun",
+          "level": "B1"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 95837558,
+      "revision_content_sha256": "5e072036e9229e401f7e696bc0fbb7e1a2e5e0070708e7e6d67d882599f3185b",
+      "sense_line": "# {{lb|en|geography}} A [[promontory]]; a [[cape]] or [[headland]]. ({{non-gloss|Frequently used as a suffix in placenames.}})",
+      "usage_note": "Archaic geographical noun, now chiefly in place names; both dialects explicitly labeled by Collins.",
+      "ipa": {
+        "us": {
+          "ipa": "/nɛs/",
+          "source": "editorial-corroboration",
+          "dialect_scope": "us",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/ness",
+          "capture_type": "opened Collins entry with British and American sections",
+          "observed_on": "2026-11-26",
+          "source_transcription": "/nɛs/",
+          "normalization": "IPA delimiters added; habitant UK display spaces removed",
+          "original_transcription": "/ˈnɛs/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07001-07500.json",
+            "batch_sha256": "2a00805cd5a922e1d691457543e7d30e39a780a14439547507933b8814060355"
+          }
+        },
+        "uk": {
+          "ipa": "/nɛs/",
+          "source": "editorial-corroboration",
+          "dialect_scope": "uk",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/ness",
+          "capture_type": "opened Collins entry with British and American sections",
+          "observed_on": "2026-11-26",
+          "source_transcription": "/nɛs/",
+          "normalization": "IPA delimiters added; habitant UK display spaces removed",
+          "original_transcription": "/nˈɛs/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-06501-07000.json",
+            "batch_sha256": "4a43f6029e302138f032049ba1843439a0cd31eeafdbfd0d0a71fae404f9c90a"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "habitant",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "habitant",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93698551,
+      "revision_content_sha256": "dd8ca9d7f3772479612bbd9842741823fe5736a48ea5e15bce4bdbf405580fe0",
+      "sense_line": "# {{lb|en|archaic}} {{synonym of|en|inhabitant//dweller}}.",
+      "usage_note": "Rare/archaic resident sense; US general-resident entry and UK less-common entry, not the distinct French Canadian pronunciation. UK display spaces removed.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈhæbɪtənt/",
+          "source": "editorial-corroboration",
+          "dialect_scope": "us",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/habitant",
+          "capture_type": "opened Collins entry with British and American sections",
+          "observed_on": "2026-11-26",
+          "source_transcription": "/ˈhæbɪtənt/",
+          "normalization": "IPA delimiters added; habitant UK display spaces removed"
+        },
+        "uk": {
+          "ipa": "/ˈhæbɪtənt/",
+          "source": "editorial-corroboration",
+          "dialect_scope": "uk",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/habitant",
+          "capture_type": "opened Collins entry with British and American sections",
+          "observed_on": "2026-11-26",
+          "source_transcription": "/ˈhæbɪtənt/",
+          "normalization": "IPA delimiters added; habitant UK display spaces removed"
+        }
+      }
+    },
+    {
+      "lemma": "tropic",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "tropic",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 93113397,
+      "revision_content_sha256": "501d5c0e27db6ed9bc5986dc046824a60de60858e52783e2d6ab2d553301fe3e",
+      "sense_line": "# Of, or relating to the tropics; [[tropical]].",
+      "usage_note": "Less common adjective meaning tropical; Collins gives shared headword IPA and lists adjective in both dialect sections.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈtrɑpɪk/",
+          "source": "editorial-corroboration",
+          "dialect_scope": "us",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/tropic",
+          "capture_type": "opened Collins entry with British and American sections",
+          "observed_on": "2026-11-26",
+          "source_transcription": "/ˈtrɑpɪk/",
+          "normalization": "IPA delimiters added; habitant UK display spaces removed",
+          "original_transcription": "/ˈtɹɑpɪk/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09501-10000.json",
+            "batch_sha256": "83a372df555531c9d8d171c5f79405efb1e688e62bea61736506dc0bd1f48e1f"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈtrɒpɪk/",
+          "source": "editorial-corroboration",
+          "dialect_scope": "uk",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/tropic",
+          "capture_type": "opened Collins entry with British and American sections",
+          "observed_on": "2026-11-26",
+          "source_transcription": "/ˈtrɒpɪk/",
+          "normalization": "IPA delimiters added; habitant UK display spaces removed"
+        }
+      }
+    }
+  ]
+}

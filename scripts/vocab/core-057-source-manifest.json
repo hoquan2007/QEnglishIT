@@ -1,0 +1,62 @@
+{
+  "headwords_file": "scripts/vocab/core-057-headwords.json",
+  "headwords_sha256": "de9ff33ec5c731bb20855e5933165a14cdaaf9c6a222adcf47245c73bcc167ef",
+  "batches": [
+    {
+      "file": "ipa-dict-us/core057-supplement.json",
+      "sha256": "003674fa7e4062213369ccd6ad24a129522c5607633370d205816ca074bcc86f",
+      "rows": 71,
+      "source": "ipa-dict-us",
+      "dialect": "us"
+    },
+    {
+      "file": "ipa-dict-uk/core057-supplement.json",
+      "sha256": "ffccf4049d82d37cdbff3b46e1bec5231fa0c5bc9ed47dee9b6e981be6dd3b4e",
+      "rows": 71,
+      "source": "ipa-dict-uk",
+      "dialect": "uk"
+    }
+  ],
+  "raw_source_receipts": {
+    "kaikki-simple": {
+      "url": "https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "bytes": 4726754,
+      "file": "kaikki-simple.jsonl.gz"
+    },
+    "wordfreq": {
+      "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/wordfreq/data/large_en.msgpack.gz",
+      "sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "bytes": 1494836,
+      "file": "wordfreq-en.msgpack.gz"
+    },
+    "cefrj-1.6": {
+      "url": "https://www.cefr-j.org/data/CEFRJ_wordlist_ver1.6.zip",
+      "sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+      "bytes": 1089155,
+      "file": "cefrj-1.6.zip"
+    },
+    "ipa-dict-us": {
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+      "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "bytes": 3180267,
+      "file": "ipa-dict-us.txt"
+    },
+    "ipa-dict-uk": {
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+      "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+      "bytes": 1684124,
+      "file": "ipa-dict-uk.txt"
+    }
+  },
+  "uk_overrides": [
+    {
+      "lemma": "hierarchical",
+      "dictionary_pos": "adj",
+      "ipa": "/ˌhaɪərˈɑːkɪkəl/",
+      "line_number": 3268,
+      "line_sha256": "b07e1bec243e5f48958666ee227cf63228e48aee3641505ca9be3e6116a4e42e",
+      "source_url": "https://simple.wiktionary.org/wiki/hierarchical#Pronunciation"
+    }
+  ]
+}

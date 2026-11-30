@@ -164,6 +164,33 @@ test('regular spelling changes and supplied irregular forms validate examples',a
   assert.deepEqual((await f.validate()).errors,[]);
 });
 
+test('noun possessives accept straight and curly apostrophes without matching substrings',async t=>{
+  const f=await fixture(t);
+  const example=en=>({en,vi:'Ví dụ bằng tiếng Việt.',source:'original'});
+  const row=word({word:'offender',lemma:'offender',pos:'n',examples:[example("The offender's age mattered."),example('The offenders’ ages mattered.')]});
+  const file=await f.save('vocab/words/batch.json',[row]);
+  assert.deepEqual((await f.validate(file)).errors,[]);
+  row.examples[0]=example('The cooffender’s age mattered.');
+  await f.save('vocab/words/batch.json',[row]);
+  assert.equal((await f.validate(file)).errors.filter(d=>d.code==='example_lemma').length,1);
+});
+
+test('phrase vocabulary accepts inflected and separable forms but still requires matching examples',async t=>{
+  const f=await fixture(t);
+  await f.save('irregular/verbs.json',[{base:'bring',past:'brought',past_participle:'brought',meaning_vi:'mang đến',source:'original'}]);
+  const example=en=>({en,vi:'Ví dụ bằng tiếng Việt.',source:'original'});
+  const phrase=(lemma,examples)=>word({word:lemma,lemma,pos:'phr',ipa_us:undefined,ipa_uk:undefined,examples:examples.map(example)});
+  const rows=[phrase('bring up',['She brought up the issue.','He brought the issue up.']),phrase('bite your tongue',['I bite my tongue.','They bite their tongues.']),phrase('a blessing in disguise',["She said, 'A blessing in disguise!'",'It was a blessing in disguise.'])];
+  const file=await f.save('vocab/words/batch.json',rows);
+  assert.deepEqual((await f.validate(file,{checkAudio:true})).errors,[]);
+  rows[0].examples[1]=example('The bright sky opened above us.');
+  rows[1].ipa_uk='invalid';
+  await f.save('vocab/words/batch.json',rows);
+  const r=await f.validate(file);
+  assert.equal(r.errors.filter(d=>d.code==='example_lemma').length,1);
+  assert.equal(r.errors.filter(d=>d.code==='ipa').length,1);
+});
+
 test('audio probes enforce real existence and duration only when requested',async t=>{
   const f=await fixture(t);await f.save('vocab/words/batch.json',[word({audio_us_url:'https://media.example/word.mp3'})]);
   assert.deepEqual((await f.validate()).errors,[]);

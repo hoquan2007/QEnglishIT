@@ -1,0 +1,4836 @@
+{
+  "batch": "core-039",
+  "verified_date": "2026-11-25",
+  "method": "Read-only live snapshot refreshed after Core038; local and candidate exclusion including catalog spelling aliases; original bilingual examples and definitions; exact IPA from licensed checksum-verified batches; POS against checksum-bound headword catalog. Conservative lemma revision removes 54 suspect entries.",
+  "coverage": {
+    "before_unique_local": 8857,
+    "after_unique_local": 9007,
+    "new_lemmas": 150,
+    "new_examples": 300,
+    "live_rows_scanned": 8878,
+    "live_distinct_keys": 8857,
+    "local_lemma_overlap": 0,
+    "candidate_lemma_overlap": 0,
+    "live_lemma_overlap": 0,
+    "local_example_overlap": 0,
+    "prior_files_scanned": 66,
+    "candidate_files_scanned": 49,
+    "source_batches_verified": 50,
+    "selected_source_batches": 6,
+    "lists": {
+      "cefrj-1.6": 150,
+      "kaikki-simple": 135,
+      "wordfreq": 150
+    }
+  },
+  "live_snapshot_sha256": "5100600e0acfa06a22bf4f981d0c3b07f611791a5e45ca7253692fdea091f286",
+  "manifest_sha256": "81865593061ca574d5b5279d9275577b19dac69864e146c29f0d827b5fb3a0d0",
+  "source_catalog_sha256": "75873f8d5abfebddae5dc3f16b45c3ee53cf0ae5fb357f7f2915113dda483154",
+  "source_counts": {
+    "us:ipa-dict-us": 150,
+    "uk:ipa-dict-uk": 150
+  },
+  "curated_sha256": "3ea513280d941219b574006876f21714cea7eb23083bccad396bb4c047a8fd31",
+  "compiled_sha256": "7d8e7520693f4da525e15c6ccd748c7139a5a32ee3c6f1dca07f9caac82d6750",
+  "human_reviewed": false,
+  "revision": {
+    "previous_sha256": {
+      "scripts\\vocab\\curated\\core-039.json": "159d74b13bd2d0b721b48341be20fd99078a920e05c4beaa1773d6fc07a377e3",
+      "content\\vocab\\words\\words-core-039.json": "d1dfe365cd18a689e816ae60b5bb2d13eb7be7375e6b53e4b4d9da5ee7797615",
+      "scripts\\vocab\\core-039-evidence.json": "d152e99b6713513dfb0bd2fe8216a7377db0b63a167cae3b8d80a508deb799fb"
+    },
+    "replaced": 54,
+    "retained": 96,
+    "replacements": [
+      {
+        "position": 1,
+        "removed": "proposed",
+        "replacement": "pebble"
+      },
+      {
+        "position": 2,
+        "removed": "remaining",
+        "replacement": "perseverance"
+      },
+      {
+        "position": 3,
+        "removed": "estimated",
+        "replacement": "picky"
+      },
+      {
+        "position": 4,
+        "removed": "improved",
+        "replacement": "sincerity"
+      },
+      {
+        "position": 5,
+        "removed": "surrounding",
+        "replacement": "worldly"
+      },
+      {
+        "position": 6,
+        "removed": "scheduled",
+        "replacement": "annoyance"
+      },
+      {
+        "position": 7,
+        "removed": "abandoned",
+        "replacement": "glide"
+      },
+      {
+        "position": 8,
+        "removed": "convinced",
+        "replacement": "grieve"
+      },
+      {
+        "position": 9,
+        "removed": "damaged",
+        "replacement": "inhabit"
+      },
+      {
+        "position": 10,
+        "removed": "proven",
+        "replacement": "invoke"
+      },
+      {
+        "position": 11,
+        "removed": "packed",
+        "replacement": "mend"
+      },
+      {
+        "position": 12,
+        "removed": "dated",
+        "replacement": "passionately"
+      },
+      {
+        "position": 13,
+        "removed": "challenging",
+        "replacement": "persuasion"
+      },
+      {
+        "position": 14,
+        "removed": "shocked",
+        "replacement": "racket"
+      },
+      {
+        "position": 15,
+        "removed": "worn",
+        "replacement": "roundabout"
+      },
+      {
+        "position": 16,
+        "removed": "disgusting",
+        "replacement": "scarcely"
+      },
+      {
+        "position": 17,
+        "removed": "healing",
+        "replacement": "temperate"
+      },
+      {
+        "position": 18,
+        "removed": "bearing",
+        "replacement": "blindly"
+      },
+      {
+        "position": 19,
+        "removed": "threatening",
+        "replacement": "dissatisfaction"
+      },
+      {
+        "position": 20,
+        "removed": "climbing",
+        "replacement": "elective"
+      },
+      {
+        "position": 21,
+        "removed": "delighted",
+        "replacement": "giraffe"
+      },
+      {
+        "position": 22,
+        "removed": "breeding",
+        "replacement": "melon"
+      },
+      {
+        "position": 23,
+        "removed": "fried",
+        "replacement": "outpatient"
+      },
+      {
+        "position": 24,
+        "removed": "packing",
+        "replacement": "takeaway"
+      },
+      {
+        "position": 25,
+        "removed": "embarrassed",
+        "replacement": "crease"
+      },
+      {
+        "position": 26,
+        "removed": "freezing",
+        "replacement": "mailbox"
+      },
+      {
+        "position": 27,
+        "removed": "confusing",
+        "replacement": "quarrel"
+      },
+      {
+        "position": 28,
+        "removed": "disappointing",
+        "replacement": "scuba"
+      },
+      {
+        "position": 29,
+        "removed": "diving",
+        "replacement": "aspiration"
+      },
+      {
+        "position": 30,
+        "removed": "relaxed",
+        "replacement": "attentive"
+      },
+      {
+        "position": 31,
+        "removed": "bent",
+        "replacement": "beak"
+      },
+      {
+        "position": 32,
+        "removed": "twisted",
+        "replacement": "exaggeration"
+      },
+      {
+        "position": 33,
+        "removed": "forbidden",
+        "replacement": "fright"
+      },
+      {
+        "position": 34,
+        "removed": "stuffed",
+        "replacement": "hastily"
+      },
+      {
+        "position": 35,
+        "removed": "annoyed",
+        "replacement": "jug"
+      },
+      {
+        "position": 36,
+        "removed": "relieved",
+        "replacement": "orchid"
+      },
+      {
+        "position": 37,
+        "removed": "thrilled",
+        "replacement": "shrug"
+      },
+      {
+        "position": 38,
+        "removed": "amazed",
+        "replacement": "teaspoon"
+      },
+      {
+        "position": 39,
+        "removed": "misleading",
+        "replacement": "bitterly"
+      },
+      {
+        "position": 40,
+        "removed": "relaxing",
+        "replacement": "cello"
+      },
+      {
+        "position": 41,
+        "removed": "neighboring",
+        "replacement": "chariot"
+      },
+      {
+        "position": 42,
+        "removed": "endangered",
+        "replacement": "complexion"
+      },
+      {
+        "position": 43,
+        "removed": "farther",
+        "replacement": "generously"
+      },
+      {
+        "position": 44,
+        "removed": "bidding",
+        "replacement": "imitate"
+      },
+      {
+        "position": 45,
+        "removed": "boiling",
+        "replacement": "improbable"
+      },
+      {
+        "position": 46,
+        "removed": "soaked",
+        "replacement": "punctuation"
+      },
+      {
+        "position": 47,
+        "removed": "canned",
+        "replacement": "badminton"
+      },
+      {
+        "position": 48,
+        "removed": "irritating",
+        "replacement": "boldly"
+      },
+      {
+        "position": 49,
+        "removed": "exhausting",
+        "replacement": "disapproval"
+      },
+      {
+        "position": 50,
+        "removed": "swollen",
+        "replacement": "eyesight"
+      },
+      {
+        "position": 77,
+        "removed": "soaking",
+        "replacement": "impractical"
+      },
+      {
+        "position": 82,
+        "removed": "jogging",
+        "replacement": "predicament"
+      },
+      {
+        "position": 104,
+        "removed": "tiring",
+        "replacement": "recite"
+      },
+      {
+        "position": 106,
+        "removed": "unheard",
+        "replacement": "rosy"
+      }
+    ],
+    "bearing_source_check": {
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "result": "Noun record has no substantive gloss; verb record only identifies a participle. Replaced conservatively."
+    }
+  },
+  "entries": [
+    {
+      "lemma": "pebble",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɛbəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˈɛbəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "perseverance",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌpɝsəˈvɪɹəns/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˌɜːsɪvˈiəɹəns/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "picky",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɪki/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˈɪki/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "sincerity",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/sɪnˈsɛɹəti/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/sɪnsˈɛɹɪti/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "worldly",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈwɝɫdɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/wˈɜːldli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "annoyance",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/əˈnɔɪəns/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɐnˈɔɪəns/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "glide",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɡɫaɪd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɡlˈaɪd/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "grieve",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɡɹiv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɡɹˈiːv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "inhabit",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪnˈhæbət/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɪnhˈæbɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "invoke",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪnˈvoʊk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɪnvˈəʊk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "mend",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈmɛnd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/mˈɛnd/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "passionately",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpæʃənətɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˈæʃənətli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "persuasion",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/pɝˈsweɪʒən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pəswˈeɪʒən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "racket",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹækɪt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɹˈækɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "roundabout",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹaʊndəˌbaʊt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɹˈaʊndɐbˌaʊt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "scarcely",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈskɛɹsɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/skˈeəsli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "temperate",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtɛmpɝət/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/tˈɛmpəɹət/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "blindly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbɫaɪndɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/blˈaɪndli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "dissatisfaction",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌdɪsætɪsˈfækʃən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/dɪsˌætɪsfˈækʃən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "elective",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj",
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ɪˈɫɛktɪv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɪlˈɛktɪv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "giraffe",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/dʒɝˈæf/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/dʒɪɹˈɑːf/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "melon",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈmɛɫən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/mˈɛlən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "outpatient",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈaʊtˌpeɪʃənt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/aʊtpˈeɪʃənt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "takeaway",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈteɪkəˌweɪ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/tˈeɪkəwˌeɪ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "crease",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈkɹis/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/kɹˈiːs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "mailbox",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈmeɪɫˌbɑks/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/mˈeɪlbɒks/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "quarrel",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈkwɔɹəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/kwˈɒɹəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "scuba",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈskubə/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/skˈuːbɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "aspiration",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌæspɝˈeɪʃən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˌæspəɹˈeɪʃən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "attentive",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/əˈtɛntɪv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɐtˈɛntɪv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "beak",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbik/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/bˈiːk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "exaggeration",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ɪɡˌzædʒɝˈeɪʃən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɛɡzˌædʒəɹˈeɪʃən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "fright",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈfɹaɪt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/fɹˈaɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "hastily",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈheɪstəɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/hˈeɪstɪli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "jug",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈdʒəɡ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/dʒˈʌɡ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "orchid",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɔɹkɪd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈɔːkɪd/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "shrug",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈʃɹəɡ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ʃɹˈʌɡ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "teaspoon",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtiˌspun/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/tˈiːspuːn/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "bitterly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbɪtɝɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/bˈɪtəli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "cello",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtʃɛɫoʊ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/tʃˈɛləʊ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "chariot",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtʃɛɹiət/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/tʃˈæɹiət/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "complexion",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/kəmˈpɫɛkʃən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/kəmplˈɛkʃən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "generously",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈdʒɛnɝəsɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/dʒˈɛnəɹəsli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "imitate",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɪməˌteɪt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈɪmɪtˌeɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "improbable",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪmˈpɹɑbəbəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɪmpɹˈɒbəbəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "punctuation",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌpəŋktʃuˈeɪʃən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˌʌŋktʃuːˈeɪʃən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "badminton",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbædˌmɪntən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/bˈædmɪntən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "boldly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈboʊɫdɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/bˈəʊldli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "disapproval",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/dɪsəˈpɹuvəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/dˌɪsɐpɹˈuːvəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "eyesight",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈaɪˌsaɪt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈaɪsaɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "barren",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj",
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbæɹən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/bˈæɹən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "gorge",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɡɔɹdʒ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɡˈɔːdʒ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "posh",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj",
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɑʃ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/pˈɒʃ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "retina",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹɛtənə/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɹˈɛtɪnɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "stylist",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈstaɪɫɪst/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/stˈaɪlɪst/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "vocalist",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈvoʊkəɫɪst/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/vˈəʊkəlˌɪst/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "cornerstone",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈkɔɹnɝˌstoʊn/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/kˈɔːnəstˌəʊn/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "correctness",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/kɝˈɛktnəs/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/kəɹˈɛktnəs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "hospice",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈhɑspəs/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/hˈɒspɪs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "misty",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈmɪsti/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/mˈɪsti/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "peep",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpip/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/pˈiːp/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "pickle",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɪkəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/pˈɪkəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "playwright",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɫeɪˌɹaɪt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/plˈeɪɹaɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "rainforest",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹaɪnˌfɔɹəst/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɹˈeɪnfˌɒɹɪst/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "rhythmic",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹɪðmɪk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɹˈɪðmɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "scramble",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈskɹæmbəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/skɹˈæmbəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "subconscious",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/səbˈkɑnʃəs/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/sʌbkˈɒnʃəs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "thinker",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈθɪŋkɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/θˈɪŋkɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "troublesome",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtɹəbəɫsəm/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/tɹˈʌbəlsˌʌm/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "vanish",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈvænɪʃ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/vˈænɪʃ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "vigorously",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈvɪɡɝəsɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/vˈɪɡəɹəsli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "visibly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈvɪzəbɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/vˈɪzəbli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "adversity",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ædˈvɝsɪˌti/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ædvˈəsɪti/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "botany",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbɑtəni/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/bˈɒtəni/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "disciple",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/dɪˈsaɪpəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/dɪsˈaɪpəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "usher",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈəʃɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-07501-08000.json",
+        "batch_sha256": "0108edabe910b6e4d64f9d06f6906bc30201a0b2bbac976218886c0f8671d761"
+      },
+      "uk": {
+        "ipa": "/ˈʌʃɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-07501-08000.json",
+        "batch_sha256": "3245af848a89893f69a921c3a35d4f3e788a4b83b4f9affaf26ab9e4f0d09ae1"
+      }
+    },
+    {
+      "lemma": "impractical",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪmˈpɹæktəkəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɪmpɹˈæktɪkəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "verbally",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/vɝˈbæɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/vˈɜːbəli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "authoritative",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/əˈθɔɹəˌteɪtɪv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɔːθˈɒɹɪtətˌɪv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "elemental",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɛɫəˈmɛnəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˌɛlɪmˈɛntəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "hearty",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈhɑɹti/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/hˈɑːti/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "predicament",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/pɹiˈdɪkəmənt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pɹɪdˈɪkəmənt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "misfortune",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/mɪsˈfɔɹtʃən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/mɪsfˈɔːtʃuːn/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "pilgrim",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɪɫɡɹəm/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/pˈɪlɡɹɪm/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "sparkle",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈspɑɹkəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/spˈɑːkəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "toothbrush",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtuθbɹəʃ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/tˈuːθbɹʌʃ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+        "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+      }
+    },
+    {
+      "lemma": "ambiguity",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌæmbɪɡˈjuəti/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˌæmbɪɡjˈuːɪti/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "anguish",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈæŋɡwɪʃ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˈæŋɡwɪʃ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "birthplace",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbɝθˌpɫeɪs/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/bˈɜːθpleɪs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "ecstatic",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ɛkˈstætɪk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɛkstˈætɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "eyebrow",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈaɪˌbɹaʊ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˈaɪbɹaʊ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "haste",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈheɪst/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/hˈeɪst/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "interpersonal",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪntɝˈpɝsənəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˌɪntəpˈɜːsənəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "intruder",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪnˈtɹudɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɪntɹˈuːdɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "lessen",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɫɛsən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/lˈɛsən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "microscopic",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌmaɪkɹəˈskɑpɪk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/mˌaɪkɹəskˈɒpɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "midday",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈmɪdˌdeɪ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/mˌɪddˈeɪ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "relic",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹɛɫɪk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɹˈɛlɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "sanitary",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈsænɪˌtɛɹi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/sˈænɪtəɹi/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "setback",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈsɛtˌbæk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/sˈɛtbæk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "smoker",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈsmoʊkɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/smˈəʊkɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "stun",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈstən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/stˈʌn/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "tack",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtæk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/tˈæk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "recite",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ɹəˈsaɪt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɹɪsˈaɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "toothpaste",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtuθˌpeɪst/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/tˈuːθpeɪst/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "rosy",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹoʊzi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɹˈəʊzi/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "weep",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈwip/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/wˈiːp/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "ammonia",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/əˈmoʊnjə/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/æmˈəʊniə/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "apron",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈeɪpɹən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˈeɪpɹən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "biochemistry",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌbaɪoʊˈkɛməstɹi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/bˌaɪəʊkˈɛmɪstɹi/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "discredit",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/dɪsˈkɹɛdət/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/dɪskɹˈɛdɪt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "glare",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɡɫɛɹ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɡlˈeə/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "itch",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɪtʃ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ˈɪtʃ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "mischief",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈmɪstʃəf/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/mˈɪstʃɪf/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "modernization",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌmɑdɝnaɪˈzeɪʃə/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/mˌɒdənaɪzˈeɪʃən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "rebellious",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ɹəˈbɛɫjəs/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɹɪbˈɛlɪəs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "souvenir",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌsuvəˈnɪɹ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/sˌuːvənˈiə/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "spaceship",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈspeɪsˌʃɪp/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/spˈeɪsʃɪp/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "sunflower",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈsənˌfɫaʊɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/sˈʌnflaʊɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "tyrant",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈtaɪɹənt/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/tˈaɪɹənt/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "unattractive",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌənəˈtɹæktɪv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ʌnɐtɹˈæktɪv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "unfairly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ənˈfɛɹɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ʌnfˈeəli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "affectionate",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/əˈfɛkʃənət/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+        "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+      },
+      "uk": {
+        "ipa": "/ɐfˈɛkʃənət/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "bedside",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbɛdˌsaɪd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/bˈɛdsaɪd/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "clerical",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈkɫɛɹəkəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/klˈɛɹɪkəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "continual",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/kənˈtɪnjuəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/kəntˈɪnjuːəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "farmland",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈfɑɹmˌɫænd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/fˈɑːmlənd/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "giggle",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɡɪɡəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɡˈɪɡəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "golfer",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɡɑɫfɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɡˈɒlfɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "improperly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪmˈpɹɑpɝɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɪmpɹˈɒpəli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "learner",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɫɝnɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/lˈɜːnɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "lighten",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɫaɪtən/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/lˈaɪtən/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "oily",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɔɪɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈɔɪli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "pancake",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpænˌkeɪk/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˈænkeɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "pleasantly",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɫɛzəntɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/plˈɛzəntli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "ponder",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈpɑndɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/pˈɒndɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "psychologically",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌsaɪkəˈɫɑdʒɪkɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/saɪkəlˈɒdʒɪkli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "rattle",
+      "pos": "v",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n",
+          "v"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɹætəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ɹˈætəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "takeoff",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈteɪˌkɔf/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/tˈeɪkɒf/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "wasp",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈwɑsp/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/wˈɒsp/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "westward",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv",
+          "prep"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈwɛstwɝd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/wˈɛstwəd/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "adjective",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈædʒɪktɪv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈædʒɪktˌɪv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "angrily",
+      "pos": "adv",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adv"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈæŋɡɹəɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈæŋɡɹɪli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "aspirin",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈæspɹɪn/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˈæspɹɪn/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "burglar",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈbɝɡɫɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/bˈɜːɡlɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "cooker",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈkʊkɝ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/kˈʊkɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "deceptive",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/dɪˈsɛptɪv/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/dɪsˈɛptɪv/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "folly",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈfɑɫi/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/fˈɒli/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "indispensable",
+      "pos": "adj",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "adj"
+        ]
+      },
+      "us": {
+        "ipa": "/ˌɪndɪˈspɛnsəbəɫ/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/ˌɪndɪspˈɛnsəbəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    },
+    {
+      "lemma": "likeness",
+      "pos": "n",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "pos_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "n"
+        ]
+      },
+      "us": {
+        "ipa": "/ˈɫaɪknəs/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09001-09500.json",
+        "batch_sha256": "921e10cd15b4f84d862457892489a81ea069548f58dfced93f1870ea1999b621"
+      },
+      "uk": {
+        "ipa": "/lˈaɪknəs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08501-09000.json",
+        "batch_sha256": "be39d939ed10f6d3607a09bdaeacffe9df238e3e6a66825ca5d64d7ca21ad81d"
+      }
+    }
+  ]
+}

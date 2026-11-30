@@ -1,0 +1,573 @@
+{
+  "cefrj_archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+  "archives": {
+    "s1-gap-007-wiktionary-revisions.json": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+    "s1-gap-007-wiktionary-revisions-02.json": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+    "s1-gap-007-wiktionary-revisions-03.json": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343"
+  },
+  "ipa_receipts_sha256": "96c88301ae8602d402f8536e0fd87d038e238a83c2c1e5274f8698567e42ce9d",
+  "source_limitations": "All 22 dialect transcriptions independently reconfirmed on 2026-11-26: 20 from indexed Cambridge text with explicit UK/US labels, two from opened Collins page. Six direct Cambridge openings returned HTTP 403 during reconfirmation (anchorperson, gracefulness, unthinkably, pre-industrial, handicapped, scholasticism); indexed text explicitly supplies both dialects for each. Ten lexical senses backed by pinned local Wiktionary archives; cybercafe alternative spelling and dated noun sense confirmed in opened Wiktionary page identifying revision 90676948, without a local raw revision capture. CEFR-J attests exact word/POS level, not individual sense. No third-party dictionary-content license claimed for IPA corroboration. Original definitions and examples.",
+  "entries": [
+    {
+      "lemma": "handicapped",
+      "pos": "adj",
+      "cefr": "A2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "handicapped",
+          "raw_pos": "adjective",
+          "level": "A2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 91376593,
+      "revision_content_sha256": "886b0b2f064ec15bd377de6d4475fec695411f7fc5c8e808bf9b8500ab7cd702",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# {{lb|en|sometimes considered|_|offensive}} Having a [[handicap]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈhæn.dɪ.kæpt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/handicapped",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search8",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈhæn.dɪ.kæpt/",
+          "normalization": "none",
+          "original_transcription": "/ˈhændiˌkæpt/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-08501-09000.json",
+            "batch_sha256": "573917adc4e835bf7f11000ca75aab678dd563aae439ab3dc623a0cec001439a"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈhæn.dɪ.kæpt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/handicapped",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search8",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈhæn.dɪ.kæpt/",
+          "normalization": "none",
+          "original_transcription": "/hˈændɪkˌæpt/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-08001-08500.json",
+            "batch_sha256": "62154c5f6fcd8b2fb2926005c02bf4e92c7760257d40ada5f185be90c6d25565"
+          }
+        }
+      },
+      "usage_note": "Cambridge explicitly labels adjective old-fashioned, often offensive; teach recognition and prefer disabled / person with a disability."
+    },
+    {
+      "lemma": "anchorperson",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "anchorperson",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 81958208,
+      "revision_content_sha256": "19d7c221eecbe40d32245c7a8987cbb1d6faf870acf1bcb290fc6dc11723b4c6",
+      "sense_heading": "===Noun===",
+      "sense_line": "# The primary [[reporter]] on a television [[news]] [[broadcast]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈæŋ.kɚˌpɝː.sən/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/bn/pronunciation/english/anchorperson",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn237129search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈæŋ.kɚˌpɝː.s ə n/",
+          "normalization": "remove display spaces or optional final linking r"
+        },
+        "uk": {
+          "ipa": "/ˈæŋ.kəˌpɜː.sən/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/bn/pronunciation/english/anchorperson",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn237129search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈæŋ.kəˌpɜː.s ə n/",
+          "normalization": "remove display spaces or optional final linking r"
+        }
+      }
+    },
+    {
+      "lemma": "cybercafe",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "cybercafe",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "external_sense": {
+        "source_url": "https://en.wiktionary.org/w/index.php?title=cybercaf%C3%A9&oldid=90676948",
+        "source_result": "turn253038view5",
+        "pos": "noun",
+        "alternative_spelling": "cybercafe",
+        "observation": "English noun for a cafe offering internet access, labeled dated; cybercafe is listed as an alternative spelling.",
+        "license": "CC BY-SA 4.0; paraphrased observation",
+        "capture_type": "opened_page_revision_identified",
+        "wiktionary_revision": 90676948
+      },
+      "ipa": {
+        "us": {
+          "ipa": "/ˌsaɪ.bɚ.kæfˈeɪ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/gu/pronunciation/english/cybercafe",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search66",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌsaɪ.bɚ.kæfˈeɪ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈsaɪ.bəˌkæf.eɪ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/gu/pronunciation/english/cybercafe",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search66",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈsaɪ.bəˌkæf.eɪ/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "gracefulness",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "gracefulness",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 90933199,
+      "revision_content_sha256": "459f1022478a9d1d61beb605a6fb58b2dcda78df6057bfb8bd149396f5515b5d",
+      "sense_heading": "===Noun===",
+      "sense_line": "# The state of being [[graceful]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈɡreɪs.fəl.nəs/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/gracefulness",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈɡreɪs.f ə l.nəs/",
+          "normalization": "remove display spaces or optional final linking r"
+        },
+        "uk": {
+          "ipa": "/ˈɡreɪs.fəl.nəs/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/gracefulness",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈɡreɪs.f ə l.nəs/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/ɡɹˈeɪsfəlnəs/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "preindustrial",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "preindustrial",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 94567877,
+      "revision_content_sha256": "60275ae86747ff0f687b4d779a7997388863a1b898b9a452f2554a7915d1775d",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# Of or relating to the period before the [[Industrial Revolution]] and the [[global]] [[industrialization]] that followed.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/pre-industrial",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/pre-industrial",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+          "normalization": "none"
+        }
+      },
+      "spelling_note": "Cambridge displays pre-industrial; archived Wiktionary sense and CEFR-J use preindustrial."
+    },
+    {
+      "lemma": "scholasticism",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "scholasticism",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 92644135,
+      "revision_content_sha256": "5eed1a070529acec9c94e0747add071e396e18dc33870ba90fa9b7b84d38315a",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{lb|en|philosophy}} A [[tradition]] or [[school]] of [[philosophy]], originating in the [[Middle Ages]], that combines [[classical]] philosophy with Catholic [[theology]].",
+      "ipa": {
+        "us": {
+          "ipa": "/skəˈlæs.tə.sɪ.zəm/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/scholasticism",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn237129search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/skəˈlæs.tə.sɪ.z ə m/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/skəˈlæstɪˌsɪzəm/",
+          "original_provenance": {
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/s1-coverage-20261126-us.json",
+            "batch_sha256": "5eafe46819f279118c23e0917512827fd9dc1865f29e895d3529cbbd21e7e230"
+          }
+        },
+        "uk": {
+          "ipa": "/skəˈlæs.tɪ.sɪ.zəm/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/scholasticism",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn237129search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/skəˈlæs.tɪ.sɪ.z ə m/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/skəlˈɑːstɪsˌɪzəm/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "unclearly",
+      "pos": "adv",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "unclearly",
+          "raw_pos": "adverb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 90786362,
+      "revision_content_sha256": "f33105fe59cdbaf03197b03545883dff02ca57b89463daf8554fc993e5207922",
+      "sense_heading": "===Adverb===",
+      "sense_line": "# In an [[unclear]] manner.",
+      "ipa": {
+        "us": {
+          "ipa": "/ʌnˈklɪr.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/unclearly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search5",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ʌnˈklɪr.li/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ʌnˈklɪə.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/unclearly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search5",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ʌnˈklɪə.li/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "unthinkably",
+      "pos": "adv",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "unthinkably",
+          "raw_pos": "adverb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 90786498,
+      "revision_content_sha256": "98dfae571a513488e290c78198ca90215c878ef5af044c93ceba075458761638",
+      "sense_heading": "===Adverb===",
+      "sense_line": "# In an [[unthinkable]] manner.",
+      "ipa": {
+        "us": {
+          "ipa": "/ʌnˈθɪŋ.kə.bli/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/unthinkably",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ʌnˈθɪŋ.kə.bli/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ʌnˈθɪŋ.kə.bli/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/unthinkably",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn771753search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ʌnˈθɪŋ.kə.bli/",
+          "normalization": "none",
+          "original_transcription": "/ʌnθˈɪŋkəbli/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "untrimmed",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "untrimmed",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 93732281,
+      "revision_content_sha256": "5d85a48275e0ce31985b5a567904460b1fd6f946fc95282a24fa01862acbe89f",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# Not [[trimmed]]; not made tidy by cutting.",
+      "ipa": {
+        "us": {
+          "ipa": "/ʌnˈtrɪmd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/hi/%E0%A4%89%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A4%A3/%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A4%BC%E0%A5%80/untrimmed",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search71",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ʌnˈtrɪmd/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ʌnˈtrɪmd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/hi/%E0%A4%89%E0%A4%9A%E0%A5%8D%E0%A4%9A%E0%A4%BE%E0%A4%B0%E0%A4%A3/%E0%A4%85%E0%A4%82%E0%A4%97%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%9C%E0%A4%BC%E0%A5%80/untrimmed",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search71",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ʌnˈtrɪmd/",
+          "normalization": "none",
+          "original_transcription": "/ʌntɹˈɪmd/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "outdistance",
+      "pos": "v",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "outdistance",
+          "raw_pos": "verb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93712154,
+      "revision_content_sha256": "089411706fb89fa5cac59d4a6a6b8848a29fc600a7fdc472373b5a59fab09e79",
+      "sense_heading": "===Verb===",
+      "sense_line": "# {{lb|en|transitive}} To [[run]] [[farther]] or [[faster]] than another, or to [[finish]] a [[race]] with a large [[margin]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌaʊtˈdɪs.təns/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/te/pronunciation/english/outdistance",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search26",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌaʊtˈdɪs.t ə ns/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/ˈaʊtˈdɪstəns/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ˌaʊtˈdɪs.təns/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/te/pronunciation/english/outdistance",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn683493search26",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌaʊtˈdɪs.t ə ns/",
+          "normalization": "remove display spaces or optional final linking r"
+        }
+      }
+    },
+    {
+      "lemma": "undreamed",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "undreamed",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 93149386,
+      "revision_content_sha256": "c0f87ce8d935bc384ad21e3d57f5431a45648a6f3d0e84e7b8cb912619aa01c1",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# {{alternative form of|en|undreamt}}.",
+      "ipa": {
+        "us": {
+          "ipa": "/ʌnˈdrimd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/undreamed",
+          "capture_type": "opened_page_explicit_dialect_ipa",
+          "source_result": "turn253038view4",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ʌnˈdrimd/",
+          "normalization": "none",
+          "original_transcription": "/ənˈdɹimd/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ʌnˈdriːmd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://www.collinsdictionary.com/dictionary/english/undreamed",
+          "capture_type": "opened_page_explicit_dialect_ipa",
+          "source_result": "turn253038view4",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ʌnˈdriːmd/",
+          "normalization": "none",
+          "original_transcription": "/ʌndɹˈiːmd/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      },
+      "spelling_note": "Collins explicitly labels separate British and American transcriptions; undreamt is alternate form, absent locally."
+    }
+  ]
+}

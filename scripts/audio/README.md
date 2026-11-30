@@ -35,6 +35,7 @@ US English and `bf_emma` and `bm_george` for UK English. See the
 node scripts/audio/tts-words.mjs --help
 node scripts/audio/tts-words.mjs --config scripts/audio/local.config.json --only agreement --dialect both
 node scripts/audio/tts-words.mjs --config scripts/audio/local.config.json --limit 500
+node scripts/audio/tts-words.mjs --config scripts/audio/local.config.json --limit 500 --kokoro-batch
 node scripts/audio/tts-listening.mjs --config scripts/audio/local.config.json --input content/listening/lessons.json --limit 1
 node --test scripts/audio/pipeline.test.mjs
 ```
@@ -48,6 +49,12 @@ modified. Mono MP3 is encoded at 24 kHz / 48 kbps. Word silence is trimmed;
 FFprobe verifies 0.3–3 seconds and <=25,000 bytes. A command exit without a valid
 WAV, missing binary, bad MP3, timeout or failed QA exits nonzero, without a
 completion entry. Temporary files are cleaned; earlier successful files remain.
+
+The opt-in `--kokoro-batch` mode uses the standard Kokoro adapter and reuses one
+ONNX session for up to 32 pending files. Its cache signature includes hashes of
+the adapter, model and voices. Unicode headwords use `unicode_` followed by the
+UTF-8 hex representation in object paths, while preserving the original lemma
+in the database owner key.
 
 Listening input supports existing lesson `segments` or test `groups`. Speaker
 labels (`M`, `W`, `M1`, `M2`, `N`, `Q`, etc.) require explicit `speakers` mappings

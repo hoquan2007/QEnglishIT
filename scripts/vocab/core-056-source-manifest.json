@@ -1,0 +1,46 @@
+{
+  "headwords_file": "scripts/vocab/core-056-headwords.json",
+  "headwords_sha256": "c408e71f2d348b5997b8e27b2aea679fb46b8a14ea7a666b8522ece0684b099f",
+  "batches": [
+    {
+      "file": "ipa-dict-us/core056-supplement.json",
+      "sha256": "ced836aeddd175638887eb4a99466f600f74f9badf8cfa8e1fedc9457730d634",
+      "rows": 150,
+      "source": "ipa-dict-us",
+      "dialect": "us"
+    },
+    {
+      "file": "ipa-dict-uk/core056-supplement.json",
+      "sha256": "56c918140203bdcd3f3a3a371b3fa0bcfc27a130f2aea504a93bf9fea93cc08a",
+      "rows": 150,
+      "source": "ipa-dict-uk",
+      "dialect": "uk"
+    }
+  ],
+  "raw_source_receipts": {
+    "kaikki-simple": {
+      "url": "https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "bytes": 4726754,
+      "file": "kaikki-simple.jsonl.gz"
+    },
+    "wordfreq": {
+      "url": "https://raw.githubusercontent.com/rspeer/wordfreq/912caf64b657478d1dff1138efdc078947d54bb1/wordfreq/data/large_en.msgpack.gz",
+      "sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "bytes": 1494836,
+      "file": "wordfreq-en.msgpack.gz"
+    },
+    "ipa-dict-us": {
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+      "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "bytes": 3180267,
+      "file": "ipa-dict-us.txt"
+    },
+    "ipa-dict-uk": {
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+      "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+      "bytes": 1684124,
+      "file": "ipa-dict-uk.txt"
+    }
+  }
+}

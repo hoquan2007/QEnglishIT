@@ -1,0 +1,3913 @@
+{
+  "status": "review_only_not_seedable",
+  "preflight_file": "content/_reports/ngsl-core-2800-preflight.json",
+  "preflight_sha256": "e16b0c9d83f1155fa9733e257046daa79f50e7ab53641464a67bc0e52181a045",
+  "ngsl_source": {
+    "url": "https://www.newgeneralservicelist.com/s/NGSL_12_lemmatized_for_teaching.csv",
+    "sha256": "b54e297244988237457e04f823aa8dca68e3d646938dc76d383e099f04cb7666",
+    "bytes": 73146,
+    "file": "ngsl-1.2.csv"
+  },
+  "draft_sha256": "bf38cea0d1ff42aeb3d622e6ec2d053efdbba7ab1c872b545c82ab6b5f833f09",
+  "counts": {
+    "candidate_rows": 50,
+    "original_bilingual_pairs": 100,
+    "uk_pending": 0,
+    "all_preflight_fields_proposed": 50,
+    "source_requires_row_origin_confirmation": 50,
+    "excluded_local_senses": 0,
+    "local_example_overlap": 0
+  },
+  "entries": [
+    {
+      "preflight_index": 300,
+      "target": {
+        "word": "consumer",
+        "pos": "n",
+        "lemma": "consumer",
+        "collection_lesson": "ngsl-16",
+        "collection_row_index": 99
+      },
+      "preflight": {
+        "lemma": "consumer",
+        "word": "consumer",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 3,
+          "row_sha256": "72e35358b0ea8c91864739b7a06b1631b4538abb71a9c7b009e990c760ae2d22",
+          "meaning_vi": "người tiêu dùng",
+          "definition_en": "a person who buys goods or services",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Consumers are choosing greener products.",
+            "vi": "Người tiêu dùng đang chọn sản phẩm xanh hơn."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The survey asked each consumer about their shopping habits.",
+            "vi": "Cuộc khảo sát hỏi từng người tiêu dùng về thói quen mua sắm.",
+            "source": "original"
+          },
+          {
+            "en": "Clear labels help the consumer compare similar products.",
+            "vi": "Nhãn rõ ràng giúp người tiêu dùng so sánh các sản phẩm tương tự.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 301,
+      "target": {
+        "word": "describe",
+        "pos": "v",
+        "lemma": "describe",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 3
+      },
+      "preflight": {
+        "lemma": "describe",
+        "word": "describe",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 20,
+          "row_sha256": "9d08c17ca4ac1ee8e86d55244656d7720dcd1412a5968a2df179c24b65f11bf5",
+          "meaning_vi": "mô tả",
+          "definition_en": "to say what something is like",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Can you describe the man you saw?",
+            "vi": "Bạn có thể mô tả người đàn ông bạn thấy không?"
+          },
+          "lesson_index": 2
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Can you describe the sound you heard before the machine stopped?",
+            "vi": "Bạn có thể mô tả âm thanh nghe được trước khi máy dừng không?",
+            "source": "original"
+          },
+          {
+            "en": "Please describe the missing bag to the station attendant.",
+            "vi": "Hãy mô tả chiếc túi bị mất cho nhân viên nhà ga.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 302,
+      "target": {
+        "word": "identify",
+        "pos": "v",
+        "lemma": "identify",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 10
+      },
+      "preflight": {
+        "lemma": "identify",
+        "word": "identify",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 27,
+          "row_sha256": "c3456fe6a0324f111c2a30b874dde8f5b915e92bc6fa2a647f528279df50e34f",
+          "meaning_vi": "nhận ra, xác định",
+          "definition_en": "to recognize and name something",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Can you identify the cause of the noise?",
+            "vi": "Bạn có thể xác định nguyên nhân của tiếng ồn không?"
+          },
+          "lesson_index": 3
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The technician used a meter to identify the faulty connection.",
+            "vi": "Kỹ thuật viên dùng đồng hồ đo để xác định mối nối bị lỗi.",
+            "source": "original"
+          },
+          {
+            "en": "Can you identify the bird in this photograph?",
+            "vi": "Bạn có thể nhận ra loài chim trong bức ảnh này không?",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 303,
+      "target": {
+        "word": "personnel",
+        "pos": "n",
+        "lemma": "personnel",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 15
+      },
+      "preflight": {
+        "lemma": "personnel",
+        "word": "personnel",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 9,
+          "row_sha256": "302bc7a24505e066adb1f74b96b7cf1a8eb05056d1539ca84c1f0875784cd5e1",
+          "meaning_vi": "nhân sự",
+          "definition_en": "the people who work for a company",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Authorized personnel only beyond this door.",
+            "vi": "Chỉ nhân viên được phép mới vào cửa này."
+          },
+          "lesson_index": 25
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Only authorized personnel may enter the storage area.",
+            "vi": "Chỉ nhân sự được phép mới có thể vào khu lưu trữ.",
+            "source": "original"
+          },
+          {
+            "en": "The company hired additional personnel for the busy season.",
+            "vi": "Công ty tuyển thêm nhân sự cho mùa cao điểm.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 304,
+      "target": {
+        "word": "perspective",
+        "pos": "n",
+        "lemma": "perspective",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 16
+      },
+      "preflight": {
+        "lemma": "perspective",
+        "word": "perspective",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 35,
+          "row_sha256": "9937932b2e3b113c13b506202af2361f1acf1707bb4d9ba6cf943cd25f2ef410",
+          "meaning_vi": "góc nhìn",
+          "definition_en": "a particular way of thinking about something",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Travel gives you a new perspective on life.",
+            "vi": "Du lịch cho bạn một góc nhìn mới về cuộc sống."
+          },
+          "lesson_index": 3
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The interview gave me a different perspective on rural education.",
+            "vi": "Cuộc phỏng vấn cho tôi một góc nhìn khác về giáo dục nông thôn.",
+            "source": "original"
+          },
+          {
+            "en": "Consider the problem from the customer's perspective.",
+            "vi": "Hãy xem xét vấn đề từ góc nhìn của khách hàng.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 305,
+      "target": {
+        "word": "promote",
+        "pos": "v",
+        "lemma": "promote",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 18
+      },
+      "preflight": {
+        "lemma": "promote",
+        "word": "promote",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 4,
+          "row_sha256": "cb40c5671ba31db1ae1aa4331e636368e630fc307b64bdc15093fac59ded77bb",
+          "meaning_vi": "quảng bá",
+          "definition_en": "to encourage people to buy or support something",
+          "existing_ipa_us": "/pɹəˈmoʊt/",
+          "existing_ipa_uk": "/pɹəmˈəʊt/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The festival helps promote local crafts.",
+            "vi": "Lễ hội giúp quảng bá thủ công mỹ nghệ địa phương."
+          },
+          "lesson_index": 4
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 10,
+          "row_sha256": "e6272cee7e6deb7997a0a02f65b223ac7fcd4da2a2bb5b72fb8b6e4135fb36c6",
+          "meaning_vi": "quảng bá",
+          "definition_en": "to help sell a product by publicity",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The team promoted the event on social media.",
+            "vi": "Nhóm đã quảng bá sự kiện trên mạng xã hội."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The bakery uses local events to promote its products.",
+            "vi": "Tiệm bánh dùng các sự kiện địa phương để quảng bá sản phẩm.",
+            "source": "original"
+          },
+          {
+            "en": "The retailer hired a photographer to promote the new clothing line.",
+            "vi": "Nhà bán lẻ thuê nhiếp ảnh gia để quảng bá dòng quần áo mới.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 306,
+      "target": {
+        "word": "attend",
+        "pos": "v",
+        "lemma": "attend",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 26
+      },
+      "preflight": {
+        "lemma": "attend",
+        "word": "attend",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 2,
+          "row_sha256": "0ba4561736d60c8b2e2eaf1b1d4c456b1b2ff6ecd914cdadc2f19b81fd60aafb",
+          "meaning_vi": "tham dự",
+          "definition_en": "to be present at an event",
+          "existing_ipa_us": "/əˈtɛnd/",
+          "existing_ipa_uk": "/ɐtˈɛnd/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Over thirty people attended the workshop.",
+            "vi": "Hơn ba mươi người đã tham dự buổi hội thảo."
+          },
+          "lesson_index": 1
+        },
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 19,
+          "row_sha256": "7257860b24521cc37080550d5aac5ffaef22ab7bfc4ff7d4f96db391b0d39444",
+          "meaning_vi": "tham dự",
+          "definition_en": "to be present at an event",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Will you attend the staff dinner?",
+            "vi": "Bạn có tham dự bữa tối của nhân viên không?"
+          },
+          "lesson_index": 1
+        },
+        {
+          "file": "content/vocab/toeic-levels.json",
+          "row_index": 2,
+          "row_sha256": "5e9945ddb7d58985337ae81f3d08ff369d77080f99190266d72460457c5e3ab1",
+          "meaning_vi": "tham dự",
+          "definition_en": "to be present at an event",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Over fifty people attended the talk.",
+            "vi": "Hơn năm mươi người đã dự buổi nói chuyện."
+          },
+          "lesson_index": 1
+        },
+        {
+          "file": "content/vocab/vstep.json",
+          "row_index": 5,
+          "row_sha256": "d139def39074ec62c3833c269f1680d9c823feac0b2aadbac5270fd103ef21f2",
+          "meaning_vi": "tham dự",
+          "definition_en": "to go to an event or class",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "He attends evening classes twice a week.",
+            "vi": "Anh ấy tham dự lớp buổi tối hai lần mỗi tuần."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Several engineers will attend the workshop next week.",
+            "vi": "Một số kỹ sư sẽ tham dự buổi thực hành vào tuần tới.",
+            "source": "original"
+          },
+          {
+            "en": "Students must attend the safety briefing before entering the laboratory.",
+            "vi": "Học sinh phải tham dự buổi phổ biến an toàn trước khi vào phòng thí nghiệm.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 307,
+      "target": {
+        "word": "crash",
+        "pos": "v",
+        "lemma": "crash",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 32
+      },
+      "preflight": {
+        "lemma": "crash",
+        "word": "crash",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 8,
+          "row_sha256": "788e4b03c1f8fa963f417e5f07b1eac3da2f4b5dbe968b4d0dda39872e2ae3b6",
+          "meaning_vi": "bị treo; sập",
+          "definition_en": "to suddenly stop working",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The program crashed while I was typing.",
+            "vi": "Chương trình bị treo khi tôi đang gõ."
+          },
+          "lesson_index": 5
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The application may crash if the device runs out of memory.",
+            "vi": "Ứng dụng có thể bị treo nếu thiết bị hết bộ nhớ.",
+            "source": "original"
+          },
+          {
+            "en": "An outdated driver caused the system to crash during testing.",
+            "vi": "Trình điều khiển lỗi thời khiến hệ thống sập trong quá trình kiểm thử.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 308,
+      "target": {
+        "word": "deliver",
+        "pos": "v",
+        "lemma": "deliver",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 33
+      },
+      "preflight": {
+        "lemma": "deliver",
+        "word": "deliver",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 1,
+          "row_sha256": "f78e86942e6ac9858bd440ecec892fe53aedabebea8c772f6f314b66c7e4db5f",
+          "meaning_vi": "giao hàng",
+          "definition_en": "to take goods to a person or place",
+          "existing_ipa_us": "/dɪˈɫɪvɝ/",
+          "existing_ipa_uk": "/dɪlˈɪvɐ/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The store delivers within two days.",
+            "vi": "Cửa hàng giao hàng trong vòng hai ngày."
+          },
+          "lesson_index": 6
+        },
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 19,
+          "row_sha256": "8b376cb21527b1c0a835bf1b68e5787cc63126797bdfabc182c7379ad546c0a1",
+          "meaning_vi": "giao",
+          "definition_en": "to take something to a place",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The shop delivers groceries to your door.",
+            "vi": "Cửa hàng giao thực phẩm tận cửa."
+          },
+          "lesson_index": 2
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 2,
+          "row_sha256": "44f716b1117e67621ab71e4e55ec3433cd1fd5e62cd32d5ce945a0cf2b61fd0a",
+          "meaning_vi": "giao hàng",
+          "definition_en": "to take goods to a place",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The truck will deliver the boxes tomorrow.",
+            "vi": "Xe tải sẽ giao các thùng hàng vào ngày mai."
+          },
+          "lesson_index": 17
+        },
+        {
+          "file": "content/vocab/toeic-levels.json",
+          "row_index": 16,
+          "row_sha256": "5dee5b4e3bfab4aa170377145307611a9511a5692ee9cce69f666296bbf95267",
+          "meaning_vi": "giao hàng",
+          "definition_en": "to bring goods to a place",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "They deliver groceries to your door.",
+            "vi": "Họ giao thực phẩm tận cửa."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "We deliver fresh vegetables to nearby restaurants every morning.",
+            "vi": "Chúng tôi giao rau tươi cho các nhà hàng gần đó mỗi sáng.",
+            "source": "original"
+          },
+          {
+            "en": "The courier will deliver the replacement screen on Friday.",
+            "vi": "Nhân viên giao hàng sẽ giao màn hình thay thế vào thứ Sáu.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 309,
+      "target": {
+        "word": "factory",
+        "pos": "n",
+        "lemma": "factory",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 40
+      },
+      "preflight": {
+        "lemma": "factory",
+        "word": "factory",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 1,
+          "row_sha256": "de9e5547536c690509181daf93aae8a944fdbee792798444b08a35cc66a7003a",
+          "meaning_vi": "nhà máy",
+          "definition_en": "a building where goods are made",
+          "existing_ipa_us": "/ˈfæktɝi/",
+          "existing_ipa_uk": "/fˈæktəɹˌi/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "He works at a toy factory near the river.",
+            "vi": "Anh ấy làm việc ở một nhà máy đồ chơi gần sông."
+          },
+          "lesson_index": 8
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The factory produces reusable glass containers.",
+            "vi": "Nhà máy sản xuất hộp thủy tinh có thể tái sử dụng.",
+            "source": "original"
+          },
+          {
+            "en": "The old factory now employs more than two hundred workers.",
+            "vi": "Nhà máy cũ hiện sử dụng hơn hai trăm công nhân.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 310,
+      "target": {
+        "word": "maintenance",
+        "pos": "n",
+        "lemma": "maintenance",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 44
+      },
+      "preflight": {
+        "lemma": "maintenance",
+        "word": "maintenance",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 10,
+          "row_sha256": "00b7ecab8bbdfa1f227fbf4997d8f858516f6aa5b1522ce73f81c0892438555c",
+          "meaning_vi": "bảo trì",
+          "definition_en": "work done to keep equipment in good condition",
+          "existing_ipa_us": "/ˈmeɪntənəns/",
+          "existing_ipa_uk": "/mˈeɪntənəns/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Regular maintenance prevents sudden breakdowns.",
+            "vi": "Bảo trì thường xuyên giúp tránh hỏng hóc đột ngột."
+          },
+          "lesson_index": 8
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 11,
+          "row_sha256": "a114799864575497a503c7d354055f69c64cab825562ac6c9989663146d90808",
+          "meaning_vi": "bảo trì",
+          "definition_en": "work done to keep something in good condition",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Routine maintenance is scheduled for Friday.",
+            "vi": "Bảo trì định kỳ được lên lịch vào thứ Sáu."
+          },
+          "lesson_index": 6
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Regular maintenance keeps the air conditioner running efficiently.",
+            "vi": "Bảo trì định kỳ giúp máy điều hòa hoạt động hiệu quả.",
+            "source": "original"
+          },
+          {
+            "en": "The elevator is closed for scheduled maintenance this morning.",
+            "vi": "Thang máy ngừng hoạt động để bảo trì theo lịch sáng nay.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 311,
+      "target": {
+        "word": "panel",
+        "pos": "n",
+        "lemma": "panel",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 50
+      },
+      "preflight": {
+        "lemma": "panel",
+        "word": "panel",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 14,
+          "row_sha256": "c91c06b3b66792f5e26a1af0f6d1e435c3d0a6761ae5c793631a82f17be253be",
+          "meaning_vi": "ban thảo luận",
+          "definition_en": "a group of experts discussing a topic",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "A panel of doctors answered questions.",
+            "vi": "Một ban chuyên gia y tế đã trả lời câu hỏi."
+          },
+          "lesson_index": 4
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "A panel of engineers discussed the future of electric transport.",
+            "vi": "Một ban chuyên gia kỹ thuật thảo luận về tương lai giao thông chạy điện.",
+            "source": "original"
+          },
+          {
+            "en": "The conference invited a panel to answer questions about public health.",
+            "vi": "Hội nghị mời một nhóm chuyên gia trả lời các câu hỏi về y tế công cộng.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 312,
+      "target": {
+        "word": "retail",
+        "pos": "n",
+        "lemma": "retail",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 56
+      },
+      "preflight": {
+        "lemma": "retail",
+        "word": "retail",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 5,
+          "row_sha256": "24a31da5f986104d5e9ff45cd08e52da5c22bb1daf6a04f1d69534690939afb5",
+          "meaning_vi": "bán lẻ",
+          "definition_en": "selling goods directly to customers",
+          "existing_ipa_us": "/ˈɹiˌteɪɫ/",
+          "existing_ipa_uk": "/ɹˈiːteɪl/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "She works in retail at a department store.",
+            "vi": "Cô ấy làm việc trong ngành bán lẻ tại một cửa hàng bách hóa."
+          },
+          "lesson_index": 17
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 10,
+          "row_sha256": "be275ee82a74522d6b5b3d8a49d6de9ed409eca99d6b521bde03c4d330649f67",
+          "meaning_vi": "bán lẻ",
+          "definition_en": "selling goods to the public",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "She works in retail at a department store.",
+            "vi": "Cô ấy làm bán lẻ ở một cửa hàng bách hoá."
+          },
+          "lesson_index": 15
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "She has worked in retail since finishing college.",
+            "vi": "Cô làm việc trong ngành bán lẻ từ khi tốt nghiệp cao đẳng.",
+            "source": "original"
+          },
+          {
+            "en": "The company expanded into retail after years of selling to wholesalers.",
+            "vi": "Công ty mở rộng sang bán lẻ sau nhiều năm bán cho các nhà bán buôn.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 313,
+      "target": {
+        "word": "tip",
+        "pos": "n",
+        "lemma": "tip",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 61
+      },
+      "preflight": {
+        "lemma": "tip",
+        "word": "tip",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 6,
+          "row_sha256": "594556ad4c16f30684d85c34adcd1742184eccd05df86f7c8b5090166db8fb7b",
+          "meaning_vi": "tiền boa",
+          "definition_en": "extra money given to a worker for good service",
+          "existing_ipa_us": "/ˈtɪp/",
+          "existing_ipa_uk": "/tˈɪp/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "We left a tip for the friendly waiter.",
+            "vi": "Chúng tôi để lại tiền boa cho người phục vụ thân thiện."
+          },
+          "lesson_index": 12
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "We left a tip for the attentive waiter.",
+            "vi": "Chúng tôi để lại tiền boa cho nhân viên phục vụ chu đáo.",
+            "source": "original"
+          },
+          {
+            "en": "The driver refused a tip after helping us with our luggage.",
+            "vi": "Tài xế từ chối tiền boa sau khi giúp chúng tôi xách hành lý.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 314,
+      "target": {
+        "word": "cable",
+        "pos": "n",
+        "lemma": "cable",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 63
+      },
+      "preflight": {
+        "lemma": "cable",
+        "word": "cable",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 2,
+          "row_sha256": "2cfb1db3a9c850f7837d9b412c524c6e2862c91788e5ffeb341215a9dfedf65f",
+          "meaning_vi": "dây cáp",
+          "definition_en": "a thick wire that carries power or signals",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "This cable connects the monitor to the PC.",
+            "vi": "Dây cáp này nối màn hình với máy tính."
+          },
+          "lesson_index": 8
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The technician replaced the damaged power cable.",
+            "vi": "Kỹ thuật viên thay dây cáp điện bị hỏng.",
+            "source": "original"
+          },
+          {
+            "en": "Connect the monitor using the supplied cable.",
+            "vi": "Kết nối màn hình bằng dây cáp đi kèm.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 315,
+      "target": {
+        "word": "constant",
+        "pos": "adj",
+        "lemma": "constant",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 66
+      },
+      "preflight": {
+        "lemma": "constant",
+        "word": "constant",
+        "pos": "adj",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 13,
+          "row_sha256": "c96f5275a6cd65b3eecb932a43d48860b6b24400f82c5588013d2538602b1462",
+          "meaning_vi": "liên tục, không đổi",
+          "definition_en": "happening all the time",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The constant noise made it hard to study.",
+            "vi": "Tiếng ồn liên tục khiến việc học trở nên khó khăn."
+          },
+          "lesson_index": 3
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Constant noise from the road made it hard to study.",
+            "vi": "Tiếng ồn liên tục từ đường khiến việc học trở nên khó khăn.",
+            "source": "original"
+          },
+          {
+            "en": "The patient needed constant supervision throughout the night.",
+            "vi": "Bệnh nhân cần được theo dõi liên tục suốt đêm.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 316,
+      "target": {
+        "word": "portion",
+        "pos": "n",
+        "lemma": "portion",
+        "collection_lesson": "ngsl-17",
+        "collection_row_index": 94
+      },
+      "preflight": {
+        "lemma": "portion",
+        "word": "portion",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 15,
+          "row_sha256": "4179611bb9178fd6cb47bbee4ab63acbbc77aff9198ce093ca3b20b64c15535e",
+          "meaning_vi": "khẩu phần",
+          "definition_en": "an amount of food served to one person",
+          "existing_ipa_us": "/ˈpɔɹʃən/",
+          "existing_ipa_uk": "/pˈɔːʃən/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The portions here are generous.",
+            "vi": "Khẩu phần ở đây rất đầy đặn."
+          },
+          "lesson_index": 12
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The cafe serves a generous portion of rice with each meal.",
+            "vi": "Quán cà phê phục vụ một khẩu phần cơm lớn cho mỗi bữa.",
+            "source": "original"
+          },
+          {
+            "en": "I ordered a smaller portion because I was not very hungry.",
+            "vi": "Tôi gọi khẩu phần nhỏ hơn vì không đói lắm.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 317,
+      "target": {
+        "word": "sample",
+        "pos": "n",
+        "lemma": "sample",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 0
+      },
+      "preflight": {
+        "lemma": "sample",
+        "word": "sample",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 19,
+          "row_sha256": "5729a5a27e21a5c73f031717955d34713fc8395026fc969307917fe385426e6a",
+          "meaning_vi": "hàng mẫu",
+          "definition_en": "a small amount to try",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "She offered customers a free sample.",
+            "vi": "Cô ấy mời khách dùng thử miễn phí."
+          },
+          "lesson_index": 15
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 11,
+          "row_sha256": "fb7a64ec087dc85591cfa9b9abd266ce26f1d549da9a75069919437485b15987",
+          "meaning_vi": "mẫu thử",
+          "definition_en": "a small amount tested for quality",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "A sample from each batch is tested.",
+            "vi": "Một mẫu từ mỗi lô được kiểm nghiệm."
+          },
+          "lesson_index": 27
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The supplier sent a sample of the fabric for inspection.",
+            "vi": "Nhà cung cấp gửi một mẫu vải để kiểm tra.",
+            "source": "original"
+          },
+          {
+            "en": "The laboratory tested a sample from each batch of oil.",
+            "vi": "Phòng thí nghiệm kiểm tra một mẫu từ mỗi lô dầu.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 318,
+      "target": {
+        "word": "license",
+        "pos": "n",
+        "lemma": "license",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 17
+      },
+      "preflight": {
+        "lemma": "license",
+        "word": "license",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 4,
+          "row_sha256": "3049138aa88a94fdaba469ba597de71d68eb5b4535178c7f1ff70f716afa2bfb",
+          "meaning_vi": "giấy phép, bằng",
+          "definition_en": "official permission to do or own something",
+          "existing_ipa_us": "/ˈɫaɪsəns/",
+          "existing_ipa_uk": "/lˈaɪsəns/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The shop has a license to sell medicine.",
+            "vi": "Cửa hàng có giấy phép bán thuốc."
+          },
+          "lesson_index": 18
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The operator must have a valid license to drive this vehicle.",
+            "vi": "Người vận hành phải có giấy phép hợp lệ để lái phương tiện này.",
+            "source": "original"
+          },
+          {
+            "en": "The cafe renewed its business license last month.",
+            "vi": "Quán cà phê gia hạn giấy phép kinh doanh tháng trước.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 319,
+      "target": {
+        "word": "pilot",
+        "pos": "adj",
+        "lemma": "pilot",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 19
+      },
+      "preflight": {
+        "lemma": "pilot",
+        "word": "pilot",
+        "pos": "adj",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 9,
+          "row_sha256": "f2a6e0a06460e4f475c6293a8cc45cc545a09e1ba3414dd9da46d1bc2d4bdd53",
+          "meaning_vi": "thí điểm",
+          "definition_en": "done as a small test first",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "A pilot program ran in two cities.",
+            "vi": "Một chương trình thí điểm đã chạy ở hai thành phố."
+          },
+          "lesson_index": 28
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The city launched a pilot program for electric buses.",
+            "vi": "Thành phố triển khai chương trình thí điểm xe buýt điện.",
+            "source": "original"
+          },
+          {
+            "en": "The school tested the new teaching method in a pilot class.",
+            "vi": "Trường thử nghiệm phương pháp dạy mới trong một lớp thí điểm.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 320,
+      "target": {
+        "word": "therapy",
+        "pos": "n",
+        "lemma": "therapy",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 28
+      },
+      "preflight": {
+        "lemma": "therapy",
+        "word": "therapy",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/ielts.json",
+          "row_index": 10,
+          "row_sha256": "67fb209163efa031df43b5c186339fcb9348b1218182e9131e310403b0ed8dba",
+          "meaning_vi": "liệu pháp",
+          "definition_en": "treatment for an illness or problem",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Physical therapy helped him walk again.",
+            "vi": "Vật lý trị liệu đã giúp anh ấy đi lại được."
+          },
+          "lesson_index": 3
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The patient began physical therapy after the operation.",
+            "vi": "Bệnh nhân bắt đầu vật lý trị liệu sau ca phẫu thuật.",
+            "source": "original"
+          },
+          {
+            "en": "Her doctor recommended therapy to help restore movement in her shoulder.",
+            "vi": "Bác sĩ đề nghị liệu pháp giúp khôi phục khả năng vận động của vai cô.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 321,
+      "target": {
+        "word": "witness",
+        "pos": "n",
+        "lemma": "witness",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 29
+      },
+      "preflight": {
+        "lemma": "witness",
+        "word": "witness",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/ielts.json",
+          "row_index": 12,
+          "row_sha256": "9fe153a89af281a0102647054337c43ff1d3b10228620f7c0daba59f0cdd6896",
+          "meaning_vi": "nhân chứng",
+          "definition_en": "a person who sees a crime happen",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "A witness described the thief to the police.",
+            "vi": "Một nhân chứng đã mô tả tên trộm cho cảnh sát."
+          },
+          "lesson_index": 7
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The police asked a witness to describe the stolen bicycle.",
+            "vi": "Cảnh sát yêu cầu một nhân chứng mô tả chiếc xe đạp bị đánh cắp.",
+            "source": "original"
+          },
+          {
+            "en": "A witness reported seeing someone break the shop window.",
+            "vi": "Một nhân chứng báo đã thấy ai đó đập vỡ cửa kính cửa hàng.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 322,
+      "target": {
+        "word": "comparison",
+        "pos": "n",
+        "lemma": "comparison",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 35
+      },
+      "preflight": {
+        "lemma": "comparison",
+        "word": "comparison",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 16,
+          "row_sha256": "3337edb104fd817a0fda3bc2dd2d4fed20f0a4eeb81eddb3b9b208bb3f6544fb",
+          "meaning_vi": "sự so sánh",
+          "definition_en": "looking at how things differ",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The chart gives a year-on-year comparison.",
+            "vi": "Biểu đồ so sánh theo từng năm."
+          },
+          "lesson_index": 24
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Our comparison of electricity bills showed a clear difference.",
+            "vi": "Việc so sánh hóa đơn tiền điện cho thấy sự khác biệt rõ rệt.",
+            "source": "original"
+          },
+          {
+            "en": "The report includes a comparison of three delivery services.",
+            "vi": "Báo cáo gồm phần so sánh ba dịch vụ giao hàng.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 323,
+      "target": {
+        "word": "fee",
+        "pos": "n",
+        "lemma": "fee",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 39
+      },
+      "preflight": {
+        "lemma": "fee",
+        "word": "fee",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 10,
+          "row_sha256": "832252b8b5546777c7ae520080558c4b8fab84aed47fec79780feda3966f1cea",
+          "meaning_vi": "lệ phí",
+          "definition_en": "money paid for a service",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "A late fee applies after the due date.",
+            "vi": "Phí trễ hạn áp dụng sau ngày đến hạn."
+          },
+          "lesson_index": 18
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The museum charges a modest entrance fee.",
+            "vi": "Bảo tàng thu một khoản phí vào cửa vừa phải.",
+            "source": "original"
+          },
+          {
+            "en": "The course fee includes a printed workbook.",
+            "vi": "Học phí bao gồm một cuốn sách bài tập in.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 324,
+      "target": {
+        "word": "quote",
+        "pos": "n",
+        "lemma": "quote",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 44
+      },
+      "preflight": {
+        "lemma": "quote",
+        "word": "quote",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 9,
+          "row_sha256": "5b8ee8679a003df9f9f73b0b8374a20877598dc49dbd3b46a6919981ca379e9a",
+          "meaning_vi": "bảng báo giá",
+          "definition_en": "a statement of the price for a job",
+          "existing_ipa_us": "/ˈkwoʊt/",
+          "existing_ipa_uk": "/kwˈəʊt/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Please send us a quote for fifty chairs.",
+            "vi": "Vui lòng gửi cho chúng tôi báo giá năm mươi chiếc ghế."
+          },
+          "lesson_index": 17
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 3,
+          "row_sha256": "58b83f7934991468ead8b8174a1b9f003f0462578862a33174f3fe3cacf84c72",
+          "meaning_vi": "bảng báo giá",
+          "definition_en": "a statement of the price of a job",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "We asked three firms for a quote.",
+            "vi": "Chúng tôi đã xin ba công ty báo giá."
+          },
+          "lesson_index": 16
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The builder sent a quote for repairing the roof.",
+            "vi": "Nhà thầu gửi bảng báo giá sửa mái nhà.",
+            "source": "original"
+          },
+          {
+            "en": "We requested a second quote before approving the work.",
+            "vi": "Chúng tôi yêu cầu bảng báo giá thứ hai trước khi phê duyệt công việc.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 325,
+      "target": {
+        "word": "trend",
+        "pos": "n",
+        "lemma": "trend",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 48
+      },
+      "preflight": {
+        "lemma": "trend",
+        "word": "trend",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 16,
+          "row_sha256": "2eff070172f80f399135dcea91343a4a55990837912ec5c4c099e3b751844ea1",
+          "meaning_vi": "xu hướng",
+          "definition_en": "a general direction in which things change",
+          "existing_ipa_us": "/ˈtɹɛnd/",
+          "existing_ipa_uk": "/tɹˈɛnd/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Eco-friendly packaging is a growing trend.",
+            "vi": "Bao bì thân thiện môi trường là một xu hướng đang lên."
+          },
+          "lesson_index": 4
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 12,
+          "row_sha256": "d4f60a03a510c8ef0e622c6d55dd9be8be0956d25c8d4d76b533927ea63178e2",
+          "meaning_vi": "xu hướng",
+          "definition_en": "a general direction of change",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Online shopping is a growing trend.",
+            "vi": "Mua sắm trực tuyến là một xu hướng đang lên."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The sales chart shows an upward trend over six months.",
+            "vi": "Biểu đồ doanh số cho thấy xu hướng tăng trong sáu tháng.",
+            "source": "original"
+          },
+          {
+            "en": "We noticed a trend toward smaller packaging in local shops.",
+            "vi": "Chúng tôi nhận thấy xu hướng dùng bao bì nhỏ hơn tại các cửa hàng địa phương.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 326,
+      "target": {
+        "word": "document",
+        "pos": "n",
+        "lemma": "document",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 56
+      },
+      "preflight": {
+        "lemma": "document",
+        "word": "document",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 14,
+          "row_sha256": "7414ee1e9126f05ab672892e03de830979bff310ad83ba06216dfec7bc4b58f0",
+          "meaning_vi": "tài liệu",
+          "definition_en": "an official paper or file with information",
+          "existing_ipa_us": "/ˈdɑkjəmɛnt/",
+          "existing_ipa_uk": "/ˈdɒkjʊmənt/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Please sign the document and return it today.",
+            "vi": "Vui lòng ký tài liệu và gửi lại trong hôm nay."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Please bring the original document when you visit the office.",
+            "vi": "Vui lòng mang tài liệu gốc khi đến văn phòng.",
+            "source": "original"
+          },
+          {
+            "en": "The manager signed the document after reviewing its contents.",
+            "vi": "Quản lý ký tài liệu sau khi xem xét nội dung.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 327,
+      "target": {
+        "word": "employee",
+        "pos": "n",
+        "lemma": "employee",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 57
+      },
+      "preflight": {
+        "lemma": "employee",
+        "word": "employee",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 3,
+          "row_sha256": "87475911da92a59e6131235c50a379148e4843c1ed37144bb9d4b564c541fbd5",
+          "meaning_vi": "nhân viên, người lao động",
+          "definition_en": "a person who is paid to work for a company",
+          "existing_ipa_us": "/ɛmˈpɫɔɪi/",
+          "existing_ipa_uk": "/ɛmplˈɔɪiː/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Each employee receives a security badge.",
+            "vi": "Mỗi nhân viên được cấp một thẻ an ninh."
+          },
+          "lesson_index": 0
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 1,
+          "row_sha256": "495474ab5c2fdc7582d2f768c0b6ccba7bbc9b1c8fa505ba15e317070e0832f0",
+          "meaning_vi": "nhân viên",
+          "definition_en": "a person who works for pay",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Every employee receives a safety manual.",
+            "vi": "Mọi nhân viên đều nhận sổ tay an toàn."
+          },
+          "lesson_index": 12
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Each employee receives a card for entering the building.",
+            "vi": "Mỗi nhân viên nhận một thẻ để vào tòa nhà.",
+            "source": "original"
+          },
+          {
+            "en": "The manager thanked the employee who noticed the billing error.",
+            "vi": "Quản lý cảm ơn nhân viên đã phát hiện lỗi tính tiền.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 328,
+      "target": {
+        "word": "engineer",
+        "pos": "n",
+        "lemma": "engineer",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 58
+      },
+      "preflight": {
+        "lemma": "engineer",
+        "word": "engineer",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 11,
+          "row_sha256": "f234fd524a5bb9ed2a8d2e50aecad53c98d775750b367051c298e7db3a523ef0",
+          "meaning_vi": "kỹ sư",
+          "definition_en": "a person who designs machines or systems",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The engineer redesigned the engine.",
+            "vi": "Kỹ sư đã thiết kế lại động cơ."
+          },
+          "lesson_index": 28
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "An engineer designed the new water filtration system.",
+            "vi": "Một kỹ sư thiết kế hệ thống lọc nước mới.",
+            "source": "original"
+          },
+          {
+            "en": "The engineer inspected the bridge after the repairs.",
+            "vi": "Kỹ sư kiểm tra cây cầu sau khi sửa chữa.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 329,
+      "target": {
+        "word": "neighborhood",
+        "pos": "n",
+        "lemma": "neighborhood",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 65
+      },
+      "preflight": {
+        "lemma": "neighborhood",
+        "word": "neighborhood",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 7,
+          "row_sha256": "3142f48159ea3d7f57824d2edfdda23708d24c8771f68edb3835cfe851df5843",
+          "meaning_vi": "khu phố",
+          "definition_en": "an area of a town where people live",
+          "existing_ipa_us": "/ˈneɪbɝˌhʊd/",
+          "existing_ipa_uk": "/nˈeɪbəhˌʊd/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "It is a quiet neighborhood with many trees.",
+            "vi": "Đó là một khu phố yên tĩnh với nhiều cây xanh."
+          },
+          "lesson_index": 11
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Our neighborhood has a small park with a basketball court.",
+            "vi": "Khu phố của chúng tôi có công viên nhỏ với sân bóng rổ.",
+            "source": "original"
+          },
+          {
+            "en": "The new library has become popular throughout the neighborhood.",
+            "vi": "Thư viện mới trở nên phổ biến khắp khu phố.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 330,
+      "target": {
+        "word": "operate",
+        "pos": "v",
+        "lemma": "operate",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 66
+      },
+      "preflight": {
+        "lemma": "operate",
+        "word": "operate",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 9,
+          "row_sha256": "cd34a4d3f15b20ea019dd2f0783c735bd3b6633e7dcb0863b447e3cfb9a53044",
+          "meaning_vi": "vận hành",
+          "definition_en": "to use a machine",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Do you know how to operate this machine?",
+            "vi": "Bạn có biết cách vận hành máy này không?"
+          },
+          "lesson_index": 6
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Only trained staff may operate the cutting machine.",
+            "vi": "Chỉ nhân viên được đào tạo mới được vận hành máy cắt.",
+            "source": "original"
+          },
+          {
+            "en": "She learned to operate the equipment during her first week.",
+            "vi": "Cô học cách vận hành thiết bị trong tuần đầu tiên.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 331,
+      "target": {
+        "word": "reply",
+        "pos": "v",
+        "lemma": "reply",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 68
+      },
+      "preflight": {
+        "lemma": "reply",
+        "word": "reply",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 2,
+          "row_sha256": "1297594b9318067fd1457ff9287bb975ce6a49cf6b5f656112ee71d21b46705e",
+          "meaning_vi": "trả lời",
+          "definition_en": "to answer a message",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Please reply by the end of the day.",
+            "vi": "Vui lòng trả lời trước cuối ngày."
+          },
+          "lesson_index": 9
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "Please reply to the invitation by Wednesday.",
+            "vi": "Vui lòng trả lời lời mời trước thứ Tư.",
+            "source": "original"
+          },
+          {
+            "en": "I will reply to your email after checking the figures.",
+            "vi": "Tôi sẽ trả lời email của bạn sau khi kiểm tra số liệu.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 332,
+      "target": {
+        "word": "appointment",
+        "pos": "n",
+        "lemma": "appointment",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 76
+      },
+      "preflight": {
+        "lemma": "appointment",
+        "word": "appointment",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 4,
+          "row_sha256": "fcabf73aee24954ed0d14050158b962d60097b7b3c108ed7ac5e3ec136b1bdbe",
+          "meaning_vi": "cuộc hẹn",
+          "definition_en": "an arranged time to see someone",
+          "existing_ipa_us": "/əˈpɔɪntmənt/",
+          "existing_ipa_uk": "/ɐpˈɔɪntmənt/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "I have a dental appointment on Friday.",
+            "vi": "Tôi có hẹn khám răng vào thứ Sáu."
+          },
+          "lesson_index": 13
+        },
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 0,
+          "row_sha256": "dfc86b53ca4d6a5deb90693b2e456a8532059b35c1e4efe3fa1984ba9f7664c3",
+          "meaning_vi": "cuộc hẹn",
+          "definition_en": "a planned meeting at a set time",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "I have a dentist appointment at four.",
+            "vi": "Tôi có hẹn nha sĩ lúc bốn giờ."
+          },
+          "lesson_index": 2
+        },
+        {
+          "file": "content/vocab/toeic-levels.json",
+          "row_index": 16,
+          "row_sha256": "175a0837a25aeffd412a141c46484582d033a01877e99938f50aa7153a675f81",
+          "meaning_vi": "cuộc hẹn",
+          "definition_en": "a meeting arranged for a time",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "I made an appointment for Tuesday.",
+            "vi": "Tôi đã đặt lịch hẹn vào thứ Ba."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "I have an appointment with the dentist next Tuesday.",
+            "vi": "Tôi có cuộc hẹn với nha sĩ vào thứ Ba tới.",
+            "source": "original"
+          },
+          {
+            "en": "She moved her appointment to a more convenient time.",
+            "vi": "Cô dời cuộc hẹn sang thời điểm thuận tiện hơn.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 333,
+      "target": {
+        "word": "celebrate",
+        "pos": "v",
+        "lemma": "celebrate",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 78
+      },
+      "preflight": {
+        "lemma": "celebrate",
+        "word": "celebrate",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 3,
+          "row_sha256": "4d73780c263f6b387dea2c5c75f242e0450fabc829decb87b67571c505ec0889",
+          "meaning_vi": "kỷ niệm, ăn mừng",
+          "definition_en": "to mark a special occasion",
+          "existing_ipa_us": "/ˈsɛɫəˌbɹeɪt/",
+          "existing_ipa_uk": "/sˈɛləbɹˌeɪt/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The firm celebrated its tenth anniversary.",
+            "vi": "Công ty đã kỷ niệm mười năm thành lập."
+          },
+          "lesson_index": 15
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "We will celebrate our grandmother's birthday on Sunday.",
+            "vi": "Chúng tôi sẽ tổ chức sinh nhật bà vào Chủ nhật.",
+            "source": "original"
+          },
+          {
+            "en": "The team gathered to celebrate the successful launch.",
+            "vi": "Nhóm tụ họp để ăn mừng đợt ra mắt thành công.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 334,
+      "target": {
+        "word": "improvement",
+        "pos": "n",
+        "lemma": "improvement",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 89
+      },
+      "preflight": {
+        "lemma": "improvement",
+        "word": "improvement",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 17,
+          "row_sha256": "98a8d6d2f72a0586afbe347c55bbab9c16dbae75fcecfbdc9b3244cc2d1239a0",
+          "meaning_vi": "sự cải thiện",
+          "definition_en": "a change that makes something better",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "We saw a clear improvement in quality.",
+            "vi": "Chúng tôi thấy chất lượng cải thiện rõ rệt."
+          },
+          "lesson_index": 27
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The new timetable is a noticeable improvement over the previous one.",
+            "vi": "Lịch mới là một cải thiện rõ rệt so với lịch trước.",
+            "source": "original"
+          },
+          {
+            "en": "Better insulation led to an improvement in indoor comfort.",
+            "vi": "Lớp cách nhiệt tốt hơn giúp cải thiện sự thoải mái trong nhà.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 335,
+      "target": {
+        "word": "speaker",
+        "pos": "n",
+        "lemma": "speaker",
+        "collection_lesson": "ngsl-18",
+        "collection_row_index": 99
+      },
+      "preflight": {
+        "lemma": "speaker",
+        "word": "speaker",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 12,
+          "row_sha256": "e8503d7fe83b3cbb2170a4a7de96d83463417512f5b01f1d2321beff9deab9d3",
+          "meaning_vi": "loa",
+          "definition_en": "a device that produces sound",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The speaker has excellent bass.",
+            "vi": "Chiếc loa có âm trầm rất tốt."
+          },
+          "lesson_index": 8
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The portable speaker produces clear sound at low volume.",
+            "vi": "Loa di động phát âm thanh rõ ở mức âm lượng thấp.",
+            "source": "original"
+          },
+          {
+            "en": "We connected a speaker to the projector for the film.",
+            "vi": "Chúng tôi kết nối loa với máy chiếu để chiếu phim.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 336,
+      "target": {
+        "word": "topic",
+        "pos": "n",
+        "lemma": "topic",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 1
+      },
+      "preflight": {
+        "lemma": "topic",
+        "word": "topic",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 5,
+          "row_sha256": "ad9d99ecc179bcb62aead84593b6a2b8963cfc361918a27d7fb09d61b622e491",
+          "meaning_vi": "chủ đề",
+          "definition_en": "a subject that is talked or written about",
+          "existing_ipa_us": "/ˈtɑpɪk/",
+          "existing_ipa_uk": "/tˈɒpɪk/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Safety is the main topic of today's session.",
+            "vi": "An toàn là chủ đề chính của buổi hôm nay."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The students chose water conservation as their research topic.",
+            "vi": "Học sinh chọn tiết kiệm nước làm chủ đề nghiên cứu.",
+            "source": "original"
+          },
+          {
+            "en": "Today's discussion focuses on a topic raised at the previous meeting.",
+            "vi": "Cuộc thảo luận hôm nay tập trung vào chủ đề được nêu tại cuộc họp trước.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 337,
+      "target": {
+        "word": "meal",
+        "pos": "n",
+        "lemma": "meal",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 9
+      },
+      "preflight": {
+        "lemma": "meal",
+        "word": "meal",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 0,
+          "row_sha256": "cd51f92ac2d613bb3328e733b827224a8169c533a1f252daf95d47572b21f8fe",
+          "meaning_vi": "bữa ăn",
+          "definition_en": "food eaten at a particular time",
+          "existing_ipa_us": "/ˈmiɫ/",
+          "existing_ipa_uk": "/mˈiːl/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Dinner is the largest meal of the day.",
+            "vi": "Bữa tối là bữa ăn lớn nhất trong ngày."
+          },
+          "lesson_index": 12
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The volunteers prepared a hot meal for every visitor.",
+            "vi": "Tình nguyện viên chuẩn bị một bữa ăn nóng cho mỗi khách.",
+            "source": "original"
+          },
+          {
+            "en": "We shared a simple meal after the long journey.",
+            "vi": "Chúng tôi cùng ăn một bữa đơn giản sau hành trình dài.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 338,
+      "target": {
+        "word": "meanwhile",
+        "pos": "adv",
+        "lemma": "meanwhile",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 10
+      },
+      "preflight": {
+        "lemma": "meanwhile",
+        "word": "meanwhile",
+        "pos": "adv",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 14,
+          "row_sha256": "9abf43149d6100266760e6cb3074aff677c2a0567bcac230b90ba1a5ff5ae9ae",
+          "meaning_vi": "trong khi đó",
+          "definition_en": "during the same time",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Meanwhile, please use the side entrance.",
+            "vi": "Trong khi đó, vui lòng dùng lối vào bên hông."
+          },
+          "lesson_index": 5
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The soup was simmering; meanwhile, we chopped the vegetables.",
+            "vi": "Nồi súp đang sôi lăn tăn; trong khi đó, chúng tôi thái rau.",
+            "source": "original"
+          },
+          {
+            "en": "The technician checked the wiring; meanwhile, her assistant tested the batteries.",
+            "vi": "Kỹ thuật viên kiểm tra dây điện; trong khi đó, trợ lý kiểm tra pin.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 339,
+      "target": {
+        "word": "partnership",
+        "pos": "n",
+        "lemma": "partnership",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 13
+      },
+      "preflight": {
+        "lemma": "partnership",
+        "word": "partnership",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 5,
+          "row_sha256": "e6bca7bd1aedce0e599df2aa736ad0240bfaf95c1c6864bf377529965b057bd9",
+          "meaning_vi": "quan hệ đối tác",
+          "definition_en": "a business relationship between two parties",
+          "existing_ipa_us": "/ˈpɑɹtnɝˌʃɪp/",
+          "existing_ipa_uk": "/pˈɑːtnəʃˌɪp/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The partnership has lasted over a decade.",
+            "vi": "Quan hệ đối tác đã kéo dài hơn một thập kỷ."
+          },
+          "lesson_index": 19
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The bakery formed a partnership with a local coffee roaster.",
+            "vi": "Tiệm bánh thiết lập quan hệ đối tác với một cơ sở rang cà phê địa phương.",
+            "source": "original"
+          },
+          {
+            "en": "Both companies benefited from the partnership.",
+            "vi": "Cả hai công ty đều được hưởng lợi từ quan hệ đối tác.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 340,
+      "target": {
+        "word": "primarily",
+        "pos": "adv",
+        "lemma": "primarily",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 17
+      },
+      "preflight": {
+        "lemma": "primarily",
+        "word": "primarily",
+        "pos": "adv",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 16,
+          "row_sha256": "00749a8c46f26e51c0719a106a9be1a07a36a5369629419169f1661fdbf41ad3",
+          "meaning_vi": "chủ yếu",
+          "definition_en": "mainly",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The survey was primarily for new customers.",
+            "vi": "Khảo sát chủ yếu dành cho khách hàng mới."
+          },
+          "lesson_index": 6
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The clinic primarily serves elderly residents in the area.",
+            "vi": "Phòng khám chủ yếu phục vụ cư dân cao tuổi trong khu vực.",
+            "source": "original"
+          },
+          {
+            "en": "This tool is designed primarily for repairing small electronic devices.",
+            "vi": "Dụng cụ này được thiết kế chủ yếu để sửa thiết bị điện tử nhỏ.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 341,
+      "target": {
+        "word": "mount",
+        "pos": "v",
+        "lemma": "mount",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 43
+      },
+      "preflight": {
+        "lemma": "mount",
+        "word": "mount",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 17,
+          "row_sha256": "ab43a5a07ad457acb0a971d8ba55b1794cc67276194bfa864e631e9d1b424d92",
+          "meaning_vi": "gắn lên",
+          "definition_en": "to fix something on a surface",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "A clock is mounted above the entrance.",
+            "vi": "Một chiếc đồng hồ được gắn phía trên lối vào."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "We will mount the new shelf above the desk.",
+            "vi": "Chúng tôi sẽ gắn kệ mới phía trên bàn làm việc.",
+            "source": "original"
+          },
+          {
+            "en": "The technician needs to mount the sensor on the wall.",
+            "vi": "Kỹ thuật viên cần gắn cảm biến lên tường.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 342,
+      "target": {
+        "word": "proposal",
+        "pos": "n",
+        "lemma": "proposal",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 45
+      },
+      "preflight": {
+        "lemma": "proposal",
+        "word": "proposal",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 10,
+          "row_sha256": "f0173d9ef697b46d03088644bd23b8626230332c8765f48d8fc1326b748d6901",
+          "meaning_vi": "đề xuất",
+          "definition_en": "a plan or idea put forward for consideration",
+          "existing_ipa_us": "/pɹəˈpoʊzəɫ/",
+          "existing_ipa_uk": "/pɹəpˈəʊzəl/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The board accepted our proposal for a new branch.",
+            "vi": "Hội đồng đã chấp nhận đề xuất mở chi nhánh mới của chúng tôi."
+          },
+          "lesson_index": 1
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 10,
+          "row_sha256": "e31a389df54100417841dc9120772ca97656e9daf44133ec558644f40859aaa0",
+          "meaning_vi": "đề xuất",
+          "definition_en": "a plan put forward for approval",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The proposal received strong support.",
+            "vi": "Đề xuất nhận được sự ủng hộ mạnh mẽ."
+          },
+          "lesson_index": 26
+        },
+        {
+          "file": "content/vocab/toeic-levels.json",
+          "row_index": 18,
+          "row_sha256": "1c848cd3988eedac6b03df5f375fd92a05442418dd17f1cd8f36ea6551cd4ead",
+          "meaning_vi": "đề xuất",
+          "definition_en": "a plan suggested for approval",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Her proposal was accepted by the board.",
+            "vi": "Đề xuất của cô ấy được hội đồng chấp nhận."
+          },
+          "lesson_index": 2
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The board discussed a proposal for longer opening hours.",
+            "vi": "Hội đồng thảo luận một đề xuất kéo dài giờ mở cửa.",
+            "source": "original"
+          },
+          {
+            "en": "She submitted a proposal to improve the staff training program.",
+            "vi": "Cô nộp đề xuất cải thiện chương trình đào tạo nhân viên.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 343,
+      "target": {
+        "word": "recognition",
+        "pos": "n",
+        "lemma": "recognition",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 47
+      },
+      "preflight": {
+        "lemma": "recognition",
+        "word": "recognition",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 16,
+          "row_sha256": "cf2bda9cbcb78d22ad39f8959d4205206e7f6809ede2a8d0e036a9e7aa4f53db",
+          "meaning_vi": "sự ghi nhận",
+          "definition_en": "public praise for good work",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "She received recognition for her service.",
+            "vi": "Cô ấy được ghi nhận vì sự cống hiến."
+          },
+          "lesson_index": 14
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The volunteers received recognition for their work during the flood.",
+            "vi": "Các tình nguyện viên được ghi nhận vì công việc trong đợt lũ.",
+            "source": "original"
+          },
+          {
+            "en": "Her careful research earned recognition from the professional association.",
+            "vi": "Nghiên cứu cẩn thận của cô được hiệp hội nghề nghiệp ghi nhận.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 344,
+      "target": {
+        "word": "reputation",
+        "pos": "n",
+        "lemma": "reputation",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 48
+      },
+      "preflight": {
+        "lemma": "reputation",
+        "word": "reputation",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-levels.json",
+          "row_index": 19,
+          "row_sha256": "4d567cef5ee363e5ba882a4097f23fe9eba73c1cc4f0b49bc2579c6f8337a04b",
+          "meaning_vi": "danh tiếng",
+          "definition_en": "the opinion people have of you",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The hotel has an excellent reputation.",
+            "vi": "Khách sạn có danh tiếng tuyệt vời."
+          },
+          "lesson_index": 2
+        },
+        {
+          "file": "content/vocab/vstep.json",
+          "row_index": 26,
+          "row_sha256": "9d334b136a7fbcdb289517ae8d51b0dd52f91b845c4dcc622da2a306a6d123c1",
+          "meaning_vi": "danh tiếng",
+          "definition_en": "the opinion people have about someone",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The bakery has an excellent reputation.",
+            "vi": "Tiệm bánh có danh tiếng rất tốt."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The repair shop has a reputation for honest service.",
+            "vi": "Cửa hàng sửa chữa có danh tiếng về dịch vụ trung thực.",
+            "source": "original"
+          },
+          {
+            "en": "The company built its reputation through reliable deliveries.",
+            "vi": "Công ty xây dựng danh tiếng nhờ giao hàng đáng tin cậy.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 345,
+      "target": {
+        "word": "argue",
+        "pos": "v",
+        "lemma": "argue",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 53
+      },
+      "preflight": {
+        "lemma": "argue",
+        "word": "argue",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 4,
+          "row_sha256": "f29ec2b744955dc6837f1f095f3ebeb109c354a9eac2303d484c9a9f7b87aef0",
+          "meaning_vi": "tranh cãi",
+          "definition_en": "to speak angrily with someone",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The brothers argued about the remote control.",
+            "vi": "Hai anh em cãi nhau về cái điều khiển."
+          },
+          "lesson_index": 2
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The neighbors often argue about the shared parking space.",
+            "vi": "Hàng xóm thường tranh cãi về chỗ đỗ xe chung.",
+            "source": "original"
+          },
+          {
+            "en": "I do not want to argue with you in front of the customers.",
+            "vi": "Tôi không muốn tranh cãi với bạn trước mặt khách hàng.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 346,
+      "target": {
+        "word": "assessment",
+        "pos": "n",
+        "lemma": "assessment",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 54
+      },
+      "preflight": {
+        "lemma": "assessment",
+        "word": "assessment",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/ielts.json",
+          "row_index": 11,
+          "row_sha256": "5f424b1eb0787ccfabdf44c04d8b5ef824a3ed61358f18398b1d0dcac44dabe8",
+          "meaning_vi": "sự đánh giá",
+          "definition_en": "a judgment of a student's level or progress",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Continuous assessment reduces pressure on final exams.",
+            "vi": "Đánh giá liên tục làm giảm áp lực cho kỳ thi cuối."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The teacher used a short assessment to check each student's progress.",
+            "vi": "Giáo viên dùng bài đánh giá ngắn để kiểm tra tiến bộ của từng học sinh.",
+            "source": "original"
+          },
+          {
+            "en": "The final assessment includes a written task and a speaking exercise.",
+            "vi": "Bài đánh giá cuối kỳ gồm bài viết và bài tập nói.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 347,
+      "target": {
+        "word": "carefully",
+        "pos": "adv",
+        "lemma": "carefully",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 59
+      },
+      "preflight": {
+        "lemma": "carefully",
+        "word": "carefully",
+        "pos": "adv",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 22,
+          "row_sha256": "1c60b0276484a2670216f970d95f5ba7c9f4ca0521e331c07e1b034b25537487",
+          "meaning_vi": "cẩn thận",
+          "definition_en": "with attention to avoid mistakes",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Drive carefully in the rain.",
+            "vi": "Hãy lái xe cẩn thận khi trời mưa."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "She carefully packed the fragile cups in paper.",
+            "vi": "Cô cẩn thận gói những chiếc cốc dễ vỡ bằng giấy.",
+            "source": "original"
+          },
+          {
+            "en": "Read the instructions carefully before connecting the device.",
+            "vi": "Đọc kỹ hướng dẫn trước khi kết nối thiết bị.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 348,
+      "target": {
+        "word": "establish",
+        "pos": "v",
+        "lemma": "establish",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 65
+      },
+      "preflight": {
+        "lemma": "establish",
+        "word": "establish",
+        "pos": "v",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 6,
+          "row_sha256": "5af4ff1f8f9584f9f4e13d3d4e4975b0ba88fcaef88f4a32f9fac037055dd63a",
+          "meaning_vi": "thiết lập",
+          "definition_en": "to set up something that will last",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "They want to establish a long-term partnership.",
+            "vi": "Họ muốn thiết lập quan hệ đối tác lâu dài."
+          },
+          "lesson_index": 0
+        },
+        {
+          "file": "content/vocab/vstep.json",
+          "row_index": 16,
+          "row_sha256": "587e154446f0b5c6da8a112e87c58bf137a5bd00c7f3c9fb589225fbe649e636",
+          "meaning_vi": "thành lập",
+          "definition_en": "to set up an organization",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The school was established in 1960.",
+            "vi": "Ngôi trường được thành lập vào năm 1960."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The founders hope to establish a community training center.",
+            "vi": "Những người sáng lập hy vọng thành lập một trung tâm đào tạo cộng đồng.",
+            "source": "original"
+          },
+          {
+            "en": "The group plans to establish a cooperative for local farmers.",
+            "vi": "Nhóm dự định thành lập hợp tác xã cho nông dân địa phương.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    },
+    {
+      "preflight_index": 349,
+      "target": {
+        "word": "extension",
+        "pos": "n",
+        "lemma": "extension",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 66
+      },
+      "preflight": {
+        "lemma": "extension",
+        "word": "extension",
+        "pos": "n",
+        "ipa_us": true,
+        "ipa_uk": true,
+        "examples": false,
+        "source": false
+      },
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 18,
+          "row_sha256": "19b275fcd9655037a5314bb3d778ed7df49df07c980d332da0c09eb6d2fca7ba",
+          "meaning_vi": "số máy nhánh",
+          "definition_en": "a phone line inside a company",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Dial extension 204 for accounting.",
+            "vi": "Bấm số máy nhánh 204 để gọi phòng kế toán."
+          },
+          "lesson_index": 6
+        },
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 3,
+          "row_sha256": "622f2d3931e25a68e057bc1e9b7aa62a49a3225a7b5119b818e62ab304be1c1a",
+          "meaning_vi": "sự gia hạn",
+          "definition_en": "extra time given to finish something",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Can I get an extension on the report?",
+            "vi": "Tôi có thể được gia hạn báo cáo không?"
+          },
+          "lesson_index": 1
+        }
+      ],
+      "excluded_local_senses": [],
+      "proposed_missing_fields": {
+        "examples": [
+          {
+            "en": "The student requested an extension to finish the research report.",
+            "vi": "Sinh viên xin gia hạn để hoàn thành báo cáo nghiên cứu.",
+            "source": "original"
+          },
+          {
+            "en": "The contractor received an extension because of the heavy rain.",
+            "vi": "Nhà thầu được gia hạn vì mưa lớn.",
+            "source": "original"
+          }
+        ],
+        "source": "original"
+      },
+      "source_provenance": {
+        "examples": {
+          "key": "original",
+          "title": "QEnglishIT original content",
+          "url": null,
+          "license": "Original (QEnglishIT)",
+          "attribution": "QEnglishIT",
+          "notes": "Original authored content only; this record does not relicense third-party datasets."
+        },
+        "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+      },
+      "pending_fields": [],
+      "apply_conditions": [
+        "Resolve exact live collection row ID and compare its meaning/POS to compatible local evidence.",
+        "Fill missing examples only; preserve any valid existing example, source and IPA. If one valid example already exists, append one compatible draft; do not replace it.",
+        "Resolve source condition independently before writing row source."
+      ]
+    }
+  ]
+}

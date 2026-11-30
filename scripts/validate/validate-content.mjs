@@ -169,8 +169,22 @@ export async function validateContent(pathsOrPath, options = {}) {
   const tests = new Map();
   const identities = new Map();
   const irregular = new Map([['be',['am','is','are','was','were','been','being']],['go',['went','gone']],['have',['has','had']],['do',['does','did','done']],['make',['made']],['take',['took','taken']]]);
-  for (const d of documents.filter(d=>/^irregular(?:\/|\.)/.test(d.rel))) {
-    if (Array.isArray(d.data)) for (const v of d.data) if (object(v) && text(v.base)) irregular.set(v.base.toLowerCase(), [v.past,v.past_participle].filter(text).flatMap(x=>x.split(/[,/|]\s*/)));
+  const irregularDocuments = documents.filter(d=>/^irregular(?:\/|\.)/.test(d.rel));
+  const irregularDirectory = join(root,'irregular');
+  let irregularFiles = [];
+  try { irregularFiles = await readdir(irregularDirectory,{withFileTypes:true}); }
+  catch (error) { if (error.code !== 'ENOENT') emit({file:irregularDirectory},'irregular_read','Unable to read irregular verb directory'); }
+  for (const entry of irregularFiles.filter(e=>e.isFile() && !e.name.startsWith('_') && e.name.endsWith('.json'))) {
+    const file = join(irregularDirectory,entry.name);
+    if (irregularDocuments.some(d=>d.ctx.file===file)) continue;
+    try { irregularDocuments.push({ctx:{file},data:JSON.parse((await readFile(file,'utf8')).replace(/^\uFEFF/,''))}); }
+    catch { emit({file},'irregular_read','Unable to read irregular verb catalog'); }
+  }
+  for (const d of irregularDocuments) {
+    if (Array.isArray(d.data)) for (const v of d.data) if (object(v) && text(v.base)) {
+      const base = v.base.toLowerCase();
+      irregular.set(base,[...new Set([...(irregular.get(base)??[]),...[v.past,v.past_participle].filter(text).flatMap(x=>x.toLowerCase().split(/[,/|]\s*/))])]);
+    }
   }
   function identity(kind,key,ctx) {
     const id = `${kind}:${key}`;
@@ -225,6 +239,32 @@ export async function validateContent(pathsOrPath, options = {}) {
     if (/[^aeiou][aeiou][^aeiouwxy]$/.test(lemma)) for (const ending of ['ed','ing','er','est']) set.add(lemma+lemma.at(-1)+ending);
     return set;
   }
+  function phraseInExample(lemma,sentence) {
+    const tokenize = value => value.normalize('NFC').toLowerCase().replace(/’/g,"'").match(/[\p{L}\p{N}]+(?:'[\p{L}\p{N}]+)*/gu) ?? [];
+    const pattern = tokenize(lemma);
+    const tokens = tokenize(sentence);
+    const possessives = new Set(['my','your','his','her','its','our','their',"one's","someone's","somebody's"]);
+    const particles = new Set(['about','across','after','along','around','away','back','by','down','for','forward','in','into','off','on','out','over','round','through','to','together','under','up','with']);
+    const placeholders = new Set(['someone','somebody','something','anyone','anybody','anything']);
+    const match = (p,s) => {
+      if (p === pattern.length) return true;
+      if (s >= tokens.length) return false;
+      const word = pattern[p];
+      if (placeholders.has(word)) {
+        for (let length=1;length<=5;length++) if (s+length<=tokens.length && match(p+1,s+length)) return true;
+        return false;
+      }
+      if (possessives.has(word)) return (possessives.has(tokens[s]) || tokens[s].endsWith("'s")) && match(p+1,s+1);
+      const candidates = p===0 || !particles.has(word) ? forms(word) : new Set([word]);
+      if (candidates.has(tokens[s]) && match(p+1,s+1)) return true;
+      // Separable two-word phrasal verbs: a short object may precede the particle.
+      if (p===1 && pattern.length===2 && particles.has(word)) {
+        for (let gap=1;gap<=5;gap++) if (tokens[s+gap]===word) return true;
+      }
+      return false;
+    };
+    return pattern.length>0 && tokens.some((_,i)=>match(0,i));
+  }
   async function word(w,ctx,reference=false) {
     if (!object(w)) { emit(ctx,'object','Expected a word object'); return; }
     required(w,reference?['word','pos']:['word','pos','meaning_vi'],ctx);
@@ -246,7 +286,7 @@ export async function validateContent(pathsOrPath, options = {}) {
     if (typeof w.meaning_vi === 'string' && [...w.meaning_vi].length > 120) emit(ctx,'meaning_length','meaning_vi exceeds 120 characters');
     const ipaValid = ipa => typeof ipa === 'string' && /^\/[a-zæøðŋœθχβɐ-ʯʰʱʲʷˠˤˈˌːˑ.\s\u0300-\u036f]+\/$/u.test(ipa) && /[a-zæøðŋœθχβɐ-ʯ]/u.test(ipa);
     for (const k of ['ipa_us','ipa_uk']) {
-      if (w[k] == null) emit(child(ctx,k),'ipa',`Missing ${k}`,true);
+      if (w[k] == null) { if (w.pos !== 'phr') emit(child(ctx,k),'ipa',`Missing ${k}`,true); }
       else if (!ipaValid(w[k])) emit(child(ctx,k),'ipa',`Invalid ${k}`);
     }
     if (w.ipa != null && !ipaValid(w.ipa)) emit(child(ctx,'ipa'),'ipa','Invalid legacy IPA');
@@ -262,14 +302,16 @@ export async function validateContent(pathsOrPath, options = {}) {
       const ec = child(ctx,`examples[${i}]`);
       if (!object(e)) { emit(ec,'object','Expected example object'); continue; }
       required(e,['en','vi'],ec); vietnamese(e.vi,child(ec,'vi'));
-      const sentence = ` ${String(e.en ?? '').normalize('NFC').toLowerCase().replace(/[^\p{L}\p{N}'-]+/gu,' ')} `;
-      if (![...inflections].some(f=>sentence.includes(` ${f} `))) emit(ec,'example_lemma','Example must contain lemma or an inflection',true);
+      const sentence = ` ${String(e.en ?? '').normalize('NFC').toLowerCase().replace(/’/g,"'").replace(/[^\p{L}\p{N}'-]+/gu,' ')} `;
+      const matches = w.pos==='phr' ? phraseInExample(lemma,String(e.en ?? '')) : [...inflections].some(f=>
+        sentence.includes(` ${f} `) || (w.pos==='n' && (sentence.includes(` ${f}'s `) || (f.endsWith('s') && sentence.includes(` ${f}' `)))));
+      if (!matches) emit(ec,'example_lemma','Example must contain lemma or an inflection',true);
       if (w.examples !== undefined) source(e,ec);
     }
     source(w,ctx);
     for (const locale of ['us','uk']) {
       const url = w[`audio_${locale}_url`];
-      if (!url) { if (options.checkAudio && locale === 'us') emit(ctx,'audio_missing','US word audio required'); continue; }
+      if (!url) { if (options.checkAudio && locale === 'us' && w.pos !== 'phr') emit(ctx,'audio_missing','US word audio required'); continue; }
       if (!text(url)) { emit(ctx,'audio_url','Audio URL must be a string'); continue; }
       if (options.checkAudio || options.probeAudio) {
         if (!options.probeAudio) { emit(ctx,'audio_probe','Provide probeAudio to verify audio existence and duration'); continue; }

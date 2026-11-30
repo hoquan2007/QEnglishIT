@@ -46,11 +46,31 @@ function row(metric, actual, target) {
   return { metric, actual, target, missing: Math.max(0, target - actual), passed: actual >= target };
 }
 
+// The plan counts single lexical headwords and excludes phrase-only entries.
+// Hyphenated compounds and contractions can still be single dictionary entries.
+export function isHeadword(word) {
+  const form = (word.lemma || word.word || '').trim();
+  return word.pos !== 'phr' && /^\p{L}+(?:[-'’]\p{L}+)*$/u.test(form);
+}
+
+export function headwordCoverage(words) {
+  const headwords = words.filter(isHeadword);
+  return {
+    headwordRows: headwords.length,
+    excludedNonHeadwordRows: words.length - headwords.length,
+    distinctHeadwordLemmas: new Set(headwords.filter(w => w.lemma).map(w => w.lemma.trim().toLowerCase())).size,
+    missingHeadwordIpaUS: headwords.filter(w => !w.ipa_us).length,
+    missingHeadwordIpaUK: headwords.filter(w => !w.ipa_uk).length,
+    missingHeadwordAudioUS: headwords.filter(w => !w.audio_us_url).length,
+    missingHeadwordAudioUK: headwords.filter(w => !w.audio_uk_url).length,
+  };
+}
+
 export function goalMatrix({ counts, coverage, exams, phrases, pronunciation = {}, media = {}, grammar = {} }) {
   const tables = Object.fromEntries(counts.map(({ table, rows }) => [table, rows]));
   const figures = {
     ...tables,
-    distinct_lemmas: coverage.distinctExplicitLemmas,
+    distinct_lemmas: coverage.distinctHeadwordLemmas,
     grammar_topics_qualified: grammar.qualifiedTopics ?? 0,
     distinct_minimal_pairs: pronunciation.distinctMinimalPairs ?? 0,
     distinct_ipa_sounds: pronunciation.distinctIpaSounds ?? 0,
@@ -62,11 +82,12 @@ export function goalMatrix({ counts, coverage, exams, phrases, pronunciation = {
   const examDistribution = Object.entries(EXAM_TARGETS)
     .map(([type, target]) => row(type, exams[type]?.tests ?? 0, target));
   const wordCount = tables.vocab_words ?? 0;
+  const headwordCount = coverage.headwordRows;
   const wordQuality = [
-    row('ipa_us coverage', wordCount - coverage.missingIpaUS, wordCount),
-    row('ipa_uk coverage', wordCount - coverage.missingIpaUK, wordCount),
-    row('audio_us_url coverage', wordCount - coverage.missingAudioUS, wordCount),
-    row('audio_uk_url coverage (90%)', wordCount - coverage.missingAudioUK, Math.ceil(wordCount * 0.9)),
+    row('ipa_us coverage', headwordCount - coverage.missingHeadwordIpaUS, headwordCount),
+    row('ipa_uk coverage', headwordCount - coverage.missingHeadwordIpaUK, headwordCount),
+    row('audio_us_url coverage', headwordCount - coverage.missingHeadwordAudioUS, headwordCount),
+    row('audio_uk_url coverage (90%)', headwordCount - coverage.missingHeadwordAudioUK, Math.ceil(headwordCount * 0.9)),
     row('>=2 bilingual examples', wordCount - coverage.fewerThanTwoExamples, wordCount),
     row('word source provenance', wordCount - coverage.missingWordSources, wordCount),
   ];
