@@ -3,7 +3,9 @@ import { Flame, Zap, Trophy, Target, BookOpen, Headphones, Library, FileText } f
 import { supabaseServer } from "@/lib/supabase/server";
 import { ActivityBars, ScoreChart } from "@/components/charts/ScoreChart";
 import { formatDate } from "@/lib/utils";
-import { PARTS } from "@/lib/toeic";
+import { hasAnswer, isCorrectAnswer } from "@/lib/test-answers";
+import { isToeicListeningReading, PARTS } from "@/lib/toeic";
+import type { Test } from "@/lib/types";
 
 export const metadata = { title: "Tiến độ học tập" };
 export const dynamic = "force-dynamic";
@@ -50,24 +52,44 @@ export default async function Page() {
     acc.set(s.activity, a);
   });
 
-  // Part accuracy across submitted attempts
-  const qIds = new Set<string>();
-  (attempts ?? []).forEach((a) => Object.keys(a.answers ?? {}).forEach((k) => qIds.add(k)));
+  // Keep TOEIC part statistics separate from IELTS passage statistics.
+  const testIds = [...new Set((attempts ?? []).map((a) => a.test_id))];
+  const testTypes = new Map<string, Test["exam_type"]>();
+  for (let i = 0; i < testIds.length; i += 100) {
+    const { data } = await sb.from("tests").select("id, exam_type").in("id", testIds.slice(i, i + 100));
+    for (const t of data ?? []) testTypes.set(t.id, t.exam_type);
+  }
+  const toeicAttempts = (attempts ?? []).filter((a) => testTypes.has(a.test_id) && isToeicListeningReading({ exam_type: testTypes.get(a.test_id) }));
+  const qIds = [...new Set(toeicAttempts.flatMap((a) => Object.keys(a.answers ?? {})))];
   const partAcc = new Map<number, { c: number; n: number }>();
-  if (qIds.size) {
-    const ids = [...qIds].slice(0, 1000);
-    const { data: qs } = await sb.from("questions").select("id, part, correct_answer").in("id", ids);
+  for (let i = 0; i < qIds.length; i += 100) {
+    const { data: qs } = await sb.from("questions").select("id, part, correct_answer, question_type, answer_data").in("id", qIds.slice(i, i + 100));
     const qmap = new Map((qs ?? []).map((q) => [q.id, q]));
-    (attempts ?? []).forEach((a) =>
-      Object.entries(a.answers ?? {}).forEach(([qid, ans]) => {
+    for (const a of toeicAttempts) {
+      for (const [qid, ans] of Object.entries(a.answers ?? {})) {
         const q = qmap.get(qid);
-        if (!q) return;
+        if (!q || !hasAnswer(ans as string)) continue;
         const s = partAcc.get(q.part) ?? { c: 0, n: 0 };
         s.n++;
-        if (ans === q.correct_answer) s.c++;
+        if (isCorrectAnswer(q, ans as string)) s.c++;
         partAcc.set(q.part, s);
-      }),
-    );
+      }
+    }
+  }
+  const ieltsAcc = new Map<string, { c: number; n: number }>();
+  for (const [id, type] of testTypes) {
+    if (type !== "ielts_academic_reading" && type !== "ielts_listening") continue;
+    const { data: qs } = await sb.from("questions").select("id, part, correct_answer, question_type, answer_data").eq("test_id", id);
+    for (const a of (attempts ?? []).filter((attempt) => attempt.test_id === id)) {
+      for (const q of qs ?? []) {
+        if (a.parts.length && !a.parts.includes(q.part)) continue;
+        const label = `IELTS ${type === "ielts_academic_reading" ? "Reading" : "Listening"} · Phần ${q.part}`;
+        const s = ieltsAcc.get(label) ?? { c: 0, n: 0 };
+        s.n++;
+        if (isCorrectAnswer(q, a.answers?.[q.id])) s.c++;
+        ieltsAcc.set(label, s);
+      }
+    }
   }
 
   const full = (attempts ?? []).filter((a) => a.total_score !== null);
@@ -119,6 +141,16 @@ export default async function Page() {
               );
             })}
           </div>
+          {ieltsAcc.size > 0 && <>
+            <h2 className="mt-6 font-bold">Độ chính xác IELTS</h2>
+            <div className="mt-3 space-y-2 text-sm">
+              {[...ieltsAcc.entries()].sort(([a], [b]) => a.localeCompare(b)).map(([label, s]) => (
+                <div key={label} className="flex justify-between rounded-lg bg-ui-canvas px-3 py-2">
+                  <span>{label}</span><span className="font-bold">{Math.round(s.c / s.n * 100)}% ({s.c}/{s.n})</span>
+                </div>
+              ))}
+            </div>
+          </>}
           <h2 className="mt-6 font-bold">Độ chính xác theo kỹ năng</h2>
           <div className="mt-3 grid grid-cols-2 gap-2 text-sm">
             {[...acc.entries()].map(([k, v]) => (

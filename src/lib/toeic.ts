@@ -12,7 +12,7 @@ export const PARTS = [
 
 export const isListeningPart = (p: number) => p <= 4;
 
-export function isToeicListeningReading(test: Test) {
+export function isToeicListeningReading(test: Pick<Test, "exam_type">) {
   return !test.exam_type || ["toeic_full", "toeic_mini", "toeic_listening", "toeic_reading", "toeic_part"].includes(test.exam_type);
 }
 

@@ -3,6 +3,7 @@ import { BookOpen, Library, LineChart, Heart } from "lucide-react";
 import { FAMILIES, getFamily } from "@/lib/vocab";
 import { PageHero } from "@/components/PageHero";
 import { FamilyTabs } from "./FamilyTabs";
+import { NgslAttribution } from "./NgslAttribution";
 
 export async function FamilyPage({ family }: { family: string }) {
   const meta = FAMILIES[family];
@@ -47,6 +48,7 @@ export async function FamilyPage({ family }: { family: string }) {
           }))}
         />
       )}
+      {family === "ngsl" && <NgslAttribution />}
       <p className="mt-8 text-center text-sm text-ui-muted">
         Mẹo: đánh dấu <Heart className="inline h-3.5 w-3.5 text-ui-rose-bright" /> những từ khó để ôn lại trong <Link href="/vocabulary-cart" className="text-ui-brand-text underline">Giỏ từ vựng</Link>.
       </p>

@@ -4,6 +4,8 @@ import Link from "next/link";
 import { CheckCircle2, Clock, Eye, RotateCcw, XCircle, MinusCircle, ListChecks } from "lucide-react";
 import type { Question, Test } from "@/lib/types";
 import { getTestPartLabel, isListeningPart, isToeicListeningReading, scaleListening, scaleReading, scoreLevel } from "@/lib/toeic";
+import { hasAnswer, isCorrectAnswer, getStructuredExamScore, getPlacementResult } from "@/lib/test-answers";
+import { PlacementPath } from "./PlacementPath";
 import { formatDuration } from "@/lib/utils";
 import { LogoMark } from "@/components/Logo";
 import { ThemeToggle } from "@/components/ThemeToggle";
@@ -11,8 +13,8 @@ import { ThemeToggle } from "@/components/ThemeToggle";
 export function computeResult(questions: Question[], answers: Record<string, string>, parts: number[], toeic: boolean) {
   const L = toeic ? questions.filter((q) => isListeningPart(q.part)) : [];
   const R = toeic ? questions.filter((q) => !isListeningPart(q.part)) : questions;
-  const correctL = L.filter((q) => answers[q.id] === q.correct_answer).length;
-  const correctR = R.filter((q) => answers[q.id] === q.correct_answer).length;
+  const correctL = L.filter((q) => isCorrectAnswer(q, answers[q.id])).length;
+  const correctR = R.filter((q) => isCorrectAnswer(q, answers[q.id])).length;
   const hasL = toeic && parts.some((p) => p <= 4);
   const hasR = toeic && parts.some((p) => p >= 5);
   const scoreL = hasL && L.length ? scaleListening(correctL, L.length) : null;
@@ -22,26 +24,30 @@ export function computeResult(questions: Question[], answers: Record<string, str
 }
 
 export function ResultView({
-  test, questions, answers, parts, elapsed, onReview, onRetry, saving,
+  test, questions, answers, parts, elapsed, onReview, onRetry, saving, saveError, mode,
 }: {
   test: Test;
   questions: Question[];
   answers: Record<string, string>;
   parts: number[];
   elapsed: number;
+  mode: "exam" | "practice";
   onReview: () => void;
   onRetry: () => void;
   saving?: boolean;
+  saveError?: string | null;
 }) {
   const r = computeResult(questions, answers, parts, isToeicListeningReading(test));
   const correct = r.correctL + r.correctR;
-  const wrong = questions.filter((q) => answers[q.id] && answers[q.id] !== q.correct_answer).length;
+  const structured = getStructuredExamScore(test, questions, answers);
+  const placement = getPlacementResult(test, questions, answers, mode);
+  const wrong = questions.filter((q) => hasAnswer(answers[q.id]) && !isCorrectAnswer(q, answers[q.id])).length;
   const skipped = questions.length - correct - wrong;
   const lvl = r.total !== null ? scoreLevel(r.total) : null;
 
   const byPart = parts.map((p) => {
     const qs = questions.filter((q) => q.part === p);
-    const c = qs.filter((q) => answers[q.id] === q.correct_answer).length;
+    const c = qs.filter((q) => isCorrectAnswer(q, answers[q.id])).length;
     return { p, c, n: qs.length, pct: qs.length ? Math.round((c / qs.length) * 100) : 0 };
   });
 
@@ -50,7 +56,7 @@ export function ResultView({
     (q.tags ?? []).forEach((t) => {
       const s = tagStats.get(t) ?? { c: 0, n: 0 };
       s.n++;
-      if (answers[q.id] === q.correct_answer) s.c++;
+      if (isCorrectAnswer(q, answers[q.id])) s.c++;
       tagStats.set(t, s);
     }),
   );
@@ -65,13 +71,20 @@ export function ResultView({
         <ThemeToggle />
       </div>
       <div className="mx-auto max-w-5xl px-4 pt-8">
+        {saveError && <p role="alert" className="mb-3 text-sm text-ui-rose-text">{saveError}</p>}
         <div className="grid gap-4 md:grid-cols-[1.2fr_1fr]">
           <div className="card bg-gradient-to-br from-ui-brand-fill to-sky-700 p-6 text-white">
-            <div className="text-sm text-brand-100">{r.total !== null ? "Điểm TOEIC ước tính" : "Kết quả luyện tập"}</div>
+            <div className="text-sm text-brand-100">{r.total !== null ? "Điểm TOEIC ước tính" : structured?.label ?? "Kết quả luyện tập"}</div>
             {r.total !== null ? (
               <>
                 <div className="mt-1 text-6xl font-extrabold">{r.total}<span className="text-2xl text-brand-100">/990</span></div>
                 <div className="mt-1 font-semibold">{lvl?.label} · CEFR {lvl?.cefr}</div>
+              </>
+            ) : structured ? (
+              <>
+                <div className="mt-1 text-5xl font-extrabold">{structured.value}</div>
+                <div className="mt-2 font-semibold">{structured.detail}</div>
+                <p className="mt-2 text-sm text-brand-100">{structured.caveat}</p>
               </>
             ) : (
               <div className="mt-1 text-6xl font-extrabold">{correct}<span className="text-2xl text-brand-100">/{questions.length}</span></div>
@@ -92,6 +105,7 @@ export function ResultView({
           </div>
         </div>
 
+        {placement && <PlacementPath result={placement} />}
         <div className="card mt-4 p-5">
           <h2 className="font-bold">Kết quả theo phần</h2>
           <div className="mt-4 space-y-3">
@@ -115,9 +129,9 @@ export function ResultView({
                 <span key={t} className="chip !border-ui-rose-line !bg-ui-rose-tint !text-ui-rose-strong">{t} · {s.c}/{s.n}</span>
               ))}
             </div>
-            <p className="mt-3 text-sm text-ui-muted">
+            {isToeicListeningReading(test) && <p className="mt-3 text-sm text-ui-muted">
               Ôn lại tại <Link href="/ngu-phap-toeic" className="text-ui-brand-text underline">Ngữ pháp TOEIC</Link> hoặc luyện riêng từng Part.
-            </p>
+            </p>}
           </div>
         )}
 
@@ -126,10 +140,10 @@ export function ResultView({
           <div className="mt-3 grid grid-cols-5 gap-1.5 sm:grid-cols-10">
             {questions.map((q) => {
               const a = answers[q.id];
-              const ok = a === q.correct_answer;
+              const ok = isCorrectAnswer(q, a);
               return (
-                <div key={q.id} className={`rounded-md px-1 py-1 text-center text-xs ${ok ? "bg-ui-emerald-tint text-ui-emerald-strong" : a ? "bg-ui-rose-tint text-ui-rose-strong" : "bg-ui-canvas text-ui-faint"}`}>
-                  <b>{q.number}</b> {a ?? "–"}{!ok && <span className="text-ui-emerald-text">→{q.correct_answer}</span>}
+                <div key={q.id} className={`break-words rounded-md px-1 py-1 text-center text-xs ${ok ? "bg-ui-emerald-tint text-ui-emerald-strong" : hasAnswer(a) ? "bg-ui-rose-tint text-ui-rose-strong" : "bg-ui-canvas text-ui-faint"}`}>
+                  <b>{q.number}</b> {hasAnswer(a) ? a : "–"}{!ok && <span className="text-ui-emerald-text">→{q.correct_answer}</span>}
                 </div>
               );
             })}

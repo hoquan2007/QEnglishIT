@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { authDestination } from "@/lib/auth-redirect";
 import { supabaseBrowser } from "@/lib/supabase/client";
 
 type Mode = "login" | "signup" | "forgot" | "reset";
@@ -10,23 +11,29 @@ type Mode = "login" | "signup" | "forgot" | "reset";
 export function AuthForm({ mode }: { mode: Mode }) {
   const router = useRouter();
   const params = useSearchParams();
-  const next = params.get("next") || "/tien-do-hoc-tap";
+  const next = authDestination(params.get("next"));
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
-  const [loading, setLoading] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [loading, setLoading] = useState<"form" | "google" | null>(null);
+  const [error, setError] = useState<string | null>(() => {
+    const reason = params.get("authError");
+    if (reason === "denied") return "Bạn đã hủy hoặc từ chối cấp quyền. Vui lòng thử lại.";
+    if (reason === "callback") return "Không thể xác thực phiên của bạn. Vui lòng thử lại.";
+    return null;
+  });
   const [info, setInfo] = useState<string | null>(null);
 
   const origin = typeof window !== "undefined" ? window.location.origin : "";
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    setLoading(true);
+    if (loading) return;
+    setLoading("form");
     setError(null);
     setInfo(null);
-    const sb = supabaseBrowser();
     try {
+      const sb = supabaseBrowser();
       if (mode === "login") {
         const { error } = await sb.auth.signInWithPassword({ email, password });
         if (error) throw error;
@@ -71,23 +78,33 @@ export function AuthForm({ mode }: { mode: Mode }) {
     } catch (err) {
       setError(translateError((err as Error).message));
     } finally {
-      setLoading(false);
+      setLoading(null);
     }
   }
 
   async function google() {
-    await supabaseBrowser().auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: `${origin}/auth/callback?next=${encodeURIComponent(next)}` },
-    });
+    if (loading) return;
+    setLoading("google");
+    setError(null);
+    setInfo(null);
+    try {
+      const { error } = await supabaseBrowser().auth.signInWithOAuth({
+        provider: "google",
+        options: { redirectTo: `${origin}/auth/callback?next=${encodeURIComponent(next)}` },
+      });
+      if (error) throw error;
+    } catch {
+      setError("Không thể kết nối với Google. Vui lòng thử lại.");
+      setLoading(null);
+    }
   }
 
   return (
     <form onSubmit={submit} className="space-y-4">
       {(mode === "login" || mode === "signup") && (
         <>
-          <button type="button" onClick={google} className="btn btn-outline w-full !border-ui-line !text-ui-body">
-            <GoogleIcon /> Tiếp tục với Google
+          <button type="button" onClick={google} disabled={loading !== null} className="btn btn-outline w-full !border-ui-line !text-ui-body">
+            <GoogleIcon /> {loading === "google" ? "Đang chuyển đến Google..." : "Tiếp tục với Google"}
           </button>
           <div className="flex items-center gap-3 text-xs text-ui-faint">
             <div className="h-px flex-1 bg-ui-track" /> hoặc <div className="h-px flex-1 bg-ui-track" />
@@ -109,10 +126,10 @@ export function AuthForm({ mode }: { mode: Mode }) {
       {mode === "login" && (
         <div className="text-right text-sm"><Link href="/forgot-password" className="text-ui-brand-text hover:underline">Quên mật khẩu?</Link></div>
       )}
-      {error && <p className="rounded-lg bg-ui-rose-tint p-3 text-sm text-ui-rose-text">{error}</p>}
+      {error && <p role="alert" className="rounded-lg bg-ui-rose-tint p-3 text-sm text-ui-rose-text">{error}</p>}
       {info && <p className="rounded-lg bg-ui-emerald-tint p-3 text-sm text-ui-emerald-strong">{info}</p>}
-      <button className="btn btn-primary w-full" disabled={loading}>
-        {loading ? "Đang xử lý..." : { login: "Đăng nhập", signup: "Đăng ký miễn phí", forgot: "Gửi liên kết", reset: "Đổi mật khẩu" }[mode]}
+      <button className="btn btn-primary w-full" disabled={loading !== null}>
+        {loading === "form" ? "Đang xử lý..." : { login: "Đăng nhập", signup: "Đăng ký miễn phí", forgot: "Gửi liên kết", reset: "Đổi mật khẩu" }[mode]}
       </button>
       <p className="text-center text-sm text-ui-muted">
         {mode === "login" ? (

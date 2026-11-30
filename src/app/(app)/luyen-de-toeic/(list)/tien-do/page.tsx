@@ -1,9 +1,12 @@
 import Link from "next/link";
 import { BarChart3 } from "lucide-react";
-import { getMyAttempts, getTests } from "@/lib/queries";
-import { getUser } from "@/lib/supabase/server";
+import { getMyAttempts, getTests, getTestGroups } from "@/lib/queries";
+import { getUser, supabaseServer } from "@/lib/supabase/server";
+import type { Test } from "@/lib/types";
 import { PageHero } from "@/components/PageHero";
 import { ScoreChart } from "@/components/charts/ScoreChart";
+import { isToeicListeningReading, getTestPartLabel } from "@/lib/toeic";
+import { getStructuredExamScore, isCorrectAnswer } from "@/lib/test-answers";
 import { formatDate, formatDuration } from "@/lib/utils";
 
 export const metadata = { title: "Tiến độ luyện đề" };
@@ -20,8 +23,19 @@ export default async function Page() {
   }
   const [attempts, tests] = await Promise.all([getMyAttempts(), getTests()]);
   const testName = new Map(tests.map((t) => [t.id, t]));
+  const missing = [...new Set(attempts.filter(a => a.sw_revision_id && !testName.has(a.test_id)).map(a => a.test_id))];
+  if (missing.length) {
+    const sb = await supabaseServer();
+    const { data } = await sb.from("tests").select("*").in("id", missing);
+    for (const t of (data ?? []) as Test[]) testName.set(t.id, t);
+  }
   const submitted = attempts.filter((a) => a.status === "submitted");
-  const full = submitted.filter((a) => a.total_score !== null).reverse();
+  const structuredIds = [...new Set(submitted.filter(a => {
+    const t = testName.get(a.test_id);
+    return t && !a.sw_revision_id && !isToeicListeningReading(t);
+  }).map(a => a.test_id))];
+  const structuredQuestions = new Map(await Promise.all(structuredIds.map(async id => [id, (await getTestGroups(id)).flatMap(g => g.questions)] as const)));
+  const full = submitted.filter((a) => !a.sw_revision_id && a.total_score !== null).reverse();
   const best = full.length ? Math.max(...full.map((a) => a.total_score!)) : null;
   const avg = full.length ? Math.round(full.reduce((s, a) => s + a.total_score!, 0) / full.length) : null;
 
@@ -50,20 +64,23 @@ export default async function Page() {
           <tbody>
             {attempts.map((a) => {
               const t = testName.get(a.test_id);
+              const qs = a.status === "submitted" ? structuredQuestions.get(a.test_id)?.filter(q => a.parts.includes(q.part)) : undefined;
+              const score = t && qs?.length ? getStructuredExamScore(t, qs, a.answers) : null;
+              const correct = qs?.length ? qs.filter(q => isCorrectAnswer(q, a.answers[q.id])).length : a.correct_listening + a.correct_reading;
               return (
                 <tr key={a.id} className="border-t border-ui-divider">
                   <td className="py-2">{formatDate(a.started_at)}</td>
                   <td className="font-semibold">{t?.title}</td>
                   <td>{a.mode === "exam" ? "Thi thử" : "Luyện tập"}</td>
-                  <td>{a.parts.length === 7 ? "Full" : a.parts.join(", ")}</td>
-                  <td>{a.status === "submitted" ? `${a.correct_listening + a.correct_reading}` : <span className="text-ui-amber-text">Đang làm</span>}</td>
-                  <td className="font-bold text-ui-brand-text">{a.total_score ?? "–"}</td>
+                  <td>{a.sw_revision_id ? "Speaking & Writing" : t && !isToeicListeningReading(t) ? a.parts.map((part) => getTestPartLabel(t, part)).join(", ") : a.parts.length === 7 ? "Full" : a.parts.join(", ")}</td>
+                  <td>{a.status === "submitted" ? a.sw_revision_id ? "Đã nộp" : `${correct}${qs?.length ? `/${qs.length}` : ""}` : <span className="text-ui-amber-text">Đang làm</span>}</td>
+                  <td className="font-bold text-ui-brand-text">{a.sw_revision_id ? "Tự đánh giá" : score ? <span title={score.caveat}>{score.value}<span className="block text-xs font-normal text-ui-muted">{score.label}</span></span> : a.total_score ?? "–"}</td>
                   <td>{formatDuration(a.time_spent_seconds)}</td>
                   <td>
                     {t && (a.status === "submitted" ? (
                       <Link className="text-ui-brand-text hover:underline" href={`/luyen-de-toeic/${t.slug}?mode=${a.mode}&parts=${a.parts.join(",")}&review=${a.id}`}>Xem lại</Link>
                     ) : (
-                      <Link className="text-ui-brand-text hover:underline" href={`/luyen-de-toeic/${t.slug}?mode=${a.mode}&parts=${a.parts.join(",")}`}>Làm tiếp</Link>
+                      <Link className="text-ui-brand-text hover:underline" href={`/luyen-de-toeic/${t.slug}?mode=${a.mode}&parts=${a.parts.join(",")}&resume=${a.id}`}>Làm tiếp</Link>
                     ))}
                   </td>
                 </tr>
