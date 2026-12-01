@@ -2,7 +2,15 @@
 /.agents
 /.codex
 /.hallmark
-/content
+# content/ is excluded except the SW files src/lib/sw-catalog.ts imports at build time
+/content/*
+!/content/speaking
+!/content/writing
+!/content/tests
+/content/tests/*
+!/content/tests/_specs
+/content/tests/_specs/*
+!/content/tests/_specs/qe-sw-*.manifest.json
 /docs
 /supabase
 /scripts
