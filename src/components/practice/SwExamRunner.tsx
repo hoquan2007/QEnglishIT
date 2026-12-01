@@ -333,7 +333,8 @@ export function SwExamRunner({ exam, native }: { exam: SwExam; native?: NativeSe
     {!attempt && <section className="card space-y-4 p-6">
       <h2 className="text-xl font-bold">11 câu Speaking · 8 câu Writing</h2>
       <p>Speaking tối đa 20 phút, Writing 60 phút. Đồng hồ tiếp tục khi tải lại hoặc rời trang. Cho phép microphone trước khi bắt đầu. Chỉ dùng một tab cho mỗi lượt thi.</p>
-      {(!native || native.canStart) && <button className="btn btn-primary" disabled={!ready || busy} onClick={() => void openAttempt()}>Bắt đầu lượt mới</button>}
+      {(!native || native.canStart) && <button className="btn btn-primary" disabled={!ready || busy} onClick={() => void openAttempt()}>{busy ? "Đang chờ quyền microphone…" : "Bắt đầu lượt mới"}</button>}
+      {busy && <p role="status" className="text-sm text-ui-muted">Nếu trình duyệt hỏi quyền dùng microphone, hãy bấm Cho phép (Allow) để bắt đầu.</p>}
       {history.map(item => <div key={item.id} className="flex items-center justify-between gap-3 border-t pt-3">
         <span>{new Date(item.createdAt).toLocaleString("vi-VN")} · {timeline[item.phase] ? "Đang làm" : "Đã kết thúc"}</span>
         <button className="btn" disabled={busy} onClick={() => void openAttempt(item)}>{timeline[item.phase] ? "Tiếp tục" : "Xem bài"}</button>

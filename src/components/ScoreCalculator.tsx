@@ -16,7 +16,7 @@ export function ScoreCalculator() {
         {([["Listening", l, setL, sl], ["Reading", r, setR, sr]] as const).map(([name, v, set, s]) => (
           <label key={name} className="block">
             <div className="flex justify-between text-sm"><span>{name}: <b>{v}</b>/100 câu đúng</span><b className="text-ui-brand-text">{s}/495</b></div>
-            <input type="range" min={0} max={100} value={v} onChange={(e) => set(Number(e.target.value))} className="w-full accent-cyan-500" />
+            <input type="range" min={0} max={100} value={v} onChange={(e) => set(Number(e.target.value))} className="w-full accent-cyan-600" />
           </label>
         ))}
       </div>

@@ -25,7 +25,7 @@ export function ProfileForm({ email, profile, referralLink }: { email: string; p
         <label className="block"><span className="mb-1 block text-sm font-medium">Tên hiển thị</span><input className="input" value={p.display_name} onChange={(e) => setP({ ...p, display_name: e.target.value })} /></label>
         <label className="block">
           <span className="mb-1 block text-sm font-medium">Mục tiêu điểm TOEIC: <b className="text-ui-brand-text">{p.target_score}</b></span>
-          <input type="range" min={300} max={990} step={5} value={p.target_score} onChange={(e) => setP({ ...p, target_score: Number(e.target.value) })} className="w-full accent-cyan-500" />
+          <input type="range" min={300} max={990} step={5} value={p.target_score} onChange={(e) => setP({ ...p, target_score: Number(e.target.value) })} className="w-full accent-cyan-600" />
         </label>
         <label className="block"><span className="mb-1 block text-sm font-medium">Ảnh đại diện (URL)</span><input className="input" value={p.avatar_url} onChange={(e) => setP({ ...p, avatar_url: e.target.value })} placeholder="https://..." /></label>
         <div className="flex items-center gap-3">
