@@ -391,7 +391,9 @@ body {
 
 /* ShinyText — a light sweep across text */
 .shiny-text {
-  background: linear-gradient(110deg, currentColor 40%, rgb(255 255 255 / 0.95) 50%, currentColor 60%);
+  /* White shine vanished into the pale chip in light mode; use a brand tint there. */
+  --shine: var(--color-brand-400);
+  background: linear-gradient(110deg, currentColor 40%, var(--shine) 50%, currentColor 60%);
   background-size: 200% 100%;
   -webkit-background-clip: text;
   background-clip: text;
@@ -434,6 +436,7 @@ body {
 @keyframes qe-skeleton { to { transform: translateX(100%); } }
 
 /* Dark-specific treatments for the landing hero, study surfaces and rich text. */
+:root[data-theme="dark"] .shiny-text { --shine: rgb(255 255 255 / 0.95); }
 :root[data-theme="dark"] .hero-bg {
   background: radial-gradient(1100px 480px at 10% -10%, rgb(6 182 212 / 0.14), transparent 65%),
     radial-gradient(800px 420px at 100% 0%, rgb(249 115 22 / 0.08), transparent 65%),
