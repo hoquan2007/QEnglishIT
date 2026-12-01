@@ -14,7 +14,8 @@
     "content:qa": "node --env-file-if-exists=.env.local scripts/qa/report.mjs",
     "content:test": "node --test scripts/validate/*.test.mjs scripts/qa/*.test.mjs scripts/audio/*.test.mjs scripts/bank-tests.test.mjs",
     "vocab:build": "node scripts/vocab/build-wordlist.mjs",
-    "vocab:ipa": "node scripts/vocab/enrich-ipa.mjs"
+    "vocab:ipa": "node scripts/vocab/enrich-ipa.mjs",
+    "media:sw": "node --env-file-if-exists=.env.local scripts/audio/upload-sw-media.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.7.0",
