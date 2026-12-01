@@ -1,6 +1,19 @@
 # Tiến độ clone — QEnglishIT
 
-Cập nhật: 30/11/2026 (đã rà soát bằng subagent Sonnet và seed Supabase)
+Cập nhật: 01/12/2026 (seed 10 bộ SW nháp lên production)
+
+## Seed 10 bộ TOEIC SW nháp lên production, ngày 01/12/2026
+
+- qe-sw-001..010 được nạp bằng `seed_sw_draft` qua Supabase MCP, mỗi bộ dùng một file SQL `content/_reports/sw-native-draft-seed-20261201-qe-sw-NNN.sql`.
+- Kết quả kiểm tra:
+  - Có 10 đề `toeic_sw`, tất cả `is_published=false`.
+  - `revision` và `manifest_sha256` khớp với `content/tests/_specs/qe-sw-*.manifest.json`; DB tự kiểm tra hai giá trị này bằng SHA-256.
+  - Evidence review khớp file: đối chiếu số lượng và md5 của các chuỗi lá. Riêng qe-sw-004 thiếu `findings` của `w08` do chép tay, đã bổ sung bằng một lệnh UPDATE có phạm vi hẹp.
+  - Số đề ngoài SW không đổi.
+  - Anon không thấy đề, task hay revision SW.
+  - SW tests 14/14 đạt.
+- Review: độc lập `pass` / `pass_with_notes`, admin vẫn `pending`.
+- Để xuất bản còn cần: media gắn với revision (ảnh `.webp`, audio Q5–11 `.mp3`) và admin duyệt.
 
 ## Migration 0006 đã áp dụng lên production, ngày 30/11/2026
 
