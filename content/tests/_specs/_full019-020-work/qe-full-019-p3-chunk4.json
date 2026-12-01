@@ -1,0 +1,93 @@
+[
+  {
+    "en": "W: Good afternoon. I'd like to rent a folding table for a book sale on Saturday.\nM: We have three sizes available. How much space do you have?\nW: Our stall is only two metres wide. I need the widest table that still leaves at least half a metre for me to get past it.\nM: Certainly. All our tables are sixty centimetres deep. The rental price includes collection on Friday and return on Monday.\nW: Great, I'll reserve the suitable one.",
+    "vi": "W: Chào buổi chiều. Tôi muốn thuê bàn gấp cho buổi bán sách thứ Bảy.\nM: Có ba kích thước. Quý khách có bao nhiêu không gian?\nW: Quầy chỉ rộng hai mét. Tôi cần bàn rộng nhất mà vẫn chừa ít nhất nửa mét để đi qua.\nM: Được. Tất cả bàn sâu sáu mươi cm. Giá thuê gồm nhận thứ Sáu và trả thứ Hai.\nW: Tuyệt, tôi sẽ đặt bàn phù hợp.",
+    "items": [
+      {
+        "stem": [
+          "What is the woman organizing?",
+          "Người phụ nữ tổ chức gì?"
+        ],
+        "opts": [
+          [
+            "A book sale",
+            "Buổi bán sách"
+          ],
+          [
+            "A furniture exhibition",
+            "Triển lãm nội thất"
+          ],
+          [
+            "A training workshop",
+            "Hội thảo đào tạo"
+          ],
+          [
+            "A dinner reception",
+            "Tiệc tối"
+          ]
+        ],
+        "ex": "Cô cần bàn cho buổi bán sách.",
+        "tag": "detail",
+        "eng": "She needs the table for a book sale."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which table should the woman reserve?",
+          "Xem bảng. Cô nên đặt bàn nào?"
+        ],
+        "opts": [
+          [
+            "Model T2",
+            "Mẫu T2"
+          ],
+          [
+            "Model T1",
+            "Mẫu T1"
+          ],
+          [
+            "Model T3",
+            "Mẫu T3"
+          ],
+          [
+            "Either T2 or T3",
+            "T2 hoặc T3"
+          ]
+        ],
+        "ex": "Chiều rộng tối đa 1,5 m; T2 rộng nhất phù hợp.",
+        "tag": "graphic",
+        "eng": "The maximum width is 1.5 m; T2 is the widest suitable table."
+      },
+      {
+        "stem": [
+          "When must the table be returned?",
+          "Bàn phải trả khi nào?"
+        ],
+        "opts": [
+          [
+            "On Monday",
+            "Thứ Hai"
+          ],
+          [
+            "On Friday",
+            "Thứ Sáu"
+          ],
+          [
+            "On Saturday",
+            "Thứ Bảy"
+          ],
+          [
+            "On Sunday",
+            "Chủ nhật"
+          ]
+        ],
+        "ex": "Gói thuê gồm trả vào thứ Hai.",
+        "tag": "detail",
+        "eng": "The rental includes Monday return."
+      }
+    ],
+    "graphic": [
+      "| Model | Width | Rental |\n|---|---:|---:|\n| T1 | 1.2 m | $18 |\n| T2 | 1.5 m | $24 |\n| T3 | 1.8 m | $30 |",
+      "| Mẫu | Chiều rộng | Giá thuê |\n|---|---:|---:|\n| T1 | 1,2 m | $18 |\n| T2 | 1,5 m | $24 |\n| T3 | 1,8 m | $30 |"
+    ]
+  }
+]

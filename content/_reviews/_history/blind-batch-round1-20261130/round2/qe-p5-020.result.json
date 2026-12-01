@@ -1,0 +1,27 @@
+{
+  "slug": "qe-p5-020",
+  "revision": "8289152153ec7f216e367b54c6d696ffda6c8463c3781a4da99c2c099b3e129d",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 40,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 28,
+      "reviewer_answer": "C",
+      "author_answer": "A"
+    },
+    {
+      "number": 32,
+      "reviewer_answer": "D",
+      "author_answer": "C"
+    }
+  ],
+  "reviewer_notes": "28: no option grammatical with singular 'member' (best: C the others)",
+  "admin_sample": [
+    1,
+    16
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

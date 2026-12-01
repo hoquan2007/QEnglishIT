@@ -1,0 +1,75 @@
+{
+  "slug": "qe-mini-reading-009",
+  "revision": "d0ba7846fe13361c403156215282e674b846ce231e39da3292d271c218d68f8e",
+  "exam_type": "toeic_mini",
+  "source": "original",
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 14,
+    "3": 15,
+    "4": 15,
+    "5": 24,
+    "6": 12,
+    "7": 14
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 12,
+      "B": 13,
+      "C": 14,
+      "D": 11
+    },
+    "reading": {
+      "A": 15,
+      "B": 14,
+      "C": 11,
+      "D": 10
+    }
+  },
+  "photo_scenes": 6,
+  "graphic_linked_questions": 2,
+  "planned_accents": {
+    "en-US": 36,
+    "en-GB": 24,
+    "en-AU": 20,
+    "en-CA": 20
+  },
+  "content_path": "content/tests/toeic_mini/qe-mini-reading-009.json",
+  "spec": "content/tests/_specs/qe-mini-reading-009.json",
+  "blind_pack": "content/_reviews/qe-mini-reading-009.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Bilingual transcripts, photo scene prompts and graphic data; rendered media pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 15770,
+    "other_files_scanned": 491,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore and raw paths; question objects with options, question_text and correct_answer"
+  },
+  "sha256": {
+    "content/tests/toeic_mini/qe-mini-reading-009.json": "0625cfe63eac29f3fd7b50c095f918d3e3c713182ba8f669e31a8d130008f422",
+    "content/tests/_specs/qe-mini-reading-009.json": "f6faf19ca6588302a36ba37f552d3efefe437c24cb5e5360417eda3a86085bbc",
+    "content/_reviews/qe-mini-reading-009.blind.json": "5bbdf75764fa10d6a5344e1dcc06e883403185ac8ae3db2b3aa015f93118c9ce"
+  },
+  "revision_changes": {
+    "previous_revision": "9527650959bef1ab62ce0bf268cbbee366b3a11449bb3020ba63b1124d67240b",
+    "questions": [
+      58,
+      69,
+      20,
+      93
+    ],
+    "note": "Reviewer referred to Q19 for opened jars; active pack locates jars at Q20. Q19 left intact."
+  }
+}

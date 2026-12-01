@@ -1,0 +1,257 @@
+{
+  "batch": "core-053",
+  "status": "author_corrected_pending_independent_review",
+  "human_reviewed": false,
+  "independently_reviewed": false,
+  "review_report_sha256": "270be1746c5b454f5cdcaa7ad50ed42cd94c6cf8fa475536121a14af5ca46c0e",
+  "archive": "content/_reports/core053-second-editorial-original-revision",
+  "artifacts": {
+    "scripts/vocab/curated/core-053.json": {
+      "previous_sha256": "3b8f027f75cbd5ae8decc2b2d7cd8dec793b7328d6c66203fded772561637448",
+      "current_sha256": "2ba2231d8d2b3857f8d1ecf51521ee7aa5643b78447af594d72149d51420eb03"
+    },
+    "content/vocab/words/words-core-053.json": {
+      "previous_sha256": "f98e9df925552c7f7c411f4af12c1b7db05e3228b73cacb077e5031c402af3c4",
+      "current_sha256": "0d9fa025dc341d33119c619790d0a4450d6dbbe26f027908410b78edf63d47e7"
+    },
+    "scripts/vocab/core-053-evidence.json": {
+      "previous_sha256": "a774584658f503b4d3401d11425c4f06d76435d2d7c2324e2e5dae4ae64f3321",
+      "current_sha256": "5270152bfc0cb3eeb7e1906e5b96197bf4e112c72ded7ff212b0750b41a71be0"
+    }
+  },
+  "findings": [
+    {
+      "finding_id": "C053-RR-001",
+      "lemma": "smack",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The loose shutter would smack loudly whenever the wind gusted.",
+              "vi": "Cánh chớp lỏng phát ra tiếng đập mạnh mỗi khi gió thổi giật."
+            },
+            {
+              "en": "Please don't smack the desk during the recording.",
+              "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm."
+            }
+          ],
+          "after": [
+            {
+              "en": "The loose shutter would smack loudly whenever the wind gusted.",
+              "vi": "Cánh cửa chớp bị lỏng phát ra tiếng đập mạnh mỗi khi gió thổi giật."
+            },
+            {
+              "en": "Please don't smack the desk during the recording.",
+              "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm."
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "đánh, vỗ mạnh",
+          "after": "đánh, vỗ mạnh; phát ra tiếng đập hoặc vỗ mạnh"
+        }
+      }
+    },
+    {
+      "finding_id": "C053-RR-004",
+      "lemma": "ecstasy",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The crowd erupted in ecstasy when the team won.",
+              "vi": "Đám đông bùng lên trong niềm hân hoan khi đội chiến thắng."
+            },
+            {
+              "en": "She was in ecstasy after hearing the good news.",
+              "vi": "Cô vui sướng tột độ sau khi nghe tin tốt."
+            }
+          ],
+          "after": [
+            {
+              "en": "The crowd erupted in ecstasy when the team won.",
+              "vi": "Đám đông vỡ òa trong niềm hân hoan khi đội giành chiến thắng."
+            },
+            {
+              "en": "She was in ecstasy after hearing the good news.",
+              "vi": "Cô vui sướng tột độ sau khi nghe tin tốt."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "finding_id": "C053-RR-003",
+      "lemma": "inter",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "definition_en": {
+          "before": "To bury a dead person in a grave.",
+          "after": "To bury a dead person or their remains, typically in a grave or burial place."
+        }
+      }
+    },
+    {
+      "finding_id": "C053-019",
+      "lemma": "armful",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "She arrived with an armful of fresh flowers.",
+              "vi": "Cô đến với một bó hoa tươi ôm đầy tay."
+            },
+            {
+              "en": "The volunteer carried an armful of blankets upstairs.",
+              "vi": "Tình nguyện viên ôm đầy tay chăn mang lên tầng."
+            }
+          ],
+          "after": [
+            {
+              "en": "She arrived with an armful of fresh flowers.",
+              "vi": "Cô đến, trên tay ôm một bó hoa tươi lớn."
+            },
+            {
+              "en": "The volunteer carried an armful of blankets upstairs.",
+              "vi": "Tình nguyện viên ôm một chồng chăn lớn mang lên tầng trên."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "an armful of books",
+              "vi": "một chồng sách ôm đầy tay"
+            }
+          ],
+          "after": [
+            {
+              "en": "an armful of books",
+              "vi": "một chồng sách đủ ôm trong tay"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "finding_id": "C053-021",
+      "lemma": "midland",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The survey compared coastal villages with towns in the midland region.",
+              "vi": "Khảo sát so sánh các làng ven biển với thị trấn ở vùng nội địa trung tâm."
+            },
+            {
+              "en": "Several ancient trade routes crossed the midland region.",
+              "vi": "Một số tuyến thương mại cổ đi qua vùng nội địa trung tâm."
+            }
+          ],
+          "after": [
+            {
+              "en": "Farmers in the midlands faced a longer drought than those near the coast.",
+              "vi": "Nông dân ở các vùng nội địa trung tâm chịu hạn hán lâu hơn những người sống gần bờ biển."
+            },
+            {
+              "en": "The railway brought goods from the ports to the midlands.",
+              "vi": "Tuyến đường sắt vận chuyển hàng hóa từ các cảng đến các vùng nội địa trung tâm."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "the midland region",
+              "vi": "vùng nội địa trung tâm"
+            }
+          ],
+          "after": [
+            {
+              "en": "in the midlands",
+              "vi": "ở các vùng nội địa trung tâm"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "finding_id": "C053-RR-005",
+      "lemma": "mover",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "professional mover",
+              "vi": "người chuyển đồ chuyên nghiệp"
+            }
+          ],
+          "after": [
+            {
+              "en": "professional mover",
+              "vi": "nhân viên chuyển nhà chuyên nghiệp"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "finding_id": "C053-052",
+      "lemma": "ecologically",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The wetland is ecologically important for migrating birds.",
+              "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư."
+            },
+            {
+              "en": "The architect chose materials that are ecologically responsible.",
+              "vi": "Kiến trúc sư chọn vật liệu có trách nhiệm với hệ sinh thái."
+            }
+          ],
+          "after": [
+            {
+              "en": "The wetland is ecologically important for migrating birds.",
+              "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư."
+            },
+            {
+              "en": "The architect chose materials that are ecologically responsible.",
+              "vi": "Kiến trúc sư chọn các vật liệu giúp giảm tác động đến hệ sinh thái."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "finding_id": "C053-RR-002",
+      "lemma": "bombard",
+      "disposition": "author_corrected_pending_independent_review",
+      "changes": {
+        "meaning_vi": {
+          "before": "dồn dập gửi câu hỏi hoặc thông tin",
+          "after": "dồn dập đặt câu hỏi, gửi tin nhắn hoặc đưa ra yêu cầu cho ai đó"
+        }
+      }
+    }
+  ],
+  "checks": {
+    "compiler_check": "pass",
+    "strict_validator": "pass",
+    "headwords": 150,
+    "unique_en_examples": 300,
+    "unique_vi_examples": 300,
+    "local_compiled_example_overlap": 0,
+    "identity_order_and_source_fields_preserved": true,
+    "raw_source_and_ipa_batch_hashes_verified": true,
+    "permanent_archived_receipts_verified": 15,
+    "evidence_entries_unchanged": true
+  },
+  "source_note": "Midland retains noun POS and pinned interior-region sense; plural midlands explicitly used as noun. All eight edits are author corrections; independent editorial review is pending."
+}

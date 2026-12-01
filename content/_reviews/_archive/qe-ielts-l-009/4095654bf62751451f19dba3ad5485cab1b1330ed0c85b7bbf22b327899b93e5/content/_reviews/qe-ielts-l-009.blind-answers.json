@@ -1,0 +1,133 @@
+{
+  "slug": "qe-ielts-l-009",
+  "revision": "4095654bf62751451f19dba3ad5485cab1b1330ed0c85b7bbf22b327899b93e5",
+  "blind_sha256": "e86ccf30b92f1470d4910578f263e87659221010298404de54c6b2400caba48a",
+  "notes": [
+    {
+      "question": 2,
+      "severity": "variant",
+      "answer": "16",
+      "finding": "The amended booking is the sixteenth of August. The stem already supplies August; 16, 16th, sixteenth, 16th of and sixteenth of are defensible forms. A complete date duplicates the printed month."
+    },
+    {
+      "question": 3,
+      "severity": "variant",
+      "answer": "10:30",
+      "finding": "Half past ten in the morning. Allow 10.30, 10:30 am, 10.30 am, 10:30 a.m., 10.30 a.m. and half past 10. The fully written 'half past ten' exceeds the two-word limit."
+    },
+    {
+      "question": 27,
+      "severity": "variant",
+      "answer": "recording",
+      "finding": "'a recording' is directly supported and within the word limit."
+    },
+    {
+      "question": 28,
+      "severity": "variant",
+      "answer": "answer booklet",
+      "finding": "'booklet' is also unambiguous in context."
+    },
+    {
+      "question": 29,
+      "severity": "variant",
+      "answer": "random code",
+      "finding": "'code' and 'a code' identify the same assigned identifier, although less specific."
+    },
+    {
+      "question": 31,
+      "severity": "variant",
+      "answer": "water vapour",
+      "finding": "Accept standard US spelling 'water vapor'; 'vapour' or 'vapor' also describes the stated physical form."
+    },
+    {
+      "question": 39,
+      "severity": "variant",
+      "answer": "damp hessian",
+      "finding": "'hessian' names the material, but omitting damp loses the stated moisture condition; full phrase preferred."
+    }
+  ],
+  "verdict": "PASS — independently solved all 40; no material ambiguity; suggested format and short-answer variants require rubric comparison by the grading owner.",
+  "answers": {
+    "1": "Fenwick",
+    "2": "16",
+    "3": "10:30",
+    "4": "front box",
+    "5": "60",
+    "6": "42",
+    "7": "Birch",
+    "8": "passport",
+    "9": "straps",
+    "10": "handlebar",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "C",
+    "17": "E",
+    "18": "F",
+    "19": "D",
+    "20": "A",
+    "21": "A",
+    "22": "B",
+    "23": "C",
+    "24": "A",
+    "25": "B",
+    "26": "test sheet",
+    "27": "recording",
+    "28": "answer booklet",
+    "29": "random code",
+    "30": "feedback form",
+    "31": "water vapour",
+    "32": "salts",
+    "33": "sacrificial layer",
+    "34": "protected joint",
+    "35": "grain size",
+    "36": "suction",
+    "37": "layers",
+    "38": "carbon dioxide",
+    "39": "damp hessian",
+    "40": "maintenance log"
+  },
+  "proposed_accepted_variants": {
+    "2": [
+      "16th",
+      "sixteenth",
+      "16th of",
+      "sixteenth of"
+    ],
+    "3": [
+      "10.30",
+      "10:30 am",
+      "10.30 am",
+      "10:30 a.m.",
+      "10.30 a.m.",
+      "10:30am",
+      "10.30am",
+      "half past 10"
+    ],
+    "5": [
+      "sixty"
+    ],
+    "6": [
+      "forty-two"
+    ],
+    "27": [
+      "a recording"
+    ],
+    "28": [
+      "booklet"
+    ],
+    "29": [
+      "code",
+      "a code"
+    ],
+    "31": [
+      "water vapor",
+      "vapour",
+      "vapor"
+    ]
+  },
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Blind pack only. Author keys and actual accepted-answer rubric were not accessed; suggested variants are not confirmed against the rubric. Actual audio was not available."
+}

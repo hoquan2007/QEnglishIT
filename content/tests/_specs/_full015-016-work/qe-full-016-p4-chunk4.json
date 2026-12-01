@@ -1,0 +1,176 @@
+[
+  {
+    "en": "N: You have reached the Carrick Dental Equipment service line. Our showroom will remain closed on Friday while the display units are rearranged for next week's demonstration. Telephone support will be available throughout the day, but engineers will be unable to access spare parts stored in the showroom. If you require an urgent replacement part, please place your order by three on Thursday. Any orders received after that time will be dispatched on Monday. Existing appointments for engineers to visit customer premises will proceed as scheduled.",
+    "vi": "N: Bạn đã gọi đường dây dịch vụ Carrick Dental Equipment. Phòng trưng bày đóng cửa thứ Sáu để sắp xếp lại thiết bị cho buổi trình diễn tuần tới. Hỗ trợ điện thoại vẫn có cả ngày, nhưng kỹ sư không thể lấy phụ tùng lưu trong phòng trưng bày. Nếu cần linh kiện thay thế gấp, hãy đặt trước ba giờ thứ Năm. Đơn nhận sau đó được gửi thứ Hai. Lịch hẹn kỹ sư đến cơ sở khách vẫn diễn ra như dự kiến.",
+    "items": [
+      {
+        "stem": [
+          "Why will the showroom be closed?",
+          "Vì sao phòng trưng bày đóng cửa?"
+        ],
+        "opts": [
+          [
+            "Equipment is being rearranged for an event.",
+            "Thiết bị đang được sắp xếp lại cho sự kiện."
+          ],
+          [
+            "Engineers are attending an external course.",
+            "Kỹ sư tham dự khóa học bên ngoài."
+          ],
+          [
+            "The showroom is moving to another location.",
+            "Phòng trưng bày chuyển địa điểm."
+          ],
+          [
+            "New telephone lines are being installed.",
+            "Đường dây điện thoại mới đang được lắp."
+          ]
+        ],
+        "ex": "Đóng cửa để chuẩn bị buổi trình diễn tuần tới.",
+        "tag": "detail",
+        "eng": "The closure allows preparations for next week's demonstration."
+      },
+      {
+        "stem": [
+          "What restriction will apply on Friday?",
+          "Hạn chế nào áp dụng thứ Sáu?"
+        ],
+        "opts": [
+          [
+            "Access to stored replacement components",
+            "Tiếp cận linh kiện thay thế trong kho"
+          ],
+          [
+            "Telephone consultations",
+            "Tư vấn qua điện thoại"
+          ],
+          [
+            "Previously arranged site visits",
+            "Chuyến thăm tại chỗ đã sắp xếp"
+          ],
+          [
+            "Requests for future demonstrations",
+            "Yêu cầu trình diễn trong tương lai"
+          ]
+        ],
+        "ex": "Kỹ sư không thể lấy phụ tùng lưu tại phòng trưng bày.",
+        "tag": "detail",
+        "eng": "Engineers cannot retrieve parts kept in the showroom."
+      },
+      {
+        "stem": [
+          "What is indicated about scheduled engineer visits?",
+          "Lịch kỹ sư đến thăm được nêu thế nào?"
+        ],
+        "opts": [
+          [
+            "They will take place without a change.",
+            "Chúng diễn ra không thay đổi."
+          ],
+          [
+            "They will be moved to Monday.",
+            "Chúng chuyển sang thứ Hai."
+          ],
+          [
+            "They must be confirmed by Thursday.",
+            "Chúng phải xác nhận trước thứ Năm."
+          ],
+          [
+            "They will be conducted by telephone.",
+            "Chúng diễn ra qua điện thoại."
+          ]
+        ],
+        "ex": "Lịch hẹn tại cơ sở khách vẫn giữ nguyên.",
+        "tag": "detail",
+        "eng": "Existing customer-site appointments remain scheduled."
+      }
+    ]
+  },
+  {
+    "en": "N: At the annual staff awards, we will recognize improvements proposed by employees that have produced measurable results during the previous twelve months. Projects submitted last year but implemented only recently may be nominated again, as long as they have not received an award before. Nominations should include a short statement from a department manager confirming the impact of the proposal. The selection panel has asked for specific evidence rather than general comments about an employee's performance. We will accept nominations until the eighteenth.",
+    "vi": "N: Tại lễ trao giải nhân viên hằng năm, chúng ta ghi nhận cải tiến do nhân viên đề xuất đã tạo kết quả đo được trong mười hai tháng qua. Dự án nộp năm ngoái nhưng mới triển khai gần đây có thể được đề cử lại miễn là chưa từng nhận giải. Đề cử nên kèm xác nhận ngắn từ trưởng phòng về tác động đề xuất. Hội đồng lựa chọn yêu cầu bằng chứng cụ thể thay vì nhận xét chung về hiệu suất nhân viên. Chúng tôi nhận đề cử đến ngày mười tám.",
+    "items": [
+      {
+        "stem": [
+          "What is the main criterion for the awards?",
+          "Tiêu chí chính của giải thưởng là gì?"
+        ],
+        "opts": [
+          [
+            "A demonstrated benefit from an employee proposal",
+            "Lợi ích được chứng minh từ đề xuất nhân viên"
+          ],
+          [
+            "The number of years an employee has worked",
+            "Số năm nhân viên làm việc"
+          ],
+          [
+            "The total number of suggestions submitted",
+            "Tổng số đề xuất được nộp"
+          ],
+          [
+            "An employee's attendance record",
+            "Hồ sơ chuyên cần nhân viên"
+          ]
+        ],
+        "ex": "Giải ghi nhận kết quả đo được từ cải tiến đề xuất.",
+        "tag": "detail",
+        "eng": "The awards recognize measurable results of proposed improvements."
+      },
+      {
+        "stem": [
+          "Which projects may be nominated again?",
+          "Dự án nào có thể được đề cử lại?"
+        ],
+        "opts": [
+          [
+            "Those submitted previously but only recently implemented and never awarded",
+            "Dự án nộp trước đây nhưng mới triển khai và chưa nhận giải"
+          ],
+          [
+            "Those that received awards in another department",
+            "Dự án đã nhận giải ở phòng khác"
+          ],
+          [
+            "Those that will be implemented next year",
+            "Dự án sẽ triển khai năm tới"
+          ],
+          [
+            "Those that were rejected because costs were too high",
+            "Dự án bị từ chối do chi phí quá cao"
+          ]
+        ],
+        "ex": "Người nói cho phép dự án nộp trước, mới triển khai và chưa nhận giải.",
+        "tag": "detail",
+        "eng": "The speaker explicitly permits recent implementations previously submitted without an award."
+      },
+      {
+        "stem": [
+          "What does the panel prefer to receive?",
+          "Hội đồng muốn nhận gì?"
+        ],
+        "opts": [
+          [
+            "Concrete information supporting the claimed impact",
+            "Thông tin cụ thể chứng minh tác động"
+          ],
+          [
+            "Letters from several outside customers",
+            "Thư từ vài khách bên ngoài"
+          ],
+          [
+            "A list of employees' job responsibilities",
+            "Danh sách trách nhiệm công việc nhân viên"
+          ],
+          [
+            "Descriptions of future career plans",
+            "Mô tả kế hoạch nghề nghiệp tương lai"
+          ]
+        ],
+        "ex": "Yêu cầu bằng chứng cụ thể thay vì nhận xét hiệu suất chung.",
+        "tag": "inference",
+        "eng": "Specific evidence is requested rather than general performance comments."
+      }
+    ]
+  }
+]

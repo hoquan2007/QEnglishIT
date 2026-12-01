@@ -1,0 +1,309 @@
+{
+  "batch": "s1-gap-016-ranked",
+  "status": "authored_pending_review",
+  "inputs": {
+    "catalog_sha256": "6fde540df5cd23feaa42552570f1719bb479b622f82de16c00b3d6637d5659e6",
+    "cached_db_snapshot_sha256": "dc3cee076f8a77fcc9ce0dfc2c412d05e18b8a92c061d3a6cb5b969363cb6749",
+    "wordfreq_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+    "cefrj_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a"
+  },
+  "rank_policy": "Plandataenglish.md §6.1. CEFR-J takes precedence; no normalized CEFR-J spelling matches. Exact wordfreq token ranks produce estimated CEFR labels.",
+  "evidence_origin": "content/_reports/s1-gap-016-rank-audit/evidence.json",
+  "evidence_origin_sha256": "62c85b1dcba2fa0878b8f35787fd22bc0e764283568a5cf151377c160d65b93e",
+  "collision_scope": [
+    "canonical catalog and spelling variants",
+    "expanded vocabulary",
+    "legacy vocabulary",
+    "curated rows",
+    "collection references",
+    "historical database snapshot (2026-11-26)"
+  ],
+  "normalized_collisions": [],
+  "live_query": false,
+  "database_writes": 0,
+  "headwords_updated": false,
+  "review_status": "Human review pending. Audio has not been generated.",
+  "compiled": {
+    "path": "content/vocab/words/words-s1-gap-016-ranked.json",
+    "sha256": "9d87bd32d338b401d1d6bafee2ee483255975cc818fdbcb5731d7dcbe8c25050",
+    "levels": {
+      "A2": 2,
+      "B1": 1,
+      "B2": 3
+    },
+    "words": 6,
+    "original_bilingual_examples": 12
+  },
+  "entries": [
+    {
+      "lemma": "wow",
+      "pos": "interj",
+      "rank": 1190,
+      "cefr": "A2",
+      "cefrj_exact_rows": [],
+      "cefr_source_attested": false,
+      "reviewed": false,
+      "rank_token": "wow",
+      "rank_source_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "sense_reference": {
+        "source": "Wiktionary contributors",
+        "url": "https://en.wiktionary.org/w/index.php?title=wow&oldid=95576806",
+        "license": "CC BY-SA 4.0",
+        "revision": 95576806,
+        "sense_summary": "expression of surprise or admiration",
+        "capture": "English POS and sense read on web; revision footer observed; full wikitext not archived"
+      },
+      "ipa": {
+        "us": {
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "dialect_scope": "us",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_line": 124050,
+          "source_line_sha256": "8f74dca1e74187c4d31827229432bf30a6030a9eff6a3ad25d4551791c6e3661",
+          "source_transcription": "/ˈwaʊ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "dialect_scope": "uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_line": 64641,
+          "source_line_sha256": "7fc765650dfd18d3f8938ff9c17fd9bbad45656bcd95a18ff3f22e555526e2d3",
+          "source_transcription": "/wˈaʊ/",
+          "normalization": "primary stress moved before initial onset"
+        }
+      }
+    },
+    {
+      "lemma": "acting",
+      "pos": "n",
+      "rank": 1602,
+      "cefr": "A2",
+      "cefrj_exact_rows": [],
+      "cefr_source_attested": false,
+      "reviewed": false,
+      "rank_token": "acting",
+      "rank_source_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "sense_reference": {
+        "source": "Wiktionary contributors",
+        "url": "https://en.wiktionary.org/w/index.php?title=acting&oldid=94545352",
+        "license": "CC BY-SA 4.0",
+        "revision": 94545352,
+        "sense_summary": "uncountable noun, drama profession",
+        "capture": "English POS and sense read on web; revision footer observed; full wikitext not archived"
+      },
+      "ipa": {
+        "us": {
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "dialect_scope": "us",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_line": 804,
+          "source_line_sha256": "7646378647eaaf79d3fc8d5c5eed1430e0283ab5778e94f4677f8e4a026815e8",
+          "source_transcription": "/ˈæktɪŋ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "dialect_scope": "uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_line": 516,
+          "source_line_sha256": "7646378647eaaf79d3fc8d5c5eed1430e0283ab5778e94f4677f8e4a026815e8",
+          "source_transcription": "/ˈæktɪŋ/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "funding",
+      "pos": "n",
+      "rank": 2362,
+      "cefr": "B1",
+      "cefrj_exact_rows": [],
+      "cefr_source_attested": false,
+      "reviewed": false,
+      "rank_token": "funding",
+      "rank_source_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "sense_reference": {
+        "source": "Wiktionary contributors",
+        "url": "https://en.wiktionary.org/w/index.php?title=funding&oldid=89233111",
+        "license": "CC BY-SA 4.0",
+        "revision": 89233111,
+        "sense_summary": "noun, money allocated to support an activity",
+        "capture": "English POS and sense read on web; revision footer observed; full wikitext not archived"
+      },
+      "ipa": {
+        "us": {
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "dialect_scope": "us",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_line": 42291,
+          "source_line_sha256": "8f94313a8fbca4373cba05ee2057a1d814ecd94ab7aa921486cd25117547fd4b",
+          "source_transcription": "/ˈfəndɪŋ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "dialect_scope": "uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_line": 23257,
+          "source_line_sha256": "acab1cc44e9baedc901656eccf863ff7f18501ecc495aee62106e35c636cfc57",
+          "source_transcription": "/fˈʌndɪŋ/",
+          "normalization": "primary stress moved before initial onset"
+        }
+      }
+    },
+    {
+      "lemma": "pricing",
+      "pos": "n",
+      "rank": 6753,
+      "cefr": "B2",
+      "cefrj_exact_rows": [],
+      "cefr_source_attested": false,
+      "reviewed": false,
+      "rank_token": "pricing",
+      "rank_source_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "sense_reference": {
+        "source": "Wiktionary contributors",
+        "url": "https://en.wiktionary.org/w/index.php?title=pricing&oldid=95749893",
+        "license": "CC BY-SA 4.0",
+        "revision": 95749893,
+        "sense_summary": "noun, price level or system of prices",
+        "capture": "English POS and sense read on web; revision footer observed; full wikitext not archived"
+      },
+      "ipa": {
+        "us": {
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "dialect_scope": "us",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_line": 89056,
+          "source_line_sha256": "8be13938dedfcdb83171d203165e43aac417b8381ad92d65441eb98919f0484d",
+          "source_transcription": "/ˈpɹaɪsɪŋ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "dialect_scope": "uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_line": 43801,
+          "source_line_sha256": "c3ae31ddeaef8010ed5e3c33659fcacc1b7352a721ecad8e9ccf1afc9de2bd16",
+          "source_transcription": "/pɹˈaɪsɪŋ/",
+          "normalization": "primary stress moved before initial onset"
+        }
+      }
+    },
+    {
+      "lemma": "broadcasting",
+      "pos": "n",
+      "rank": 6904,
+      "cefr": "B2",
+      "cefrj_exact_rows": [],
+      "cefr_source_attested": false,
+      "reviewed": false,
+      "rank_token": "broadcasting",
+      "rank_source_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "sense_reference": {
+        "source": "Wiktionary contributors",
+        "url": "https://en.wiktionary.org/w/index.php?title=broadcasting&oldid=92336982",
+        "license": "CC BY-SA 4.0",
+        "revision": 92336982,
+        "sense_summary": "uncountable noun, radio and television profession",
+        "capture": "English POS and sense read on web; revision footer observed; full wikitext not archived"
+      },
+      "ipa": {
+        "us": {
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "dialect_scope": "us",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_line": 14380,
+          "source_line_sha256": "3fc93fdcb7ca716dc3ce39cf267536fb1a0c56d9b11c55c018075a98bcd2147b",
+          "source_transcription": "/ˈbɹɔdˌkæstɪŋ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "dialect_scope": "uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_line": 6860,
+          "source_line_sha256": "6c6b0ba569ecc4c53f993a5900db02a27aa39af366590ce6fd69bfa7b7fa6b34",
+          "source_transcription": "/bɹˈɔːdkɑːstɪŋ/",
+          "normalization": "primary stress moved before initial onset"
+        }
+      }
+    },
+    {
+      "lemma": "starter",
+      "pos": "n",
+      "rank": 6993,
+      "cefr": "B2",
+      "cefrj_exact_rows": [],
+      "cefr_source_attested": false,
+      "reviewed": false,
+      "rank_token": "starter",
+      "rank_source_sha256": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "sense_reference": {
+        "source": "Wiktionary contributors",
+        "url": "https://en.wiktionary.org/w/index.php?title=starter&oldid=94572948",
+        "license": "CC BY-SA 4.0",
+        "revision": 94572948,
+        "sense_summary": "countable noun, first course of a meal",
+        "capture": "English POS and sense read on web; revision footer observed; full wikitext not archived"
+      },
+      "ipa": {
+        "us": {
+          "source": "ipa-dict-us",
+          "license": "MIT; CMUdict BSD-style notice retained",
+          "dialect_scope": "us",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_line": 107525,
+          "source_line_sha256": "e1900d47dc8ee69c8613b182078e7458c58eb2d751ce0c467a102549c81c2037",
+          "source_transcription": "/ˈstɑɹtɝ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "dialect_scope": "uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_line": 54567,
+          "source_line_sha256": "edffc13bd373009cfcf6de348045f0ac3ff99606ef53030ab8bb53f4c3276977",
+          "source_transcription": "/stˈɑːtɐ/",
+          "normalization": "primary stress moved before initial onset"
+        }
+      }
+    }
+  ]
+}

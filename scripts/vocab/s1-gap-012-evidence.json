@@ -1,0 +1,1106 @@
+{
+  "cefrj_archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+  "archives": {
+    "s1-gap-007-wiktionary-revisions.json": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+    "s1-gap-007-wiktionary-revisions-02.json": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+    "s1-gap-007-wiktionary-revisions-03.json": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343"
+  },
+  "ipa_receipts_sha256": "5a4e318062866efc74a12ef4b0f20908e56f14077d2ed3a2f7e9c6359d155f0a",
+  "source_limitations": "Bio IPA explicitly tagged in pinned Wiktionary revision. Other IPA observations from actual indexed Cambridge text with US and UK values; twelve attempted direct page openings returned HTTP 403, so indexed observations are preserved rather than claiming full-page capture. Second-hand and semi-final are spelling variants of secondhand/semifinal; normalized collision checks required. CEFR-J attests word/POS, not individual sense. No Cambridge dictionary-content license claimed. Definitions and bilingual examples are original.",
+  "entries": [
+    {
+      "lemma": "hanging",
+      "pos": "adj",
+      "cefr": "B1",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "hanging",
+          "raw_pos": "adjective",
+          "level": "B1"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 95494834,
+      "revision_content_sha256": "66ec53482e13b8796348a3a13675b2a041dad1b7fa834673fd27183f96b69f20",
+      "sense_heading": "====Adjective====",
+      "sense_line": "# [[suspend|Suspended]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈhæŋ.ɪŋ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/hanging",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈhæŋ.ɪŋ/",
+          "normalization": "none",
+          "original_transcription": "/ˈhæŋɡɪŋ/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-02001-02500.json",
+            "batch_sha256": "a933bb34ce2945a58ba0d55b05dee8a8685330ca08f99d8d0a32c366cd20bd26"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈhæŋ.ɪŋ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/hanging",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈhæŋ.ɪŋ/",
+          "normalization": "none",
+          "original_transcription": "/hˈæŋɪŋ/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-01501-02000.json",
+            "batch_sha256": "42533e79c914ca65f877ab1a122218545fc444d930b3bee61bd3248a8697d992"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "second-hand",
+      "pos": "adj",
+      "cefr": "B1",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "second-hand",
+          "raw_pos": "adjective",
+          "level": "B1"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93106497,
+      "revision_content_sha256": "09e33a6663b44a79f34c8c7aa12a9e87c1063e3043ac4a4f48ee3bc02e3c114d",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# {{alternative spelling of|en|secondhand}}.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌsek.əndˈhænd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/second-hand",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search6",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌsek.ə ndˈhænd/",
+          "normalization": "remove display spaces or optional final linking r"
+        },
+        "uk": {
+          "ipa": "/ˌsek.əndˈhænd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/second-hand",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search6",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌsek.ə ndˈhænd/",
+          "normalization": "remove display spaces or optional final linking r"
+        }
+      }
+    },
+    {
+      "lemma": "washbowl",
+      "pos": "n",
+      "cefr": "B1",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "washbowl",
+          "raw_pos": "noun",
+          "level": "B1"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 91401177,
+      "revision_content_sha256": "5dd089bd02db51284d3735eefce14ef1bfec5584c3ae83d6dbdeae755a870215",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A [[basin]] for washing the face and hands.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwɑːʃ.boʊl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/washbowl",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn628459search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwɑːʃ.boʊl/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈwɒʃ.bəʊl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/washbowl",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn628459search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwɒʃ.bəʊl/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "bio",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "bio",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 94547939,
+      "revision_content_sha256": "2fd579bdb39e34ff9d3260961f559b6d960d316753de1cbac2d97389d767a390",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A [[biographical]] [[sketch]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈbaɪoʊ/",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "source_url": "https://en.wiktionary.org/w/index.php?title=bio&oldid=94547939",
+          "capture_type": "pinned_wiktionary_revision_explicit_dialect_ipa",
+          "source_result": "94547939",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈbaɪoʊ/",
+          "normalization": "none",
+          "original_transcription": "/ˌbaɪˈoʊ/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-03501-04000.json",
+            "batch_sha256": "0585334f44099d2fa6952667458c9b892ef555d8ba97551266578872934660e1"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈbaɪəʊ/",
+          "source": "wiktionary-en",
+          "license": "CC BY-SA 4.0",
+          "source_url": "https://en.wiktionary.org/w/index.php?title=bio&oldid=94547939",
+          "capture_type": "pinned_wiktionary_revision_explicit_dialect_ipa",
+          "source_result": "94547939",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈbaɪəʊ/",
+          "normalization": "none",
+          "original_transcription": "/ˈbaɪəʊ/",
+          "original_provenance": {
+            "source": "wiktionary-en",
+            "license": "CC BY-SA 4.0",
+            "batch_file": "scripts/vocab/ipa/wiktionary-en/s1-coverage-20261126-uk.json",
+            "batch_sha256": "0cb21ca53d4e00f96ec45ea14cbf75e367ac1a9e2bdba6be8840ab42e0df5088"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "grown-up",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "grown-up",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93658907,
+      "revision_content_sha256": "b1a3016c7831a6ff40a160fd64bab8c3043c960b937ec05ffd2dbcdb45a368fd",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# [[adult|Adult]], physically [[mature]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌɡroʊn ˈʌp/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/grown-up?q=grownup",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search7",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌɡroʊn ˈʌp/",
+          "normalization": "none",
+          "original_transcription": "/ˈɡɹoʊˌnəp/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ˌɡrəʊn ˈʌp/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/grown-up?q=grownup",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search7",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌɡrəʊn ˈʌp/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "last-minute",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "last-minute",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 77955477,
+      "revision_content_sha256": "ece09ad76d999365e24b2fea156c197becc8abe8374c3d1ff31bc58e9dc74e76",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# Done or occurring at the latest possible time before an event.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌlæstˈmɪn.ɪt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/last-minute",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search8",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌlæstˈmɪn.ɪt/",
+          "normalization": "none",
+          "original_transcription": "/ˌɫæsˈmɪnət/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ˌlɑːstˈmɪn.ɪt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/last-minute",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search8",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌlɑːstˈmɪn.ɪt/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "antistatic",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "antistatic",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 93058135,
+      "revision_content_sha256": "234d6badac3fc154b200d290f98857a3f5617320e39cd54cd8d8b7ab30ba52f0",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# Preventing the buildup of [[static electricity]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌæn.t̬iˈstæt̬.ɪk/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/anti-static",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search5",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌæn.t̬iˈstæt̬.ɪk/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˌæn.tiˈstæt.ɪk/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/anti-static",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search5",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌæn.tiˈstæt.ɪk/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "housemaster",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "housemaster",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 88027462,
+      "revision_content_sha256": "cba7d3f9534d1078f40a9ef29f12da60898221319492059c178cbc38b4fd0295",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A [[teacher]] who is in charge of a [[house]] at a [[boarding school]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈhaʊsˌmæs.tɚ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/housemaster",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈhaʊsˌmæs.tɚ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈhaʊsˌmɑː.stə/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/housemaster",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈhaʊsˌmɑː.stə r/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/hˈaʊsmɑːstɐ/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "moonscape",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "moonscape",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 94563107,
+      "revision_content_sha256": "8a59323507a92a320fd4c025deced83ff0b91690da7b49d4cb03d8d612f3165f",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A [[view]] of an [[area]] of the [[Moon]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈmuːn.skeɪp/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/moonscape",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search9",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈmuːn.skeɪp/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈmuːn.skeɪp/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/moonscape",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search9",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈmuːn.skeɪp/",
+          "normalization": "none",
+          "original_transcription": "/mˈuːnskeɪp/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "walkabout",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "walkabout",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 95644248,
+      "revision_content_sha256": "53314ce339d7bb08708ee2fc4be87ebc7a2c74cec98b3febee18c27454ee9221",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{senseid|en|public stroll by some celebrity}} {{lb|en|British}} A [[public]] [[stroll]] by some [[celebrity]] to [[meet]] a [[group]] of [[people]] [[informally]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwɑː.kə.baʊt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/walkabout",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search13",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwɑː.kə.baʊt/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈwɔː.kə.baʊt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/walkabout",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search13",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwɔː.kə.baʊt/",
+          "normalization": "none",
+          "original_transcription": "/wˈɔːkɐbˌaʊt/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "tortoiseshell",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "tortoiseshell",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 95672928,
+      "revision_content_sha256": "c430721bbe594bacc4c51e304ef5b2356459caf32a595bb162478301af96fda3",
+      "sense_heading": "===Noun===",
+      "sense_line": "# The [[horny]], [[translucent]], [[mottled]] [[covering]] of the [[carapace]] of the [[hawksbill turtle]], used as a [[veneer]] etc.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈtɔːr.t̬əs.ʃel/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/tortoiseshell",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈtɔːr.t̬əs.ʃel/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈtɔː.təʃ.ʃel/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/tortoiseshell",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn199398search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈtɔː.təʃ.ʃel/",
+          "normalization": "none",
+          "original_transcription": "/tˈɔːtəsʃˌɛl/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "reprove",
+      "pos": "v",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "reprove",
+          "raw_pos": "verb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 89031974,
+      "revision_content_sha256": "6d6b8a87446944f0956142d524a66a65092ff96396760ce016cc7b6709c0b03c",
+      "sense_heading": "====Verb====",
+      "sense_line": "# {{lb|en|transitive}} To [[criticise]], [[rebuke]], or [[reprimand]] (someone), usually in a gentle and kind tone. {{defdate|from 14th c.}}",
+      "ipa": {
+        "us": {
+          "ipa": "/rɪˈpruːv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/reprove?topic=chastising-and-rebuking",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/rɪˈpruːv/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/rɪˈpruːv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/reprove?topic=chastising-and-rebuking",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/rɪˈpruːv/",
+          "normalization": "none",
+          "original_transcription": "/ɹɪpɹˈuːv/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "predicate",
+      "pos": "v",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "predicate",
+          "raw_pos": "verb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 95505788,
+      "revision_content_sha256": "f6f36694aaf780476420b131f30d899e8d769f30c4b3c9ed9282197d1e53cfdb",
+      "sense_heading": "====Verb====",
+      "sense_line": "# {{lb|en|transitive|originally|US}} To [[base#Verb|base]] (on); to assert on the grounds of.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈpred.ɪ.keɪt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/predicate",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈpred.ɪ.keɪt/",
+          "normalization": "none",
+          "original_transcription": "/ˈpɹɛdəˌkeɪt/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09501-10000.json",
+            "batch_sha256": "83a372df555531c9d8d171c5f79405efb1e688e62bea61736506dc0bd1f48e1f"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈpred.ɪ.keɪt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/predicate",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈpred.ɪ.keɪt/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "layabout",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "layabout",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 95423631,
+      "revision_content_sha256": "3d68b769af9a4209255ca32c8e53a451a2fca80c38c47744e514fe527b3d84b4",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{lb|en|slang|informal}} A [[lazy]] [[person]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈleɪ.əˌbaʊt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/it/pronuncia/inglese/layabout",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈleɪ.əˌbaʊt/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈleɪ.əˌbaʊt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/it/pronuncia/inglese/layabout",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈleɪ.əˌbaʊt/",
+          "normalization": "none",
+          "original_transcription": "/lˈeɪɐbˌaʊt/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "unworldly",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "unworldly",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 93150357,
+      "revision_content_sha256": "610e9112e3876ebc68571464406897522abdb44649268fe9ec62d65baaae9fcb",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# Lacking [[sophistication]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ʌnˈwɝːld.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/unworldly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ʌnˈwɝːld.li/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ʌnˈwɜːld.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/unworldly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn822004search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ʌnˈwɜːld.li/",
+          "normalization": "none",
+          "original_transcription": "/ʌnwˈɜːldli/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "nonprofessional",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "nonprofessional",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93146802,
+      "revision_content_sha256": "b21a1f3f65efcfd8ddc703b29c98ace6048d4701ba170c48e6113cc0b5fea387",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# Not [[professional]]; [[amateur]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌnɑːn.prəˈfeʃ.ən.əl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/nonprofessional",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌnɑːn.prəˈfeʃ.ə n.ə l/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/ˌnɑnpɹəˈfɛʃənəɫ/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ˌnɒn.prəˈfeʃ.ən.əl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/nonprofessional",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌnɒn.prəˈfeʃ.ə n.ə l/",
+          "normalization": "remove display spaces or optional final linking r"
+        }
+      }
+    },
+    {
+      "lemma": "wallboard",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "wallboard",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 93733739,
+      "revision_content_sha256": "b234c2c4edfc5c7b783c4d2de6a4a241620255ff8370a25ef1f8de8f785aa172",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A [[construction]] [[material]] of pre-made [[board]]s used for [[wall]]s and [[ceiling]]s, usually a [[gypsum]] core with a [[paper]] surface.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwɑːl.bɔːrd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/wallboard?topic=walls-and-parts-of-walls",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search4",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwɑːl.bɔːrd/",
+          "normalization": "none",
+          "original_transcription": "/ˈwɔɫˌbɔɹd/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈwɔːl.bɔːd/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/wallboard?topic=walls-and-parts-of-walls",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search4",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwɔːl.bɔːd/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "semi-final",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "semi-final",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 87219530,
+      "revision_content_sha256": "b42c4c99166cd6f8b873a966e56386ce5244a7b890709348a4480f9ed2ebe8d4",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{alternative spelling of|en|semifinal}}.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌsem.iˈfaɪ.nəl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/semifinal",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search6",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌsem.iˈfaɪ.n ə l/",
+          "normalization": "remove display spaces or optional final linking r"
+        },
+        "uk": {
+          "ipa": "/ˌsem.iˈfaɪ.nəl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/semifinal",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn884948search6",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌsem.iˈfaɪ.n ə l/",
+          "normalization": "remove display spaces or optional final linking r"
+        }
+      }
+    },
+    {
+      "lemma": "woodcarving",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "woodcarving",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 85277214,
+      "revision_content_sha256": "de18e108b9c1a8841ad5fdd74023106fae0301a3096d463bf8e4f23bca7814e7",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{alternative spelling of|en|wood carving}}.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwʊdˌkɑːr.vɪŋ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/woodcarving",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn340607search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwʊdˌkɑːr.vɪŋ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈwʊdˌkɑː.vɪŋ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/woodcarving",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn340607search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwʊdˌkɑː.vɪŋ/",
+          "normalization": "none",
+          "original_transcription": "/wˈʊdkɑːvɪŋ/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "worktable",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "worktable",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 90408324,
+      "revision_content_sha256": "52466a1f0d44b921011970fcf775b231cc4ffd05d809f6f81a2716be65da488a",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A [[table]] designed for [[work]] of a specific type.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwɝːkˌteɪ.bəl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/worktable",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn340607search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwɝːkˌteɪ.b ə l/",
+          "normalization": "remove display spaces or optional final linking r"
+        },
+        "uk": {
+          "ipa": "/ˈwɜːkˌteɪ.bəl/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/worktable",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn340607search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwɜːkˌteɪ.b ə l/",
+          "normalization": "remove display spaces or optional final linking r"
+        }
+      }
+    },
+    {
+      "lemma": "italicize",
+      "pos": "v",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "italicize",
+          "raw_pos": "verb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 91148392,
+      "revision_content_sha256": "1ba78c2a7c8a8abe02608372e6809d695605a9a7f1e14d4e4732139fa49e3808",
+      "sense_heading": "===Verb===",
+      "sense_line": "# {{lb|en|typography}} To put into [[italics]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ɪˈtæl.ə.saɪz/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/italicize",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn628459search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ɪˈtæl.ə.saɪz/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ɪˈtæl.ɪ.saɪz/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/italicize",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn628459search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ɪˈtæl.ɪ.saɪz/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "balky",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "balky",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 92644414,
+      "revision_content_sha256": "f16ddc38e447a2cdfebca78354f391e26fe6d3a5de76cf3c9eeca5a717ad1ddd",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# [[refuse|Refusing]] to [[proceed]] or [[cooperate]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈbɑː.ki/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/balky",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn628459search6",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈbɑː.ki/",
+          "normalization": "none",
+          "original_transcription": "/ˈbɔki/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈbɔː.ki/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/dictionary/english/balky",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn628459search6",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈbɔː.ki/",
+          "normalization": "none"
+        }
+      }
+    }
+  ]
+}

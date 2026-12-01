@@ -1,0 +1,791 @@
+{
+  "slug": "qe-listening-005",
+  "title": "TOEIC Listening 05 – Workplace Planning and Everyday Services",
+  "revision": "7a8c3d34b9f868255ab96bcda51f5ffdf6d5d273909a89f187c60b44e114649a",
+  "content_path": "content/tests/toeic_listening/qe-listening-005.json",
+  "blind_pack": "content/_reviews/qe-listening-005.blind.json",
+  "exam_type": "toeic_listening",
+  "level": "750",
+  "difficulty": 3,
+  "cefr": "B2",
+  "total_questions": 100,
+  "duration_minutes": 45,
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening005-p1-p2.txt",
+        "sha256": "7873d5921d8ea475874d29cb1b924f93ed670a5ff06068191debbb4b9a0db145"
+      },
+      {
+        "path": "content/tests/_specs/_listening005-p3.txt",
+        "sha256": "71cd837559f8b1fec56b64bb3e92b4d6f672409b199b7aa0aedc8beded590ba9"
+      },
+      {
+        "path": "content/tests/_specs/_listening005-p4.txt",
+        "sha256": "5c73dbc138310f91d092903139baccd58270e2bb20d80573752064b96e69fdf5"
+      }
+    ]
+  },
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "answer_distribution": {
+    "three": {
+      "A": 8,
+      "C": 9,
+      "B": 8
+    },
+    "four": {
+      "D": 18,
+      "A": 19,
+      "C": 19,
+      "B": 19
+    }
+  },
+  "difficulty_counts": {
+    "2": 6,
+    "3": 83,
+    "4": 11
+  },
+  "planned_accent_percent": {
+    "en-AU": 20,
+    "en-US": 35,
+    "en-GB": 25,
+    "en-CA": 20
+  },
+  "planned_accent_basis": "Primary group accent weighted by item count; individual speaker locales are planned, audio pending.",
+  "groups": [
+    {
+      "part": 1,
+      "context": "In a ceramics workshop, a woman holds a brush against the rim of a bowl on a workbench. Three unpainted bowls are lined up beside her; a shelf of finished pottery is in the background.",
+      "first_question": 1,
+      "last_question": 1,
+      "question_count": 1,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "N": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 1,
+      "context": "At a ferry terminal, two empty metal benches face a large window. A folded wheelchair stands beside a column. No passengers are visible.",
+      "first_question": 2,
+      "last_question": 2,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 1,
+      "context": "In a greenhouse, a man in gloves is fastening a tall tomato plant to a vertical stake with a piece of twine. A watering can sits on the ground.",
+      "first_question": 3,
+      "last_question": 3,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 1,
+      "context": "On a restaurant patio, several closed umbrellas stand between round tables. Chairs are stacked against a brick wall, and the tables have no dishes.",
+      "first_question": 4,
+      "last_question": 4,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 1,
+      "context": "At a printing workshop, a worker bends over a wide table and aligns a ruler along a large sheet of paper. A closed paper cutter is at the far end.",
+      "first_question": 5,
+      "last_question": 5,
+      "question_count": 1,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "N": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 1,
+      "context": "Beside a small marina, a floating walkway leads from the bank to two moored boats. A coil of rope rests on the walkway; the boats have no occupants.",
+      "first_question": 6,
+      "last_question": 6,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "N": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Who approved the revised catering estimate?",
+      "first_question": 7,
+      "last_question": 7,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Where should I leave the defective scanner?",
+      "first_question": 8,
+      "last_question": 8,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "How long will the floor coating need to dry?",
+      "first_question": 9,
+      "last_question": 9,
+      "question_count": 1,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "Q": "en-AU",
+        "R": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Have the venue's insurance documents arrived?",
+      "first_question": 10,
+      "last_question": 10,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Would you mind forwarding the supplier's contact details?",
+      "first_question": 11,
+      "last_question": 11,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Why is the west entrance locked?",
+      "first_question": 12,
+      "last_question": 12,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Should we print the menus or display them on tablets?",
+      "first_question": 13,
+      "last_question": 13,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "Q": "en-GB",
+        "R": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "When does the registration desk close this evening?",
+      "first_question": 14,
+      "last_question": 14,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Didn't you reserve a parking space for the inspector?",
+      "first_question": 15,
+      "last_question": 15,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "How many sample fabrics should the showroom receive?",
+      "first_question": 16,
+      "last_question": 16,
+      "question_count": 1,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "Q": "en-AU",
+        "R": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Could the delivery truck fit through that gate?",
+      "first_question": 17,
+      "last_question": 17,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Which account should I charge the travel expenses to?",
+      "first_question": 18,
+      "last_question": 18,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Are you taking the new interns to lunch today?",
+      "first_question": 19,
+      "last_question": 19,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "We need to order another set of drill bits.",
+      "first_question": 20,
+      "last_question": 20,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "What made you choose the earlier train?",
+      "first_question": 21,
+      "last_question": 21,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Is there any way to exchange these theatre tickets?",
+      "first_question": 22,
+      "last_question": 22,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "Q": "en-GB",
+        "R": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "How often are the water filters in the staff kitchen inspected?",
+      "first_question": 23,
+      "last_question": 23,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "Q": "en-GB",
+        "R": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Can you tell me whether the quotation includes installation?",
+      "first_question": 24,
+      "last_question": 24,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "I'd prefer to meet somewhere quieter.",
+      "first_question": 25,
+      "last_question": 25,
+      "question_count": 1,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "Q": "en-AU",
+        "R": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "How far is the municipal archive from here?",
+      "first_question": 26,
+      "last_question": 26,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "Q": "en-GB",
+        "R": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Won't the temporary signs confuse the visitors?",
+      "first_question": 27,
+      "last_question": 27,
+      "question_count": 1,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "Q": "en-US",
+        "R": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "What did the survey reveal about the lunch service?",
+      "first_question": 28,
+      "last_question": 28,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Would Thursday or Friday work better for the photo shoot?",
+      "first_question": 29,
+      "last_question": 29,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "Q": "en-GB",
+        "R": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Who can show me how to reset the inventory counter?",
+      "first_question": 30,
+      "last_question": 30,
+      "question_count": 1,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "Q": "en-CA",
+        "R": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 2,
+      "context": "Do you happen to have an extra copy of the lease?",
+      "first_question": 31,
+      "last_question": 31,
+      "question_count": 1,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "Q": "en-GB",
+        "R": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "W: The booking system shows that two guests requested a cot, but housekeeping has only delivered one.",
+      "first_question": 32,
+      "last_question": 34,
+      "question_count": 3,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "W": "en-AU",
+        "M": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "M: We can start cutting the timber as soon as the revised drawing arrives. Has the architect sent it?",
+      "first_question": 35,
+      "last_question": 37,
+      "question_count": 3,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "M": "en-GB",
+        "W": "en-AU"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "W: I'm checking the room assignments for our tax workshop. There are eighteen people registered, but the lecturer asked us to use a room with fixed computer stations rather than a projector.",
+      "first_question": 38,
+      "last_question": 40,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "W": "en-US",
+        "M": "en-GB"
+      },
+      "graphic": true
+    },
+    {
+      "part": 3,
+      "context": "M: The invoice from the packaging supplier lists a charge for customised labels. I thought we'd agreed to use their standard labels this quarter.",
+      "first_question": 41,
+      "last_question": 43,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "M": "en-US",
+        "W": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "W: Our customers keep asking whether the repair warranty covers damage caused by rain. The answer is in the handbook, but apparently it's hard to find.",
+      "first_question": 44,
+      "last_question": 46,
+      "question_count": 3,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "W": "en-GB",
+        "M1": "en-AU",
+        "M2": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "M: I heard the community theatre is replacing its lighting controls. Do you still need volunteers for Saturday?",
+      "first_question": 47,
+      "last_question": 49,
+      "question_count": 3,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "M": "en-CA",
+        "W": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "W: Our courier has just confirmed the pickup time for the refrigerated samples. They will arrive at our lab after four, when the regular receiving desk is closed.",
+      "first_question": 50,
+      "last_question": 52,
+      "question_count": 3,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "W": "en-CA",
+        "M": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "M: We need to choose a collection point for the new electric van service. The driver must be able to recharge the van during the midday break, and we promised the council we'd avoid the school entrance.",
+      "first_question": 53,
+      "last_question": 55,
+      "question_count": 3,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "M": "en-CA",
+        "W": "en-US"
+      },
+      "graphic": true
+    },
+    {
+      "part": 3,
+      "context": "M1: The furniture catalogue is almost ready, but the photographs for the oak desks are too dark. Customers won't be able to see the grain properly.",
+      "first_question": 56,
+      "last_question": 58,
+      "question_count": 3,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "M1": "en-GB",
+        "W": "en-AU",
+        "M2": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "W: Our office has been using the same key cabinet for years, and nobody can tell which contractor has which key. Last week a maintenance worker had to wait twenty minutes for the storeroom key.",
+      "first_question": 59,
+      "last_question": 61,
+      "question_count": 3,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "W": "en-AU",
+        "M": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "M: I'm looking at the figures for our bakery's morning queue. It seems the line gets longest just after we put the fresh bread on display.",
+      "first_question": 62,
+      "last_question": 64,
+      "question_count": 3,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "M": "en-AU",
+        "W": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "W: The auditorium microphone sounded fine during the rehearsal, but the staff checking the recording told me it was almost inaudible.",
+      "first_question": 65,
+      "last_question": 67,
+      "question_count": 3,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "W": "en-AU",
+        "M": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 3,
+      "context": "M: Did the property agent mention whether the office lease includes cleaning? We have to compare the monthly operating costs before choosing a location.",
+      "first_question": 68,
+      "last_question": 70,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "M": "en-US",
+        "W": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: This is a message for employees who normally collect supplies from the central storeroom. Beginning Monday, the storeroom will be closed for two days while new shelves are installed. During that time, frequently used items, including envelopes and printer paper, will be available from the temporary counter beside the staff cafeteria. Special orders must still be submitted through the regular online form. If an item cannot wait until Wednesday, mark the request as urgent and the supplies team will contact you directly. Thank you for your patience.",
+      "first_question": 71,
+      "last_question": 73,
+      "question_count": 3,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "N": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: Welcome to today's guided visit to the water treatment plant. Before we enter the filtration building, please put on the safety glasses provided at reception. Our first stop is the control room, where a technician will explain how water quality is monitored. We had originally planned to walk along the outdoor settling tanks, but the strong winds have made that section unsuitable for visitors. Instead, we'll watch a short video of the process in the training room. Questions are welcome at the end of each stop.",
+      "first_question": 74,
+      "last_question": 76,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: Thank you for attending the regional retail training day. Please look at the afternoon schedule on your handout. Unfortunately, our speaker for the session on handling product returns has had to leave early. The session will still take place, but it will now be led by the manager of our busiest branch. The manager needs an extra half hour to arrive, so we'll exchange the time slots for the returns session and the inventory workshop. The lunch break and the customer service panel will stay as printed.",
+      "first_question": 77,
+      "last_question": 79,
+      "question_count": 3,
+      "planned_primary_accent": "en-AU",
+      "planned_speaker_accents": {
+        "N": "en-AU"
+      },
+      "graphic": true
+    },
+    {
+      "part": 4,
+      "context": "N: At our quarterly design review, I'd like each project team to explain one decision that was changed in response to customer feedback. The purpose of the meeting is to learn how decisions were made, so please bring the early version of the design as well as the latest version. We won't be ranking the projects or choosing a winner. Presentations should be limited to eight minutes, leaving enough time for questions. If your project is still in development, it's fine to bring sketches rather than a working prototype.",
+      "first_question": 80,
+      "last_question": 82,
+      "question_count": 3,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "N": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: You've reached the bicycle hire desk at Riverside Lodge. Our usual opening hours are from eight to six, but tomorrow the desk will open at nine because the monthly safety check is taking place in the morning. Guests who already have a reservation for an eight o'clock pickup may collect their bicycles this evening instead at no extra charge. To use that arrangement, please speak to the front desk before five today. Helmets and locks are included with every hire, and route maps are available on request.",
+      "first_question": 83,
+      "last_question": 85,
+      "question_count": 3,
+      "planned_primary_accent": "en-GB",
+      "planned_speaker_accents": {
+        "N": "en-GB"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: I'd like to thank everyone who contributed ideas for reducing energy use in our office. The most practical proposal came from the payroll team, who noticed that meeting-room displays often remain switched on overnight. Next week we'll begin a trial in which the last person leaving a room switches off its display and records any equipment that cannot be shut down. After four weeks, we'll compare electricity readings with those from the previous four weeks. Please continue sending suggestions; we especially want ideas that can be implemented without replacing equipment.",
+      "first_question": 86,
+      "last_question": 88,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: Good morning, this is a reminder about tomorrow's wholesale flower deliveries. Our supplier has confirmed that white lilies will not be included in the shipment. If you have booked a bouquet containing white lilies, we can substitute cream roses at the same price. If you prefer to keep the original flowers, we'll contact you when the next shipment date is confirmed. Please let us know your preference by three this afternoon so our florists have time to adjust the arrangements. Orders for other flowers are unaffected.",
+      "first_question": 89,
+      "last_question": 91,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: Our museum is offering a short introductory course in object conservation next month. The course requires no previous experience, but participants will need to attend all three meetings to complete the final practical exercise. Please consult the timetable on the brochure. If you can only attend on weekdays after six, the Saturday group and the early-evening Monday group will not work for you. You can register for a suitable group online. Spaces are limited, so please complete the form before the registration deadline next Friday.",
+      "first_question": 92,
+      "last_question": 94,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": true
+    },
+    {
+      "part": 4,
+      "context": "N: Before we begin today's tasting, I'd like to explain a change we've made to the way samples are presented. In previous sessions, the drinks were labelled with the growers' names, and we found that familiar names influenced participants' ratings. Today each sample will be identified only by a number. Please record your comments about flavour and aroma before we reveal where the ingredients came from. After you've submitted the rating sheet, our buyer will discuss how the samples were selected and answer questions about the growers.",
+      "first_question": 95,
+      "last_question": 97,
+      "question_count": 3,
+      "planned_primary_accent": "en-CA",
+      "planned_speaker_accents": {
+        "N": "en-CA"
+      },
+      "graphic": false
+    },
+    {
+      "part": 4,
+      "context": "N: This is an update from the town's business support office for shop owners taking part in the pavement improvement programme. During the first week of work, contractors will leave a narrow pedestrian route in front of every participating shop, so businesses can remain open. However, deliveries by vehicle must use the rear service lane between seven and nine in the morning. We realise this may be inconvenient for businesses that normally receive goods later. If you cannot arrange an earlier delivery, contact our office so we can help identify a temporary unloading point.",
+      "first_question": 98,
+      "last_question": 100,
+      "question_count": 3,
+      "planned_primary_accent": "en-US",
+      "planned_speaker_accents": {
+        "N": "en-US"
+      },
+      "graphic": false
+    }
+  ],
+  "local": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 18380,
+    "other_transcripts_scanned": 2749,
+    "collisions": []
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 100,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "hashes": {
+    "content_sha256": "97e14086841f9b6d50070518e4833db36608f622d5c04b33034bec96fbf53eee",
+    "blind_sha256": "e215003b382e04a936e143533dfc9f50a194a6b52cb3021c315815b31b2a4eeb"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "database_seeded": false,
+  "published": false
+}

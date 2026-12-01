@@ -1,0 +1,176 @@
+[
+  {
+    "en": "N: Good morning, this is the reception desk at Larchwood Dental. We are calling to confirm your appointment for Thursday at nine thirty. Please arrive fifteen minutes early to complete a new patient form. If you need to change the appointment, call us before noon tomorrow.",
+    "vi": "N: Chào buổi sáng, đây là lễ tân nha khoa Larchwood. Chúng tôi gọi xác nhận lịch hẹn thứ Năm lúc chín giờ ba mươi. Vui lòng đến sớm mười lăm phút để điền mẫu bệnh nhân mới. Nếu cần đổi lịch, hãy gọi trước trưa mai.",
+    "items": [
+      {
+        "stem": [
+          "Who is the intended listener?",
+          "Người nghe là ai?"
+        ],
+        "opts": [
+          [
+            "A dental patient",
+            "Bệnh nhân nha khoa"
+          ],
+          [
+            "A dental supply vendor",
+            "Nhà cung cấp nha khoa"
+          ],
+          [
+            "A job applicant",
+            "Ứng viên"
+          ],
+          [
+            "A building inspector",
+            "Thanh tra tòa nhà"
+          ]
+        ],
+        "ex": "Tin nhắn xác nhận lịch khám nha khoa.",
+        "tag": "inference",
+        "eng": "The message confirms a dental appointment."
+      },
+      {
+        "stem": [
+          "Why should the listener arrive early?",
+          "Vì sao người nghe cần đến sớm?"
+        ],
+        "opts": [
+          [
+            "To complete paperwork",
+            "Để điền giấy tờ"
+          ],
+          [
+            "To collect a prescription",
+            "Để nhận đơn thuốc"
+          ],
+          [
+            "To meet another patient",
+            "Để gặp bệnh nhân khác"
+          ],
+          [
+            "To pay a parking fee",
+            "Để trả phí đỗ xe"
+          ]
+        ],
+        "ex": "Mẫu phải được điền trước khi khám.",
+        "tag": "detail",
+        "eng": "The form must be completed before the visit."
+      },
+      {
+        "stem": [
+          "What is the deadline for changing the appointment?",
+          "Hạn đổi lịch là khi nào?"
+        ],
+        "opts": [
+          [
+            "Noon tomorrow",
+            "Trưa mai"
+          ],
+          [
+            "Thursday evening",
+            "Tối thứ Năm"
+          ],
+          [
+            "Today at nine thirty",
+            "Hôm nay lúc chín giờ ba mươi"
+          ],
+          [
+            "Friday morning",
+            "Sáng thứ Sáu"
+          ]
+        ],
+        "ex": "Đổi lịch cần gọi trước trưa mai.",
+        "tag": "detail",
+        "eng": "Changes require a call before noon tomorrow."
+      }
+    ]
+  },
+  {
+    "en": "N: Welcome to the Meadowbridge Seed Library. Members may borrow up to five packets of seeds at a time. When your plants produce seeds, we encourage you to bring some back for other gardeners. Today, a volunteer will show you how to label the packets accurately. The demonstration begins beside the entrance.",
+    "vi": "N: Chào mừng đến thư viện hạt giống Meadowbridge. Thành viên được mượn tối đa năm gói hạt mỗi lần. Khi cây tạo hạt, chúng tôi khuyến khích bạn mang một ít trở lại cho người làm vườn khác. Hôm nay tình nguyện viên sẽ hướng dẫn ghi nhãn gói chính xác. Buổi trình diễn bắt đầu cạnh lối vào.",
+    "items": [
+      {
+        "stem": [
+          "What can members borrow?",
+          "Thành viên có thể mượn gì?"
+        ],
+        "opts": [
+          [
+            "Seed packets",
+            "Gói hạt giống"
+          ],
+          [
+            "Gardening tools",
+            "Dụng cụ làm vườn"
+          ],
+          [
+            "Flowerpots",
+            "Chậu hoa"
+          ],
+          [
+            "Reference books",
+            "Sách tham khảo"
+          ]
+        ],
+        "ex": "Thành viên mượn tối đa năm gói hạt.",
+        "tag": "detail",
+        "eng": "Members borrow up to five seed packets."
+      },
+      {
+        "stem": [
+          "What does the speaker encourage members to do?",
+          "Người nói khuyến khích thành viên làm gì?"
+        ],
+        "opts": [
+          [
+            "Return seeds from their plants",
+            "Mang lại hạt từ cây của họ"
+          ],
+          [
+            "Donate money monthly",
+            "Quyên góp tiền hằng tháng"
+          ],
+          [
+            "Buy fertilizer locally",
+            "Mua phân bón địa phương"
+          ],
+          [
+            "Attend every demonstration",
+            "Dự mọi buổi trình diễn"
+          ]
+        ],
+        "ex": "Thư viện khuyến khích chia sẻ hạt thu được.",
+        "tag": "detail",
+        "eng": "The library encourages sharing harvested seeds."
+      },
+      {
+        "stem": [
+          "What will a volunteer demonstrate?",
+          "Tình nguyện viên sẽ hướng dẫn gì?"
+        ],
+        "opts": [
+          [
+            "How to label packets",
+            "Cách ghi nhãn gói"
+          ],
+          [
+            "How to build a greenhouse",
+            "Cách xây nhà kính"
+          ],
+          [
+            "How to prepare soil",
+            "Cách chuẩn bị đất"
+          ],
+          [
+            "How to water seedlings",
+            "Cách tưới cây con"
+          ]
+        ],
+        "ex": "Bài nói thông báo buổi hướng dẫn ghi nhãn.",
+        "tag": "detail",
+        "eng": "The talk announces a labeling demonstration."
+      }
+    ]
+  }
+]

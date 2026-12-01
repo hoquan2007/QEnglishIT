@@ -1,0 +1,1041 @@
+{
+  "status": "review_only_not_seedable",
+  "candidate_files_sha256": {
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-a.json": "ea3ad4b0b069f768384e073f3f700152a6ddf6a838cf2fabc1c1daa40ae587c1",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-b.json": "9532855b7822f76ffc4e69242279fb55e868431d429a300d89183d06326571ad",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-c.json": "df2a61863a9c0fd7d5cdae3f3517d14acf8802ace0700643576b8e40a5757b7a",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-d.json": "eaa4f80d995f5856b9fb8f38ed5d6c3c99b5ecf04f6f20e8e429b457f46616be",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-e.json": "1192ab33e605aecacf58f7ce8f67fdfaa782e35e4c2b220ee80f8d63c1295f3f",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-f.json": "268097220f49289b27ab8e5619c6838620a0de60a39adb3fd32eed3a31f062c0",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-g.json": "63939570c8314cd3ab8778aa84aed085b14d96ea0853eaa99d4b349b392b77bc",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-h.json": "4ffc5e6404144de13f4215497a324256acd3c85808856c1fb79f540e6d69a169",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-i.json": "3677d5143273b3bd667ce8d606a368142ec50e6a13e48bfe383a59ec55ce06ed",
+    "scripts/vocab/ngsl-core-2800-enrichment-candidates-j.json": "bbdb06bff6b6acd117f6785c8ddf76e12c1ba33b7f2b609d9b5e29e9874200b0"
+  },
+  "source_provenance": {
+    "examples": {
+      "key": "original",
+      "title": "QEnglishIT original content",
+      "url": null,
+      "license": "Original (QEnglishIT)",
+      "attribution": "QEnglishIT",
+      "notes": "Original authored content only; this record does not relicense third-party datasets."
+    },
+    "row_source_condition": "Apply original to missing row source only after confirming existing definition/meaning were authored by QEnglishIT. Newly authored examples are original; list membership remains NGSL CC BY-SA 4.0."
+  },
+  "apply_conditions": [
+    "Use this addendum before applying base candidates; select exactly one sense-specific example pair per resolved live row.",
+    "Never replace valid live fields; verify exact live meaning, POS and source before proposing missing-only updates.",
+    "All new examples are original QEnglishIT; row-level source remains conditional."
+  ],
+  "counts": {
+    "base_rows": 550,
+    "base_pairs": 1100,
+    "corrected_rows": 3,
+    "sense_split_rows": 10,
+    "alternative_pairs": 20,
+    "replacement_new_pairs": 3,
+    "uk_pending": 18
+  },
+  "changes": [
+    {
+      "preflight_index": 33,
+      "target": {
+        "word": "chance",
+        "pos": "n",
+        "lemma": "chance",
+        "collection_lesson": "ngsl-04",
+        "collection_row_index": 94
+      },
+      "action": "replace_candidate_examples_for_review",
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/vstep.json",
+          "row_index": 11,
+          "row_sha256": "9330e7f02807089ed324dc5798037636238648e688624a96d2a6dc1f8efd71cd",
+          "meaning_vi": "cơ hội",
+          "definition_en": "a possibility of something happening",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "There is a good chance of rain tonight.",
+            "vi": "Tối nay có nhiều khả năng sẽ mưa."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "replacement_examples": [
+        {
+          "en": "There is a small chance that the parcel will arrive tomorrow.",
+          "vi": "Có một khả năng nhỏ là bưu kiện sẽ đến vào ngày mai.",
+          "source": "original"
+        },
+        {
+          "en": "There is a good chance of rain this afternoon.",
+          "vi": "Chiều nay có nhiều khả năng trời mưa.",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "preflight_index": 53,
+      "target": {
+        "word": "average",
+        "pos": "adj",
+        "lemma": "average",
+        "collection_lesson": "ngsl-05",
+        "collection_row_index": 96
+      },
+      "action": "replace_candidate_examples_for_review",
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 6,
+          "row_sha256": "6b7d9f8f4b8c660c99232449918763df6f43757b83a25ab3144e41f178c18da9",
+          "meaning_vi": "trung bình",
+          "definition_en": "usual or typical",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The average age of the group is thirty.",
+            "vi": "Độ tuổi trung bình của nhóm là ba mươi."
+          },
+          "lesson_index": 2
+        }
+      ],
+      "replacement_examples": [
+        {
+          "en": "An average customer spends about twenty minutes in the store.",
+          "vi": "Một khách hàng bình thường dành khoảng hai mươi phút trong cửa hàng.",
+          "source": "original"
+        },
+        {
+          "en": "An average workday here includes two short breaks.",
+          "vi": "Một ngày làm việc thông thường ở đây có hai giờ nghỉ ngắn.",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "preflight_index": 171,
+      "target": {
+        "word": "condition",
+        "pos": "n",
+        "lemma": "condition",
+        "collection_lesson": "ngsl-10",
+        "collection_row_index": 67
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 4,
+          "row_sha256": "d3851d5447203f7ce95f8dbcc5730239f27b29ccf20d4d7f6e7cf1049f97c0d7",
+          "meaning_vi": "điều kiện",
+          "definition_en": "something that must happen for a deal to work",
+          "existing_ipa_us": "/kənˈdɪʃən/",
+          "existing_ipa_uk": "/kəndˈɪʃən/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The loan has several strict conditions.",
+            "vi": "Khoản vay có nhiều điều kiện nghiêm ngặt."
+          },
+          "lesson_index": 7
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/vstep.json",
+              "row_index": 13,
+              "row_sha256": "76a87b73ff028dbf9980e188825d803345ce9b51d77c4fa0847b8a0ab9c1cf66",
+              "meaning_vi": "điều kiện, tình trạng",
+              "definition_en": "the state of something",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "The bike is in good condition.",
+                "vi": "Chiếc xe đạp ở tình trạng tốt."
+              },
+              "lesson_index": 0
+            }
+          ],
+          "examples": [
+            {
+              "en": "The roof remains in good condition after the storm.",
+              "vi": "Mái nhà vẫn ở trong tình trạng tốt sau trận bão.",
+              "source": "original"
+            },
+            {
+              "en": "Check the condition of the tires before driving.",
+              "vi": "Kiểm tra tình trạng lốp xe trước khi lái.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 212,
+      "target": {
+        "word": "balance",
+        "pos": "n",
+        "lemma": "balance",
+        "collection_lesson": "ngsl-12",
+        "collection_row_index": 57
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 5,
+          "row_sha256": "dd43092fa4f7541c5c1342de3209fdb4f45a29bf29c6a63b596e8ab0d69fff8f",
+          "meaning_vi": "số dư",
+          "definition_en": "the amount of money still owed",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The remaining balance is two hundred dollars.",
+            "vi": "Số dư còn lại là hai trăm đô la."
+          },
+          "lesson_index": 18
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/1000-50-ngay.json",
+              "row_index": 5,
+              "row_sha256": "21b3f3c03bccb69beee9d8bbfdba295d38cf2e07db4d8420b181a2f780e69e01",
+              "meaning_vi": "số dư",
+              "definition_en": "the amount of money in an account",
+              "existing_ipa_us": "/ˈbæɫəns/",
+              "existing_ipa_uk": "/bˈæləns/",
+              "existing_ipa_provenance": null,
+              "existing_source": "original",
+              "existing_examples_count": 2,
+              "legacy_example": {
+                "en": "Check your balance before you transfer funds.",
+                "vi": "Hãy kiểm tra số dư trước khi chuyển tiền."
+              },
+              "lesson_index": 10
+            },
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 3,
+              "row_sha256": "ec388b0aae587e99fdfe87166220a01a50059d77346a67e8ea1bf7bcebcfe4fe",
+              "meaning_vi": "số dư tài khoản",
+              "definition_en": "the amount of money in an account",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "Check your balance before paying.",
+                "vi": "Hãy kiểm tra số dư trước khi thanh toán."
+              },
+              "lesson_index": 20
+            }
+          ],
+          "examples": [
+            {
+              "en": "Her account balance increased after the salary payment.",
+              "vi": "Số dư tài khoản của cô tăng sau khi nhận lương.",
+              "source": "original"
+            },
+            {
+              "en": "Check your bank balance before withdrawing cash.",
+              "vi": "Kiểm tra số dư ngân hàng trước khi rút tiền.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 217,
+      "target": {
+        "word": "file",
+        "pos": "n",
+        "lemma": "file",
+        "collection_lesson": "ngsl-12",
+        "collection_row_index": 81
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 14,
+          "row_sha256": "858f2458c6a15f96cf9abf7cb3b31216010fd34682a15aa94ea249b2959d6658",
+          "meaning_vi": "tệp",
+          "definition_en": "a collection of data stored under one name",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "I saved the file on the shared drive.",
+            "vi": "Tôi đã lưu tệp trên ổ đĩa dùng chung."
+          },
+          "lesson_index": 5
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/1000-50-ngay.json",
+              "row_index": 7,
+              "row_sha256": "4d8603e77d1aa66979c0b2e96d17efd525fde0ac1c6006e3096f41edc89cbac5",
+              "meaning_vi": "tập tài liệu, hồ sơ",
+              "definition_en": "a set of documents kept together",
+              "existing_ipa_us": "/ˈfaɪɫ/",
+              "existing_ipa_uk": "/faɪl/",
+              "existing_ipa_provenance": null,
+              "existing_source": "original",
+              "existing_examples_count": 2,
+              "legacy_example": {
+                "en": "The invoice is in the blue file.",
+                "vi": "Hóa đơn nằm trong tập hồ sơ màu xanh."
+              },
+              "lesson_index": 0
+            }
+          ],
+          "examples": [
+            {
+              "en": "The nurse placed the signed consent form in the patient file.",
+              "vi": "Y tá đặt mẫu đồng ý đã ký vào hồ sơ bệnh nhân.",
+              "source": "original"
+            },
+            {
+              "en": "The auditor reviewed a thick file of receipts.",
+              "vi": "Kiểm toán viên xem xét một tập hồ sơ hóa đơn dày.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 221,
+      "target": {
+        "word": "appreciate",
+        "pos": "v",
+        "lemma": "appreciate",
+        "collection_lesson": "ngsl-12",
+        "collection_row_index": 98
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/vstep.json",
+          "row_index": 7,
+          "row_sha256": "c1b59980788304b9d6d5448d877b0494d1835c2cae8ecf6dc04c53ce511ca92b",
+          "meaning_vi": "trân trọng, đánh giá cao",
+          "definition_en": "to value something properly",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "I appreciate your help with the move.",
+            "vi": "Tôi trân trọng sự giúp đỡ của bạn khi chuyển nhà."
+          },
+          "lesson_index": 1
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 16,
+              "row_sha256": "4d4ce7794e689c210a5f737e29743d141d83b1c2b7b9e2063df208072d3e0121",
+              "meaning_vi": "tăng giá trị",
+              "definition_en": "to grow in value",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "The land has appreciated over ten years.",
+                "vi": "Mảnh đất đã tăng giá trị trong mười năm."
+              },
+              "lesson_index": 22
+            }
+          ],
+          "examples": [
+            {
+              "en": "Rare coins can appreciate over several decades.",
+              "vi": "Tiền xu hiếm có thể tăng giá trị qua vài thập kỷ.",
+              "source": "original"
+            },
+            {
+              "en": "The property may appreciate as the neighborhood develops.",
+              "vi": "Bất động sản có thể tăng giá trị khi khu phố phát triển.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 262,
+      "target": {
+        "word": "revenue",
+        "pos": "n",
+        "lemma": "revenue",
+        "collection_lesson": "ngsl-15",
+        "collection_row_index": 26
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 10,
+          "row_sha256": "2ba95c98f10abc098cc2193e3a3d97e02e47d16f3431916c8afd15f222bcb34c",
+          "meaning_vi": "doanh thu",
+          "definition_en": "income a business receives from sales",
+          "existing_ipa_us": "/ˈɹɛvəˌnu/",
+          "existing_ipa_uk": "/ɹˈɛvənjˌuː/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "Online revenue grew by twelve percent.",
+            "vi": "Doanh thu trực tuyến tăng mười hai phần trăm."
+          },
+          "lesson_index": 3
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 11,
+          "row_sha256": "eb29a6540ef025f1d97f2667f0cab2c683db8d2885476fe7929e73086dd85917",
+          "meaning_vi": "doanh thu",
+          "definition_en": "the total income of a business",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Revenue rose sharply in the third quarter.",
+            "vi": "Doanh thu tăng mạnh trong quý ba."
+          },
+          "lesson_index": 3
+        },
+        {
+          "file": "content/vocab/toeic-600.json",
+          "row_index": 11,
+          "row_sha256": "590a1b41082e9441a6ce25d9c269067451e9c17fbd1166c06b05e4c43a5135e9",
+          "meaning_vi": "doanh thu",
+          "definition_en": "income from selling goods",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Revenue reached two million dollars.",
+            "vi": "Doanh thu đạt hai triệu đô la."
+          },
+          "lesson_index": 24
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 9,
+              "row_sha256": "44a08d9b46a767e111ca77c65704910e762619ba7a55cead50f8ced75ce6e6d4",
+              "meaning_vi": "nguồn thu ngân sách",
+              "definition_en": "income a government collects",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "Tax revenue funds public schools.",
+                "vi": "Nguồn thu thuế chi cho trường công."
+              },
+              "lesson_index": 23
+            }
+          ],
+          "examples": [
+            {
+              "en": "Tax revenue helps the city maintain public parks.",
+              "vi": "Nguồn thu từ thuế giúp thành phố duy trì công viên công cộng.",
+              "source": "original"
+            },
+            {
+              "en": "The ministry expects higher revenue from import duties.",
+              "vi": "Bộ dự kiến nguồn thu từ thuế nhập khẩu sẽ tăng.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 349,
+      "target": {
+        "word": "extension",
+        "pos": "n",
+        "lemma": "extension",
+        "collection_lesson": "ngsl-19",
+        "collection_row_index": 66
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 3,
+          "row_sha256": "622f2d3931e25a68e057bc1e9b7aa62a49a3225a7b5119b818e62ab304be1c1a",
+          "meaning_vi": "sự gia hạn",
+          "definition_en": "extra time given to finish something",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Can I get an extension on the report?",
+            "vi": "Tôi có thể được gia hạn báo cáo không?"
+          },
+          "lesson_index": 1
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 18,
+              "row_sha256": "19b275fcd9655037a5314bb3d778ed7df49df07c980d332da0c09eb6d2fca7ba",
+              "meaning_vi": "số máy nhánh",
+              "definition_en": "a phone line inside a company",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "Dial extension 204 for accounting.",
+                "vi": "Bấm số máy nhánh 204 để gọi phòng kế toán."
+              },
+              "lesson_index": 6
+            }
+          ],
+          "examples": [
+            {
+              "en": "Dial extension 214 to reach the accounts department.",
+              "vi": "Quay số máy nhánh 214 để liên hệ bộ phận kế toán.",
+              "source": "original"
+            },
+            {
+              "en": "My office extension appears beneath my name on the directory.",
+              "vi": "Số máy nhánh văn phòng của tôi nằm dưới tên tôi trong danh bạ.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 373,
+      "target": {
+        "word": "promotion",
+        "pos": "n",
+        "lemma": "promotion",
+        "collection_lesson": "ngsl-20",
+        "collection_row_index": 84
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 15,
+          "row_sha256": "ce33073f0cc8c170ab9feed412ee93756d538d3f403525a322419d1df1fea913",
+          "meaning_vi": "chương trình khuyến mãi",
+          "definition_en": "a special offer to increase sales",
+          "existing_ipa_us": "/pɝˈmoʊʃən/",
+          "existing_ipa_uk": "/pɹəmˈəʊʃən/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The promotion ends on Sunday night.",
+            "vi": "Chương trình khuyến mãi kết thúc vào tối Chủ nhật."
+          },
+          "lesson_index": 4
+        },
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 9,
+          "row_sha256": "ed7e9865f7fea1dcadb768d69b771323764679751baf0df62e5d4c6370be0ab3",
+          "meaning_vi": "chương trình khuyến mãi",
+          "definition_en": "an offer to attract buyers",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The promotion ends on Sunday.",
+            "vi": "Chương trình khuyến mãi kết thúc vào Chủ nhật."
+          },
+          "lesson_index": 3
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/ielts.json",
+              "row_index": 11,
+              "row_sha256": "6fd7831486755741191388d3ba4d31c2ed2364eea1a05900dfee5a7547e6d9cd",
+              "meaning_vi": "sự thăng chức",
+              "definition_en": "a move to a higher position",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "He earned a promotion after two years.",
+                "vi": "Anh ấy được thăng chức sau hai năm."
+              },
+              "lesson_index": 4
+            },
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 0,
+              "row_sha256": "2186bfc2349de1617d556bb6985a59cbefb55c6e13f63c8b9e6113be5450b575",
+              "meaning_vi": "sự thăng chức",
+              "definition_en": "a move to a higher position",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "She earned a promotion after two years.",
+                "vi": "Cô ấy được thăng chức sau hai năm."
+              },
+              "lesson_index": 14
+            }
+          ],
+          "examples": [
+            {
+              "en": "Her promotion gave her responsibility for three regional offices.",
+              "vi": "Việc được thăng chức khiến cô phụ trách ba văn phòng khu vực.",
+              "source": "original"
+            },
+            {
+              "en": "He earned a promotion after leading the successful project.",
+              "vi": "Anh được thăng chức sau khi lãnh đạo dự án thành công.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 421,
+      "target": {
+        "word": "remarkable",
+        "pos": "adj",
+        "lemma": "remarkable",
+        "collection_lesson": "ngsl-23",
+        "collection_row_index": 37
+      },
+      "action": "replace_candidate_examples_for_review",
+      "compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 16,
+          "row_sha256": "6398969f9e3e0527fad6eb80c3cf123e28fd8f5cefe2441c32696c8c2eaaab79",
+          "meaning_vi": "đáng chú ý",
+          "definition_en": "unusual and worth noticing",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "The team made remarkable progress.",
+            "vi": "Nhóm đã tiến bộ đáng chú ý."
+          },
+          "lesson_index": 4
+        }
+      ],
+      "replacement_examples": [
+        {
+          "en": "The student made remarkable progress in just three months.",
+          "vi": "Học sinh đạt tiến bộ đáng chú ý chỉ trong ba tháng.",
+          "source": "original"
+        },
+        {
+          "en": "The old building showed remarkable resilience during the flood.",
+          "vi": "Tòa nhà cũ cho thấy khả năng chống chịu đáng chú ý trong trận lũ.",
+          "source": "original"
+        }
+      ]
+    },
+    {
+      "preflight_index": 459,
+      "target": {
+        "word": "acknowledge",
+        "pos": "v",
+        "lemma": "acknowledge",
+        "collection_lesson": "ngsl-25",
+        "collection_row_index": 4
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/3000-thong-dung.json",
+          "row_index": 0,
+          "row_sha256": "0f20a493bd850f15d04f81a2eb31eb682fdaa553598b7447ed5c496978fdae2f",
+          "meaning_vi": "thừa nhận",
+          "definition_en": "to accept that something is true",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "He acknowledged that he had made a mistake.",
+            "vi": "Anh ấy thừa nhận mình đã mắc lỗi."
+          },
+          "lesson_index": 3
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 4,
+              "row_sha256": "1c8c6d4376658b5328f175873b3e74b80823872bc0e739c3fbd404f65be9333d",
+              "meaning_vi": "xác nhận đã nhận",
+              "definition_en": "to say that you have received something",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "Please acknowledge receipt of this letter.",
+                "vi": "Vui lòng xác nhận đã nhận thư này."
+              },
+              "lesson_index": 9
+            }
+          ],
+          "examples": [
+            {
+              "en": "Please acknowledge receipt of the revised contract by email.",
+              "vi": "Vui lòng xác nhận đã nhận hợp đồng sửa đổi qua email.",
+              "source": "original"
+            },
+            {
+              "en": "The warehouse must acknowledge each delivery in the tracking system.",
+              "vi": "Kho hàng phải xác nhận đã nhận từng lô hàng trong hệ thống theo dõi.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 465,
+      "target": {
+        "word": "liability",
+        "pos": "n",
+        "lemma": "liability",
+        "collection_lesson": "ngsl-25",
+        "collection_row_index": 38
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/1000-50-ngay.json",
+          "row_index": 18,
+          "row_sha256": "721cb49544b954c5cbd09ebdacede1b84c892f8e1443d39f229100bac4be4760",
+          "meaning_vi": "trách nhiệm pháp lý",
+          "definition_en": "legal responsibility for something",
+          "existing_ipa_us": "/ˌɫaɪəˈbɪɫɪti/",
+          "existing_ipa_uk": "/lˌaɪəbˈɪlɪti/",
+          "existing_ipa_provenance": null,
+          "existing_source": "original",
+          "existing_examples_count": 2,
+          "legacy_example": {
+            "en": "The firm accepts no liability for lost items.",
+            "vi": "Công ty không chịu trách nhiệm đối với đồ bị mất."
+          },
+          "lesson_index": 7
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/toeic-600.json",
+              "row_index": 4,
+              "row_sha256": "91975e693b076c0db4a2c851fb21e44aed77cf4e1f19a387c4efa33baf712a57",
+              "meaning_vi": "khoản nợ phải trả",
+              "definition_en": "money a company owes",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "Long-term liabilities rose last year.",
+                "vi": "Các khoản nợ dài hạn đã tăng năm ngoái."
+              },
+              "lesson_index": 21
+            }
+          ],
+          "examples": [
+            {
+              "en": "The accountant recorded the unpaid loan as a liability.",
+              "vi": "Kế toán ghi nhận khoản vay chưa trả là một khoản nợ phải trả.",
+              "source": "original"
+            },
+            {
+              "en": "The company reduced its largest liability by repaying the bank.",
+              "vi": "Công ty giảm khoản nợ phải trả lớn nhất bằng cách trả nợ ngân hàng.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "preflight_index": 499,
+      "target": {
+        "word": "arrange",
+        "pos": "v",
+        "lemma": "arrange",
+        "collection_lesson": "ngsl-27",
+        "collection_row_index": 3
+      },
+      "action": "restrict_primary_and_offer_sense_specific_alternatives",
+      "primary_compatible_local_rows": [
+        {
+          "file": "content/vocab/toeic-by-part.json",
+          "row_index": 19,
+          "row_sha256": "0a625d1256cf889e93d2e3a1b5742253d6ab89f281f6e1800c3cef87485603ea",
+          "meaning_vi": "sắp xếp",
+          "definition_en": "to put things in a neat order",
+          "existing_ipa_us": null,
+          "existing_ipa_uk": null,
+          "existing_ipa_provenance": null,
+          "existing_source": null,
+          "existing_examples_count": 0,
+          "legacy_example": {
+            "en": "Flowers are arranged in a vase.",
+            "vi": "Hoa được cắm gọn trong một chiếc bình."
+          },
+          "lesson_index": 0
+        }
+      ],
+      "alternatives": [
+        {
+          "compatible_local_rows": [
+            {
+              "file": "content/vocab/toeic-levels.json",
+              "row_index": 0,
+              "row_sha256": "36d7f0c682fedfe586cfcf05e72431ad9d7918d8fa7271ea1ab2743cf2880416",
+              "meaning_vi": "sắp xếp",
+              "definition_en": "to plan or organize something",
+              "existing_ipa_us": null,
+              "existing_ipa_uk": null,
+              "existing_ipa_provenance": null,
+              "existing_source": null,
+              "existing_examples_count": 0,
+              "legacy_example": {
+                "en": "I will arrange a taxi for you.",
+                "vi": "Tôi sẽ sắp xếp xe taxi cho bạn."
+              },
+              "lesson_index": 1
+            }
+          ],
+          "examples": [
+            {
+              "en": "Can you arrange a meeting with the supplier next Tuesday?",
+              "vi": "Bạn có thể sắp xếp một cuộc họp với nhà cung cấp vào thứ Ba tới không?",
+              "source": "original"
+            },
+            {
+              "en": "The school will arrange transport for the visiting students.",
+              "vi": "Nhà trường sẽ bố trí phương tiện đi lại cho các học sinh đến thăm.",
+              "source": "original"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "uk_ipa_pending": {
+    "targets": [
+      {
+        "word": "house",
+        "pos": "n",
+        "lemma": "house",
+        "collection_lesson": "ngsl-02",
+        "collection_row_index": 36
+      },
+      {
+        "word": "job",
+        "pos": "n",
+        "lemma": "job",
+        "collection_lesson": "ngsl-03",
+        "collection_row_index": 19
+      },
+      {
+        "word": "lead",
+        "pos": "v",
+        "lemma": "lead",
+        "collection_lesson": "ngsl-05",
+        "collection_row_index": 52
+      },
+      {
+        "word": "present",
+        "pos": "v",
+        "lemma": "present",
+        "collection_lesson": "ngsl-05",
+        "collection_row_index": 80
+      },
+      {
+        "word": "review",
+        "pos": "n",
+        "lemma": "review",
+        "collection_lesson": "ngsl-06",
+        "collection_row_index": 55
+      },
+      {
+        "word": "increase",
+        "pos": "v",
+        "lemma": "increase",
+        "collection_lesson": "ngsl-07",
+        "collection_row_index": 9
+      },
+      {
+        "word": "address",
+        "pos": "n",
+        "lemma": "address",
+        "collection_lesson": "ngsl-09",
+        "collection_row_index": 76
+      },
+      {
+        "word": "apply",
+        "pos": "v",
+        "lemma": "apply",
+        "collection_lesson": "ngsl-11",
+        "collection_row_index": 64
+      },
+      {
+        "word": "supply",
+        "pos": "n",
+        "lemma": "supply",
+        "collection_lesson": "ngsl-11",
+        "collection_row_index": 77
+      },
+      {
+        "word": "update",
+        "pos": "v",
+        "lemma": "update",
+        "collection_lesson": "ngsl-14",
+        "collection_row_index": 28
+      },
+      {
+        "word": "affect",
+        "pos": "v",
+        "lemma": "affect",
+        "collection_lesson": "ngsl-16",
+        "collection_row_index": 16
+      },
+      {
+        "word": "discount",
+        "pos": "n",
+        "lemma": "discount",
+        "collection_lesson": "ngsl-22",
+        "collection_row_index": 3
+      },
+      {
+        "word": "invite",
+        "pos": "v",
+        "lemma": "invite",
+        "collection_lesson": "ngsl-23",
+        "collection_row_index": 13
+      },
+      {
+        "word": "estimate",
+        "pos": "n",
+        "lemma": "estimate",
+        "collection_lesson": "ngsl-23",
+        "collection_row_index": 27
+      },
+      {
+        "word": "pension",
+        "pos": "n",
+        "lemma": "pension",
+        "collection_lesson": "ngsl-24",
+        "collection_row_index": 47
+      },
+      {
+        "word": "implement",
+        "pos": "v",
+        "lemma": "implement",
+        "collection_lesson": "ngsl-24",
+        "collection_row_index": 76
+      },
+      {
+        "word": "reject",
+        "pos": "v",
+        "lemma": "reject",
+        "collection_lesson": "ngsl-26",
+        "collection_row_index": 82
+      },
+      {
+        "word": "resign",
+        "pos": "v",
+        "lemma": "resign",
+        "collection_lesson": "ngsl-27",
+        "collection_row_index": 31
+      }
+    ],
+    "checked_source": {
+      "url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+      "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+      "bytes": 1684124,
+      "file": "ipa-dict-uk.txt"
+    },
+    "exact_headword_matches": 0,
+    "reason": "No exact headword match in the verified UK IPA source; no IPA proposed without accent and POS evidence."
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "slug": "qe-ielts-l-012",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions for fictional observatory evening, bookbinding workshop, tactile-display description study and teaching laboratory wind-dispersal experiment. No copied IELTS items. The academic lecture is authored educational content.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l012-p12.json",
+        "sha256": "7df6bec15aed79a7740243c27f8eb58d3f8b9c3e908a97c57caef17ec4683bd4"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l012-p3.json",
+        "sha256": "1c17dee9078a22aa06771f8888259830b6b6d9f43ea33af21b7062d90bbf72f4"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l012-p4.json",
+        "sha256": "e99fc4306c1653b9685b024b9a2f81e6f2179cb82a998cd384567c01ff6f4193"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l012-build.mjs",
+        "sha256": "81d36c541aa7f76cd52106ed58b0db925e05536c4116c32da9ce47899d73a703"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Community telescope evening",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 287,
+        "turn_count": 22,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 150,
+        "planned_media_path": "media/tests/qe-ielts-l-012/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Community bookbinding workshop induction",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 363,
+        "turn_count": 6,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 164,
+        "planned_media_path": "media/tests/qe-ielts-l-012/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Comparing audio descriptions for a tactile museum display",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 370,
+        "turn_count": 18,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 169,
+        "planned_media_path": "media/tests/qe-ielts-l-012/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "LEA": "uk_f",
+          "OMAR": "us_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Testing wind dispersal in a teaching laboratory",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 404,
+        "turn_count": 7,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 171,
+        "planned_media_path": "media/tests/qe-ielts-l-012/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "LECTURER": "uk_f"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Fenwick",
+    "2": "adult",
+    "3": "19",
+    "4": "7",
+    "5": "13",
+    "6": "notebook",
+    "7": "warm jacket",
+    "8": "Quarry",
+    "9": "ramp",
+    "10": "email",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "E",
+    "17": "F",
+    "18": "D",
+    "19": "B",
+    "20": "C",
+    "21": "A",
+    "22": "C",
+    "23": "B",
+    "24": "A",
+    "25": "C",
+    "26": "education officer",
+    "27": "accessibility consultant",
+    "28": "travel voucher",
+    "29": "interview",
+    "30": "table",
+    "31": "clip",
+    "32": "height",
+    "33": "shape",
+    "34": "centre",
+    "35": "setting",
+    "36": "ribbon",
+    "37": "horizontal",
+    "38": "incomplete",
+    "39": "median",
+    "40": "photograph"
+  },
+  "mcq_distribution": {
+    "A": 3,
+    "B": 3,
+    "C": 4
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 354,
+    "scanned_questions": 21670,
+    "scanned_transcripts": 4261,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "fdd55f0b3cc4093ce3552bf8ea5f723c603e3356481df6bb39ca1a44988e895c",
+    "exam_sha256": "7e23945cee593f3134f98748e753a377e5d3569298d7537d7fdb4aeaf1ffcf06",
+    "blind_sha256": "5d109390fe19d20c259336273aa14d276448014c00116522828dd78dc0014284",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

@@ -1,0 +1,2511 @@
+{
+  "batch": "core-055",
+  "review_type": "independent_editorial_review",
+  "reviewedAt": "2026-11-25T02:19:17.152Z",
+  "status": "revision_required",
+  "humanReviewed": false,
+  "human_reviewed": false,
+  "curatedSha256": "a15688435a7d6ed3893e7fa14f95c255e363c31d1f7b4b12a7a6464b2375146c",
+  "sha256": "88e1a5cd262c866832233654ce2ba944aa64cbee97ef46d2a88b4b915df2f185",
+  "compiledSha256": "88e1a5cd262c866832233654ce2ba944aa64cbee97ef46d2a88b4b915df2f185",
+  "evidenceSha256": "b7df611a5e0c7e72647d0f3e56fa3854bd02dd65cd71f38fca3e2311f460baac",
+  "inputs": {
+    "compiled": "content/vocab/words/words-core-055.json",
+    "curated": "scripts/vocab/curated/core-055.json",
+    "evidence": "scripts/vocab/core-055-evidence.json"
+  },
+  "scope": {
+    "entries": 150,
+    "examples": 300,
+    "criteria": [
+      "meaning",
+      "sense",
+      "POS",
+      "US and UK IPA",
+      "bilingual examples",
+      "collocations",
+      "register",
+      "estimated level",
+      "source evidence",
+      "local duplicates"
+    ]
+  },
+  "counts": {
+    "reviewed_entries": 150,
+    "reviewed_examples": 300,
+    "findings": 33,
+    "affected_lemmas": 33,
+    "P1": 1,
+    "P2": 12,
+    "P3": 20
+  },
+  "technical_verification": {
+    "exact_artifact_hashes_match": true,
+    "curated_compiled_content_alignment": true,
+    "evidence_pos_and_metadata_alignment": true,
+    "raw_ipa_line_hashes_and_selected_variants_verified": 300,
+    "raw_dictionary_records_verified": 150,
+    "raw_dictionary_glosses_verified": 195,
+    "raw_source_and_selected_batch_hashes_verified": true,
+    "unique_lemmas": 150,
+    "unique_en_examples": 300,
+    "unique_vi_examples": 300,
+    "other_local_compiled_lemma_overlap": 0,
+    "other_local_compiled_en_example_overlap": 0,
+    "levels": {
+      "C1 rank-estimate": 150
+    },
+    "registers": {
+      "neutral": 105,
+      "literary": 1,
+      "informal": 5,
+      "formal": 22,
+      "technical": 17
+    }
+  },
+  "severity_definition": {
+    "P1": "major learner-facing error",
+    "P2": "material sense or dialect/provenance issue",
+    "P3": "minor editorial improvement or source variant requiring clarification"
+  },
+  "batch_notes": [
+    "All 150 entries, 300 original bilingual examples, POS, meanings, collocations, register and IPA inspected. Exact archived receipts verified independently; genuine source attestation alone does not establish pronunciation standardness. IPA findings are editorial judgments based on standard teaching forms; no fresh external dictionary retrieval was performed.",
+    "All 150 C1 labels are frequency rank estimates, not calibrated sense-level CEFR ratings. Register is editorial.",
+    "US source MIT with retained CMUdict BSD-style notice; UK source GPL-3.0 ipacards-derived data; Kaikki Simple source CC-BY-SA/GFDL with versions not specified in receipt. Hash and line verification confirms source linkage, not legal compatibility of combined distribution.",
+    "Local compiled headword and English example overlap checked; the historical live snapshot of 10978 rows is author evidence only and was not refreshed. Human approval pending."
+  ],
+  "findings": [
+    {
+      "id": "C055-001",
+      "lemma": "moor",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi/collocations",
+      "finding": "Vùng đất hoang trống does not distinguish moorland from generic vacant land; the source and definition specify grasses or low shrubs.",
+      "recommended_action": "Use vùng đất hoang rộng, phủ cỏ hoặc cây bụi thấp; make example glosses consistent.",
+      "evidence": {
+        "definition_en": "An open tract of uncultivated land with grasses or low bushes.",
+        "meaning_vi": "vùng đất hoang trống",
+        "examples": [
+          {
+            "en": "Mist covered the moor before sunrise.",
+            "vi": "Sương mù phủ vùng đất hoang trước bình minh."
+          },
+          {
+            "en": "We followed a narrow path across the moor.",
+            "vi": "Chúng tôi đi theo lối nhỏ xuyên qua vùng đất hoang."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "open moor",
+            "vi": "vùng đất hoang trống"
+          }
+        ],
+        "ipa_us": "/ˈmʊɹ/",
+        "ipa_uk": "/mˈɔː/",
+        "raw_glosses": [
+          "A moor is open ground, often with peat soils, swampy, covered in grass or low shrubs."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 24253,
+            "line_sha256": "09776a428d78f7d1d3e0d35abfaf716370f33237d06a45f802836f28d01a3984",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-002",
+      "lemma": "populace",
+      "pos": "n",
+      "severity": "P2",
+      "field": "ipa_uk",
+      "finding": "The licensed UK raw line gives /pˈɒpjʊlˌeɪs/, with full /eɪs/ ending, whereas the usual teaching pronunciation ends in /əs/. The raw line has no alternative.",
+      "recommended_action": "Seek an explicitly UK-tagged licensed standard form, or flag the recorded form as a source variant pending dialect corroboration.",
+      "evidence": {
+        "definition_en": "The inhabitants of a particular area considered together.",
+        "meaning_vi": "dân chúng",
+        "examples": [
+          {
+            "en": "The new bus routes serve the local populace.",
+            "vi": "Các tuyến xe buýt mới phục vụ dân chúng địa phương."
+          },
+          {
+            "en": "The announcement reassured much of the populace.",
+            "vi": "Thông báo trấn an phần lớn dân chúng."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "local populace",
+            "vi": "dân chúng địa phương"
+          }
+        ],
+        "ipa_us": "/ˈpɑpjəɫəs/",
+        "ipa_uk": "/pˈɒpjʊlˌeɪs/",
+        "raw_glosses": [
+          "The populace of a place is people who live there, especially the common, average people."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 44381,
+            "line_sha256": "407795e17ab39e1bc681bd89ca2c2adae5e99cf2cb8e6cb9abd58d63fd9570b5",
+            "pos": "noun"
+          }
+        ],
+        "us_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_spelling": "populace",
+          "source_line_number": 87939,
+          "source_line_sha256": "fbf415a28be8d5a7a238b37cb5406122abbf7569ad83d8d35ec74f9a3ef73e26",
+          "raw_transcription": "/ˈpɑpjəɫəs/"
+        },
+        "uk_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "populace",
+          "source_line_number": 42982,
+          "source_line_sha256": "d2dea504d9014f4fdf08e93cdeabf443ce007c50f759a671537457aaf6f46f09",
+          "raw_transcription": "/pˈɒpjʊlˌeɪs/"
+        }
+      }
+    },
+    {
+      "id": "C055-003",
+      "lemma": "archipelago",
+      "pos": "n",
+      "severity": "P2",
+      "field": "ipa_uk",
+      "finding": "The UK raw line gives /ˌɑːkɪpɪlˈeɪɡəʊ/, placing primary stress on /eɪ/ rather than the usual UK /ˈpɛl/ syllable. The US line includes both stress patterns, so this is a variant selection concern.",
+      "recommended_action": "Verify a UK-specific standard teaching variant with exact licensed provenance; do not replace with the US receipt.",
+      "evidence": {
+        "definition_en": "A cluster or chain of islands in a body of water.",
+        "meaning_vi": "quần đảo",
+        "examples": [
+          {
+            "en": "The ferry serves several islands in the archipelago.",
+            "vi": "Phà phục vụ một số đảo trong quần đảo."
+          },
+          {
+            "en": "Scientists surveyed coral reefs throughout the archipelago.",
+            "vi": "Các nhà khoa học khảo sát rạn san hô khắp quần đảo."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "remote archipelago",
+            "vi": "quần đảo xa xôi"
+          }
+        ],
+        "ipa_us": "/ˌɑɹkəˈpɛɫəˌɡoʊ/",
+        "ipa_uk": "/ˌɑːkɪpɪlˈeɪɡəʊ/",
+        "raw_glosses": [
+          "An archipelago is a number of islands that are close together."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 3861,
+            "line_sha256": "f15691227858bcffe99f4009a4fa08de64e824e52efaca0290907ebeb3d92d01",
+            "pos": "noun"
+          }
+        ],
+        "us_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_spelling": "archipelago",
+          "source_line_number": 4946,
+          "source_line_sha256": "886c8314fa48f258f3e70c783f66da85a8ce17850acab39e869fe8cf4798b4d3",
+          "raw_transcription": "/ˌɑɹkəˈpɛɫəˌɡoʊ/, /ˌɑɹtʃəpəˈɫeɪˌɡoʊ/"
+        },
+        "uk_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "archipelago",
+          "source_line_number": 2532,
+          "source_line_sha256": "d2d2c5c134a212f7d5d00781609cce117fd507c4e7ed3c3db470efe0252d0de3",
+          "raw_transcription": "/ˌɑːkɪpɪlˈeɪɡəʊ/"
+        }
+      }
+    },
+    {
+      "id": "C055-004",
+      "lemma": "causal",
+      "pos": "adj",
+      "severity": "P1",
+      "field": "ipa_uk",
+      "finding": "The selected UK /kˈɔːsəl/ has voiceless /s/ where the usual pronunciation of causal has voiced /z/; the US receipt /ˈkɔzəɫ/ demonstrates the contrast. Raw UK attestation is exact but insufficient for the pedagogical form.",
+      "recommended_action": "Find an explicitly UK-tagged, licensed /z/ transcription and retain the old source receipt in the correction record.",
+      "evidence": {
+        "definition_en": "Concerned with a relationship in which one event produces another.",
+        "meaning_vi": "thuộc quan hệ nhân quả",
+        "examples": [
+          {
+            "en": "The study found no causal link between the two trends.",
+            "vi": "Nghiên cứu không tìm thấy mối liên hệ nhân quả giữa hai xu hướng."
+          },
+          {
+            "en": "A causal explanation must identify how the change occurred.",
+            "vi": "Một lời giải thích nhân quả phải xác định sự thay đổi diễn ra như thế nào."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "causal relationship",
+            "vi": "quan hệ nhân quả"
+          }
+        ],
+        "ipa_us": "/ˈkɔzəɫ/",
+        "ipa_uk": "/kˈɔːsəl/",
+        "raw_glosses": [
+          "If something is causal, it is related to or causes something."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 45387,
+            "line_sha256": "f22f5197bcff9912e9053b293a0c0dd3f523435d70623270c248eb8d6505f094",
+            "pos": "adj"
+          }
+        ],
+        "us_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_spelling": "causal",
+          "source_line_number": 18260,
+          "source_line_sha256": "cca0f1795fc13e6a748454b18a30da037eb2ec28ee04987334f5a4c8223129e7",
+          "raw_transcription": "/ˈkɔzəɫ/"
+        },
+        "uk_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "causal",
+          "source_line_number": 8633,
+          "source_line_sha256": "622c2f97e0f36a3fc502c2a548cf6e2f848d57c66625dc959bc6820b5a05c0df",
+          "raw_transcription": "/kˈɔːsəl/"
+        }
+      }
+    },
+    {
+      "id": "C055-005",
+      "lemma": "frantic",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "ipa_uk",
+      "finding": "UK /fɹˈɑːntɪk/ is an unusual broad-vowel variant relative to commonly taught /æ/. The raw source has that exact form; its standard-dialect status is uncertain.",
+      "recommended_action": "Corroborate with a licensed explicitly UK pronunciation source or label variant scope.",
+      "evidence": {
+        "definition_en": "Extremely anxious or hurried because of distress.",
+        "meaning_vi": "cuống cuồng, hoảng hốt",
+        "examples": [
+          {
+            "en": "Her frantic search for the keys delayed breakfast.",
+            "vi": "Việc cô cuống cuồng tìm chìa khóa làm bữa sáng bị muộn."
+          },
+          {
+            "en": "A frantic caller asked the guard for help.",
+            "vi": "Một người gọi điện hoảng hốt nhờ bảo vệ giúp đỡ."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "frantic search",
+            "vi": "cuộc tìm kiếm cuống cuồng"
+          }
+        ],
+        "ipa_us": "/ˈfɹæntɪk/",
+        "ipa_uk": "/fɹˈɑːntɪk/",
+        "raw_glosses": [
+          "If someone is frantic, they are very worried or upset, often because of fear or stress.",
+          "If something is done in a frantic way, it is done quickly and with a lot of energy, often in a disorganized way."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 58623,
+            "line_sha256": "1f23109069f78f22e83a147e8c855ff0fd5fc232777b1f7b5781b01f39887aec",
+            "pos": "adj"
+          }
+        ],
+        "us_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_spelling": "frantic",
+          "source_line_number": 41431,
+          "source_line_sha256": "f22b48738f31d92b4bf5ed01ba99418e2b6ea93d19ffe3a5082812dada7db9db",
+          "raw_transcription": "/ˈfɹæntɪk/"
+        },
+        "uk_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "frantic",
+          "source_line_number": 22825,
+          "source_line_sha256": "c84b4a171c9b631a9c1cada95de33ecf2eabc5c4503f23247bc681ab82139dfa",
+          "raw_transcription": "/fɹˈɑːntɪk/"
+        }
+      }
+    },
+    {
+      "id": "C055-006",
+      "lemma": "intrusive",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "definition_en/meaning_vi/examples",
+      "finding": "Definition and gloss are limited to personal privacy, while E2 intrusive notifications is translated as annoying interruptions. The raw gloss supports the privacy sense.",
+      "recommended_action": "Either change E2 to a personal-privacy context or document the broader unwelcome-interruption sense and expand the gloss.",
+      "evidence": {
+        "definition_en": "Interfering with someone's personal space or private affairs.",
+        "meaning_vi": "xâm phạm đời tư",
+        "examples": [
+          {
+            "en": "The survey contained intrusive questions about income.",
+            "vi": "Khảo sát chứa những câu hỏi xâm phạm đời tư về thu nhập."
+          },
+          {
+            "en": "She disabled intrusive notifications on her phone.",
+            "vi": "Cô tắt các thông báo gây phiền trên điện thoại."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "intrusive questions",
+            "vi": "câu hỏi xâm phạm đời tư"
+          }
+        ],
+        "ipa_us": "/ˌɪnˈtɹusɪv/",
+        "ipa_uk": "/ɪntɹˈuːsɪv/",
+        "raw_glosses": [
+          "If something is intrusive, it makes people feel uncomfortable because it goes into personal or private things."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 39121,
+            "line_sha256": "a4bc5a7d9250ff3dbf107ae77cb27b78c2a279084640328f8001b10c8aadef31",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-007",
+      "lemma": "mitt",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Both example translations say generic găng tay, losing the shared-finger feature of the selected sense.",
+      "recommended_action": "Use găng tay cách nhiệt liền ngón for the oven example and găng tay len liền ngón for the snow example.",
+      "evidence": {
+        "definition_en": "A hand covering with a separate thumb and shared space for the fingers.",
+        "meaning_vi": "găng tay liền ngón",
+        "examples": [
+          {
+            "en": "Use a mitt to lift the hot baking tray.",
+            "vi": "Hãy dùng găng tay để nhấc khay nướng nóng."
+          },
+          {
+            "en": "One woolen mitt fell into the snow.",
+            "vi": "Một chiếc găng tay len rơi xuống tuyết."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "oven mitt",
+            "vi": "găng tay dùng cho lò nướng"
+          }
+        ],
+        "ipa_us": "/ˈmɪt/",
+        "ipa_uk": "/mˈɪt/",
+        "raw_glosses": [
+          "A mitt is a type of glove. On a mitt, there is one part for the thumb and one part for the other fingers. An oven mitt is a type of mitt.",
+          "A mitt is a shorter way to say mitten."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 22730,
+            "line_sha256": "286f48ad09dd3a181e7bc6f1a24dc4bc18854a6136904b6b5252f1cd775ba61c",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-008",
+      "lemma": "monsoon",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en/meaning_vi/examples",
+      "finding": "The definition and gloss name the wind system only, but the road-repair example naturally refers to the rainy period; the raw gloss separately attests monsoon rain.",
+      "recommended_action": "Include the seasonal rains sense and translate E1 mùa mưa gió mùa, or rewrite it explicitly around wind.",
+      "evidence": {
+        "definition_en": "A seasonal wind system that often brings heavy rainfall.",
+        "meaning_vi": "gió mùa",
+        "examples": [
+          {
+            "en": "The monsoon delayed repairs to the coastal road.",
+            "vi": "Gió mùa làm chậm việc sửa đường ven biển."
+          },
+          {
+            "en": "Farmers prepare their fields before the summer monsoon.",
+            "vi": "Nông dân chuẩn bị ruộng trước gió mùa hè."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "summer monsoon",
+            "vi": "gió mùa hè"
+          }
+        ],
+        "ipa_us": "/mɑnˈsun/",
+        "ipa_uk": "/mənsˈuːn/",
+        "raw_glosses": [
+          "A monsoon is a type of wind that blows only in Asia.",
+          "A monsoon is the rain that comes after the monsoon winds."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 30995,
+            "line_sha256": "2e3b9342a9f3d13783ba449171207996475b1dca299b0ce50bf70a48641aacc6",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-009",
+      "lemma": "montage",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Đoạn ghép hình suggests moving-image footage alone while the definition and photo montage collocation also include static composite images.",
+      "recommended_action": "Use ảnh ghép; đoạn phim ghép từ nhiều hình ảnh or an equivalent concise gloss.",
+      "evidence": {
+        "definition_en": "A sequence or arrangement combining separate visual images.",
+        "meaning_vi": "đoạn ghép hình",
+        "examples": [
+          {
+            "en": "A montage of family photographs opened the film.",
+            "vi": "Một đoạn ghép ảnh gia đình mở đầu bộ phim."
+          },
+          {
+            "en": "The editor built a montage from old news footage.",
+            "vi": "Biên tập viên tạo một đoạn ghép hình từ tư liệu thời sự cũ."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "photo montage",
+            "vi": "ảnh ghép"
+          }
+        ],
+        "ipa_us": "/mɑnˈtɑʒ/",
+        "ipa_uk": "/mˈɒntɑːʒ/",
+        "raw_glosses": [
+          "A montage is a method of combining multiple pictures or videos into a new piece of work."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 45471,
+            "line_sha256": "69a93a982ca29e4255a9ac137cdcf3140fdf8f572ca1e5b238029a73b9e191ae",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-010",
+      "lemma": "propeller",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Boat examples use cánh quạt đẩy while the collocation supplies the idiomatic nautical term chân vịt.",
+      "recommended_action": "Use chân vịt consistently in boat contexts; retain cánh quạt đẩy as generic gloss.",
+      "evidence": {
+        "definition_en": "A rotating assembly of blades that moves a vessel or aircraft.",
+        "meaning_vi": "cánh quạt đẩy",
+        "examples": [
+          {
+            "en": "The mechanic inspected the boat's propeller.",
+            "vi": "Thợ máy kiểm tra cánh quạt đẩy của thuyền."
+          },
+          {
+            "en": "Seaweed became tangled around the propeller.",
+            "vi": "Rong biển quấn quanh cánh quạt đẩy."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "boat propeller",
+            "vi": "chân vịt thuyền"
+          }
+        ],
+        "ipa_us": "/pɹəˈpɛɫɝ/",
+        "ipa_uk": "/pɹəpˈɛlɐ/",
+        "raw_glosses": [
+          "A propeller is a mechanical device with blades that is used to propel an aircraft or boat."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 33705,
+            "line_sha256": "87bf6c22cd0aac83d3d68b5efee0a47067459d12c60210492c5d1c0c6e1797b3",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-011",
+      "lemma": "celery",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Celery sticks rendered các thanh cần tây is unnatural Vietnamese.",
+      "recommended_action": "Use cần tây cắt khúc or những khúc cần tây.",
+      "evidence": {
+        "definition_en": "A vegetable with long crisp edible stalks.",
+        "meaning_vi": "cần tây",
+        "examples": [
+          {
+            "en": "Chop the celery before adding it to the soup.",
+            "vi": "Hãy thái cần tây trước khi cho vào súp."
+          },
+          {
+            "en": "She packed celery sticks for the train journey.",
+            "vi": "Cô mang các thanh cần tây cho chuyến tàu."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "celery stalk",
+            "vi": "cọng cần tây"
+          }
+        ],
+        "ipa_us": "/ˈsɛɫɝi/",
+        "ipa_uk": "/sˈɛləɹi/",
+        "raw_glosses": [
+          "Celery is a type of vegetable eaten mostly for their fiberous stalks."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 30196,
+            "line_sha256": "4a8c428cdfe2144e4ff74f5331403d17ffd71d763a8b2371e6c63178b1ed08af",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-012",
+      "lemma": "couture",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Ngành may thời trang theo số đo omits the high-fashion nuance that is explicit in the selected definition and examples.",
+      "recommended_action": "Use thời trang may đo cao cấp, keeping couture and haute couture distinct where appropriate.",
+      "evidence": {
+        "definition_en": "The creation of individually fitted high-fashion garments.",
+        "meaning_vi": "ngành may thời trang theo số đo",
+        "examples": [
+          {
+            "en": "The museum hosted an exhibition of French couture.",
+            "vi": "Bảo tàng tổ chức triển lãm thời trang may đo cao cấp Pháp."
+          },
+          {
+            "en": "Her training in couture emphasized precise hand sewing.",
+            "vi": "Quá trình học may thời trang cao cấp của cô chú trọng khâu tay chính xác."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "haute couture",
+            "vi": "thời trang may đo cao cấp"
+          }
+        ],
+        "ipa_us": "/kuˈtʊɹ/",
+        "ipa_uk": "/kuːtˈɔː/",
+        "raw_glosses": [
+          "Couture is the production of custom-made clothing."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 39719,
+            "line_sha256": "44c08c51242fa4597d16de194c82d9055348caf217dbfe50bdafd8addc639d70",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-013",
+      "lemma": "narration",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "In documentary context narration is naturally lời thuyết minh, as the collocation already indicates; E1 uses lời kể.",
+      "recommended_action": "Translate E1 with lời thuyết minh.",
+      "evidence": {
+        "definition_en": "The telling of events in speech or writing.",
+        "meaning_vi": "lời kể, sự thuật chuyện",
+        "examples": [
+          {
+            "en": "The documentary uses narration to connect archival scenes.",
+            "vi": "Phim tài liệu dùng lời kể để kết nối các cảnh tư liệu."
+          },
+          {
+            "en": "Her narration made the folk tale vivid.",
+            "vi": "Lời kể của cô làm câu chuyện dân gian sinh động."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "voice narration",
+            "vi": "lời thuyết minh"
+          }
+        ],
+        "ipa_us": "/nɛˈɹeɪʃən/",
+        "ipa_uk": "/nɐɹˈeɪʃən/",
+        "raw_glosses": [
+          "Narration is the act of telling a story or describing events.",
+          "A narration is the spoken or written words used to tell a story or explain something."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 57437,
+            "line_sha256": "f58c3043525772c9db7050dd20e66e848170e45d2b276b0dbc62e7d42d74438c",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-014",
+      "lemma": "nip",
+      "pos": "v",
+      "severity": "P2",
+      "field": "meaning_vi/examples/collocations",
+      "finding": "The definition says sharply but briefly, but Vietnamese cắn nhẹ/kẹp nhẹ implies weak force, including the crab example.",
+      "recommended_action": "Use cắn/kẹp nhanh, có thể đau nhói; make the crab example and collocation preserve the sharp brief action.",
+      "evidence": {
+        "definition_en": "To pinch or bite sharply but briefly.",
+        "meaning_vi": "cắn nhẹ, kẹp nhẹ",
+        "examples": [
+          {
+            "en": "The puppy may nip your fingers during play.",
+            "vi": "Chó con có thể cắn nhẹ ngón tay bạn khi chơi."
+          },
+          {
+            "en": "A crab can nip a careless swimmer's toe.",
+            "vi": "Cua có thể kẹp nhẹ ngón chân người bơi bất cẩn."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "nip at a finger",
+            "vi": "cắn nhẹ ngón tay"
+          }
+        ],
+        "ipa_us": "/ˈnɪp/",
+        "ipa_uk": "/nˈɪp/",
+        "raw_glosses": [
+          "To pinch, bite, or clip (something)."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 20107,
+            "line_sha256": "87cef51c6b30aad137bc1da2e20c15d9f9303348913ad3f3ae6e2be5a3beed6a",
+            "pos": "verb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-015",
+      "lemma": "potion",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence/examples",
+      "finding": "The selected definition and both examples rely on magic, whereas the archived raw gloss only explicitly mentions medicinal or poisonous liquids. E2 also makes an actor pouring a magical liquid sound literal.",
+      "recommended_action": "Attach a licensed noun gloss covering magical potions and frame E2 as a stage prop or fictional scene.",
+      "evidence": {
+        "definition_en": "A liquid believed to have medicinal or magical effects.",
+        "meaning_vi": "thuốc dạng lỏng, nước phép",
+        "examples": [
+          {
+            "en": "In the tale, the witch prepares a mysterious potion.",
+            "vi": "Trong truyện, phù thủy pha một loại nước phép bí ẩn."
+          },
+          {
+            "en": "The actor poured a colorful potion into a glass vial.",
+            "vi": "Diễn viên rót một loại nước phép nhiều màu vào lọ thủy tinh."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "magic potion",
+            "vi": "nước phép"
+          }
+        ],
+        "ipa_us": "/ˈpoʊʃən/",
+        "ipa_uk": "/pˈəʊʃən/",
+        "raw_glosses": [
+          "Potion is a portion of a liquid which can either be medicinal or poisonous."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 37528,
+            "line_sha256": "4b436fb8ad4c7d4ab7cf33bd66609eaf8b4209d26a7dd7171d158e29978ba393",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-016",
+      "lemma": "reversible",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 contains the redundant Vietnamese mẫu nguyên mẫu.",
+      "recommended_action": "Use nguyên mẫu.",
+      "evidence": {
+        "definition_en": "Able to be returned to a previous state or direction.",
+        "meaning_vi": "có thể đảo ngược",
+        "examples": [
+          {
+            "en": "The chemical change is reversible under certain conditions.",
+            "vi": "Biến đổi hóa học có thể đảo ngược trong một số điều kiện."
+          },
+          {
+            "en": "Choose a reversible process when testing the prototype.",
+            "vi": "Hãy chọn quy trình có thể đảo ngược khi thử mẫu nguyên mẫu."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "reversible change",
+            "vi": "biến đổi có thể đảo ngược"
+          }
+        ],
+        "ipa_us": "/ɹiˈvɝsəbəɫ/",
+        "ipa_uk": "/ɹɪvˈɜːsəbəl/",
+        "raw_glosses": [
+          "If something is reversible, you can reverse it.",
+          "If a piece of clothing is reversible, you can wear it inside out.",
+          "If a chemical reaction is reversible, it can go in either direction.",
+          "If something is reversible, it can return to how it once was.",
+          "If something is reversible, it can return how it once was without using free energy or increasing entropy."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 16581,
+            "line_sha256": "2c4da18526cb05111b18f765c8e352c12f3c211c5757d333f74f7b43edd49221",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-017",
+      "lemma": "sideline",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en/meaning_vi/examples",
+      "finding": "E1 from the sideline denotes the area beside the playing field, while the definition only names the boundary line. Raw glosses explicitly include both.",
+      "recommended_action": "Add the adjacent area sense and translate E1 từ bên ngoài đường biên; retain the boundary-line sense for E2.",
+      "evidence": {
+        "definition_en": "A line marking the side boundary of a sports field.",
+        "meaning_vi": "đường biên dọc",
+        "examples": [
+          {
+            "en": "The coach watched the match from the sideline.",
+            "vi": "Huấn luyện viên xem trận đấu từ đường biên dọc."
+          },
+          {
+            "en": "The ball rolled beyond the sideline.",
+            "vi": "Quả bóng lăn ra ngoài đường biên dọc."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "stand on the sideline",
+            "vi": "đứng ở đường biên dọc"
+          }
+        ],
+        "ipa_us": "/ˈsaɪdˌɫaɪn/",
+        "ipa_uk": "/sˈaɪdlaɪn/",
+        "raw_glosses": [
+          "A sideline is a line at the side of something.",
+          "A sideline is a line that defines the side boundary of a playing area.",
+          "A sideline is the area outside the playing field beyond each sideline."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 51628,
+            "line_sha256": "246270f1409b9aca60d8e6af78d67c1f3732befbd87c3e7692b42fefd936bc1c",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-018",
+      "lemma": "chunky",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "definition_en/meaning_vi",
+      "finding": "The definition requires being both thick and composed of pieces, but a chunky silver bracelet is thick/bulky without necessarily being made of chunks. Soup uses the chunky-pieces sense.",
+      "recommended_action": "Use alternative senses: thick or bulky; containing large pieces, with contextual Vietnamese glosses.",
+      "evidence": {
+        "definition_en": "Thick and composed of substantial pieces.",
+        "meaning_vi": "dày và to",
+        "examples": [
+          {
+            "en": "She wore a chunky silver bracelet.",
+            "vi": "Cô ấy đeo vòng tay bạc bản to."
+          },
+          {
+            "en": "We served chunky vegetable soup.",
+            "vi": "Chúng tôi phục vụ súp rau củ cắt miếng to."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "chunky knit",
+            "vi": "đồ đan sợi dày"
+          }
+        ],
+        "ipa_us": "/ˈtʃəŋki/",
+        "ipa_uk": "/tʃˈʌŋki/",
+        "raw_glosses": [
+          "If something is chunky, it is thick and big."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 40140,
+            "line_sha256": "3bb62ee66d6a47099c16bd5919f475d46f349863f415e6a87779128bbceb9241",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-019",
+      "lemma": "labyrinth",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "A maze-like labyrinth is redundant as a teaching collocation because labyrinth itself denotes a maze.",
+      "recommended_action": "Use a labyrinth of corridors or a complex labyrinth, with matching Vietnamese.",
+      "evidence": {
+        "definition_en": "A complex arrangement of passages that is difficult to navigate.",
+        "meaning_vi": "mê cung",
+        "examples": [
+          {
+            "en": "Visitors explored a labyrinth of stone corridors.",
+            "vi": "Khách tham quan khám phá mê cung hành lang đá."
+          },
+          {
+            "en": "The garden contains a labyrinth of hedges.",
+            "vi": "Khu vườn có một mê cung hàng rào cây."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "a maze-like labyrinth",
+            "vi": "mê cung chằng chịt"
+          }
+        ],
+        "ipa_us": "/ˈɫæbɝˌɪnθ/",
+        "ipa_uk": "/lˈæbəɹˌɪnθ/",
+        "raw_glosses": [
+          "A labyrinth is a maze, a structure made of a complicated network of paths.",
+          "A place that is very difficult to navigate is sometimes called a labyrinth."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 44026,
+            "line_sha256": "7f7d812abfa476343cadf308fb97d19fb19635011374debebe7bfc862e642309",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-020",
+      "lemma": "perjury",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Tội khai man trước tòa is narrower than the selected definition and raw gloss, which cover knowingly false testimony under a legally binding oath.",
+      "recommended_action": "Use khai man khi tuyên thệ, especially in court; avoid implying identical legal elements across jurisdictions.",
+      "evidence": {
+        "definition_en": "Knowingly giving false testimony under a legally binding oath.",
+        "meaning_vi": "tội khai man trước tòa",
+        "examples": [
+          {
+            "en": "The witness was charged with perjury.",
+            "vi": "Nhân chứng bị buộc tội khai man trước tòa."
+          },
+          {
+            "en": "Perjury undermines the reliability of court proceedings.",
+            "vi": "Tội khai man làm suy giảm độ tin cậy của tố tụng."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "commit perjury",
+            "vi": "phạm tội khai man"
+          }
+        ],
+        "ipa_us": "/ˈpɝdʒɝi/",
+        "ipa_uk": "/pˈɜːdʒəɹi/",
+        "raw_glosses": [
+          "If a person commits perjury, they deliberately give of false or misleading testimony under oath."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 49973,
+            "line_sha256": "726abc2c46a160c8427e088f745e809f50029b398072e44d1e12386b3512964f",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-021",
+      "lemma": "proprietor",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "The selected English definition includes a business or property owner, but Vietnamese is restricted to business premises.",
+      "recommended_action": "Use chủ sở hữu (đặc biệt chủ cơ sở kinh doanh) or narrow the definition to the examples.",
+      "evidence": {
+        "definition_en": "A person who owns a business or property.",
+        "meaning_vi": "chủ sở hữu cơ sở kinh doanh",
+        "examples": [
+          {
+            "en": "The proprietor welcomed guests at the entrance.",
+            "vi": "Chủ cơ sở đón khách ở lối vào."
+          },
+          {
+            "en": "A new proprietor bought the bakery last spring.",
+            "vi": "Một chủ mới mua tiệm bánh vào mùa xuân năm ngoái."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "shop proprietor",
+            "vi": "chủ cửa hàng"
+          }
+        ],
+        "ipa_us": "/pɹəˈpɹaɪətɝ/",
+        "ipa_uk": "/pɹəpɹˈaɪətɐ/",
+        "raw_glosses": [
+          "A proprietor is the owner of something."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 56810,
+            "line_sha256": "d0be0da8df87e2bd5c4d5bbcdb4bc7415ee8bf07e93cbde154a9344853efe926",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-022",
+      "lemma": "soprano",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/examples",
+      "finding": "Giọng nữ cao implies exclusively female voice, while the raw source also explicitly includes a young boy and the definition says highest standard singing range.",
+      "recommended_action": "Use giọng soprano (giọng cao nhất, thường là giọng nữ cao; cũng có giọng nam thiếu nhi).",
+      "evidence": {
+        "definition_en": "The highest standard singing voice range.",
+        "meaning_vi": "giọng nữ cao",
+        "examples": [
+          {
+            "en": "Her soprano carried easily above the orchestra.",
+            "vi": "Giọng nữ cao của cô vang rõ trên tiếng dàn nhạc."
+          },
+          {
+            "en": "The composer wrote a solo for soprano.",
+            "vi": "Nhạc sĩ viết một đoạn độc tấu thanh nhạc cho giọng nữ cao."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "soprano voice",
+            "vi": "giọng nữ cao"
+          }
+        ],
+        "ipa_us": "/səˈpɹænoʊ/",
+        "ipa_uk": "/səpɹˈɑːnəʊ/",
+        "raw_glosses": [
+          "A soprano is the highest pitched voice range of a woman or a young boy.",
+          "A soprano is a person who has a voice in the soprano range.",
+          "A soprano is a musical instrument in the soprano range."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 23764,
+            "line_sha256": "3ff18cd4f3acc1715297fe9df0d5439193d270f5580021eb7a4608e123d32559",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-023",
+      "lemma": "valiant",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 một nỗ lực cứu hộ dũng cảm sounds unnatural in Vietnamese.",
+      "recommended_action": "Use một nỗ lực cứu hộ quả cảm or lính cứu hỏa đã quả cảm nỗ lực cứu người.",
+      "evidence": {
+        "definition_en": "Showing courage when facing danger or difficulty.",
+        "meaning_vi": "dũng cảm",
+        "examples": [
+          {
+            "en": "The firefighters made a valiant rescue attempt.",
+            "vi": "Lính cứu hỏa thực hiện một nỗ lực cứu hộ dũng cảm."
+          },
+          {
+            "en": "Her valiant defense earned the crowd's respect.",
+            "vi": "Pha phòng thủ quả cảm của cô khiến khán giả kính trọng."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "a valiant effort",
+            "vi": "nỗ lực quả cảm"
+          }
+        ],
+        "ipa_us": "/ˈvæɫjənt/",
+        "ipa_uk": "/vˈælɪənt/",
+        "raw_glosses": [
+          "A valiant person is someone who possesses or shows courage."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 55434,
+            "line_sha256": "102a8a701ddc51bfb20835916011a3a37ad474c44cffd6f44c8690dd6ecd4515",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-024",
+      "lemma": "disperse",
+      "pos": "v",
+      "severity": "P2",
+      "field": "definition_en/collocations",
+      "finding": "Definition covers intransitive spreading only, while disperse a crowd is a causative transitive construction.",
+      "recommended_action": "Add to cause a group or particles to spread or leave, or use an intransitive collocation.",
+      "evidence": {
+        "definition_en": "To spread out or move away in different directions.",
+        "meaning_vi": "phân tán, giải tán",
+        "examples": [
+          {
+            "en": "The crowd began to disperse after the concert.",
+            "vi": "Đám đông bắt đầu giải tán sau buổi hòa nhạc."
+          },
+          {
+            "en": "The seeds disperse when the pods split.",
+            "vi": "Hạt phân tán khi vỏ quả nứt ra."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "disperse a crowd",
+            "vi": "giải tán đám đông"
+          }
+        ],
+        "ipa_us": "/dɪˈspɝs/",
+        "ipa_uk": "/dɪspˈɜːs/",
+        "raw_glosses": [
+          "If a group disperses, it breaks up into individual pieces or items and spreads out."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 19566,
+            "line_sha256": "52093ab5504e9d1ec5437edf8ef05359e348e5359dc0b8bd65bfe14d7d6448fe",
+            "pos": "verb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-025",
+      "lemma": "gastric",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "ipa_uk",
+      "finding": "The source gives UK /ɡˈɑːstɹɪk/; the broad vowel differs from usual learner-dictionary /æ/. Exact raw source evidence does not establish which UK variety it represents.",
+      "recommended_action": "Corroborate standard UK pronunciation or explicitly label variant scope; do not invent a replacement.",
+      "evidence": {
+        "definition_en": "Relating to the stomach.",
+        "meaning_vi": "thuộc dạ dày",
+        "examples": [
+          {
+            "en": "Gastric acid helps break down food.",
+            "vi": "Axit dạ dày giúp phân giải thức ăn."
+          },
+          {
+            "en": "The specialist examined the patient's gastric symptoms.",
+            "vi": "Bác sĩ chuyên khoa kiểm tra triệu chứng dạ dày của bệnh nhân."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "gastric acid",
+            "vi": "axit dạ dày"
+          }
+        ],
+        "ipa_us": "/ˈɡæstɹɪk/",
+        "ipa_uk": "/ɡˈɑːstɹɪk/",
+        "raw_glosses": [
+          "Something that is gastric is related to the stomach."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 54785,
+            "line_sha256": "20464f73a87857095718f9f5ac5fee40e34731b3d3c28ba5fd62798b53627596",
+            "pos": "adj"
+          }
+        ],
+        "us_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_spelling": "gastric",
+          "source_line_number": 43315,
+          "source_line_sha256": "e91941c3dd8dbbf9fbac03f9669167c6aee051ca01e7879e665e7a5ad5364977",
+          "raw_transcription": "/ˈɡæstɹɪk/"
+        },
+        "uk_raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "gastric",
+          "source_line_number": 23702,
+          "source_line_sha256": "9ac32959eb050aacd5a97d0d5d731af301fcdcfcbfce7ec167d4bcc3984b3d73",
+          "raw_transcription": "/ɡˈɑːstɹɪk/"
+        }
+      }
+    },
+    {
+      "id": "C055-026",
+      "lemma": "airfield",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/examples",
+      "finding": "Sân bay nhỏ adds a size restriction not present in the English definition or raw source, and military airfield need not be small.",
+      "recommended_action": "Use sân bay, bãi cất hạ cánh; distinguish from airport by facilities rather than size.",
+      "evidence": {
+        "definition_en": "An area equipped for aircraft to take off and land.",
+        "meaning_vi": "sân bay nhỏ",
+        "examples": [
+          {
+            "en": "The pilot landed at a rural airfield.",
+            "vi": "Phi công hạ cánh tại một sân bay nhỏ ở nông thôn."
+          },
+          {
+            "en": "A new hangar stands beside the airfield.",
+            "vi": "Một nhà chứa máy bay mới nằm cạnh sân bay nhỏ."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "military airfield",
+            "vi": "sân bay quân sự"
+          }
+        ],
+        "ipa_us": "/ˈɛɹˌfiɫd/",
+        "ipa_uk": "/ˈeəfiːld/",
+        "raw_glosses": [
+          "An airfield is a large open space that is used for the taking off and landing of aircraft. Unlike an airport, it does not necessarily have terminals or paved runways."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 44841,
+            "line_sha256": "1202606112994f89b36e62fc01b09030dc9600a278e5db2018e3af66f7c3a57c",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-027",
+      "lemma": "husky",
+      "pos": "n",
+      "severity": "P3",
+      "field": "definition_en",
+      "finding": "Husky is used as a type or group of northern sled dogs; calling it a single breed overgeneralizes, especially alongside Siberian husky.",
+      "recommended_action": "Use a type of sturdy northern sled dog; keep Siberian husky as a specific breed.",
+      "evidence": {
+        "definition_en": "A sturdy northern dog breed traditionally used for sledding.",
+        "meaning_vi": "chó husky",
+        "examples": [
+          {
+            "en": "A husky pulled the empty sled across the snow.",
+            "vi": "Một con chó husky kéo xe trượt trống qua tuyết."
+          },
+          {
+            "en": "The husky has a thick coat for winter weather.",
+            "vi": "Chó husky có bộ lông dày thích hợp thời tiết mùa đông."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "a Siberian husky",
+            "vi": "chó husky Siberia"
+          }
+        ],
+        "ipa_us": "/ˈhəski/",
+        "ipa_uk": "/hˈʌski/",
+        "raw_glosses": [
+          "A husky is a large dog used to pull a sled."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 39500,
+            "line_sha256": "8b58fae5c3bec403cdc204125205db631438660170c36754377d986c0c7ec7b3",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-028",
+      "lemma": "infusion",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi/examples",
+      "finding": "Nước ngâm chiết and nước ngâm thảo mộc are awkward for a beverage context.",
+      "recommended_action": "Use nước hãm, trà thảo mộc, or nước chiết từ nguyên liệu hãm, according to context.",
+      "evidence": {
+        "definition_en": "A liquid made by steeping ingredients to extract their properties.",
+        "meaning_vi": "nước ngâm chiết",
+        "examples": [
+          {
+            "en": "She prepared an infusion of mint and lemon peel.",
+            "vi": "Cô pha nước ngâm bạc hà và vỏ chanh."
+          },
+          {
+            "en": "The café serves a warm herbal infusion.",
+            "vi": "Quán phục vụ nước ngâm thảo mộc ấm."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "herbal infusion",
+            "vi": "nước ngâm thảo mộc"
+          }
+        ],
+        "ipa_us": "/ˌɪnˈfjuʒən/",
+        "ipa_uk": "/ɪnfjˈuːʒən/",
+        "raw_glosses": [
+          "A product made of a liquid which has had other ingredients in it to extract useful qualities.",
+          "The act of soaking a substance in liquid so as to extract medicinal or herbal qualities.",
+          "The act of installing a quality into a person.",
+          "The act of dipping into a fluid."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 24835,
+            "line_sha256": "7908d054bbd1260ffecc9e130e2e0a8a84e12eb4134d40756b1b118a1ed75baa",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-029",
+      "lemma": "keyword",
+      "pos": "n",
+      "severity": "P3",
+      "field": "definition_en/meaning_vi",
+      "finding": "The raw source expressly includes a word or phrase; definition restricts it to a word, although retrieval keywords may contain several words.",
+      "recommended_action": "Use a word or phrase used to identify or retrieve information.",
+      "evidence": {
+        "definition_en": "A significant word used to identify or retrieve information.",
+        "meaning_vi": "từ khóa",
+        "examples": [
+          {
+            "en": "Enter a keyword to search the archive.",
+            "vi": "Nhập một từ khóa để tìm trong kho lưu trữ."
+          },
+          {
+            "en": "The keyword appears in the article's title.",
+            "vi": "Từ khóa xuất hiện trong tiêu đề bài viết."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "search keyword",
+            "vi": "từ khóa tìm kiếm"
+          }
+        ],
+        "ipa_us": "/ˈkiˌwɝd/",
+        "ipa_uk": "/kˈiːwɜːd/",
+        "raw_glosses": [
+          "A keyword is an important word or phrase that helps describe or find information.",
+          "A keyword in a dictionary is a word being defined or explained."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 57033,
+            "line_sha256": "4445fb17d169e36e69404afdacc7dc0da827521a94f91ca4221f80a68cca0f4e",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-030",
+      "lemma": "compulsive",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "meaning_vi/collocations",
+      "finding": "Mang tính cưỡng chế and hành vi cưỡng chế can suggest external coercion; selected sense is driven by an internal urge.",
+      "recommended_action": "Add thôi thúc khó kiểm soát or hành vi lặp lại khó kiểm soát to disambiguate.",
+      "evidence": {
+        "definition_en": "Driven by an urge that is difficult to control.",
+        "meaning_vi": "mang tính cưỡng chế, khó kiềm chế",
+        "examples": [
+          {
+            "en": "Compulsive checking disrupted his daily routine.",
+            "vi": "Việc kiểm tra không thể kiềm chế làm xáo trộn sinh hoạt của anh."
+          },
+          {
+            "en": "She sought help for compulsive shopping.",
+            "vi": "Cô tìm kiếm sự giúp đỡ vì thói quen mua sắm khó kiểm soát."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "compulsive behavior",
+            "vi": "hành vi cưỡng chế"
+          }
+        ],
+        "ipa_us": "/kəmˈpəɫsɪv/",
+        "ipa_uk": "/kəmpˈʌlsɪv/",
+        "raw_glosses": [
+          "If someone is compulsive, they are doing something a lot and unable to stop doing it.",
+          "If something is compulsive, it’s uncontrollable."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 31586,
+            "line_sha256": "445a1658329bd83b1172b7693d6216e22d37ab74104b42ce96a414209f5f3b6a",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-031",
+      "lemma": "airspace",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Subject to aviation control excludes uncontrolled airspace, while the noun can denote the air above an area and the raw source says jurisdiction is often present.",
+      "recommended_action": "Define a specified portion of the atmosphere above an area or used for aviation; mention controlled/restricted airspace as subtypes.",
+      "evidence": {
+        "definition_en": "A defined area of the atmosphere subject to aviation control.",
+        "meaning_vi": "không phận",
+        "examples": [
+          {
+            "en": "The pilot requested permission to enter restricted airspace.",
+            "vi": "Phi công xin phép vào không phận hạn chế."
+          },
+          {
+            "en": "Radar monitors the airspace above the city.",
+            "vi": "Radar giám sát không phận phía trên thành phố."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "restricted airspace",
+            "vi": "không phận hạn chế"
+          }
+        ],
+        "ipa_us": "/ˈɛɹˌspeɪs/",
+        "ipa_uk": "/ˈeəspeɪs/",
+        "raw_glosses": [
+          "An airspace is a special part of the atmosphere that is often under the jurisdiction of the land below it.",
+          "An airspace is a part of the sky that is set aside for use by aircraft."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 15731,
+            "line_sha256": "0699fbfef1f738c09c4ddfa6eca423de2a286d834fc8605c11fa85672ed5a9ee",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-032",
+      "lemma": "irreversible",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E2 hư hại có thể không thể khắc phục is awkward double modality.",
+      "recommended_action": "Use Kỹ sư cảnh báo rằng hư hại có khả năng không khắc phục được.",
+      "evidence": {
+        "definition_en": "Impossible to undo or restore to the original state.",
+        "meaning_vi": "không thể đảo ngược",
+        "examples": [
+          {
+            "en": "The treatment caused irreversible changes in the material.",
+            "vi": "Quá trình xử lý gây ra những thay đổi không thể đảo ngược trong vật liệu."
+          },
+          {
+            "en": "The engineer warned that the damage might be irreversible.",
+            "vi": "Kỹ sư cảnh báo hư hại có thể không thể khắc phục."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "irreversible damage",
+            "vi": "thiệt hại không thể khắc phục"
+          }
+        ],
+        "ipa_us": "/ˌɪɹɪˈvɝsəbəɫ/",
+        "ipa_uk": "/ɪɹɪvˈɜːsəbəl/",
+        "raw_glosses": [
+          "If something is irreversible, you cannot reverse it.",
+          "If something is irreversible, it cannot return to how it once was.",
+          "If something is irreversible, it cannot return how it once was without using free energy or increasing entropy."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 16625,
+            "line_sha256": "831799fc423298e7daf5041460eaa1e208590e95adfca53bbacaf0be90c101bf",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C055-033",
+      "lemma": "zeal",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "E1 lòng nhiệt thành đáng kể is an awkward rendering of remarkable zeal.",
+      "recommended_action": "Use Các tình nguyện viên làm việc hết sức nhiệt thành or với lòng nhiệt thành đáng khâm phục.",
+      "evidence": {
+        "definition_en": "Strong enthusiasm and dedication toward a goal.",
+        "meaning_vi": "lòng nhiệt thành",
+        "examples": [
+          {
+            "en": "The volunteers worked with remarkable zeal.",
+            "vi": "Các tình nguyện viên làm việc với lòng nhiệt thành đáng kể."
+          },
+          {
+            "en": "Her zeal for conservation inspired the students.",
+            "vi": "Lòng nhiệt thành bảo tồn thiên nhiên của cô truyền cảm hứng cho học sinh."
+          }
+        ],
+        "collocations": [
+          {
+            "en": "religious zeal",
+            "vi": "lòng nhiệt thành tôn giáo"
+          }
+        ],
+        "ipa_us": "/ˈziɫ/",
+        "ipa_uk": "/zˈiːl/",
+        "raw_glosses": [
+          "If someone has zeal, they work very hard at a certain goal."
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 27293,
+            "line_sha256": "bdfc69f3fa700513b5d5b70fe5a643f2ba205e5c93cd7d33c8ee270478101a04",
+            "pos": "noun"
+          }
+        ]
+      }
+    }
+  ],
+  "entry_review": [
+    {
+      "lemma": "oatmeal",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "reunite",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "azure",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "moor",
+      "pos": "n",
+      "findings": [
+        "C055-001"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "phony",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "populace",
+      "pos": "n",
+      "findings": [
+        "C055-002"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "sturgeon",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "archipelago",
+      "pos": "n",
+      "findings": [
+        "C055-003"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "causal",
+      "pos": "adj",
+      "findings": [
+        "C055-004"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "frantic",
+      "pos": "adj",
+      "findings": [
+        "C055-005"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "informant",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "intrusive",
+      "pos": "adj",
+      "findings": [
+        "C055-006"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "kiwi",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "mane",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "mitt",
+      "pos": "n",
+      "findings": [
+        "C055-007"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "monsoon",
+      "pos": "n",
+      "findings": [
+        "C055-008"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "montage",
+      "pos": "n",
+      "findings": [
+        "C055-009"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "negligent",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "precedence",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pristine",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "propeller",
+      "pos": "n",
+      "findings": [
+        "C055-010"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "saline",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "smoky",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "thematic",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "treble",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "turquoise",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "ultraviolet",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "uncanny",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "ungrateful",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wrongful",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "alligator",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "antagonist",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "aromatic",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "celery",
+      "pos": "n",
+      "findings": [
+        "C055-011"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "couture",
+      "pos": "n",
+      "findings": [
+        "C055-012"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "foundry",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "hinge",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "measurable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "miscarriage",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "narration",
+      "pos": "n",
+      "findings": [
+        "C055-013"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "nip",
+      "pos": "v",
+      "findings": [
+        "C055-014"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "perish",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "perpetrator",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "pharaoh",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "philanthropy",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "potion",
+      "pos": "n",
+      "findings": [
+        "C055-015"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "reindeer",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "reversible",
+      "pos": "adj",
+      "findings": [
+        "C055-016"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "sideline",
+      "pos": "n",
+      "findings": [
+        "C055-017"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "simplistic",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "volt",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "chunky",
+      "pos": "adj",
+      "findings": [
+        "C055-018"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "cohesive",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "dehydration",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "digestion",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "filtration",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fungal",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "gloom",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "goblin",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "hamster",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "indigo",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "intimidate",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "labyrinth",
+      "pos": "n",
+      "findings": [
+        "C055-019"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "mammal",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "muzzle",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "overt",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "perjury",
+      "pos": "n",
+      "findings": [
+        "C055-020"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "proprietor",
+      "pos": "n",
+      "findings": [
+        "C055-021"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "rooster",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "shoreline",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "silhouette",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "slug",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "smug",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "soprano",
+      "pos": "n",
+      "findings": [
+        "C055-022"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "stagnant",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "tendon",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "unethical",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "urinary",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "valiant",
+      "pos": "adj",
+      "findings": [
+        "C055-023"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "beige",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "blueberry",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "boar",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "bran",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "bulky",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "coo",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "descendant",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "disperse",
+      "pos": "v",
+      "findings": [
+        "C055-024"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "fermentation",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "gastric",
+      "pos": "adj",
+      "findings": [
+        "C055-025"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "hurtful",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "inaccessible",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "inferno",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "leafy",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "loo",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "omission",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "peat",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "periphery",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "remnant",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "toxin",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "typo",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "unequal",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "winery",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "writ",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "zipper",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "airfield",
+      "pos": "n",
+      "findings": [
+        "C055-026"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "ascertain",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "believable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "collide",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "compulsive",
+      "pos": "adj",
+      "findings": [
+        "C055-030"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "crumble",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "doodle",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "dossier",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "extortion",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "husky",
+      "pos": "n",
+      "findings": [
+        "C055-027"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "ineligible",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "infusion",
+      "pos": "n",
+      "findings": [
+        "C055-028"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "keyword",
+      "pos": "n",
+      "findings": [
+        "C055-029"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "lipid",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "mahogany",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "mediator",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "meow",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "mirage",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "navigator",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "perpendicular",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "removable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "sequential",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "sporadic",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "tofu",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "undue",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wacky",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wearable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "wreckage",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "adamant",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "airspace",
+      "pos": "n",
+      "findings": [
+        "C055-031"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "bedrock",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "boardwalk",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "conveyor",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "defunct",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "dune",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "epitome",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "fray",
+      "pos": "v",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "goldfish",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "horrid",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "interchangeable",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "irreversible",
+      "pos": "adj",
+      "findings": [
+        "C055-032"
+      ],
+      "status": "finding"
+    },
+    {
+      "lemma": "predominant",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "recital",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "splinter",
+      "pos": "n",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "symmetrical",
+      "pos": "adj",
+      "findings": [],
+      "status": "no_specific_finding"
+    },
+    {
+      "lemma": "zeal",
+      "pos": "n",
+      "findings": [
+        "C055-033"
+      ],
+      "status": "finding"
+    }
+  ]
+}

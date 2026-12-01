@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-26",
+  "scope": "S1 pinned UK dialect-heading receipts and explicit sense-scoped unreviewed estimates",
+  "prior_manifest_sha256": "72ae887f330070bb9940d30fb1968ab96f249519cb22988bd588bf5c7bc42a69",
+  "manifest_sha256": "fc61b5d9047b3e7fc1f42965c619e8c3b3d589f42a0aa72b7c2d8489d09fba7e",
+  "headword_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+  "headwords": 10560,
+  "new_batches": [
+    {
+      "file": "wiktionary-en/s1-coverage-20261126-uk-dialect-headings.json",
+      "sha256": "5f85f7e157a3e4a29e3e159944a553572ed79e50944f24c4ede734e2aeeb04d3",
+      "rows": 5,
+      "source": "wiktionary-en",
+      "dialect": "uk"
+    },
+    {
+      "file": "llm-fallback/s1-coverage-20261126-uk-sense-selection.json",
+      "sha256": "8b2b1efc1431bb49d4095fb103430832e129daf5055b3ddb839bcfe3f9ad9bea",
+      "rows": 41,
+      "source": "llm-ipa-fallback",
+      "dialect": "uk",
+      "status": "estimated"
+    },
+    {
+      "file": "llm-fallback/s1-coverage-20261126-us-remaining-scoped.json",
+      "sha256": "bdebb22a38c552d28b6bfc3dcbec1307df6c80e614128a54e5305d788dd0c7ef",
+      "rows": 4,
+      "source": "llm-ipa-fallback",
+      "dialect": "us",
+      "status": "estimated"
+    },
+    {
+      "file": "llm-fallback/s1-coverage-20261126-uk-remaining-scoped.json",
+      "sha256": "28740070f5585e1aa02b9eef1d6caca5cd0ee8b41beba55b1c2a6f37a9aa124f",
+      "rows": 8,
+      "source": "llm-ipa-fallback",
+      "dialect": "uk",
+      "status": "estimated"
+    }
+  ],
+  "source_counts": {
+    "us": 10467,
+    "uk": 10312
+  },
+  "source_both": 10262,
+  "estimated_counts": {
+    "us": 92,
+    "uk": 242
+  },
+  "combined_counts": {
+    "us": 10559,
+    "uk": 10554
+  },
+  "combined_both": 10554,
+  "remaining": {
+    "us": [
+      "habitant"
+    ],
+    "uk": [
+      "et",
+      "multi",
+      "nana",
+      "tao",
+      "dino",
+      "habitant"
+    ]
+  },
+  "source_receipts": [
+    {
+      "lemma": "address",
+      "revision_id": 95667836,
+      "ipa_uk": "/əˈdɹɛs/",
+      "variants": [
+        "/əˈdɹɛs/",
+        "/ˈædɹɛs/"
+      ],
+      "accent_label": "RP; noun and verb, first variant common"
+    },
+    {
+      "lemma": "aggregate",
+      "revision_id": 94545538,
+      "ipa_uk": "/ˈæɡ.ɹɪ.ɡət/",
+      "variants": [
+        "/ˈæɡ.ɹɪ.ɡət/",
+        "/ˈæɡ.ɹɪˌɡeɪt/"
+      ],
+      "accent_label": "RP and GA; noun/adjective and verb"
+    },
+    {
+      "lemma": "estimate",
+      "revision_id": 95490102,
+      "ipa_uk": "/ˈɛs.tɪ.mət/",
+      "variants": [
+        "/ˈɛs.tɪ.mət/",
+        "/ˈɛs.tɪˌmeɪt/"
+      ],
+      "accent_label": "UK; noun and verb"
+    },
+    {
+      "lemma": "overhead",
+      "revision_id": 94565748,
+      "ipa_uk": "/ˈəʊvəˌhɛd/",
+      "variants": [
+        "/ˈəʊvəˌhɛd/",
+        "/ˌəʊvəˈhɛd/"
+      ],
+      "accent_label": "RP; adjective/noun and adverb"
+    },
+    {
+      "lemma": "thou",
+      "revision_id": 95738828,
+      "ipa_uk": "/ðaʊ/",
+      "variants": [
+        "/ðaʊ/"
+      ],
+      "accent_label": "RP and GA; archaic second-person pronoun"
+    }
+  ],
+  "remaining_limitations": {
+    "habitant": "Both dialects unresolved: two distinct etymologies (Canadian historical and archaic dweller), French-like and Anglicised source forms without explicit US/UK tags.",
+    "et": "UK missing: cached English entry is a dialectal spelling of ate, inconsistent with headword conjunction candidate.",
+    "multi": "UK missing: several unrelated clipping and specialist noun senses; no explicit pronunciation in cached entry.",
+    "nana": "UK missing: grandmother, banana and slang fool have differing possible vowels, no explicit pronunciation dialect tag.",
+    "tao": "UK missing: cached entry has two untagged pronunciations and historical senses; dialect/sense preference unresolved.",
+    "dino": "UK missing: cached revision 94552966 labels /ˈdiːnəʊ/ UK, but this is questionable for the dinosaur clipping; do not elevate that receipt to learner-ready coverage without corroboration."
+  },
+  "compiler_decisions": [
+    "Opt-in fallback remains separate from source evidence. Rows with estimated_senses require explicit curated ipa_selection and matching POS, including single-sense scoped rows.",
+    "Estimated alternatives are broad, non-exhaustive and unreviewed; selection requires editorial sense verification, including within a single POS. Rare senses and compound stress may vary.",
+    "No headword or compiled word content edits; 10127 current compiled rows do not intersect source gaps."
+  ],
+  "validation": {
+    "all_active_batch_hashes": "PASS",
+    "headword_hash": "PASS",
+    "five_new_cached_response_and_revision_hashes_and_source_lines": "PASS",
+    "pipeline": "12/12 PASS",
+    "compiler_default_check": "PASS, byte-identical 39-word default batch",
+    "compiler_estimated_opt_in_check": "PASS, byte-identical 39-word default batch",
+    "strict_local_validation": "PASS, 0 errors, 1 db_skipped warning, 39 words",
+    "prior_scoped_report_sha256": "02c149fb1428dd07db5710df761c287002b9ebd4cd8a59ee8801762771220542",
+    "database": "No database access or seeding performed."
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "batch": "core-056",
+  "review_date": "2026-11-25",
+  "review_type": "independent editorial and local provenance review",
+  "recommendation": "revision_required",
+  "coverage": {
+    "entries_reviewed": 150,
+    "file_row_counts": {
+      "compiled": 150,
+      "curated": 150,
+      "evidence": 150,
+      "headwords": 150,
+      "us": 150,
+      "uk": 150
+    },
+    "examples_en": 300,
+    "examples_vi": 300,
+    "collocations": 150,
+    "raw_ipa_receipts_verified": 300,
+    "raw_sense_receipts_verified": 150,
+    "wordfreq_ranks_verified": 150,
+    "local_files_scanned": 83,
+    "local_distinct_keys_excluding_batch": 11404,
+    "local_lemma_collisions": 0,
+    "local_example_collisions": 0,
+    "candidate_files_scanned": 62,
+    "candidate_lemma_collisions": 0,
+    "historical_live_snapshot": "scripts/vocab/.cache/core054-live.json",
+    "historical_live_rows": 10978,
+    "historical_live_distinct_keys": 10954,
+    "historical_live_collisions": 0,
+    "finding_count": 38,
+    "affected_lemmas": 33,
+    "findings_by_severity": {
+      "major": 10,
+      "warning": 28
+    },
+    "license_notices_verified": 10,
+    "license_notices_lf_normalized": 6
+  },
+  "hash_checks": {
+    "compiled_sha256": {
+      "path": "content/vocab/words/words-core-056.json",
+      "actual": "2aba144de63ff976f67dd56400bce3a3cf00759a362f04b6f63f8d7a8f8646f4",
+      "expected": "2aba144de63ff976f67dd56400bce3a3cf00759a362f04b6f63f8d7a8f8646f4",
+      "match": true
+    },
+    "curated_sha256": {
+      "path": "scripts/vocab/curated/core-056.json",
+      "actual": "b8fbb6d5964b9ecba5bdd138272e1eb893aa6e626e764c0934d4361460a982d2",
+      "expected": "b8fbb6d5964b9ecba5bdd138272e1eb893aa6e626e764c0934d4361460a982d2",
+      "match": true
+    },
+    "headwords_sha256": {
+      "path": "scripts/vocab/core-056-headwords.json",
+      "actual": "c408e71f2d348b5997b8e27b2aea679fb46b8a14ea7a666b8522ece0684b099f",
+      "expected": "c408e71f2d348b5997b8e27b2aea679fb46b8a14ea7a666b8522ece0684b099f",
+      "match": true
+    },
+    "supplement_manifest_sha256": {
+      "path": "scripts/vocab/core-056-source-manifest.json",
+      "actual": "caea34bda178c1b018c981b3c765a8a9f76d96e2f31059384af8d3f0c56978d2",
+      "expected": "caea34bda178c1b018c981b3c765a8a9f76d96e2f31059384af8d3f0c56978d2",
+      "match": true
+    },
+    "manifest_sha256": {
+      "path": "scripts/vocab/coverage-ipa.json",
+      "actual": "81865593061ca574d5b5279d9275577b19dac69864e146c29f0d827b5fb3a0d0",
+      "expected": "81865593061ca574d5b5279d9275577b19dac69864e146c29f0d827b5fb3a0d0",
+      "match": true
+    },
+    "source_catalog_sha256": {
+      "path": "content/sources/sources.json",
+      "actual": "75873f8d5abfebddae5dc3f16b45c3ee53cf0ae5fb357f7f2915113dda483154",
+      "expected": "75873f8d5abfebddae5dc3f16b45c3ee53cf0ae5fb357f7f2915113dda483154",
+      "match": true
+    },
+    "us_supplement_sha256": {
+      "path": "scripts/vocab/ipa/ipa-dict-us/core056-supplement.json",
+      "actual": "ced836aeddd175638887eb4a99466f600f74f9badf8cfa8e1fedc9457730d634",
+      "expected": "ced836aeddd175638887eb4a99466f600f74f9badf8cfa8e1fedc9457730d634",
+      "match": true
+    },
+    "uk_supplement_sha256": {
+      "path": "scripts/vocab/ipa/ipa-dict-uk/core056-supplement.json",
+      "actual": "56c918140203bdcd3f3a3a371b3fa0bcfc27a130f2aea504a93bf9fea93cc08a",
+      "expected": "56c918140203bdcd3f3a3a371b3fa0bcfc27a130f2aea504a93bf9fea93cc08a",
+      "match": true
+    },
+    "kaikki-simple_raw_sha256": {
+      "path": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "actual": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "expected": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "match": true
+    },
+    "wordfreq_raw_sha256": {
+      "path": "scripts/vocab/.cache/wordfreq-en.msgpack.gz",
+      "actual": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "expected": "dffae8066b78dce0a6667cf5f58e567054f902674667090a7ac8a8a44628b05c",
+      "match": true
+    },
+    "ipa-dict-us_raw_sha256": {
+      "path": "scripts/vocab/.cache/ipa-dict-us.txt",
+      "actual": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "expected": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+      "match": true
+    },
+    "ipa-dict-uk_raw_sha256": {
+      "path": "scripts/vocab/.cache/ipa-dict-uk.txt",
+      "actual": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+      "expected": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+      "match": true
+    },
+    "historical_live_snapshot_sha256": {
+      "path": "scripts/vocab/.cache/core054-live.json",
+      "actual": "52715382abdf3e3ee62a08991abeab7e2bdc767e66b9204da9d8f1ae1a7bd4d8",
+      "expected": "52715382abdf3e3ee62a08991abeab7e2bdc767e66b9204da9d8f1ae1a7bd4d8",
+      "match": true
+    }
+  },
+  "strict_validation_file_sha256": "91b81f1983eee5bfe374bc43942967d0ace23c20e3ee93bbcfbfadd5c0ffcea5",
+  "licenses": {
+    "kaikki-simple": {
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "attribution": "Simple English Wiktionary contributors; extraction by Tatu Ylonen / Wiktextract and Kaikki.org.",
+      "notices": [
+        {
+          "path": "scripts/vocab/.cache/evidence/kaikki-simple-1.txt",
+          "match": true,
+          "cached_only": true,
+          "actual_sha256": "cf9de3055d71ac51596e43a998724fc8ee192177fc7720f7227b02205e4b9e67",
+          "expected_sha256": "cf9de3055d71ac51596e43a998724fc8ee192177fc7720f7227b02205e4b9e67",
+          "lf_normalized_sha256": "cf9de3055d71ac51596e43a998724fc8ee192177fc7720f7227b02205e4b9e67",
+          "byte_exact_match": true,
+          "verification": "exact"
+        }
+      ]
+    },
+    "wordfreq": {
+      "license": "CC BY-SA 4.0 (data); Apache-2.0 (code)",
+      "attribution": "Robyn Speer; SUBTLEX authors Marc Brysbaert et al. (freely available data); OpenSubtitles; Google Books Ngram Viewer; Leeds Internet Corpus; Wikipedia; ParaCrawl.",
+      "notices": [
+        {
+          "path": "scripts/vocab/notices/wordfreq-1.txt",
+          "match": true,
+          "cached_only": false,
+          "actual_sha256": "82ccd22b19db032dda7c06699ed5fa737d1f2fa8f65df67ec30f19f9e9060833",
+          "expected_sha256": "8990c551671a51765c4dfe9428f3e1d58dc327f49aca346a32d28cc0fcc7aa88",
+          "lf_normalized_sha256": "8990c551671a51765c4dfe9428f3e1d58dc327f49aca346a32d28cc0fcc7aa88",
+          "byte_exact_match": false,
+          "verification": "CRLF-to-LF normalization"
+        },
+        {
+          "path": "scripts/vocab/notices/wordfreq-2.txt",
+          "match": true,
+          "cached_only": false,
+          "actual_sha256": "bc1a66c8c74ad1d74353c334da41a28d8660367c773b29aad67c2a1ad1c7e0b2",
+          "expected_sha256": "d9b104dafe63886af55e7cea7484824e32e12d4e1f57f319923dd643b36d6b15",
+          "lf_normalized_sha256": "d9b104dafe63886af55e7cea7484824e32e12d4e1f57f319923dd643b36d6b15",
+          "byte_exact_match": false,
+          "verification": "CRLF-to-LF normalization"
+        }
+      ]
+    },
+    "ipa-dict-us": {
+      "license": "MIT; CMUdict BSD-style notice retained",
+      "attribution": "dohliam; Lingliang Zhang; Carnegie Mellon University; Kyle Gorman (syllabify).",
+      "notices": [
+        {
+          "path": "scripts/vocab/notices/ipa-dict-us-1.txt",
+          "match": true,
+          "cached_only": false,
+          "actual_sha256": "16f4207aa6e48743587b30a1c86f14aec288f3bad92480b0b75b4a69c7281e3d",
+          "expected_sha256": "2c6a7e4c71f834a8fc0114fa4f65ca85e80bc4b4dc7ed08746963a09a7b0d177",
+          "lf_normalized_sha256": "2c6a7e4c71f834a8fc0114fa4f65ca85e80bc4b4dc7ed08746963a09a7b0d177",
+          "byte_exact_match": false,
+          "verification": "CRLF-to-LF normalization"
+        },
+        {
+          "path": "scripts/vocab/.cache/evidence/ipa-dict-us-2.txt",
+          "match": true,
+          "cached_only": true,
+          "actual_sha256": "7251a8159f6d1d1a981ae5e79e616e3c7181950c1b6023042a727056a47e87a0",
+          "expected_sha256": "7251a8159f6d1d1a981ae5e79e616e3c7181950c1b6023042a727056a47e87a0",
+          "lf_normalized_sha256": "7251a8159f6d1d1a981ae5e79e616e3c7181950c1b6023042a727056a47e87a0",
+          "byte_exact_match": true,
+          "verification": "exact"
+        },
+        {
+          "path": "scripts/vocab/notices/ipa-dict-us-3.txt",
+          "match": true,
+          "cached_only": false,
+          "actual_sha256": "6ee965d38904083571fe3f3720ee5dd971de6d8156b91991e2878c6b790e432b",
+          "expected_sha256": "a504bede5a50d1ac19c38984d9bb33371927f72e714946a963bf40bb2de21188",
+          "lf_normalized_sha256": "a504bede5a50d1ac19c38984d9bb33371927f72e714946a963bf40bb2de21188",
+          "byte_exact_match": false,
+          "verification": "CRLF-to-LF normalization"
+        }
+      ]
+    },
+    "ipa-dict-uk": {
+      "license": "GPL-3.0 (ipacards-derived data)",
+      "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+      "notices": [
+        {
+          "path": "scripts/vocab/.cache/evidence/ipa-dict-uk-1.txt",
+          "match": true,
+          "cached_only": true,
+          "actual_sha256": "7251a8159f6d1d1a981ae5e79e616e3c7181950c1b6023042a727056a47e87a0",
+          "expected_sha256": "7251a8159f6d1d1a981ae5e79e616e3c7181950c1b6023042a727056a47e87a0",
+          "lf_normalized_sha256": "7251a8159f6d1d1a981ae5e79e616e3c7181950c1b6023042a727056a47e87a0",
+          "byte_exact_match": true,
+          "verification": "exact"
+        },
+        {
+          "path": "scripts/vocab/notices/ipa-dict-uk-2.txt",
+          "match": true,
+          "cached_only": false,
+          "actual_sha256": "0b383d5a63da644f628d99c33976ea6487ed89aaa59f0b3257992deac1171e6b",
+          "expected_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "lf_normalized_sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+          "byte_exact_match": false,
+          "verification": "CRLF-to-LF normalization"
+        },
+        {
+          "path": "scripts/vocab/notices/ipa-dict-uk-3.txt",
+          "match": true,
+          "cached_only": false,
+          "actual_sha256": "8e90792810fe923d3c68bc8a13f7799ed97cf0c60e119c9158d249cc11b7f76a",
+          "expected_sha256": "1426ef2d895aabe05d4e869eea0b29df34bb3f0fb6875209aeac7275baabd488",
+          "lf_normalized_sha256": "1426ef2d895aabe05d4e869eea0b29df34bb3f0fb6875209aeac7275baabd488",
+          "byte_exact_match": false,
+          "verification": "CRLF-to-LF normalization"
+        },
+        {
+          "path": "scripts/vocab/.cache/evidence/ipa-dict-uk-4.txt",
+          "match": true,
+          "cached_only": true,
+          "actual_sha256": "c14c17dde223a0290aebfbc2b3b0e1e27cf38a921c6c3da2dec91ea7597cc7db",
+          "expected_sha256": "c14c17dde223a0290aebfbc2b3b0e1e27cf38a921c6c3da2dec91ea7597cc7db",
+          "lf_normalized_sha256": "c14c17dde223a0290aebfbc2b3b0e1e27cf38a921c6c3da2dec91ea7597cc7db",
+          "byte_exact_match": true,
+          "verification": "exact"
+        }
+      ]
+    }
+  },
+  "findings": [
+    {
+      "lemma": "adherence",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Only cited gloss concerns physical adhesion; selected definition, both examples and collocation concern compliance with rules. Supply direct licensed sense evidence."
+    },
+    {
+      "lemma": "purification",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Only cited gloss describes a religious ritual removing sin; both examples and collocation teach physical water/laboratory purification."
+    },
+    {
+      "lemma": "mellow",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Cited glosses concern soft fruit pulp or workable materials; examples teach mellow music and flavor. Obtain direct sensory-sense evidence."
+    },
+    {
+      "lemma": "malignant",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Cited gloss merely says causing harm; selected medical sense teaches spreading tumors and malignant cells. Supply direct medical sense evidence."
+    },
+    {
+      "lemma": "denomination",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Cited gloss only identifies a class or society of people; selected religious-group sense needs direct attestation."
+    },
+    {
+      "lemma": "incidental",
+      "field": "definition_en",
+      "severity": "major",
+      "evidence": "Definition restricts to minor consequence, but example 2 'An incidental detail helped identify the building' and Vietnamese 'chi tiết tình cờ' suggest chance or secondary relevance. Raw gloss supports chance. Align definition and example."
+    },
+    {
+      "lemma": "seamless",
+      "field": "sense_evidence",
+      "severity": "major",
+      "evidence": "Sole gloss concerns absence of seams; first example and collocation teach figurative continuity between screens. Obtain direct evidence."
+    },
+    {
+      "lemma": "minimalist",
+      "field": "sense_evidence",
+      "severity": "warning",
+      "evidence": "Cited adjective gloss describes a person, while examples and collocation teach design/decor; direct stylistic sense evidence would strengthen traceability."
+    },
+    {
+      "lemma": "beech",
+      "field": "definition_en",
+      "severity": "warning",
+      "evidence": "Second example and collocation use wood, whereas definition specifies tree only; add wood sense or replace example."
+    },
+    {
+      "lemma": "whine",
+      "field": "definition_en",
+      "severity": "warning",
+      "evidence": "Mechanical motor sound in example 2 goes beyond definition and cited gloss of a complaining cry; include that sound sense or replace example."
+    },
+    {
+      "lemma": "uptake",
+      "field": "meaning_vi",
+      "severity": "major",
+      "evidence": "Definition includes absorption and example 2 is water uptake by plants; Vietnamese meaning omits sự hấp thụ."
+    },
+    {
+      "lemma": "perch",
+      "field": "examples.vi/collocations.vi",
+      "severity": "major",
+      "evidence": "Definition specifies genus Perca; cá rô alone can designate unrelated climbing perch (Anabas testudineus). Preserve distinction in translations, e.g. cá rô thuộc chi Perca."
+    },
+    {
+      "lemma": "waffle",
+      "field": "meaning_vi/examples.vi",
+      "severity": "warning",
+      "evidence": "Bánh quế is ambiguous; use consistent bánh waffle (bánh nướng ô lưới), as the collocation already uses waffle."
+    },
+    {
+      "lemma": "toughness",
+      "field": "meaning_vi/examples[0].vi",
+      "severity": "warning",
+      "evidence": "Material toughness is độ dai, distinct from general độ bền. Align first example with existing material toughness collocation."
+    },
+    {
+      "lemma": "eureka",
+      "field": "examples[1].vi",
+      "severity": "warning",
+      "evidence": "Cô reo lên tìm ra rồi lacks quotation punctuation. Use Cô reo lên: “Tìm ra rồi!” khi phương trình đã cân bằng."
+    },
+    {
+      "lemma": "nil",
+      "field": "examples.vi/register",
+      "severity": "warning",
+      "evidence": "Ba không/hai không are awkward written sports scores; use 3–0 and 2–0. Note chiefly British usage."
+    },
+    {
+      "lemma": "fishy",
+      "field": "meaning_vi",
+      "severity": "warning",
+      "evidence": "Literal fishy covers taste and smell; có mùi cá omits taste in broth example. Prefer có mùi/vị tanh như cá."
+    },
+    {
+      "lemma": "conclusive",
+      "field": "meaning_vi/collocations.vi",
+      "severity": "warning",
+      "evidence": "Bằng chứng có tính kết luận is a calque; prefer bằng chứng mang tính quyết định or đủ sức khẳng định."
+    },
+    {
+      "lemma": "defensively",
+      "field": "examples[0].vi",
+      "severity": "warning",
+      "evidence": "Theo cách phòng thủ is awkward for conversation; use với thái độ phòng vệ."
+    },
+    {
+      "lemma": "lawless",
+      "field": "meaning_vi/examples.vi",
+      "severity": "warning",
+      "evidence": "Vô pháp luật is unnatural Vietnamese; use không có luật pháp hoặc trật tự in context."
+    },
+    {
+      "lemma": "securely",
+      "field": "collocations.vi",
+      "severity": "warning",
+      "evidence": "Fasten securely translated buộc thật chắc is narrower than fasten; prefer cố định/đóng thật chắc depending on object."
+    },
+    {
+      "lemma": "harmonic",
+      "field": "examples[0].vi",
+      "severity": "warning",
+      "evidence": "Mẫu hòa âm is a calque; các mô hình hòa âm or các kiểu hòa âm is more natural."
+    },
+    {
+      "lemma": "nighttime",
+      "field": "examples.en/collocations.en",
+      "severity": "warning",
+      "evidence": "During nighttime and throughout nighttime are less idiomatic than at nighttime, during the nighttime and throughout the night. Use natural collocation retaining lemma."
+    },
+    {
+      "lemma": "concurrently",
+      "field": "collocations.vi",
+      "severity": "warning",
+      "evidence": "Run concurrently translated chạy đồng thời suits software; diễn ra đồng thời suits workshops. Clarify context."
+    },
+    {
+      "lemma": "cartilage",
+      "field": "examples[0].vi",
+      "severity": "warning",
+      "evidence": "Sụn giúp đệm các xương is a calque; prefer Sụn giúp giảm chấn động giữa các đầu xương ở nhiều khớp."
+    },
+    {
+      "lemma": "tempest",
+      "field": "register",
+      "severity": "warning",
+      "evidence": "Literal tempest is chiefly literary; formal alone misses usage nuance."
+    },
+    {
+      "lemma": "idiotic",
+      "field": "register",
+      "severity": "warning",
+      "evidence": "Informal label omits strongly disparaging force; note insulting/disapproving usage if schema permits."
+    },
+    {
+      "lemma": "visitation",
+      "field": "register",
+      "severity": "warning",
+      "evidence": "Child-contact sense is legal and especially US usage; note regional/domain usage if schema permits."
+    },
+    {
+      "lemma": "preparedness",
+      "field": "ipa_uk",
+      "severity": "major",
+      "evidence": "Raw UK /pɹɪpˈeədnəs/ lacks the expected syllabic -ed vowel in preparedness (e.g. /prɪˈpeərɪdnəs/). Obtain corroborating UK transcription."
+    },
+    {
+      "lemma": "racially",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /ɹˈeɪʃəlˌi/ assigns secondary stress to final unstressed -ly; standard learner form /ˈreɪʃəli/. Corroborate notation."
+    },
+    {
+      "lemma": "exponentially",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /ˌɛkspənˈɛnʃəlˌi/ gives secondary stress to final -ly, atypical; corroborate."
+    },
+    {
+      "lemma": "reassurance",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /ɹˌiːəʃjˈɔːɹəns/ has unusual /ʃj/ sequence; standard UK variants generally use /ʃʊə/ or /ʃɔː/. Corroborate."
+    },
+    {
+      "lemma": "patriarch",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Raw /pˈætɹɪˌɑːk/ has /æ/ rather than common /eɪ/; verify regional variant."
+    },
+    {
+      "lemma": "*",
+      "field": "ipa_uk",
+      "severity": "warning",
+      "evidence": "Automated eSpeak-derived source places stress marks inside onsets (e.g. /kəntˈɛnʃəs/); raw source faithfully retained, but normalize pedagogical display only with documented evidence."
+    },
+    {
+      "lemma": "*",
+      "field": "cefr",
+      "severity": "warning",
+      "evidence": "All 150 C1 labels are frequency-rank estimates, not independently rated sense-level CEFR. Preserve and display the basis."
+    },
+    {
+      "lemma": "*",
+      "field": "source_attribution",
+      "severity": "warning",
+      "evidence": "Registry states only lemma/POS/form/label metadata used, yet evidence contains verbatim raw glosses. Document evidence-file reuse and retain upstream attribution and applicable share-alike terms; verify actual distribution."
+    },
+    {
+      "lemma": "*",
+      "field": "strict_validation_report",
+      "severity": "warning",
+      "evidence": "core056-strict-validation.json contains Markdown, not JSON; it states 0 errors/1 warning and db_skipped. Rename or emit actual JSON for machine consumers."
+    },
+    {
+      "lemma": "*",
+      "field": "source_license_notice_line_endings",
+      "severity": "warning",
+      "evidence": "Six tracked notice files use CRLF in the working tree. Exact raw-byte hashes differ from upstream receipts, but all six reproduce the expected SHA-256 after CRLF-to-LF normalization. All license notices are present and textually verified. Files: scripts/vocab/notices/ipa-dict-uk-2.txt, scripts/vocab/notices/ipa-dict-uk-3.txt, scripts/vocab/notices/ipa-dict-us-1.txt, scripts/vocab/notices/ipa-dict-us-3.txt, scripts/vocab/notices/wordfreq-1.txt, scripts/vocab/notices/wordfreq-2.txt"
+    }
+  ],
+  "limitations": [
+    "Reviewed all 150 entries, 300 bilingual examples and 150 collocations. Original labels and lack of local collisions do not prove global originality.",
+    "Source data, notices and receipts verified against cached local bytes. No network re-download or published-site licensing assessment. UK IPA is automated; plausibility judgments are editorial, not phonetic certification.",
+    "Historical latest cached Core054 snapshot used only as additional check; no fresh live DB query.",
+    "Rank estimates are not independently certified CEFR levels. Existing generic cBpack decoder reused to independently rebuild the frequency ranks.",
+    "No vocabulary data, human review status or Supabase changed."
+  ]
+}

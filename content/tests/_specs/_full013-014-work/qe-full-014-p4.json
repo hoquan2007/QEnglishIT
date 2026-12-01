@@ -1,0 +1,906 @@
+[
+  {
+    "en": "N: Good morning, this is the reception desk at Larchwood Dental. We are calling to confirm your appointment for Thursday at nine thirty. Please arrive fifteen minutes early to complete a new patient form. If you need to change the appointment, call us before noon tomorrow.",
+    "vi": "N: Chào buổi sáng, đây là lễ tân nha khoa Larchwood. Chúng tôi gọi xác nhận lịch hẹn thứ Năm lúc chín giờ ba mươi. Vui lòng đến sớm mười lăm phút để điền mẫu bệnh nhân mới. Nếu cần đổi lịch, hãy gọi trước trưa mai.",
+    "items": [
+      {
+        "stem": [
+          "Who is the intended listener?",
+          "Người nghe là ai?"
+        ],
+        "opts": [
+          [
+            "A dental patient",
+            "Bệnh nhân nha khoa"
+          ],
+          [
+            "A dental supply vendor",
+            "Nhà cung cấp nha khoa"
+          ],
+          [
+            "A job applicant",
+            "Ứng viên"
+          ],
+          [
+            "A building inspector",
+            "Thanh tra tòa nhà"
+          ]
+        ],
+        "ex": "Tin nhắn xác nhận lịch khám nha khoa.",
+        "tag": "inference",
+        "eng": "The message confirms a dental appointment.",
+        "number": 71
+      },
+      {
+        "stem": [
+          "Why should the listener arrive early?",
+          "Vì sao người nghe cần đến sớm?"
+        ],
+        "opts": [
+          [
+            "To complete paperwork",
+            "Để điền giấy tờ"
+          ],
+          [
+            "To collect a prescription",
+            "Để nhận đơn thuốc"
+          ],
+          [
+            "To meet another patient",
+            "Để gặp bệnh nhân khác"
+          ],
+          [
+            "To pay a parking fee",
+            "Để trả phí đỗ xe"
+          ]
+        ],
+        "ex": "Mẫu phải được điền trước khi khám.",
+        "tag": "detail",
+        "eng": "The form must be completed before the visit.",
+        "number": 72
+      },
+      {
+        "stem": [
+          "What is the deadline for changing the appointment?",
+          "Hạn đổi lịch là khi nào?"
+        ],
+        "opts": [
+          [
+            "Noon tomorrow",
+            "Trưa mai"
+          ],
+          [
+            "Thursday evening",
+            "Tối thứ Năm"
+          ],
+          [
+            "Today at nine thirty",
+            "Hôm nay lúc chín giờ ba mươi"
+          ],
+          [
+            "Friday morning",
+            "Sáng thứ Sáu"
+          ]
+        ],
+        "ex": "Đổi lịch cần gọi trước trưa mai.",
+        "tag": "detail",
+        "eng": "Changes require a call before noon tomorrow.",
+        "number": 73
+      }
+    ]
+  },
+  {
+    "en": "N: Welcome to the Meadowbridge Seed Library. Members may borrow up to five packets of seeds at a time. When your plants produce seeds, we encourage you to bring some back for other gardeners. Today, a volunteer will show you how to label the packets accurately. The demonstration begins beside the entrance.",
+    "vi": "N: Chào mừng đến thư viện hạt giống Meadowbridge. Thành viên được mượn tối đa năm gói hạt mỗi lần. Khi cây tạo hạt, chúng tôi khuyến khích bạn mang một ít trở lại cho người làm vườn khác. Hôm nay tình nguyện viên sẽ hướng dẫn ghi nhãn gói chính xác. Buổi trình diễn bắt đầu cạnh lối vào.",
+    "items": [
+      {
+        "stem": [
+          "What can members borrow?",
+          "Thành viên có thể mượn gì?"
+        ],
+        "opts": [
+          [
+            "Seed packets",
+            "Gói hạt giống"
+          ],
+          [
+            "Gardening tools",
+            "Dụng cụ làm vườn"
+          ],
+          [
+            "Flowerpots",
+            "Chậu hoa"
+          ],
+          [
+            "Reference books",
+            "Sách tham khảo"
+          ]
+        ],
+        "ex": "Thành viên mượn tối đa năm gói hạt.",
+        "tag": "detail",
+        "eng": "Members borrow up to five seed packets.",
+        "number": 74
+      },
+      {
+        "stem": [
+          "What does the speaker encourage members to do?",
+          "Người nói khuyến khích thành viên làm gì?"
+        ],
+        "opts": [
+          [
+            "Return seeds from their plants",
+            "Mang lại hạt từ cây của họ"
+          ],
+          [
+            "Donate money monthly",
+            "Quyên góp tiền hằng tháng"
+          ],
+          [
+            "Buy fertilizer locally",
+            "Mua phân bón địa phương"
+          ],
+          [
+            "Attend every demonstration",
+            "Dự mọi buổi trình diễn"
+          ]
+        ],
+        "ex": "Thư viện khuyến khích chia sẻ hạt thu được.",
+        "tag": "detail",
+        "eng": "The library encourages sharing harvested seeds.",
+        "number": 75
+      },
+      {
+        "stem": [
+          "What will a volunteer demonstrate?",
+          "Tình nguyện viên sẽ hướng dẫn gì?"
+        ],
+        "opts": [
+          [
+            "How to label packets",
+            "Cách ghi nhãn gói"
+          ],
+          [
+            "How to build a greenhouse",
+            "Cách xây nhà kính"
+          ],
+          [
+            "How to prepare soil",
+            "Cách chuẩn bị đất"
+          ],
+          [
+            "How to water seedlings",
+            "Cách tưới cây con"
+          ]
+        ],
+        "ex": "Bài nói thông báo buổi hướng dẫn ghi nhãn.",
+        "tag": "detail",
+        "eng": "The talk announces a labeling demonstration.",
+        "number": 76
+      }
+    ]
+  },
+  {
+    "en": "N: Staff, the freight lift in the west wing will be inspected on Tuesday morning. Deliveries scheduled before noon should use the loading bay on Grove Street, where a temporary ramp has been installed. Please inform your suppliers by Monday afternoon. Normal lift service is expected to resume at one.",
+    "vi": "N: Các nhân viên, thang hàng cánh tây sẽ được kiểm tra sáng thứ Ba. Hàng giao trước trưa nên dùng khu bốc dỡ ở phố Grove, nơi đã lắp dốc tạm. Vui lòng báo nhà cung cấp trước chiều thứ Hai. Thang dự kiến hoạt động lại lúc một giờ.",
+    "items": [
+      {
+        "stem": [
+          "What is the announcement about?",
+          "Thông báo nói về gì?"
+        ],
+        "opts": [
+          [
+            "A lift inspection",
+            "Kiểm tra thang hàng"
+          ],
+          [
+            "A supplier meeting",
+            "Họp nhà cung cấp"
+          ],
+          [
+            "A street closure",
+            "Đóng đường"
+          ],
+          [
+            "A new warehouse",
+            "Kho mới"
+          ]
+        ],
+        "ex": "Thang được kiểm tra thứ Ba.",
+        "tag": "detail",
+        "eng": "The lift will be inspected on Tuesday.",
+        "number": 77
+      },
+      {
+        "stem": [
+          "Where should morning deliveries go?",
+          "Hàng giao buổi sáng đến đâu?"
+        ],
+        "opts": [
+          [
+            "The Grove Street loading bay",
+            "Khu bốc dỡ phố Grove"
+          ],
+          [
+            "The west wing office",
+            "Văn phòng cánh tây"
+          ],
+          [
+            "The main reception desk",
+            "Lễ tân chính"
+          ],
+          [
+            "The employee car park",
+            "Bãi xe nhân viên"
+          ]
+        ],
+        "ex": "Dốc tạm ở khu bốc dỡ phố Grove.",
+        "tag": "detail",
+        "eng": "The temporary ramp is at the Grove Street bay.",
+        "number": 78
+      },
+      {
+        "stem": [
+          "What must staff do by Monday afternoon?",
+          "Nhân viên phải làm gì trước chiều thứ Hai?"
+        ],
+        "opts": [
+          [
+            "Notify their suppliers",
+            "Báo nhà cung cấp"
+          ],
+          [
+            "Inspect the ramp",
+            "Kiểm tra dốc"
+          ],
+          [
+            "Move office furniture",
+            "Chuyển nội thất"
+          ],
+          [
+            "Complete expense reports",
+            "Hoàn thành báo cáo chi phí"
+          ]
+        ],
+        "ex": "Nhân viên được yêu cầu báo nhà cung cấp.",
+        "tag": "detail",
+        "eng": "Staff are asked to inform suppliers.",
+        "number": 79
+      }
+    ]
+  },
+  {
+    "en": "N: At Fernwick Audio, we repair headphones of most brands. Bring your headphones to our shop for a free assessment. We will tell you the cost before starting any work. Repairs usually take two business days. If you cannot visit in person, download a shipping label from our website.",
+    "vi": "N: Tại Fernwick Audio, chúng tôi sửa tai nghe của hầu hết thương hiệu. Mang tai nghe đến cửa hàng để được kiểm tra miễn phí. Chúng tôi báo giá trước khi sửa. Việc sửa thường mất hai ngày làm việc. Nếu không thể đến trực tiếp, hãy tải nhãn gửi hàng từ trang web.",
+    "items": [
+      {
+        "stem": [
+          "What service is advertised?",
+          "Dịch vụ nào được quảng cáo?"
+        ],
+        "opts": [
+          [
+            "Headphone repair",
+            "Sửa tai nghe"
+          ],
+          [
+            "Music recording",
+            "Thu âm nhạc"
+          ],
+          [
+            "Computer rental",
+            "Thuê máy tính"
+          ],
+          [
+            "Speaker installation",
+            "Lắp loa"
+          ]
+        ],
+        "ex": "Fernwick sửa tai nghe.",
+        "tag": "detail",
+        "eng": "Fernwick repairs headphones.",
+        "number": 80
+      },
+      {
+        "stem": [
+          "What is offered at no charge?",
+          "Dịch vụ nào miễn phí?"
+        ],
+        "opts": [
+          [
+            "An initial assessment",
+            "Kiểm tra ban đầu"
+          ],
+          [
+            "Replacement parts",
+            "Linh kiện thay thế"
+          ],
+          [
+            "Two-day shipping",
+            "Gửi hàng hai ngày"
+          ],
+          [
+            "A new set of headphones",
+            "Tai nghe mới"
+          ]
+        ],
+        "ex": "Kiểm tra ban đầu miễn phí.",
+        "tag": "detail",
+        "eng": "The initial assessment is free.",
+        "number": 81
+      },
+      {
+        "stem": [
+          "What can distant customers obtain online?",
+          "Khách ở xa có thể lấy gì trực tuyến?"
+        ],
+        "opts": [
+          [
+            "A shipping label",
+            "Nhãn gửi hàng"
+          ],
+          [
+            "A repair certificate",
+            "Chứng nhận sửa chữa"
+          ],
+          [
+            "An extended warranty",
+            "Bảo hành mở rộng"
+          ],
+          [
+            "A product catalogue",
+            "Danh mục sản phẩm"
+          ]
+        ],
+        "ex": "Trang web cung cấp nhãn gửi hàng.",
+        "tag": "detail",
+        "eng": "The website provides shipping labels.",
+        "number": 82
+      }
+    ]
+  },
+  {
+    "en": "N: You are listening to the regional business report. Cresswell Packaging will open a small production facility in Millhaven next spring. The company chose the town because it is close to several paper mills. It plans to recruit thirty machine operators locally. A recruitment fair will be held at the civic center in January.",
+    "vi": "N: Quý vị đang nghe bản tin kinh doanh khu vực. Cresswell Packaging sẽ mở cơ sở sản xuất nhỏ ở Millhaven vào mùa xuân tới. Công ty chọn thị trấn vì gần vài nhà máy giấy. Công ty dự định tuyển ba mươi nhân viên vận hành máy tại địa phương. Hội chợ tuyển dụng sẽ diễn ra ở trung tâm hành chính vào tháng Một.",
+    "items": [
+      {
+        "stem": [
+          "What is the report mainly about?",
+          "Bản tin chủ yếu nói về gì?"
+        ],
+        "opts": [
+          [
+            "A company expansion",
+            "Việc mở rộng công ty"
+          ],
+          [
+            "A paper shortage",
+            "Tình trạng thiếu giấy"
+          ],
+          [
+            "A new government regulation",
+            "Quy định mới của chính phủ"
+          ],
+          [
+            "A regional festival",
+            "Lễ hội khu vực"
+          ]
+        ],
+        "ex": "Công ty bao bì dự định mở cơ sở mới.",
+        "tag": "purpose",
+        "eng": "A packaging firm plans to open a new facility.",
+        "number": 83
+      },
+      {
+        "stem": [
+          "Why was Millhaven selected?",
+          "Vì sao Millhaven được chọn?"
+        ],
+        "opts": [
+          [
+            "It is near raw material suppliers.",
+            "Gần nhà cung cấp nguyên liệu."
+          ],
+          [
+            "It offers free training.",
+            "Có đào tạo miễn phí."
+          ],
+          [
+            "Its rents have recently fallen.",
+            "Giá thuê vừa giảm."
+          ],
+          [
+            "It has an international airport.",
+            "Có sân bay quốc tế."
+          ]
+        ],
+        "ex": "Nhà máy giấy gần đó có thể cung cấp nguyên liệu cho công ty bao bì.",
+        "tag": "inference",
+        "eng": "Nearby paper mills can supply the packaging business.",
+        "number": 84
+      },
+      {
+        "stem": [
+          "Where will the recruitment event take place?",
+          "Sự kiện tuyển dụng diễn ra ở đâu?"
+        ],
+        "opts": [
+          [
+            "At the civic center",
+            "Tại trung tâm hành chính"
+          ],
+          [
+            "At a paper mill",
+            "Tại nhà máy giấy"
+          ],
+          [
+            "At the new factory",
+            "Tại nhà máy mới"
+          ],
+          [
+            "At a railway station",
+            "Tại ga tàu"
+          ]
+        ],
+        "ex": "Bản tin nêu trung tâm hành chính.",
+        "tag": "detail",
+        "eng": "The report names the civic center.",
+        "number": 85
+      }
+    ]
+  },
+  {
+    "en": "N: Before we begin our monthly budgeting workshop, please check the four-page handout on your desk. The last page contains a practice budget for a fictional bakery. Work in pairs to identify which expenses change when sales increase. We will discuss the answers after a short break. If you need a calculator, there are spares on the front table.",
+    "vi": "N: Trước khi bắt đầu buổi học lập ngân sách hằng tháng, hãy kiểm tra tài liệu bốn trang trên bàn. Trang cuối có ngân sách thực hành cho một tiệm bánh giả định. Làm việc theo cặp để xác định chi phí nào thay đổi khi doanh số tăng. Chúng ta sẽ thảo luận đáp án sau giờ nghỉ ngắn. Nếu cần máy tính, có máy dự phòng trên bàn phía trước.",
+    "items": [
+      {
+        "stem": [
+          "What is the purpose of the workshop?",
+          "Mục đích buổi học là gì?"
+        ],
+        "opts": [
+          [
+            "To practice budgeting",
+            "Thực hành lập ngân sách"
+          ],
+          [
+            "To develop a bakery menu",
+            "Xây dựng thực đơn tiệm bánh"
+          ],
+          [
+            "To train sales representatives",
+            "Đào tạo nhân viên bán hàng"
+          ],
+          [
+            "To review hiring policies",
+            "Xem xét chính sách tuyển dụng"
+          ]
+        ],
+        "ex": "Người học phân tích chi phí trong ngân sách thực hành.",
+        "tag": "purpose",
+        "eng": "Participants analyze expenses in a practice budget.",
+        "number": 86
+      },
+      {
+        "stem": [
+          "How should participants complete the exercise?",
+          "Người tham gia làm bài theo cách nào?"
+        ],
+        "opts": [
+          [
+            "In pairs",
+            "Theo cặp"
+          ],
+          [
+            "Individually",
+            "Cá nhân"
+          ],
+          [
+            "In teams of four",
+            "Theo nhóm bốn người"
+          ],
+          [
+            "With the instructor",
+            "Cùng giảng viên"
+          ]
+        ],
+        "ex": "Người nói yêu cầu làm theo cặp.",
+        "tag": "detail",
+        "eng": "The speaker asks them to work in pairs.",
+        "number": 87
+      },
+      {
+        "stem": [
+          "What is available at the front of the room?",
+          "Có gì ở phía trước phòng?"
+        ],
+        "opts": [
+          [
+            "Extra calculators",
+            "Máy tính dự phòng"
+          ],
+          [
+            "Bakery samples",
+            "Mẫu bánh"
+          ],
+          [
+            "Printed certificates",
+            "Chứng chỉ in sẵn"
+          ],
+          [
+            "Sales charts",
+            "Biểu đồ doanh số"
+          ]
+        ],
+        "ex": "Máy tính dự phòng ở bàn phía trước.",
+        "tag": "detail",
+        "eng": "Spare calculators are on the front table.",
+        "number": 88
+      }
+    ]
+  },
+  {
+    "en": "N: This is a reminder for passengers on the Willow Coast ferry. Because of a technical inspection, the morning departure from Port Ashton has been moved to the time shown in the revised timetable. Passengers with a reserved vehicle space should check in thirty minutes before the new departure. Tickets remain valid.",
+    "vi": "N: Đây là lời nhắc cho hành khách phà Willow Coast. Do kiểm tra kỹ thuật, chuyến sáng từ Port Ashton được chuyển sang giờ trong lịch sửa đổi. Hành khách đã đặt chỗ cho xe cần làm thủ tục trước giờ khởi hành mới ba mươi phút. Vé vẫn có hiệu lực.",
+    "items": [
+      {
+        "stem": [
+          "Look at the graphic. What is the new departure time from Port Ashton in the morning?",
+          "Xem bảng. Giờ khởi hành mới buổi sáng từ Port Ashton là mấy giờ?"
+        ],
+        "opts": [
+          [
+            "9:20 A.M.",
+            "9:20 sáng"
+          ],
+          [
+            "8:40 A.M.",
+            "8:40 sáng"
+          ],
+          [
+            "10:10 A.M.",
+            "10:10 sáng"
+          ],
+          [
+            "4:15 P.M.",
+            "4:15 chiều"
+          ]
+        ],
+        "ex": "Lịch sửa đổi ghi 9:20 cho chuyến sáng từ Port Ashton.",
+        "tag": "graphic",
+        "eng": "The revised timetable lists 9:20 for the morning departure from Port Ashton.",
+        "number": 89
+      },
+      {
+        "stem": [
+          "Look at the graphic. By what time must a driver on the affected trip check in?",
+          "Xem bảng. Tài xế chuyến bị ảnh hưởng phải làm thủ tục muộn nhất lúc nào?"
+        ],
+        "opts": [
+          [
+            "8:50 A.M.",
+            "8:50 sáng"
+          ],
+          [
+            "8:10 A.M.",
+            "8:10 sáng"
+          ],
+          [
+            "9:40 A.M.",
+            "9:40 sáng"
+          ],
+          [
+            "3:45 P.M.",
+            "3:45 chiều"
+          ]
+        ],
+        "ex": "Trừ ba mươi phút từ giờ khởi hành mới 9:20.",
+        "tag": "graphic",
+        "eng": "Subtract thirty minutes from the revised 9:20 departure.",
+        "number": 90
+      },
+      {
+        "stem": [
+          "What does the speaker say about existing tickets?",
+          "Người nói cho biết gì về vé hiện có?"
+        ],
+        "opts": [
+          [
+            "They can still be used.",
+            "Vẫn dùng được."
+          ],
+          [
+            "They must be exchanged.",
+            "Phải đổi vé."
+          ],
+          [
+            "They include a meal.",
+            "Bao gồm bữa ăn."
+          ],
+          [
+            "They are refundable only online.",
+            "Chỉ hoàn tiền trực tuyến."
+          ]
+        ],
+        "ex": "Thông báo nói vé vẫn có hiệu lực.",
+        "tag": "detail",
+        "eng": "The announcement says tickets remain valid.",
+        "number": 91
+      }
+    ],
+    "graphic": [
+      "| Route | Original | Revised |\n|---|---|---|\n| Port Ashton → Bayford (morning) | 8:40 | 9:20 |\n| Bayford → Port Ashton (morning) | 10:10 | 10:10 |\n| Port Ashton → Bayford (afternoon) | 16:15 | 16:15 |",
+      "| Tuyến | Giờ cũ | Giờ mới |\n|---|---|---|\n| Port Ashton → Bayford (sáng) | 8:40 | 9:20 |\n| Bayford → Port Ashton (sáng) | 10:10 | 10:10 |\n| Port Ashton → Bayford (chiều) | 16:15 | 16:15 |"
+    ]
+  },
+  {
+    "en": "N: Thank you for joining the Greenhall volunteer orientation. We have enough people to sort donated coats, but we still need two people at the registration desk. That job involves greeting visitors and entering names into a tablet. If you are comfortable using a tablet, please speak to me during the break.",
+    "vi": "N: Cảm ơn đã tham gia buổi hướng dẫn tình nguyện Greenhall. Chúng tôi đủ người phân loại áo khoác quyên góp, nhưng vẫn cần hai người ở bàn đăng ký. Việc đó gồm chào khách và nhập tên vào máy tính bảng. Nếu bạn sử dụng máy tính bảng thành thạo, hãy nói chuyện với tôi trong giờ nghỉ.",
+    "items": [
+      {
+        "stem": [
+          "What is the speaker seeking?",
+          "Người nói đang tìm gì?"
+        ],
+        "opts": [
+          [
+            "Volunteers for registration",
+            "Tình nguyện viên đăng ký"
+          ],
+          [
+            "Donations of tablets",
+            "Máy tính bảng quyên góp"
+          ],
+          [
+            "A place to store coats",
+            "Nơi cất áo khoác"
+          ],
+          [
+            "A new orientation leader",
+            "Người hướng dẫn mới"
+          ]
+        ],
+        "ex": "Cần thêm hai người tại bàn đăng ký.",
+        "tag": "purpose",
+        "eng": "Two more people are needed at registration.",
+        "number": 92
+      },
+      {
+        "stem": [
+          "What would the selected people do?",
+          "Người được chọn sẽ làm gì?"
+        ],
+        "opts": [
+          [
+            "Enter visitor information",
+            "Nhập thông tin khách"
+          ],
+          [
+            "Check clothing sizes",
+            "Kiểm tra cỡ quần áo"
+          ],
+          [
+            "Prepare meals",
+            "Chuẩn bị bữa ăn"
+          ],
+          [
+            "Drive delivery vans",
+            "Lái xe giao hàng"
+          ]
+        ],
+        "ex": "Họ sẽ nhập tên trên máy tính bảng.",
+        "tag": "detail",
+        "eng": "They will enter names on a tablet.",
+        "number": 93
+      },
+      {
+        "stem": [
+          "What should interested listeners do?",
+          "Người nghe quan tâm nên làm gì?"
+        ],
+        "opts": [
+          [
+            "Talk to the speaker during the break",
+            "Trao đổi với người nói trong giờ nghỉ"
+          ],
+          [
+            "Fill out a paper application",
+            "Điền đơn giấy"
+          ],
+          [
+            "Contact donors after the event",
+            "Liên hệ nhà tài trợ sau sự kiện"
+          ],
+          [
+            "Attend another orientation",
+            "Dự buổi hướng dẫn khác"
+          ]
+        ],
+        "ex": "Người nói yêu cầu trao đổi trong giờ nghỉ.",
+        "tag": "detail",
+        "eng": "The speaker asks them to speak during the break.",
+        "number": 94
+      }
+    ]
+  },
+  {
+    "en": "N: Welcome to the Aldercove observatory. The telescope is currently pointed toward Saturn. After everyone has had a turn, we will head indoors for a presentation about its rings. Please keep your phone screen dim while you are outside, as bright light makes it harder for your eyes to adjust.",
+    "vi": "N: Chào mừng đến đài quan sát Aldercove. Kính thiên văn hiện hướng về sao Thổ. Sau khi mọi người đã quan sát, chúng ta sẽ vào trong nghe thuyết trình về các vành đai của nó. Vui lòng giảm độ sáng điện thoại khi ở ngoài, vì ánh sáng mạnh khiến mắt khó thích nghi.",
+    "items": [
+      {
+        "stem": [
+          "Where is the talk taking place?",
+          "Bài nói diễn ra ở đâu?"
+        ],
+        "opts": [
+          [
+            "At an observatory",
+            "Tại đài quan sát"
+          ],
+          [
+            "At a photography studio",
+            "Tại phòng chụp ảnh"
+          ],
+          [
+            "At a lecture hall in a college",
+            "Tại giảng đường đại học"
+          ],
+          [
+            "At a planetarium gift shop",
+            "Tại cửa hàng lưu niệm cung thiên văn"
+          ]
+        ],
+        "ex": "Người nói chào khách đến đài quan sát.",
+        "tag": "detail",
+        "eng": "The speaker welcomes visitors to an observatory.",
+        "number": 95
+      },
+      {
+        "stem": [
+          "What will visitors do after using the telescope?",
+          "Khách sẽ làm gì sau khi dùng kính thiên văn?"
+        ],
+        "opts": [
+          [
+            "Attend a presentation",
+            "Dự buổi thuyết trình"
+          ],
+          [
+            "Walk to another building outside",
+            "Đi bộ đến tòa nhà khác ngoài trời"
+          ],
+          [
+            "Adjust the telescope",
+            "Điều chỉnh kính thiên văn"
+          ],
+          [
+            "Watch a film about Earth",
+            "Xem phim về Trái Đất"
+          ]
+        ],
+        "ex": "Họ sẽ vào trong nghe về vành đai sao Thổ.",
+        "tag": "detail",
+        "eng": "They will go indoors for a presentation on Saturn’s rings.",
+        "number": 96
+      },
+      {
+        "stem": [
+          "Why does the speaker mention phone screens?",
+          "Vì sao người nói nhắc màn hình điện thoại?"
+        ],
+        "opts": [
+          [
+            "To help visitors see in the dark",
+            "Để giúp khách nhìn trong bóng tối"
+          ],
+          [
+            "To prevent photographs of the telescope",
+            "Để ngăn chụp kính thiên văn"
+          ],
+          [
+            "To save the observatory’s electricity",
+            "Để tiết kiệm điện cho đài"
+          ],
+          [
+            "To encourage visitors to download an app",
+            "Để khuyến khích tải ứng dụng"
+          ]
+        ],
+        "ex": "Màn hình sáng cản trở mắt thích nghi bóng tối.",
+        "tag": "inference",
+        "eng": "Bright screens impair adjustment to darkness.",
+        "number": 97
+      }
+    ]
+  },
+  {
+    "en": "N: A quick update on our office recycling trial. Since we placed separate bins beside the printers, paper collection has nearly doubled. However, the bins near the kitchen still contain food waste. Next week, the facilities team will attach illustrated labels to those bins. We will review the results at the end of the month.",
+    "vi": "N: Cập nhật nhanh về thử nghiệm tái chế tại văn phòng. Từ khi đặt thùng riêng cạnh máy in, lượng giấy thu gom gần gấp đôi. Tuy nhiên, thùng gần bếp vẫn có rác thức ăn. Tuần tới, đội quản lý cơ sở sẽ gắn nhãn minh họa vào các thùng đó. Chúng ta sẽ xem xét kết quả cuối tháng.",
+    "items": [
+      {
+        "stem": [
+          "What has improved during the trial?",
+          "Điều gì đã cải thiện trong thử nghiệm?"
+        ],
+        "opts": [
+          [
+            "The amount of paper collected",
+            "Lượng giấy được thu gom"
+          ],
+          [
+            "The speed of printing",
+            "Tốc độ in"
+          ],
+          [
+            "The cleanliness of the kitchen floor",
+            "Độ sạch sàn bếp"
+          ],
+          [
+            "The cost of office supplies",
+            "Chi phí vật tư văn phòng"
+          ]
+        ],
+        "ex": "Lượng giấy thu gom gần gấp đôi.",
+        "tag": "detail",
+        "eng": "Paper collection nearly doubled.",
+        "number": 98
+      },
+      {
+        "stem": [
+          "What problem remains?",
+          "Vấn đề nào vẫn còn?"
+        ],
+        "opts": [
+          [
+            "Food is being put in the wrong bins.",
+            "Thức ăn bị bỏ vào thùng sai."
+          ],
+          [
+            "Printers are out of paper.",
+            "Máy in hết giấy."
+          ],
+          [
+            "Some labels have fallen off.",
+            "Một số nhãn bị rơi."
+          ],
+          [
+            "The kitchen bins are missing.",
+            "Thùng bếp bị mất."
+          ]
+        ],
+        "ex": "Thùng tái chế gần bếp vẫn có rác thức ăn.",
+        "tag": "inference",
+        "eng": "The recycling bins near the kitchen still contain food waste.",
+        "number": 99
+      },
+      {
+        "stem": [
+          "What will the facilities team do next week?",
+          "Đội quản lý cơ sở sẽ làm gì tuần tới?"
+        ],
+        "opts": [
+          [
+            "Add illustrated labels",
+            "Thêm nhãn minh họa"
+          ],
+          [
+            "Replace the printers",
+            "Thay máy in"
+          ],
+          [
+            "Hold a budget meeting",
+            "Tổ chức họp ngân sách"
+          ],
+          [
+            "Collect old furniture",
+            "Thu gom nội thất cũ"
+          ]
+        ],
+        "ex": "Đội sẽ gắn nhãn minh họa.",
+        "tag": "detail",
+        "eng": "The team will attach illustrated labels.",
+        "number": 100
+      }
+    ]
+  }
+]

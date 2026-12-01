@@ -1,0 +1,84 @@
+{
+  "slug": "qe-mini-reading-018",
+  "revision": "37bb214619df777c9b692405f8f6cfe688df0ab7941691275162a025f4b5876f",
+  "exam_type": "toeic_mini",
+  "source": "original",
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 14,
+    "3": 15,
+    "4": 15,
+    "5": 24,
+    "6": 12,
+    "7": 14
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 13,
+      "B": 13,
+      "C": 12,
+      "D": 12
+    },
+    "reading": {
+      "A": 12,
+      "B": 12,
+      "C": 13,
+      "D": 13
+    },
+    "total": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    }
+  },
+  "maximum_answer_run": 3,
+  "photo_scenes": 6,
+  "graphic_linked_questions": 2,
+  "graphic_linked_groups": [
+    24,
+    45
+  ],
+  "planned_accents": {
+    "en-US": 36,
+    "en-GB": 24,
+    "en-AU": 20,
+    "en-CA": 20
+  },
+  "content_path": "content/tests/toeic_mini/qe-mini-reading-018.json",
+  "spec": "content/tests/_specs/qe-mini-reading-018.json",
+  "blind_pack": "content/_reviews/qe-mini-reading-018.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Bilingual transcripts, photo scene prompts and graphic data; rendered media pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 23970,
+    "other_files_scanned": 606,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore and raw paths; question objects with options, question_text and correct_answer"
+  },
+  "sha256": {
+    "content/tests/toeic_mini/qe-mini-reading-018.json": "0eade402fbaf3c8adac90fe022e969f060823d4ce6c97431499e0210de49cf75",
+    "content/tests/_specs/qe-mini-reading-018.json": "76e859ce59eb888d18de959c5e03338e0f2846790640e63a2625f38c600a6fbb",
+    "content/_reviews/qe-mini-reading-018.blind.json": "26d85baacaa53834421ae901723f2ac262973fa240028b21c43e437910ad8231",
+    "content/tests/_specs/_mini018-listening.txt": "5984ce2d932074434912f991b4b3ec3153d8d1c189f9dca7d5a68aa77b06b13e",
+    "content/tests/_specs/_mini018-reading.txt": "4b1635757fe16334341c7b2eb30fe5888ac894931a6e1ea72757bdc090c928a1"
+  },
+  "local_text_collisions": {
+    "other_transcripts_scanned": 4231,
+    "other_passages_scanned": 1747,
+    "collisions": 0,
+    "scope": "Exact normalized transcripts, passages and Part 2 prompts"
+  }
+}

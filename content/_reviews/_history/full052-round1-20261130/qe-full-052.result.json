@@ -1,0 +1,45 @@
+{
+  "slug": "qe-full-052",
+  "revision": "133e08e3da559b54bfa08dabdb87da3bf84cb9a6454248b585cfa9bb0978023c",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 200,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 36,
+      "reviewer_answer": "C",
+      "author_answer": "A"
+    },
+    {
+      "number": 159,
+      "reviewer_answer": "B",
+      "author_answer": "D"
+    },
+    {
+      "number": 188,
+      "reviewer_answer": "C",
+      "author_answer": "D"
+    },
+    {
+      "number": 189,
+      "reviewer_answer": "D",
+      "author_answer": "C"
+    }
+  ],
+  "reviewer_notes": "",
+  "admin_sample": [
+    4,
+    6,
+    10,
+    24,
+    52,
+    107,
+    125,
+    154,
+    175,
+    186
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

@@ -1,0 +1,573 @@
+{
+  "cefrj_archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+  "archives": {
+    "s1-gap-007-wiktionary-revisions.json": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+    "s1-gap-007-wiktionary-revisions-02.json": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+    "s1-gap-007-wiktionary-revisions-03.json": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343"
+  },
+  "ipa_receipts_sha256": "525032696520d26f9209da8cb48ef12233b8e47249bf1e7f59d803decc7fd38e",
+  "source_limitations": "Individual factual IPA transcriptions independently confirmed in Cambridge indexed text or opened page with explicit US and UK labels on 2026-11-26. Direct opens for intransitive, impermanent and subjunctive returned HTTP 403; indexed text explicitly supplied both labels. No Cambridge dictionary-content license claimed. Raw lexical gloss and CEFR-J archives remain pinned.",
+  "entries": [
+    {
+      "lemma": "digest",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "digest",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 93689473,
+      "revision_content_sha256": "e3501f14a893a24f2ca48c69033a81ec5eaa214e687bf989ae8a29162372e2b1",
+      "sense_heading": "====Noun====",
+      "sense_line": "# Any collection of articles, as an Internet mailing list including a week's postings, or a magazine arranging a collection of writings.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈdaɪ.dʒest/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/digest",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈdaɪ.dʒest/",
+          "normalization": "none",
+          "original_transcription": "/ˈdaɪdʒɛst/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-06001-06500.json",
+            "batch_sha256": "127f17a8cfda9d4b119e9cbff9c32893518e69bb449d6dba898196ccf7e92ab4"
+          }
+        },
+        "uk": {
+          "ipa": "/ˈdaɪ.dʒest/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/digest",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈdaɪ.dʒest/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "indent",
+      "pos": "v",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "indent",
+          "raw_pos": "verb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93296345,
+      "revision_content_sha256": "63944b42acf72997eca4fdc0fd82ebd06246516a635249bd3ae4e2f3015e6fd4",
+      "sense_heading": "===Verb===",
+      "sense_line": "# {{lb|en|typography}} To begin (a line or lines) at a greater or lesser distance from the margin. See [[indentation]], and [[indention]]. Normal indent pushes in a line or paragraph. \"Hanging indent\" pulls the line out into the margin. <!-- Should we have a [[hanging indent]] page, to keep up with that other dictionary ? http://www.webopedia.com/TERM/H/hanging_indent.html -->",
+      "ipa": {
+        "us": {
+          "ipa": "/ɪnˈdent/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/indent",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ɪnˈdent/",
+          "normalization": "none",
+          "original_transcription": "/ˌɪnˈdɛnt/",
+          "original_provenance": {
+            "source": "ipa-dict-us",
+            "license": "MIT; CMUdict BSD-style notice retained",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+            "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb"
+          }
+        },
+        "uk": {
+          "ipa": "/ɪnˈdent/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/indent",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ɪnˈdent/",
+          "normalization": "none"
+        }
+      }
+    },
+    {
+      "lemma": "transitive",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "transitive",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 93728958,
+      "revision_content_sha256": "52f8000325a8a7fc3438b16881cbd0e74b74c366fd656771a3d09ff9a55eff37",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# {{senseid|en|taking a direct object}} {{lb|en|grammar|of a verb}} Taking a {{l|en|direct object}} or objects.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈtræn.sə.t̬ɪv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/transitive",
+          "capture_type": "opened_page_explicit_dialect_ipa",
+          "source_result": "turn324116view3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈtræn.sə.t̬ɪv/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈtræn.sə.tɪv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/transitive",
+          "capture_type": "opened_page_explicit_dialect_ipa",
+          "source_result": "turn324116view3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈtræn.sə.tɪv/",
+          "normalization": "none",
+          "original_transcription": "/tɹˈænsɪtˌɪv/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "intransitive",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "intransitive",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 93702322,
+      "revision_content_sha256": "b28d1e45cfcd230f305ba33e4257c3083d8316de766b6d4405d458b96122aede",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# {{lb|en|grammar|of a verb}} Not [[transitive]]: not having, or not taking, a [[direct object]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ɪnˈtræn.sə.t̬ɪv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/intransitive",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn902140search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ɪnˈtræn.sə.t̬ɪv/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ɪnˈtræn.sə.tɪv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/intransitive",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn902140search2",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ɪnˈtræn.sə.tɪv/",
+          "normalization": "none",
+          "original_transcription": "/ɪntɹˈænsɪtˌɪv/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "skateboarder",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "skateboarder",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 94571949,
+      "revision_content_sha256": "b6ffe487f4d2a62732f3c7f4b35712743f1ddf0470598c6a942fd7d9a61cb9ba",
+      "sense_heading": "===Noun===",
+      "sense_line": "# A person who rides a [[skateboard]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈskeɪtˌbɔːr.dɚ/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/skateboarder",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search8",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈskeɪtˌbɔːr.dɚ/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈskeɪtˌbɔː.də/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/skateboarder",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search8",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈskeɪtˌbɔː.də r/",
+          "normalization": "remove display spaces or optional final linking r",
+          "original_transcription": "/skˈeɪtbɔːdɐ/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "windscreen",
+      "pos": "n",
+      "cefr": "B1",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "windscreen",
+          "raw_pos": "noun",
+          "level": "B1"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 89201703,
+      "revision_content_sha256": "3fe0fbc853bfa899480f915d1ad609eae6620020e27b509e1b2e4636c5b34879",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{lb|en|UK|Ireland|Commonwealth}} A [[transparent]] [[screen]] made of [[glass]], [[located]] at the [[front]] of a [[vehicle]] in order to protect its [[occupant]]s from the [[wind]] and [[weather]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwɪnd.skriːn/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/windscreen",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn324116search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwɪnd.skriːn/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈwɪnd.skriːn/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/dictionary/english/windscreen",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn324116search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwɪnd.skriːn/",
+          "normalization": "none",
+          "original_transcription": "/wˈɪndskɹiːn/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09001-09500.json",
+            "batch_sha256": "a3d63cbc92205ae4c26636328b942f0b47553642c3a123cb95e3d6a8bb032ce1"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "subjunctive",
+      "pos": "n",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "subjunctive",
+          "raw_pos": "noun",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 92127174,
+      "revision_content_sha256": "0aee708deb057086ef7b4f9b764b5dad732922e17481c5cae897266de130c6bd",
+      "sense_heading": "===Noun===",
+      "sense_line": "# {{lb|en|grammar|uncountable}} {{ellipsis of|en|subjunctive mood}}.",
+      "ipa": {
+        "us": {
+          "ipa": "/səbˈdʒʌŋk.tɪv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/subjunctive",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn902140search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/səbˈdʒʌŋk.tɪv/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/səbˈdʒʌŋk.tɪv/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/subjunctive",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn902140search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/səbˈdʒʌŋk.tɪv/",
+          "normalization": "none",
+          "original_transcription": "/sˈʌbdʒəŋktˌɪv/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "impermanent",
+      "pos": "adj",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "impermanent",
+          "raw_pos": "adjective",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-02.json",
+      "source_archive_sha256": "9ddf7745487341831db41818c8095bf3f9479268c82dfd62d75ded5152882964",
+      "wiktionary_revision": 91126215,
+      "revision_content_sha256": "f0fdc4a901acfd1ed12cfdf4bb0107a16f628cf722628ae29a4006cf475821cb",
+      "sense_heading": "===Adjective===",
+      "sense_line": "# not [[permanent]]; {{l|en|unperpetual}}.",
+      "ipa": {
+        "us": {
+          "ipa": "/ɪmˈpɝː.mə.nənt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/impermanent",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn902140search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ɪmˈpɝː.mə.nənt/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ɪmˈpɜː.mə.nənt/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/impermanent",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn902140search1",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ɪmˈpɜː.mə.nənt/",
+          "normalization": "none",
+          "original_transcription": "/ɪmpˈɜːmənənt/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "unimaginably",
+      "pos": "adv",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "unimaginably",
+          "raw_pos": "adverb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 94576375,
+      "revision_content_sha256": "6b9fcf310a5872d1b5d4d2f69d77eccaff382eb835ce29487027627f70e446e4",
+      "sense_heading": "===Adverb===",
+      "sense_line": "# To an [[extent]] or in a way that cannot be, or could not have been, [[imagine]]d.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˌʌn.ɪˈmædʒ.ə.nə.bli/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/unimaginably",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˌʌn.ɪˈmædʒ.ə.nə.bli/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˌʌn.ɪˈmædʒ.ɪ.nə.bli/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/pronunciation/english/unimaginably",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search0",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˌʌn.ɪˈmædʒ.ɪ.nə.bli/",
+          "normalization": "none",
+          "original_transcription": "/ˌʌnɪmˈædʒɪnəbli/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "crossly",
+      "pos": "adv",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "crossly",
+          "raw_pos": "adverb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions.json",
+      "source_archive_sha256": "a538f0fda1807daf5cd0eb310a5b3051013e6be5e55f6deb05c2a4044c7057ab",
+      "wiktionary_revision": 92725588,
+      "revision_content_sha256": "fdafa7436840962e610b58f1e062936036998d9f511fcd1c65f59dc947484761",
+      "sense_heading": "===Adverb===",
+      "sense_line": "# In a [[cross]] manner; [[angrily]].",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈkrɑːs.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/crossly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search5",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈkrɑːs.li/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈkrɒs.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/us/pronunciation/english/crossly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn700178search5",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈkrɒs.li/",
+          "normalization": "none",
+          "original_transcription": "/kɹˈɒsli/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    },
+    {
+      "lemma": "wordlessly",
+      "pos": "adv",
+      "cefr": "B2",
+      "cefrj_exact_pos_level": [
+        {
+          "word": "wordlessly",
+          "raw_pos": "adverb",
+          "level": "B2"
+        }
+      ],
+      "source_archive": "scripts/vocab/s1-gap-007-wiktionary-revisions-03.json",
+      "source_archive_sha256": "bc4eb21b50821d92a30a675df9e09c0a188016781f802f8c3fafff6897edc343",
+      "wiktionary_revision": 95825578,
+      "revision_content_sha256": "4ae866ff8d8a994bd46369e3aaad8874741af025752808cd419ec73a427ce7b3",
+      "sense_heading": "===Adverb===",
+      "sense_line": "# Without [[word]]s.",
+      "ipa": {
+        "us": {
+          "ipa": "/ˈwɝːd.ləs.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/zhs/%E5%8F%91%E9%9F%B3/%E8%8B%B1%E8%AF%AD/wordlessly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn324116search3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "us",
+          "source_transcription": "/ˈwɝːd.ləs.li/",
+          "normalization": "none"
+        },
+        "uk": {
+          "ipa": "/ˈwɜːd.ləs.li/",
+          "source": "editorial-corroboration",
+          "license": "Factual IPA notation; third-party source cited for corroboration",
+          "source_url": "https://dictionary.cambridge.org/zhs/%E5%8F%91%E9%9F%B3/%E8%8B%B1%E8%AF%AD/wordlessly",
+          "capture_type": "indexed_text_explicit_dialect_ipa",
+          "source_result": "turn324116search3",
+          "observed_on": "2026-11-26",
+          "dialect_scope": "uk",
+          "source_transcription": "/ˈwɜːd.ləs.li/",
+          "normalization": "none",
+          "original_transcription": "/wˈɜːdləsli/",
+          "original_provenance": {
+            "source": "ipa-dict-uk",
+            "license": "GPL-3.0 (ipacards-derived data)",
+            "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+            "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50"
+          }
+        }
+      }
+    }
+  ]
+}

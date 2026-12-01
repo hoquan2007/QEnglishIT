@@ -1,0 +1,256 @@
+{
+  "slug": "qe-ielts-l-009",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions for fictional bicycle hire, seed library, transport-map experiment and illustrative lime mortar lecture. No copied IELTS items. The academic lecture is authored educational content.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l009-p12.json",
+        "sha256": "42747a8f7b84bf53bee55c0f85d4ade82ef0c9e1b853f2956093b5ed32e89109"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l009-p3.json",
+        "sha256": "1badfcc745b51d41410161627aa1173aa9d1ba615fa870c4f696f6aab3b16503"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l009-p4.json",
+        "sha256": "e784d8fb4946b93a0a3b64c15e3d304e063f20bf7688d0e8066dd63ae8ed7d70"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l009-build.mjs",
+        "sha256": "57863cb542e0c8f51a0a9e4d6ddd91507bdf35a5cc8819e04f4de9ace104caa4"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Hiring a cargo bicycle for a neighbourhood move",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 376,
+        "turn_count": 23,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 194,
+        "planned_media_path": "media/tests/qe-ielts-l-009/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Orientation at a municipal seed library",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 448,
+        "turn_count": 6,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 202,
+        "planned_media_path": "media/tests/qe-ielts-l-009/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Planning a study of comprehension of public transport maps",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 528,
+        "turn_count": 21,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 238,
+        "planned_media_path": "media/tests/qe-ielts-l-009/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "us_f",
+          "M": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Preserving historic buildings through lime mortar",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 509,
+        "turn_count": 7,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 214,
+        "planned_media_path": "media/tests/qe-ielts-l-009/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "us_m"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Fenwick",
+    "2": "16",
+    "3": "10:30",
+    "4": "box",
+    "5": "60",
+    "6": "42",
+    "7": "Birch",
+    "8": "passport",
+    "9": "straps",
+    "10": "handlebar",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "C",
+    "17": "E",
+    "18": "F",
+    "19": "D",
+    "20": "A",
+    "21": "A",
+    "22": "B",
+    "23": "C",
+    "24": "A",
+    "25": "B",
+    "26": "test sheet",
+    "27": "recording",
+    "28": "answer booklet",
+    "29": "random code",
+    "30": "feedback form",
+    "31": "water vapour",
+    "32": "salts",
+    "33": "sacrificial layer",
+    "34": "protected joint",
+    "35": "grain size",
+    "36": "suction",
+    "37": "layers",
+    "38": "carbon dioxide",
+    "39": "damp hessian",
+    "40": "maintenance log"
+  },
+  "mcq_distribution": {
+    "A": 3,
+    "B": 4,
+    "C": 3
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 334,
+    "scanned_questions": 20055,
+    "scanned_transcripts": 3743,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "4095654bf62751451f19dba3ad5485cab1b1330ed0c85b7bbf22b327899b93e5",
+    "exam_sha256": "de039049322571e00677ac137b192c8f312310025b3746d9d7bee29adf1f6b5f",
+    "blind_sha256": "e86ccf30b92f1470d4910578f263e87659221010298404de54c6b2400caba48a",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  },
+  "revision_notes": {
+    "previous_revision": "1a37a9a9a67958ebeceedfa10f7fed11f300e4645353f462ad8af11708693d15",
+    "changes": [
+      {
+        "question": 3,
+        "accepted_variants": [
+          "ten thirty",
+          "half past 10"
+        ],
+        "reason": "The morning appointment is spoken as half past ten. Both variants meet two words and/or one number. The existing runtime counts whitespace tokens, so the optional max_words field is omitted for Q3 only; the explicit accepted-answer list still rejects unlisted answers."
+      }
+    ]
+  }
+}

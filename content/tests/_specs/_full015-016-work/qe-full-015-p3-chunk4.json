@@ -1,0 +1,176 @@
+[
+  {
+    "en": "W: The new labels for our jars arrived this morning. I checked the first box, and the product name is correct, but the ingredient list is missing a line.\nM: We should stop the packing team before they use them.\nW: I have already asked them to wait. Can you send a photo of the label to our printer?\nM: I’ll also ask how quickly they can supply replacements.",
+    "vi": "Nữ: Nhãn mới cho lọ hàng đến sáng nay. Tôi kiểm tra thùng đầu, tên sản phẩm đúng nhưng danh sách thành phần thiếu một dòng.\nNam: Ta nên ngăn đội đóng gói trước khi họ dùng.\nNữ: Tôi đã yêu cầu họ chờ. Anh gửi ảnh nhãn cho nhà in được không?\nNam: Tôi cũng hỏi họ có thể cung cấp nhãn thay nhanh thế nào.",
+    "items": [
+      {
+        "stem": [
+          "What problem was discovered?",
+          "Vấn đề gì được phát hiện?"
+        ],
+        "opts": [
+          [
+            "Incomplete information on a label",
+            "Thông tin trên nhãn không đầy đủ"
+          ],
+          [
+            "An incorrect jar size",
+            "Kích cỡ lọ không đúng"
+          ],
+          [
+            "A damaged shipment box",
+            "Thùng hàng bị hỏng"
+          ],
+          [
+            "A delay at the packing station",
+            "Chậm trễ tại khu đóng gói"
+          ]
+        ],
+        "ex": "Danh sách thành phần thiếu một dòng.",
+        "tag": "detail",
+        "eng": "A line is missing from the ingredient list."
+      },
+      {
+        "stem": [
+          "What has the woman already done?",
+          "Người phụ nữ đã làm gì?"
+        ],
+        "opts": [
+          [
+            "Asked the packing team to pause",
+            "Yêu cầu đội đóng gói tạm dừng"
+          ],
+          [
+            "Ordered new jars",
+            "Đặt lọ mới"
+          ],
+          [
+            "Photographed every box",
+            "Chụp ảnh mọi thùng"
+          ],
+          [
+            "Corrected the artwork herself",
+            "Tự sửa thiết kế"
+          ]
+        ],
+        "ex": "Cô nói đã yêu cầu đội đóng gói chờ.",
+        "tag": "detail",
+        "eng": "She says she has already asked the packing team to wait."
+      },
+      {
+        "stem": [
+          "What will the man ask the printer?",
+          "Người đàn ông sẽ hỏi nhà in gì?"
+        ],
+        "opts": [
+          [
+            "When corrected labels can be supplied",
+            "Khi nào có thể cung cấp nhãn sửa"
+          ],
+          [
+            "Which ingredients are missing",
+            "Thành phần nào bị thiếu"
+          ],
+          [
+            "How many boxes arrived",
+            "Bao nhiêu thùng đã đến"
+          ],
+          [
+            "Whether the jars can be reused",
+            "Lọ có thể tái sử dụng không"
+          ]
+        ],
+        "ex": "Anh sẽ hỏi thời gian cung cấp nhãn thay thế.",
+        "tag": "detail",
+        "eng": "He will ask about the speed of supplying replacements."
+      }
+    ]
+  },
+  {
+    "en": "M: The community center asked us to provide a speaker for their career evening. I thought you might be interested, Helen.\nW: I can do it, provided it finishes before eight. My last train leaves at eight twenty.\nM2: The presentation slots are twenty minutes long. We can give you the six thirty slot.\nW: That would be perfect. I’ll send you a short description of my talk.",
+    "vi": "Nam: Trung tâm cộng đồng yêu cầu chúng ta cử diễn giả cho tối hướng nghiệp. Tôi nghĩ Helen có thể quan tâm.\nNữ: Tôi có thể tham gia, miễn là xong trước tám giờ. Tàu cuối của tôi rời lúc tám giờ hai mươi.\nNam 2: Mỗi lượt thuyết trình dài hai mươi phút. Ta có thể xếp chị lúc sáu giờ ba mươi.\nNữ: Vậy rất tốt. Tôi sẽ gửi mô tả ngắn bài nói.",
+    "items": [
+      {
+        "stem": [
+          "What is Helen being asked to do?",
+          "Helen được đề nghị làm gì?"
+        ],
+        "opts": [
+          [
+            "Give a career talk",
+            "Thuyết trình hướng nghiệp"
+          ],
+          [
+            "Organize train transport",
+            "Tổ chức đi tàu"
+          ],
+          [
+            "Interview job candidates",
+            "Phỏng vấn ứng viên"
+          ],
+          [
+            "Rent a community hall",
+            "Thuê hội trường cộng đồng"
+          ]
+        ],
+        "ex": "Trung tâm yêu cầu diễn giả cho tối hướng nghiệp.",
+        "tag": "detail",
+        "eng": "The center asked for a speaker for its career evening."
+      },
+      {
+        "stem": [
+          "Why does Helen need an early slot?",
+          "Vì sao Helen cần lượt sớm?"
+        ],
+        "opts": [
+          [
+            "She needs to catch a train.",
+            "Cô cần kịp tàu."
+          ],
+          [
+            "She has another presentation at eight.",
+            "Cô có bài thuyết trình khác lúc tám giờ."
+          ],
+          [
+            "She must close the center.",
+            "Cô phải đóng cửa trung tâm."
+          ],
+          [
+            "She is meeting a customer at six thirty.",
+            "Cô gặp khách lúc sáu giờ ba mươi."
+          ]
+        ],
+        "ex": "Tàu cuối của cô rời lúc tám giờ hai mươi.",
+        "tag": "detail",
+        "eng": "Her last train leaves at eight twenty."
+      },
+      {
+        "stem": [
+          "What does Helen promise to send?",
+          "Helen hứa gửi gì?"
+        ],
+        "opts": [
+          [
+            "A brief talk summary",
+            "Tóm tắt bài nói"
+          ],
+          [
+            "A train ticket",
+            "Vé tàu"
+          ],
+          [
+            "An attendance list",
+            "Danh sách tham dự"
+          ],
+          [
+            "A venue map",
+            "Bản đồ địa điểm"
+          ]
+        ],
+        "ex": "Cô sẽ gửi mô tả ngắn bài nói.",
+        "tag": "detail",
+        "eng": "She will send a short description of her talk."
+      }
+    ]
+  }
+]

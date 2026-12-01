@@ -1,0 +1,42 @@
+{
+  "slug": "qe-ielts-l-010",
+  "revision": "da46314eab004feed9b3b1ab0282fcb78deb6d8767f7b7641e4b220baa15e73b",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        3,
+        4,
+        5,
+        6,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        40
+      ],
+      "severity": "minor",
+      "finding": "Check rubric coverage for proposed variants. Q3 Tuesday evening is explicitly offered and selected; Q4 time notation and Q5 number spelling are equivalent. Shorter noun forms and article variants preserve meaning within the word limit. Q40 variation occurs in the same paragraph and conveys spread of readings. These are proposed variants from the blind pack; author rubric was not inspected."
+    },
+    {
+      "questions": [
+        39
+      ],
+      "severity": "minor",
+      "finding": "Wet is uniquely supported by the explicit instruction to record wetness. Cooler appears earlier as a consequence of evaporation, so the final clause about recording the condition is essential to disambiguation."
+    }
+  ],
+  "admin_sample": [
+    9,
+    40
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

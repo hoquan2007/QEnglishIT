@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-049",
+  "exam_type": "toeic_full",
+  "level": "900",
+  "difficulty": 5,
+  "cefr": "C1",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full049-p12.txt",
+        "sha256": "4d37cd3dfb5000a2a55d7ab041546dbe68acea45083a80185f6a6305088107dd"
+      },
+      {
+        "path": "content/tests/_specs/_full049-p3.txt",
+        "sha256": "ddd23b4789dc933c9dbb92bbed8597fa8e00559e988cfa1a720df0303a55baf3"
+      },
+      {
+        "path": "content/tests/_specs/_full049-p4.txt",
+        "sha256": "aae078d75805620cb0854f291ba5117a8363c1da8749ca49627cf812a83885ab"
+      },
+      {
+        "path": "content/tests/_specs/_full049-p5.txt",
+        "sha256": "8ce00220892fd51e42ab3e9b357784c93d1ca2763cddfdb2453ee68b21381384"
+      },
+      {
+        "path": "content/tests/_specs/_full049-p6.txt",
+        "sha256": "2ea4f1771159be497fca1aa2ec43a50baa68da0d0a77c3af849fdb1d5df2d859"
+      },
+      {
+        "path": "content/tests/_specs/_full049-p7a.txt",
+        "sha256": "edf66d16bd6a040aa417e7b1e4882fbabe7349877140843f389e4dbc414e6743"
+      },
+      {
+        "path": "content/tests/_specs/_full049-p7b.txt",
+        "sha256": "3b03ae381bee53738b2ee57eebf91627e07e5e9b66bf4c52d968db9c82769f60"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 4.645,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "contract initialing",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "armored transfer",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "trading desks",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "archive shelving",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "strategy whiteboard",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "stamp counter",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "arbitration review",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "escrow release",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "merger delay",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "expense audit",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "proposal drafting",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "tax amendment",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "shareholder chair",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "retainer scope",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "lease negotiation",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "loan tranche",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "affidavit delivery",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "divestiture vote",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "termination fee",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "invoice mismatch",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "competing bids",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "payroll outsourcing",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "guarantee countersign",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "compliance course",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "restructuring cost",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "term sheet",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "workshop venue",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "settlement amount",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "notary arrival",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "wire transfer",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "retreat minutes",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "covenant waiver",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "liability cap",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "data room",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "study options",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "division sale",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "revenue timing",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "arbitration seat",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "earn-out claim",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "workshop scope",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "capex ranking",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "savings table",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "bond pricing",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "restrictive covenant",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "loan covenant waiver",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "market entry recommendation",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "arbitration language dispute",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "consulting utilization podcast",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "quarterly segment results",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "data room preparation",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "invoice finance advertisement",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "shareholder authority vote",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "annual return penalties",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "contract definitions workshop",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "memo on engagement letters",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "news item on a bond offering",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "email on a project timetable",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "article on auditor rotation",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "retainer letter for supply review",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "merger of two divisions memo",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "consulting team text chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "earn-out structures article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "supplier agreement renewal email",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "tender clarification notice",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "gifts and hospitality memo",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "logistics acquisition press release",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "delivery window amendment emails",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "conglomerate spin-off article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "software licence heads of terms and email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "bank merger article and shareholder letter",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "price dispute invoice and contract extract",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "advisory proposal, rate card and client request",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "buy-sell notice, board minutes and counsel email",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    41,
+    59,
+    83,
+    95
+  ],
+  "photo_scenes": [
+    "Two people sit across a conference table. One is writing initials in the margin of a document, while the other holds a pen above a second page. A stack of bound folders sits at the far end of the table.",
+    "A uniformed guard pushes a wheeled cart loaded with locked metal cases along a corridor. Behind him, a glass door has been propped open.",
+    "Rows of desks fill a large room, each equipped with several monitors. All of the chairs are pushed in, and no one is seated. A clock hangs on the far wall.",
+    "A clerk wearing gloves is lifting a cardboard box down from a high shelf in a records room. A rolling ladder stands next to the shelving.",
+    "A consultant stands beside a whiteboard, gesturing toward a diagram of connected arrows. Three attendees seated at a table are taking notes on their laptops.",
+    "Behind a glass partition, a clerk presses a stamp onto a form. Two customers wait in line on the other side, one of them holding a folded umbrella."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-049-listening.json",
+      "sha256": "c7df8b19b7a992f89679682cab776c4ba6844249b44eab88b01d1959a825b066"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-049-reading.json",
+      "sha256": "9390e187a3cdf93d073f6414e8731f7a61a0c9462168f201c405864b4363b5f5"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-049.blind.json",
+  "blind_pack_sha256": "ba68a59199036f7f8fc600ca1b97c99d0f16be17e6aff9062b1b80265c7883cf",
+  "revision": "3ab74db67d6880506e6088c1d30c8e3c0d25a66fee6b7e20ad670c964aea341f",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 25205,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

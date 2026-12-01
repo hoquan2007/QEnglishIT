@@ -1,0 +1,89 @@
+[
+  {
+    "en": "VOLUNTEER EXPENSE CLAIM\nBramley Community Orchard\nName: L. Everett\nActivity: Weekend pruning session\nDate: 18 January\nTrain fare: £8.40\nLocal bus fare: £2.20\nLunch: £6.50\nTotal requested: £17.10\n\nInstructions: Public transport fares for approved orchard activities are reimbursable if receipts are attached. Refreshments are reimbursable only for shifts lasting more than six hours. Claims should reach the treasurer within thirty days. Please attach a copy of the volunteer attendance sheet.\n\nOffice use: Attendance recorded, 9:00 A.M.–1:00 P.M. Transport receipts attached.",
+    "vi": "PHIẾU HOÀN CHI PHÍ TÌNH NGUYỆN\nVườn cây cộng đồng Bramley\nTên: L. Everett\nHoạt động: Buổi tỉa cành cuối tuần\nNgày: 18 tháng Một\nVé tàu: £8,40\nVé xe buýt: £2,20\nBữa trưa: £6,50\nTổng yêu cầu: £17,10\n\nHướng dẫn: Hoàn phí phương tiện công cộng cho hoạt động vườn đã duyệt nếu kèm biên nhận. Chi phí ăn uống chỉ hoàn cho ca hơn sáu giờ. Yêu cầu phải đến thủ quỹ trong ba mươi ngày. Đính kèm bản sao bảng điểm danh.\n\nPhần văn phòng: Có ghi điểm danh, 9 giờ sáng đến 1 giờ chiều. Đã kèm biên nhận đi lại.",
+    "items": [
+      {
+        "stem": [
+          "What is the form used for?",
+          "Biểu mẫu dùng để làm gì?"
+        ],
+        "opts": [
+          [
+            "Requesting reimbursement",
+            "Yêu cầu hoàn chi phí"
+          ],
+          [
+            "Registering for a gardening class",
+            "Đăng ký lớp làm vườn"
+          ],
+          [
+            "Purchasing public transport tickets",
+            "Mua vé phương tiện công cộng"
+          ],
+          [
+            "Recording the orchard's harvest",
+            "Ghi sản lượng thu hoạch"
+          ]
+        ],
+        "ex": "Biểu mẫu yêu cầu hoàn chi phí tình nguyện.",
+        "tag": "purpose",
+        "eng": "The form is a volunteer expense claim."
+      },
+      {
+        "stem": [
+          "How much of the requested amount is eligible under the stated rules?",
+          "Bao nhiêu trong khoản yêu cầu đủ điều kiện theo quy định?"
+        ],
+        "opts": [
+          [
+            "£10.60",
+            "£10,60"
+          ],
+          [
+            "£8.40",
+            "£8,40"
+          ],
+          [
+            "£17.10",
+            "£17,10"
+          ],
+          [
+            "£6.50",
+            "£6,50"
+          ]
+        ],
+        "ex": "Ca bốn giờ không được hoàn bữa trưa; hai vé tổng £10,60.",
+        "tag": "inference",
+        "eng": "The four-hour shift excludes lunch; the two fares total £10.60."
+      },
+      {
+        "stem": [
+          "By what date should the claim reach the treasurer at the latest?",
+          "Chậm nhất ngày nào yêu cầu phải đến thủ quỹ?"
+        ],
+        "opts": [
+          [
+            "17 February",
+            "17 tháng Hai"
+          ],
+          [
+            "18 January",
+            "18 tháng Một"
+          ],
+          [
+            "1 February",
+            "1 tháng Hai"
+          ],
+          [
+            "28 February",
+            "28 tháng Hai"
+          ]
+        ],
+        "ex": "Ba mươi ngày sau 18 tháng Một là 17 tháng Hai.",
+        "tag": "detail",
+        "eng": "Thirty days after January 18 is February 17."
+      }
+    ]
+  }
+]

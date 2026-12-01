@@ -1,0 +1,538 @@
+{
+  "date": "2026-11-26",
+  "scope": "S1 POS and final IPA slots; no DB or seed",
+  "headwords": 10560,
+  "pos": {
+    "before_empty": 220,
+    "after_empty": 4,
+    "updated_rows": 218,
+    "newly_filled": 216,
+    "additive_existing": 2,
+    "deferred": [
+      "non",
+      "multi",
+      "neo",
+      "capita"
+    ],
+    "overlay": {
+      "file": "scripts/vocab/s1-pos-evidence-20261126.json",
+      "sha256": "8c8c32c8701d9b39cc8e844219d8e696b81ee6b8e450e8818a2473ee68cc81f4",
+      "base_headwords_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+      "updated_rows": 218
+    },
+    "reverse_reconstruction_verified": true,
+    "verified_wiktionary_receipts": 212,
+    "verified_cefrj_receipts": 10,
+    "verified_kaikki_receipts": 10
+  },
+  "coverage": {
+    "source_attested": {
+      "counts": {
+        "us": 10467,
+        "uk": 10312
+      },
+      "both": 10262,
+      "new_slots": 0
+    },
+    "estimated": {
+      "counts": {
+        "us": 93,
+        "uk": 247
+      },
+      "new_slots": 6,
+      "reviewed": false,
+      "batches": [
+        {
+          "file": "llm-fallback/s1-coverage-20261126-us-final-scoped.json",
+          "sha256": "419f3fcf826fa09a4500bf1369aed6e97e1ea608ff6e930fe3aace83c7871675",
+          "rows": 1,
+          "source": "llm-ipa-fallback",
+          "dialect": "us",
+          "status": "estimated"
+        },
+        {
+          "file": "llm-fallback/s1-coverage-20261126-uk-final-scoped.json",
+          "sha256": "6ab37df135e5148ac548409a2d73e2695536bafa4760124e7382753562930c7b",
+          "rows": 5,
+          "source": "llm-ipa-fallback",
+          "dialect": "uk",
+          "status": "estimated"
+        }
+      ]
+    },
+    "combined": {
+      "counts": {
+        "us": 10560,
+        "uk": 10559
+      },
+      "both": 10559,
+      "missing": {
+        "us": [],
+        "uk": [
+          "multi"
+        ]
+      }
+    }
+  },
+  "findings": {
+    "et": {
+      "disposition": "UK estimate only",
+      "reason": "Exact English Wiktionary is a dialectal past-tense spelling; Simple Wiktionary supports the conjunction and an untagged IPA. Avoid sense transfer."
+    },
+    "multi": {
+      "disposition": "UK deferred",
+      "reason": "Exact Simple Wiktionary prefix and hyphenated full Wiktionary RP prefix IPA support a candidate, but the POS schema lacks prefix and exact unhyphenated English noun senses are specialist. Do not apply to unrelated noun senses. Resolve as a prefix entry or choose a noun sense first."
+    },
+    "nana": {
+      "disposition": "UK grandmother estimate only",
+      "reason": "Wiktionary untagged grandmother IPA; UK recording belongs to banana sense. Cambridge grandmother entry independently corroborates the estimate; other senses require separate selection.",
+      "corroboration_url": "https://dictionary.cambridge.org/dictionary/english/nana"
+    },
+    "tao": {
+      "disposition": "UK Way sense estimate only",
+      "reason": "Exact licensed source lists two untagged IPA alternatives and a Southern England audio recording, not an explicit dialect transcription. No audio listening verification performed; /taʊ/ remains an untagged alternative."
+    },
+    "dino": {
+      "disposition": "UK dinosaur clipping estimate; prior US source flagged",
+      "reason": "Wiktionary UK /ˈdiːnəʊ/ conflicts with Collins UK dinosaur clipping and equals proper-name Dino. Collins independently corroborates the estimated dinosaur pronunciation. Prior US /ˈdinoʊ/ similarly conflicts with Collins and exact Wiktionary GA dinosaur pronunciation; preserve prior batches, require a targeted sense-specific US correction before teaching.",
+      "corroboration_url": "https://www.collinsdictionary.com/dictionary/english/dino"
+    },
+    "habitant": {
+      "disposition": "US and UK rare resident estimates only",
+      "reason": "Wiktionary historical Canadian sense and archaic resident sense have separate untagged transcriptions; US audio is not a dialect-tagged transcription. Collins independently corroborates both resident estimates. Historical settler pronunciation and register need separate teaching selection.",
+      "corroboration_url": "https://www.collinsdictionary.com/dictionary/english/habitant"
+    }
+  },
+  "licensed_wiktionary_receipts": {
+    "et": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=et&oldid=95798121",
+      "revision_id": 95798121,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "d43bf89a48a7969eb91823f6aebbe71481de7bbfcbe8964d773655729e88e26d",
+      "pronunciation_lines": [
+        "* {{IPA|en|/ɛt/}}",
+        "* {{audio|en|LL-Q1860 (eng)-Persent101-et.wav|a=US}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|informal|dialectal}} {{pronunciation spelling of|en|ate}}, ''the'' {{infl of|en|eat||ed-form}}."
+      ]
+    },
+    "dino": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=dino&oldid=94552966",
+      "revision_id": 94552966,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "ed621273ebe9e3a1ed2097a171f2c2f2faab03fdb9f5f4bb017725f3084dcc36",
+      "pronunciation_lines": [
+        "* {{IPA|en|/ˈdaɪnoʊ/|a=GA}}",
+        "* {{IPA|en|/ˈdiːnəʊ/|a=UK}}",
+        "* {{audio|en|LL-Q1860 (eng)-Vealhurl-dino.wav|a=Southern England}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|informal}} A [[dinosaur]] {{gl|type of animal}}.",
+        "# {{lb|en|video games|slang}} A [[long-time]] [[participant]] in a [[multi-user dungeon]]."
+      ]
+    },
+    "multi": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=multi&oldid=93708805",
+      "revision_id": 93708805,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "982420550f16dfcf6ec5a4f9ae5c1d0563f57a7049145a01e64cd6f936702880",
+      "pronunciation_lines": [],
+      "sense_lines": [
+        "# {{senseid|en|multistan}} {{lb|en|fandom slang}} {{clipping of|en|multistan}}.",
+        "# {{lb|en|informal|paleontology}} A [[multituberculate]].",
+        "# {{lb|en|informal}} {{taxlink|Neolamprologus multifasciatus|species}} {{gloss|small shell-dwelling [[cichlid]] endemic to Lake Tanganyika, popular as aquarium fish}}",
+        "# {{lb|en|bridge}} A [[contract bridge]] [[convention]] whereby the opening bid of 2♦ shows several possible types of hands."
+      ]
+    },
+    "multi-": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=multi-&oldid=93136339",
+      "revision_id": 93136339,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "3acb1a56e5818288c408ca1a37cf418f296d676169f1345a59a88a225aceea26",
+      "pronunciation_lines": [
+        "* {{IPA|en|/ˈmʌl.tiː/|a=RP}}",
+        "* {{audio|en|LL-Q1860 (eng)-Vealhurl-multi-.wav|a=Southern England}}",
+        "* {{IPA|en|/ˈmʌl.ti/|/ˈmʌl.taɪ/|a=GA}}"
+      ],
+      "sense_lines": [
+        "# More than [[one]]; pertaining to more than one thing.",
+        "# [[many|Many]]; pertaining to many things."
+      ]
+    },
+    "dinosaur": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=dinosaur&oldid=93601004",
+      "revision_id": 93601004,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "2693b246fa4e8451b4ad62ad265e0df6b1fb556f5e9041280738dc063b48bf5e",
+      "pronunciation_lines": [
+        "* {{IPA|en|/ˈdaɪnəsɔː(ɹ)/|a=UK}}",
+        "*: {{audio|en|LL-Q1860 (eng)-Vealhurl-dinosaur.wav|a=Southern England}}",
+        "* {{IPA|en|/ˈdaɪnəsoɹ/|a=US}}",
+        "* {{IPA|en|/ˈdʌɪnəsɔːɹ/|a=CA,idle-idol split}}"
+      ],
+      "sense_lines": [
+        "# {{senseid|en|subset of Q430}} {{lb|en|usually}} Those [[animal]]s of the clade {{taxfmt|Dinosauria|superorder}} that existed during the [[Triassic]], [[Jurassic]] and [[Cretaceous]] periods and are now [[extinct]].&nbsp;{{defdate|from ''c''. 1840}}",
+        "# {{senseid|en|Q430}} {{lb|en|less often but also correctly}} Any of the [[animal]]s belonging to the clade {{taxfmt|Dinosauria|superorder}}, including its sole surviving lineage: {{taxfmt|Neornithes|clade}}.",
+        "# {{lb|en|loose|informal|proscribed}} Any extinct [[reptile]], not necessarily belonging to Dinosauria, that existed between about 230 million and 65 million years ago, as well as the stem-mammal {{taxfmt|Dimetrodon|genus}}.",
+        "# {{lb|en|figuratively|colloquial}} Someone or something that is very old or old-fashioned, especially someone who is not willing to change and adapt.",
+        "# {{lb|en|figuratively|colloquial}} Anything no longer in common use or practice."
+      ]
+    },
+    "nana": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=nana&oldid=95717346",
+      "revision_id": 95717346,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "838bbfcfb2850097326599e8c5288000120d932a355a958de8a6f5962fe6eb11",
+      "pronunciation_lines": [
+        "* {{enPR|näʹnə}}, {{IPA|en|/ˈnɑːnə/}}",
+        "** {{audio|en|LL-Q1860 (eng)-Vealhurl-nana (banana).wav|a=Southern England}}",
+        "* {{enPR|nănʹə}}, {{IPA|en|/ˈnænə/}}",
+        "* {{audio|en|En-au-nana.ogg|a=AU}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|informal}} A [[banana]].",
+        "# {{lb|en|UK|slang}} A [[foolish]] person.",
+        "# {{lb|en|term of endearment}} One's [[grandmother]].",
+        "# A [[nanny]].",
+        "# {{lb|en|term of endearment}} One's [[maternal]] [[grandfather]]."
+      ]
+    },
+    "nanny": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=nanny&oldid=94563642",
+      "revision_id": 94563642,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "291cfa3be3be1d50eb0c381c6eadebb999255c99d1ee149bd295030c70ce44c0",
+      "pronunciation_lines": [
+        "* {{IPA|en|/ˈnæni/}}",
+        "* {{audio|en|LL-Q1860 (eng)-Vealhurl-nanny.wav|a=Southern England}}"
+      ],
+      "sense_lines": [
+        "# A [[child]]'s [[nurse]].",
+        "# {{lb|en|colloquial}} A [[grandmother]].",
+        "# {{lb|en|US|colloquial}} A [[godmother]].",
+        "# A [[female]] [[goat]].",
+        "# {{lb|en|mining}} {{syn of|en|sylvester||device for pulling out pit props}}."
+      ]
+    },
+    "habitant": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=habitant&oldid=93698551",
+      "revision_id": 93698551,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "dd8ca9d7f3772479612bbd9842741823fe5736a48ea5e15bce4bdbf405580fe0",
+      "pronunciation_lines": [
+        "* {{IPA|en|/abitɑ̃/|ref1=<<name:OED>>}}",
+        "* {{IPA|en|/ˈhabɪtənt/|ref1=<<name:OED>>}}",
+        "* {{audio|en|LL-Q1860 (eng)-Flame, not lame-habitant.wav|a=US}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|Canada}} A member of a ''habitation'' colony at [[Stadacona]] founded by {{w|Samuel de Champlain}}, where [[Quebec City]] now lies.",
+        "# {{lb|en|archaic}} {{synonym of|en|inhabitant//dweller}}."
+      ]
+    },
+    "Dino": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=Dino&oldid=91546960",
+      "revision_id": 91546960,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "6c87e2e813993509da344d94d35176f0b44a4b599e742140bb693d013e2dd43b",
+      "pronunciation_lines": [
+        "* {{IPA|en|/ˈdiːnəʊ/|a=UK}}",
+        "* {{IPA|en|/ˈdinoʊ/|a=US}}"
+      ],
+      "sense_lines": [
+        "# {{given name|en|male|f=Dina|from=Italian}}."
+      ]
+    },
+    "nanna": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=nanna&oldid=92563296",
+      "revision_id": 92563296,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "261d8853f637389e6efab0326f57c2de0259aac8e629430f3711fa2dfddfa7e9",
+      "pronunciation_lines": [],
+      "sense_lines": [
+        "# [[grandmother]]"
+      ]
+    },
+    "dao": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=dao&oldid=94582434",
+      "revision_id": 94582434,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "b945424c9fc0a398b866e49d01dcb3c3435a915dce66ad8cef0e5df77bb2f320",
+      "pronunciation_lines": [
+        "* {{IPA|en|/daʊ/}}"
+      ],
+      "sense_lines": [
+        "# Any of various traditional Chinese swords with a curved, single-edged blade, primarily used for slashing and chopping.",
+        "# {{lb|en|Chinese|_|philosophy}} {{alt form|en|Tao}}: the [[way]] of [[nature]] [[and/or]] the [[ideal]] [[way]] to [[live]] [[one's]] [[life]].",
+        "# {{lb|en|historical}} {{synonym of|en|circuit}}: [[various]] [[administrative]] [[division]]s of [[imperial]] and [[early]] [[Republic of China|Republican]] [[China]].",
+        "# {{alt form|en|dah||Burmese knife or sword}}.",
+        "# A [[sword]] and construction tool of the [[Naga]] people of [[India]], which has a wooden hilt and grows wider from the narrow hilt to the wide, flat tip."
+      ]
+    },
+    "Dao": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=Dao&oldid=90134568",
+      "revision_id": 90134568,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "73c35941092e7b9153cc50d6fba4ce8da4165f19c1f2f8fa97b8360a34229416",
+      "pronunciation_lines": [
+        "* {{IPA|en|/daʊ/}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|Chinese|_|philosophy}} {{alt form|en|Tao||the way of nature, or ideal way to live one's life}}."
+      ]
+    },
+    "Tao": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=Tao&oldid=95497819",
+      "revision_id": 95497819,
+      "cache_file": "scripts/vocab/.cache/s1-pos-wiktionary-20261126/api-ipa-variants.json",
+      "cache_sha256": "3c5d636b8a6c5679e15d60083c287f546e8c69f93864b1ed1116382b1489545d",
+      "revision_wikitext_sha256": "6fa8e2f9cb1b4a163c1b42c0276876ada6d5866da1f0b1f114110a9b95586eca",
+      "pronunciation_lines": [
+        "* {{IPA|en|/daʊ/|/taʊ/}}",
+        "* {{IPA|en|/ˈta.ʊ/}}",
+        "* {{IPA|en|/taʊ/}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|Chinese|_|philosophy}} In [[Taoism]], The [[Way]], ''[[specifically]]'' the [[transcendental]] basis of [[nature]] and/or the ideal [[way]] to [[live]] one's [[life]].",
+        "# {{alt form|en|tao||art or skill in harmony with essential nature}}.",
+        "# {{given name|en|unisex|from=Mandarin}}.",
+        "# {{surname|en|from=Mandarin}}.",
+        "# an [[Austronesian]] ethnic group native to [[Orchid Island]] ([[Lanyu]]) of [[Lanyu]], [[Taitung]] County, [[Taiwan]]"
+      ]
+    },
+    "tao": {
+      "source": "wiktionary-en",
+      "license": "CC BY-SA 4.0",
+      "url": "https://en.wiktionary.org/w/index.php?title=tao&oldid=95572236",
+      "revision_id": 95572236,
+      "cache_file": "scripts/vocab/.cache/s1-coverage-wiktionary-20261126/api-rest-009.json",
+      "cache_sha256": "136c53a05b8cbebb0c26c8026de20dc50443bedb3c888dade5ad180f20834a19",
+      "revision_wikitext_sha256": "b592a11f25953174191debf1887b4210b0a038395a8627c8b9de546e6c14ef26",
+      "pronunciation_lines": [
+        "* {{enPR|dou}}, {{IPA|en|/daʊ/|/taʊ/}}",
+        "* {{audio|en|LL-Q1860 (eng)-Vealhurl-tao.wav|a=Southern England}}"
+      ],
+      "sense_lines": [
+        "# {{lb|en|Chinese|_|philosophy|_|&|_|religion}} {{alternative case form of|en|Tao}}: the [[way]] of [[nature]] or [[way]] to [[live]] one's [[life]].",
+        "# {{lb|en|by extension}} The [[art]] or [[skill]] of [[doing]] [[something]] in [[harmony]] with the [[essential]] [[nature]] of the [[thing]].",
+        "# {{lb|en|historical|obsolete}} {{synonym of|en|circuit}}: [[various]] [[administrative]] [[division]]s of [[imperial]] and [[early]] [[Republic of China|Republican]] [[China]]."
+      ]
+    }
+  },
+  "licensed_kaikki_receipts": {
+    "non": {
+      "source": "kaikki-simple",
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "line_sha256": "90db18fa40bd4d0d382cde931651f7f6c06a279ece9d3c3c70753a069b6d1c86",
+      "pos": "prefix",
+      "sounds": [
+        {
+          "ipa": "/ˈnɒn/",
+          "tags": [
+            "UK"
+          ]
+        },
+        {
+          "ipa": "/ˈnɑn/",
+          "tags": [
+            "US"
+          ]
+        },
+        {
+          "audio": "en-us-non.ogg",
+          "raw_tags": [
+            "Audio"
+          ],
+          "tags": [
+            "US"
+          ]
+        }
+      ],
+      "glosses": [
+        "non or non- means the same as not, but makes not part of the word it changes. When you add non- to a word it makes that word mean the opposite."
+      ]
+    },
+    "multi": {
+      "source": "kaikki-simple",
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "line_sha256": "71982408223470eafd04b31f71d0990136b5731ad33954001690e69f63094d86",
+      "pos": "prefix",
+      "sounds": [],
+      "glosses": [
+        "Multi is added to a word to mean many, more than one."
+      ]
+    },
+    "nana": {
+      "source": "kaikki-simple",
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "line_sha256": "d645b4dedd64e345320fbf707d329439df397f998ff7c83130e082426bddd96d",
+      "pos": "noun",
+      "sounds": [
+        {
+          "enpr": "näʹnə"
+        },
+        {
+          "ipa": "/ˈnɑːnə/"
+        },
+        {
+          "audio": "LL-Q1860 (eng)-Vealhurl-nana (banana).wav",
+          "raw_tags": [
+            "Audio"
+          ],
+          "tags": [
+            "UK"
+          ]
+        },
+        {
+          "enpr": "nănʹə"
+        },
+        {
+          "ipa": "/ˈnænə/"
+        },
+        {
+          "audio": "en-au-nana.ogg",
+          "raw_tags": [
+            "Audio"
+          ],
+          "tags": [
+            "Australia"
+          ]
+        }
+      ],
+      "glosses": [
+        "Nana is a nickname that a person uses to call his/her grandmother.",
+        "Nana refers to a nanny.",
+        "Nana refers to a fool.",
+        "Nana is a short form of banana."
+      ]
+    },
+    "dino": {
+      "source": "kaikki-simple",
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "line_sha256": "d16e91d8432541832efc7b2532938d68dedcc634a24aa28e14b82ebcbd22261c",
+      "pos": "noun",
+      "sounds": [],
+      "glosses": [
+        "Another name for dinosaur.",
+        "Abbreviation name for digital nomad."
+      ]
+    },
+    "et": {
+      "source": "kaikki-simple",
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "line_sha256": "398b9d6abddfb25822ebbc1b50f6b518434d54e4fecb447e522335551a2b57d5",
+      "pos": "conj",
+      "sounds": [
+        {
+          "ipa": "/ɛt/"
+        }
+      ],
+      "glosses": [
+        "Et is a coordinator meaning \"and\". It is used only in a very small number of expressions from Latin."
+      ]
+    },
+    "tao": {
+      "source": "kaikki-simple",
+      "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+      "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+      "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+      "line_sha256": "784f5754e3cc5e8c3f8ba062e21fced0968f902331bdda3426493739b9e69d09",
+      "pos": "noun",
+      "sounds": [
+        {
+          "enpr": "dou"
+        },
+        {
+          "ipa": "/daʊ/"
+        },
+        {
+          "audio": "LL-Q1860 (eng)-Vealhurl-tao.wav",
+          "tags": [
+            "UK"
+          ]
+        }
+      ],
+      "glosses": [
+        "Tao is a Chinese philosophical concept meaning “the Way”."
+      ]
+    }
+  },
+  "external_corroboration_policy": "Public commercial dictionary pages consulted only to cross-check independently authored estimates; no definitions or source records imported and no reusable license assumed. Direct Cambridge local fetch returned HTTP 403; public search result was available for nana.",
+  "manifest_sha256": "edf12800b6a0fefbcb9fa92d1dd11649e09ac4f0e9c9ba273794a540940692b0",
+  "wordlist_manifest_sha256": "3cd22b0773169b4549dbeaa3d4461def78082c44ff1c1d033266036bbf147a34",
+  "headwords_sha256": "df873575630c41f62f78fe0df4018c596c76359cd6fbd5afac08730cdddc3118",
+  "validation": {
+    "pipeline_tests": {
+      "passed": 13,
+      "failed": 0
+    },
+    "compiler_default_check": "PASS (39 words, byte-identical)",
+    "compiler_estimates_opt_in_check": "PASS (39 words, byte-identical)",
+    "core055_compiler_check": "PASS (150 words, byte-identical)",
+    "core056_dedicated_compiler_check": "PASS (50 dialect overlays, byte-identical)",
+    "core057_dedicated_compiler_check": "PASS (byte-identical)",
+    "strict_default": {
+      "errors": 0,
+      "warnings": [
+        "db_skipped"
+      ],
+      "words": 39
+    },
+    "strict_core055_056_057": {
+      "errors": 0,
+      "warnings": [
+        "db_skipped"
+      ],
+      "words": 371
+    },
+    "notes": "Initial generic compile comparison of Core056 and Core057 did not match their dedicated overlay entry points; the correct dedicated compilers passed. Core057 strict validator output was 71 words in the current workspace. All checks read-only, no database or seeding."
+  }
+}

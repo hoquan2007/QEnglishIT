@@ -1,0 +1,617 @@
+{
+  "batch": "Core055",
+  "date": "2026-11-26",
+  "status": "proposal_only",
+  "current_artifact_hashes": {
+    "scripts/vocab/curated/core-055.json": "dd70ced0fa18d054e636156262aae8fdd2eaf24bb7782ba9a3f54553e0cfa5b4",
+    "content/vocab/words/words-core-055.json": "1300e8862291cdc67fbaf0c5807478c8783b5c1c0c3437152d2d72434fc2874f",
+    "scripts/vocab/core-055-evidence.json": "afecd2a72a5438c9ff8c969171e004d3890141d1f1f8bb4200405e34ba87e8d7"
+  },
+  "proposed_overlays": [
+    {
+      "lemma": "frantic",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/fɹˈɑːntɪk/",
+      "proposed_ipa": "/ˈfræn.tɪk/",
+      "status": "proposed_not_applied",
+      "reason": "Cambridge UK; archived Kaikki /ˈfræntɪk/ untagged.",
+      "current_raw_receipt": {
+        "ipa": "/fɹˈɑːntɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "frantic",
+          "source_line_number": 22825,
+          "source_line_sha256": "c84b4a171c9b631a9c1cada95de33ecf2eabc5c4503f23247bc681ab82139dfa",
+          "raw_transcription": "/fɹˈɑːntɪk/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 58623,
+          "source_line_sha256": "1f23109069f78f22e83a147e8c855ff0fd5fc232777b1f7b5781b01f39887aec",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/frantic",
+          "pos": "adj",
+          "sounds": [
+            {
+              "ipa": "/ˈfræntɪk/"
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/frantic",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ˈfræn.tɪk/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      },
+      "cmudict_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/cmudict.dict",
+          "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "source_line_number": 44799,
+          "source_line_sha256": "8a9343028c3e84bbfa197a59a804787ef4f70a7850f40601763971d5e43ce370",
+          "raw_line": "frantic F R AE1 N T IH0 K"
+        }
+      ]
+    },
+    {
+      "lemma": "gastric",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/ɡˈɑːstɹɪk/",
+      "proposed_ipa": "/ˈɡæs.trɪk/",
+      "status": "proposed_not_applied",
+      "reason": "Cambridge UK; local Kaikki /æ/ is US-only.",
+      "current_raw_receipt": {
+        "ipa": "/ɡˈɑːstɹɪk/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "gastric",
+          "source_line_number": 23702,
+          "source_line_sha256": "9ac32959eb050aacd5a97d0d5d731af301fcdcfcbfce7ec167d4bcc3984b3d73",
+          "raw_transcription": "/ɡˈɑːstɹɪk/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 54785,
+          "source_line_sha256": "20464f73a87857095718f9f5ac5fee40e34731b3d3c28ba5fd62798b53627596",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/gastric",
+          "pos": "adj",
+          "sounds": [
+            {
+              "ipa": "/ˈɡæstrɪk/",
+              "tags": [
+                "US"
+              ]
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/us/pronunciation/english/gastric",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ˈɡæs.trɪk/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      },
+      "cmudict_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/cmudict.dict",
+          "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "source_line_number": 46797,
+          "source_line_sha256": "f27d2cb831db1b93e107b73ca300f180ef35e9fb2c08da863891453631e55eee",
+          "raw_line": "gastric G AE1 S T R IH0 K"
+        }
+      ]
+    },
+    {
+      "lemma": "oatmeal",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/ˈəʊtmiəl/",
+      "proposed_ipa": "/ˈəʊtmiːl/",
+      "status": "proposed_not_applied",
+      "reason": "Exact UK-tagged local Kaikki replacement; Cambridge agrees apart from syllable dot.",
+      "current_raw_receipt": {
+        "ipa": "/ˈəʊtmiəl/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "oatmeal",
+          "source_line_number": 38356,
+          "source_line_sha256": "96567bdd529f7a9ee00a7b7753462aa4ff9426d0dc7973f53d272f4c14fef1f6",
+          "raw_transcription": "/ˈəʊtmiəl/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 27069,
+          "source_line_sha256": "ef327742eba34344b497000088803567ada39c310237949d24966440a72d135b",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/oatmeal",
+          "pos": "noun",
+          "sounds": [
+            {
+              "ipa": "/ˈoʊtmil/",
+              "tags": [
+                "US"
+              ]
+            },
+            {
+              "ipa": "/ˈəʊtmiːl/",
+              "tags": [
+                "UK"
+              ]
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/oatmeal",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ˈəʊt.miːl/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      },
+      "cmudict_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/cmudict.dict",
+          "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "source_line_number": 86026,
+          "source_line_sha256": "b31403a567204b82f6573e6586295fcf9d270027690c00580a3a2ab5f1c7417f",
+          "raw_line": "oatmeal OW1 T M IY2 L"
+        }
+      ]
+    },
+    {
+      "lemma": "lipid",
+      "dialect": "us",
+      "fields": [
+        "ipa_us",
+        "ipa_provenance.us",
+        "ipa"
+      ],
+      "current_ipa": "/ˈɫaɪpəd/",
+      "proposed_ipa": "/ˈlɪp.ɪd/",
+      "status": "proposed_not_applied",
+      "reason": "Cambridge US and UK; local Kaikki /ˈlɪpɪd/ untagged. CMU explicitly attests the current US variant L AY1 P AH0 D. Prefer learner form, preserve variant.",
+      "current_raw_receipt": {
+        "ipa": "/ˈɫaɪpəd/",
+        "source": "ipa-dict-us",
+        "license": "MIT; CMUdict BSD-style notice retained",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-us/core055-supplement.json",
+        "batch_sha256": "38d46ca876c20d7e0d522211cf8cad548fc7eae07926371a181d540ce2416cec",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+          "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+          "source_spelling": "lipid",
+          "source_line_number": 65993,
+          "source_line_sha256": "ef16e1f986a9fa73ac537aff4f16c37211c3cf2d3f46a1aebd8445d9003fb534",
+          "raw_transcription": "/ˈɫaɪpəd/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 51175,
+          "source_line_sha256": "a9ed2f7edb3e651b5e77211b868ca36076eacf9f0c639211ddfac51f4438042f",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/lipid",
+          "pos": "noun",
+          "sounds": [
+            {
+              "ipa": "/ˈlɪpɪd/"
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/lipid",
+        "dialect": "US",
+        "ipa_as_displayed": "/ˈlɪp.ɪd/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      },
+      "cmudict_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/cmudict.dict",
+          "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "source_line_number": 71051,
+          "source_line_sha256": "e469dd8cd260125f118fd3c853ac1aa63989dcf2a03f7323e90e307bd858562d",
+          "raw_line": "lipid L AY1 P AH0 D"
+        }
+      ]
+    },
+    {
+      "lemma": "turquoise",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/tˈɜːkwɔɪs/",
+      "proposed_ipa": "/ˈtɜː.kwɔɪz/",
+      "status": "proposed_not_applied",
+      "reason": "Local UK-tagged sound includes optional r and w and final /z/. Cambridge gives a direct non-rhotic form.",
+      "current_raw_receipt": {
+        "ipa": "/tˈɜːkwɔɪs/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "turquoise",
+          "source_line_number": 59994,
+          "source_line_sha256": "b47c6fae4cf0bbe7323c3f8585a0de61669ac8fbca4d78adbb82d81c053d1e67",
+          "raw_transcription": "/tˈɜːkwɔɪs/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 61948,
+          "source_line_sha256": "66082da8c625738bb3d475fd715e5d3f69274907c848b9c55bb02d182b522906",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/turquoise",
+          "pos": "noun",
+          "sounds": [
+            {
+              "ipa": "/ˈtɜː(r).k(w)ɔɪz/",
+              "tags": [
+                "UK"
+              ]
+            },
+            {
+              "ipa": "/ˈtɝ.k(w)ɔɪz/",
+              "tags": [
+                "US"
+              ]
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/turquoise",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ˈtɜː.kwɔɪz/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      }
+    },
+    {
+      "lemma": "pristine",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/pɹɪstˈiːn/",
+      "proposed_ipa": "/ˈprɪs.tiːn/",
+      "status": "proposed_not_applied",
+      "reason": "Cambridge UK and untagged Kaikki support initial stress; final stress may be a variant.",
+      "current_raw_receipt": {
+        "ipa": "/pɹɪstˈiːn/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "pristine",
+          "source_line_number": 43918,
+          "source_line_sha256": "c9a97b5d19d85a27dc12f9ceec0a55ea642e1ff00774350326c2dc3d6f426604",
+          "raw_transcription": "/pɹɪstˈiːn/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 54880,
+          "source_line_sha256": "f7560d12f5e6cfbb2e8840b9dfb92e3a6dd4009d23db16fb648c28ef273706d8",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/pristine",
+          "pos": "adj",
+          "sounds": [
+            {
+              "ipa": "/ˈprɪstiːn/"
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/pristine",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ˈprɪs.tiːn/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      },
+      "cmudict_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/cmudict.dict",
+          "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "source_line_number": 95708,
+          "source_line_sha256": "d387bbd0eeb1337eeb3412af03d4500347f8340c1409300aa07da9cac7843a19",
+          "raw_line": "pristine P R IH1 S T IY0 N"
+        }
+      ]
+    },
+    {
+      "lemma": "mirage",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/mˈɪɹɑːʒ/",
+      "proposed_ipa": "/mɪˈrɑːʒ/",
+      "status": "proposed_not_applied",
+      "reason": "Cambridge UK supports final stress; local untagged Kaikki agrees.",
+      "current_raw_receipt": {
+        "ipa": "/mˈɪɹɑːʒ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "mirage",
+          "source_line_number": 35785,
+          "source_line_sha256": "256036831922560095b51814d7055536f97e31bf1dfd402c31ecc7132ad8b1ab",
+          "raw_transcription": "/mˈɪɹɑːʒ/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 37042,
+          "source_line_sha256": "2ebe94d1bde6a121d11668112a058b2ebd6cd9f3fb4f93a94d1a7a3f927d0fb1",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/mirage",
+          "pos": "noun",
+          "sounds": [
+            {
+              "ipa": "/mɪˈrɑːdʒ/"
+            },
+            {
+              "ipa": "/mɪˈrɑːʒ/"
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/mirage",
+        "dialect": "UK",
+        "ipa_as_displayed": "/mɪˈrɑːʒ/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      },
+      "cmudict_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/cmudict.dict",
+          "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+          "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+          "source_line_number": 79611,
+          "source_line_sha256": "c6f462f979eca3ece5ac5496983e53bb9e0fa916e28f75cd20d94681a90bd66b",
+          "raw_line": "mirage M ER0 AA1 ZH"
+        }
+      ]
+    },
+    {
+      "lemma": "epitome",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/ɪpˈɪtəmˌi/",
+      "proposed_ipa": "/ɪˈpɪt.ə.mi/",
+      "status": "proposed_not_applied",
+      "reason": "Cambridge UK; Kaikki UK/US has initial schwa /əˈpɪt.ə.mi/ as another variant.",
+      "current_raw_receipt": {
+        "ipa": "/ɪpˈɪtəmˌi/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "epitome",
+          "source_line_number": 19335,
+          "source_line_sha256": "d3fc75ea15b3c39c06c4bdb3be7ff86ca8223c06232ebe65273a45c7a691054e",
+          "raw_transcription": "/ɪpˈɪtəmˌi/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 36015,
+          "source_line_sha256": "1f97dcf3956016e42a55d0703ef013e46147d4d7d175f13a814679d61fa81b7a",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/epitome",
+          "pos": "noun",
+          "sounds": [
+            {
+              "ipa": "/əˈpɪt.ə.mi/",
+              "tags": [
+                "UK",
+                "US"
+              ]
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/epitome",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ɪˈpɪt.ə.mi/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      }
+    },
+    {
+      "lemma": "perpendicular",
+      "dialect": "uk",
+      "fields": [
+        "ipa_uk",
+        "ipa_provenance.uk"
+      ],
+      "current_ipa": "/pˌɜːpəndˈɪkjʊlɐ/",
+      "proposed_ipa": "/ˌpɜː.pənˈdɪk.jə.lə/",
+      "status": "proposed_not_applied",
+      "reason": "Proposed non-rhotic display derived from local UK tagged /ˌpɜː.pənˈdɪk.jə.lə(r)/ by omitting optional linking r; Cambridge agrees with weak vowels.",
+      "current_raw_receipt": {
+        "ipa": "/pˌɜːpəndˈɪkjʊlɐ/",
+        "source": "ipa-dict-uk",
+        "license": "GPL-3.0 (ipacards-derived data)",
+        "batch_file": "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json",
+        "batch_sha256": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+        "raw_receipt": {
+          "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_spelling": "perpendicular",
+          "source_line_number": 41333,
+          "source_line_sha256": "844f7a28f9606173144dc3c3a3af115babd1b8c7b2e690545a6d6b4823e31000",
+          "raw_transcription": "/pˌɜːpəndˈɪkjʊlɐ/"
+        }
+      },
+      "local_kaikki_receipts": [
+        {
+          "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_line_number": 7062,
+          "source_line_sha256": "1b56e30110f77a3955b24720b2b286abb47a6e53792ee8590d2e9bd34b8fa2e9",
+          "dictionary_page": "https://simple.wiktionary.org/wiki/perpendicular",
+          "pos": "adj",
+          "sounds": [
+            {
+              "ipa": "/ˌpɜː.pənˈdɪk.jə.lə(r)/",
+              "tags": [
+                "UK"
+              ]
+            },
+            {
+              "ipa": "/pɝ.pɛnˈdɪk.ju.lɚ/",
+              "tags": [
+                "US"
+              ]
+            }
+          ],
+          "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+        }
+      ],
+      "external_receipt": {
+        "source": "Cambridge Dictionary",
+        "url": "https://dictionary.cambridge.org/pronunciation/english/perpendicular",
+        "dialect": "UK",
+        "ipa_as_displayed": "/ˌpɜː.p ə nˈdɪk.jə.lə r/",
+        "retrieval": "Search-index excerpt explicitly labelled dialect, observed 2026-11-26. Factual corroboration only. No full-page archive or hash; not a licensed batch source."
+      }
+    }
+  ],
+  "retained_variant": {
+    "lemma": "saline",
+    "dialect": "us",
+    "status": "retain_attested_variant",
+    "current_ipa": "/səˈɫin/",
+    "local_kaikki_receipts": [
+      {
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "source_line_number": 21577,
+        "source_line_sha256": "ef0cb53966e621d86cc5c08de8f60e9d3a046c10f8395a2e73a5fa780163def1",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/saline",
+        "pos": "adj",
+        "sounds": [
+          {
+            "ipa": "/ˈseɪ.laɪn/",
+            "tags": [
+              "UK"
+            ]
+          },
+          {
+            "ipa": "/ˈseɪliːn/",
+            "tags": [
+              "US"
+            ]
+          }
+        ],
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+      }
+    ],
+    "cmudict_receipts": [
+      {
+        "source_file": "scripts/vocab/.cache/cmudict.dict",
+        "source_url": "https://raw.githubusercontent.com/cmusphinx/cmudict/74790861f652b15e4ac49015a90074ad62a27690/cmudict.dict",
+        "source_sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+        "source_line_number": 105452,
+        "source_line_sha256": "1ed24522fbbf9643a6ef55b687d735b6045435b89ed5a9c2380b4053bd77ef18",
+        "raw_line": "saline S AH0 L IY1 N"
+      }
+    ],
+    "assessment": "Local CMU S AH0 L IY1 N corroborates current US /səˈɫin/; UK/US-tagged Kaikki records document other variants. No evidence that current US variant is invalid; medical/sense preference remains unverified."
+  },
+  "limitations": [
+    "Cambridge entries were observed through dialect-labelled search excerpts; direct page retrieval not independently archived.",
+    "Kaikki source file and raw dictionary lines were hash-verified locally.",
+    "Existing compiler enforces exact existing overlay hash and keys. Additional overlay application needs a separately authorized compiler/overlay change.",
+    "No existing IPA display or raw receipt was changed."
+  ]
+}

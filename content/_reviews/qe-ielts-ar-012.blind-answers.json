@@ -1,0 +1,113 @@
+{
+  "slug": "qe-ielts-ar-012",
+  "revision": "9fb14d03d6c8e10771b96f1b10f9dea99492876aa58552561f42d4d0d2539d7c",
+  "blind_sha256": "0991866194ee63d50a124d25c058d62026f7b80f1c86e628eea99dfbddd600f5",
+  "notes": [
+    {
+      "question": 8,
+      "severity": "variant",
+      "answer": "locking pin",
+      "finding": "'pin' is also directly supported and identifies the sole release component."
+    },
+    {
+      "question": 10,
+      "severity": "variant",
+      "answer": "raised map",
+      "finding": "'map' is grammatically valid and points to the sole map showing the layout."
+    },
+    {
+      "question": 11,
+      "severity": "editorial",
+      "answer": "engraved code",
+      "finding": "The passage says the code corresponds to an inventory entry, so the stem is a reasonable paraphrase. The supplied article 'an' rules out bare 'code'."
+    },
+    {
+      "question": 12,
+      "severity": "variant",
+      "answer": "blank strips",
+      "finding": "'strips' also identifies the stocked item; the phrase 'ready for printing new directions' already implies that the strips are blank."
+    },
+    {
+      "question": 19,
+      "severity": "variant",
+      "answer": "measuring scale",
+      "finding": "'scale' and 'a scale' convey the same size indicator within the word limit."
+    },
+    {
+      "question": 22,
+      "severity": "variant",
+      "answer": "glossary",
+      "finding": "'small glossary' and 'a glossary' are supported by the passage."
+    },
+    {
+      "question": 32,
+      "severity": "editorial",
+      "answer": "Y",
+      "finding": "Paragraph C explicitly permits members to endorse an argument introduced by someone else after separating arguments from ownership. The tentative 'may make it easier' is a reasonable inference, although directly asking whether others can endorse such an argument would be more literal."
+    }
+  ],
+  "verdict": "PASS — independently solved all 40; no material ambiguity; suggested variants and two editorial observations.",
+  "answers": {
+    "1": "T",
+    "2": "F",
+    "3": "NG",
+    "4": "F",
+    "5": "T",
+    "6": "NG",
+    "7": "F",
+    "8": "locking pin",
+    "9": "staircase",
+    "10": "raised map",
+    "11": "engraved code",
+    "12": "blank strips",
+    "13": "winter",
+    "14": "E",
+    "15": "B",
+    "16": "F",
+    "17": "A",
+    "18": "C",
+    "19": "measuring scale",
+    "20": "tape",
+    "21": "rotation schedule",
+    "22": "glossary",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "B",
+    "27": "D",
+    "28": "B",
+    "29": "F",
+    "30": "C",
+    "31": "N",
+    "32": "Y",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "B",
+    "38": "D",
+    "39": "A",
+    "40": "C"
+  },
+  "proposed_accepted_variants": {
+    "8": [
+      "pin"
+    ],
+    "10": [
+      "map"
+    ],
+    "12": [
+      "strips"
+    ],
+    "19": [
+      "scale",
+      "a scale"
+    ],
+    "22": [
+      "small glossary",
+      "a glossary"
+    ]
+  },
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Blind pack only. Author keys and actual accepted-answer rubric were not accessed; suggested variants are not confirmed against the rubric."
+}

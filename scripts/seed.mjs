@@ -5,6 +5,7 @@ import { pathToFileURL } from 'node:url';
 import { randomUUID } from 'node:crypto';
 import { sections, root, discoverContent, loadContent, report, databaseReport } from './qa/report.mjs';
 import { request, fetchAll } from './db-ops.mjs';
+import { isNativeSwTask } from './seed-sw.mjs';
 export { request, fetchAll } from './db-ops.mjs';
 
 const pick = (r, keys) => Object.fromEntries(keys.split(' ').filter(k => r[k] !== undefined).map(k => [k,r[k]]));
@@ -50,6 +51,7 @@ function mapper(sources) {
   };
 }
 export async function seedTests(sb,entries,map,fingerprint) {
+  if (entries.some(({item}) => item.exam_type === 'toeic_sw')) throw new Error('Native SW sets require scripts/seed-sw.mjs');
   for (const { item:t } of entries) {
     const [old] = await fetchAll(sb,'tests','id,slug,is_published',q => q.eq('slug',t.slug));
     const id = old?.id ?? randomUUID();
@@ -113,7 +115,13 @@ export async function seedCollections(sb,entries,map,legacy) {
           const old = words.get(`${r.word}|${r.pos}`);
           // Legacy collections only fill missing values; never overwrite any
           // existing enrichment, review, pronunciation or provenance fields.
-          return old ? Object.fromEntries(Object.entries(r).filter(([k]) => ['word','pos'].includes(k) || old[k] == null)) : r;
+          // Send every known column for existing rows (DB value wins, file only
+          // fills NULLs). A partial row would fail NOT NULL checks on the
+          // insert tuple, and mixed key sets in one batch upsert NULL-fill
+          // omitted columns, which would erase existing data on conflict.
+          if (!old) return { reviewed:false,...r };
+          const keys = [...wordFields.split(' '),'source_id'].filter(k => k in old || r[k] !== undefined);
+          return Object.fromEntries(keys.map(k => [k,['word','pos'].includes(k) ? r[k] : old[k] ?? r[k] ?? null]));
         });
         const written = await batch(sb,'vocab_words',payload,'word,pos','*');
         written.forEach(w => words.set(`${w.word}|${w.pos ?? ''}`,w));
@@ -164,8 +172,12 @@ export async function main(args = process.argv.slice(2)) {
     if (!available.includes(file)) throw new Error(`Unknown content file for this selection: ${file}`);
   }
   // Assemble tests before filtering so selecting a shard always includes the complete test.
-  const entries = loadContent(available,only)
+  const matched = loadContent(available,only)
     .filter(entry => !requestedFiles.size || entry.paths.some(path => requestedFiles.has(path)));
+  const native = matched.filter(e => (['speaking','writing'].includes(e.section) && isNativeSwTask(e.item.slug)) || (e.section==='tests' && e.item.exam_type==='toeic_sw'));
+  if (native.length && (requestedFiles.size || only)) throw new Error('Native SW content requires scripts/seed-sw.mjs --only qe-sw-NNN; use the whole set');
+  const entries = matched.filter(e => !native.includes(e));
+  if (native.length) console.log(`Skipped ${native.length} native SW entries; use scripts/seed-sw.mjs for complete revision drafts.`);
   if (!entries.length) throw new Error('No matching content');
   const paths = [...new Set(entries.flatMap(e => e.paths))];
   const { validateContent,questionFingerprint } = await import('./validate/validate-content.mjs');

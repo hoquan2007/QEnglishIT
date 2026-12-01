@@ -1,0 +1,2448 @@
+{
+  "status": "supplemental-evidence-proposal",
+  "source": {
+    "doi": "10.5281/zenodo.12501",
+    "title": "Classification of word levels with usage frequency, expert opinions and machine learning",
+    "creators": [
+      {
+        "name": "Guzey, Onur",
+        "affiliation": "Istanbul Sehir University"
+      },
+      {
+        "name": "Sohsah, Gihad ",
+        "affiliation": "Istanbul Sehir University"
+      },
+      {
+        "name": "Unal, Muhammed",
+        "affiliation": "Istanbul Sehir University"
+      }
+    ],
+    "publication_date": "2014-10-30",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "archive_url": "https://zenodo.org/api/records/12501/files/word-level-survey.tar.gz/content",
+    "archive_sha256": "95eccf38b5bb11d54d23960ce8e45055cc03c88edf8361d5c096e3182182c90c",
+    "archive_published_md5": "md5:5971216225ddddc0ac18e757e24daa1f",
+    "raw_csv_sha256": "1105841fab231920de46c994d1b9df24ad4f25c80adff00e5ec4e05241e897b9",
+    "metadata_sha256": "7d23fdb31a5f65e696ebf4a61860bc9bd40c3c63fbb52651deb46f45ba36c146",
+    "modifications": "SurveyResults.csv and metadata copied verbatim. Overlay filters raw teacher votes, maps POS and joins existing records."
+  },
+  "policy": "Use exact case-sensitive lemma and POS, at least three distinct teachers and unanimous raw A1-C2 votes; exclude existing CEFR-J membership, require matching compiled POS and rank-estimate basis. Apply uniformly to every eligible compiled record in this proposed effective count, including moves that increase deficits. Raw survey does not identify individual senses; no official CEFR or sense-level attestation claimed. Stored headwords and specialty/curriculum membership unchanged. No ML predictions or averaged labels used.",
+  "headwords_sha256": "6fde540df5cd23feaa42552570f1719bb479b622f82de16c00b3d6637d5659e6",
+  "raw_vote_count": 21000,
+  "word_pos_groups": 6973,
+  "distinct_teachers": 30,
+  "entries": [
+    {
+      "lemma": "amendment",
+      "pos": "n",
+      "stored_level": "B1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 983,
+          "Word": "amendment",
+          "PoS": "NOUN",
+          "Teacher.ID": "9",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 984,
+          "Word": "amendment",
+          "PoS": "NOUN",
+          "Teacher.ID": "13",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 985,
+          "Word": "amendment",
+          "PoS": "NOUN",
+          "Teacher.ID": "23",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-it-core-002.json",
+      "compiled_sha256": "33e2a2b4d8681fa664f7b35478acb0c3de7ca9f671f105d381242aa1e55d9f2f",
+      "compiled_definition_en": "a formal change or addition to a written agreement or document",
+      "compiled_meaning_vi": "khoản sửa đổi hoặc bổ sung chính thức trong văn bản",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "bodily",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 3167,
+          "Word": "bodily",
+          "PoS": "ADJ",
+          "Teacher.ID": "10",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 3168,
+          "Word": "bodily",
+          "PoS": "ADJ",
+          "Teacher.ID": "11",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 3169,
+          "Word": "bodily",
+          "PoS": "ADJ",
+          "Teacher.ID": "24",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-030.json",
+      "compiled_sha256": "a16a3c044f4c852938be227b987ba355501ac0775a9f9714be8334f2876be1bf",
+      "compiled_definition_en": "relating to the physical body",
+      "compiled_meaning_vi": "thuộc cơ thể",
+      "preserved_lists": [
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "boundary",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 3368,
+          "Word": "boundary",
+          "PoS": "NOUN",
+          "Teacher.ID": "6",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 3369,
+          "Word": "boundary",
+          "PoS": "NOUN",
+          "Teacher.ID": "13",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 3370,
+          "Word": "boundary",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-014.json",
+      "compiled_sha256": "f6a828be1f4aa3ac04c23f7f55b40e3ca3d973781633d479d841d204660b9a5b",
+      "compiled_definition_en": "a line or limit marking the edge of an area or concept",
+      "compiled_meaning_vi": "ranh giới",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "bowel",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 3377,
+          "Word": "bowel",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 3378,
+          "Word": "bowel",
+          "PoS": "NOUN",
+          "Teacher.ID": "24",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 3379,
+          "Word": "bowel",
+          "PoS": "NOUN",
+          "Teacher.ID": "19",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-045.json",
+      "compiled_sha256": "99a27145e94a042e58a610d032841bf45ad25a72a811e211f20d52d6617397c3",
+      "compiled_definition_en": "The part of the digestive tract extending below the stomach.",
+      "compiled_meaning_vi": "ruột",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "calcium",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 3944,
+          "Word": "calcium",
+          "PoS": "NOUN",
+          "Teacher.ID": "8",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 3945,
+          "Word": "calcium",
+          "PoS": "NOUN",
+          "Teacher.ID": "26",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 3946,
+          "Word": "calcium",
+          "PoS": "NOUN",
+          "Teacher.ID": "18",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-018.json",
+      "compiled_sha256": "bda263a61d3da9f7f3343a6eac6ded8bc47248128018a884011d92a4d9b51ad4",
+      "compiled_definition_en": "a chemical element important for bones, muscles, and many biological processes",
+      "compiled_meaning_vi": "canxi",
+      "preserved_lists": [
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "cluster",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 5225,
+          "Word": "cluster",
+          "PoS": "NOUN",
+          "Teacher.ID": "7",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 5226,
+          "Word": "cluster",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 5227,
+          "Word": "cluster",
+          "PoS": "NOUN",
+          "Teacher.ID": "19",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-it-core-002.json",
+      "compiled_sha256": "33e2a2b4d8681fa664f7b35478acb0c3de7ca9f671f105d381242aa1e55d9f2f",
+      "compiled_definition_en": "a group of computers that work together to run tasks or services",
+      "compiled_meaning_vi": "cụm máy tính hoạt động cùng nhau",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "congress",
+      "pos": "n",
+      "stored_level": "A2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 5672,
+          "Word": "congress",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 5673,
+          "Word": "congress",
+          "PoS": "NOUN",
+          "Teacher.ID": "14",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 5674,
+          "Word": "congress",
+          "PoS": "NOUN",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-013.json",
+      "compiled_sha256": "605b2bc75b095c541861b3c590147e62e9c31c321d59f5a810523261ad993cc8",
+      "compiled_definition_en": "a national legislative body in some countries",
+      "compiled_meaning_vi": "quốc hội",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "consortium",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 5735,
+          "Word": "consortium",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 5736,
+          "Word": "consortium",
+          "PoS": "NOUN",
+          "Teacher.ID": "15",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 5737,
+          "Word": "consortium",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-it-core-002.json",
+      "compiled_sha256": "33e2a2b4d8681fa664f7b35478acb0c3de7ca9f671f105d381242aa1e55d9f2f",
+      "compiled_definition_en": "a group of organizations that cooperate on a shared project or goal",
+      "compiled_meaning_vi": "liên danh các tổ chức cùng thực hiện một mục tiêu",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "counterpart",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 6038,
+          "Word": "counterpart",
+          "PoS": "NOUN",
+          "Teacher.ID": "4",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 6039,
+          "Word": "counterpart",
+          "PoS": "NOUN",
+          "Teacher.ID": "15",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 6040,
+          "Word": "counterpart",
+          "PoS": "NOUN",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-017.json",
+      "compiled_sha256": "1d437e3b389f014741d5512fe4e806c2c18abe17b65952143e3cd37346b71a12",
+      "compiled_definition_en": "a person or thing with a similar role in another place or organization",
+      "compiled_meaning_vi": "đối tác tương ứng; người hoặc vật tương đương",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "creditor",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 6155,
+          "Word": "creditor",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 6156,
+          "Word": "creditor",
+          "PoS": "NOUN",
+          "Teacher.ID": "16",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 6157,
+          "Word": "creditor",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-029.json",
+      "compiled_sha256": "6daeee121c1e47ef916bd448dbd30a52f853303da7e4784abf15549ec134dcbc",
+      "compiled_definition_en": "a person or organization owed money",
+      "compiled_meaning_vi": "chủ nợ",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "diplomatic",
+      "pos": "adj",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 6944,
+          "Word": "diplomatic",
+          "PoS": "ADJ",
+          "Teacher.ID": "7",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 6945,
+          "Word": "diplomatic",
+          "PoS": "ADJ",
+          "Teacher.ID": "16",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 6946,
+          "Word": "diplomatic",
+          "PoS": "ADJ",
+          "Teacher.ID": "25",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-015.json",
+      "compiled_sha256": "bef1797c428c17db35badf5cc83456f91fadc38ffc43fe32416f735e1d1ddd54",
+      "compiled_definition_en": "related to diplomacy or careful management of sensitive relationships",
+      "compiled_meaning_vi": "thuộc ngoại giao, khéo léo trong quan hệ",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "discretion",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 7025,
+          "Word": "discretion",
+          "PoS": "NOUN",
+          "Teacher.ID": "5",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 7026,
+          "Word": "discretion",
+          "PoS": "NOUN",
+          "Teacher.ID": "16",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 7027,
+          "Word": "discretion",
+          "PoS": "NOUN",
+          "Teacher.ID": "24",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-c1-professional-004.json",
+      "compiled_sha256": "0d88ac1d0c950d9765d63432ecce9db53c688578e15c06e98d8fd5e67e60de01",
+      "compiled_definition_en": "the freedom to make judgments within permitted limits",
+      "compiled_meaning_vi": "quyền tự cân nhắc quyết định trong phạm vi được phép",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "dismissal",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 7055,
+          "Word": "dismissal",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 7056,
+          "Word": "dismissal",
+          "PoS": "NOUN",
+          "Teacher.ID": "14",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 7057,
+          "Word": "dismissal",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-017.json",
+      "compiled_sha256": "1d437e3b389f014741d5512fe4e806c2c18abe17b65952143e3cd37346b71a12",
+      "compiled_definition_en": "the act of removing someone from a job or rejecting an idea",
+      "compiled_meaning_vi": "sự sa thải; sự bác bỏ",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "dominant",
+      "pos": "adj",
+      "stored_level": "B2",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 7214,
+          "Word": "dominant",
+          "PoS": "ADJ",
+          "Teacher.ID": "5",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 7215,
+          "Word": "dominant",
+          "PoS": "ADJ",
+          "Teacher.ID": "11",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 7216,
+          "Word": "dominant",
+          "PoS": "ADJ",
+          "Teacher.ID": "21",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-008.json",
+      "compiled_sha256": "85f575cd828c246dc645ce1bfc65b33cd3e75629851e229021eda71384ae91fd",
+      "compiled_definition_en": "having the strongest influence or greatest importance",
+      "compiled_meaning_vi": "chiếm ưu thế hoặc có ảnh hưởng mạnh nhất",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "established",
+      "pos": "adj",
+      "stored_level": "A2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 8024,
+          "Word": "established",
+          "PoS": "ADJ",
+          "Teacher.ID": "3",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 8025,
+          "Word": "established",
+          "PoS": "ADJ",
+          "Teacher.ID": "14",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 8026,
+          "Word": "established",
+          "PoS": "ADJ",
+          "Teacher.ID": "25",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-013.json",
+      "compiled_sha256": "605b2bc75b095c541861b3c590147e62e9c31c321d59f5a810523261ad993cc8",
+      "compiled_definition_en": "existing for a long time and widely recognized",
+      "compiled_meaning_vi": "đã được thiết lập",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "formulate",
+      "pos": "v",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 9044,
+          "Word": "formulate",
+          "PoS": "VERB",
+          "Teacher.ID": "1",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 9045,
+          "Word": "formulate",
+          "PoS": "VERB",
+          "Teacher.ID": "12",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 9046,
+          "Word": "formulate",
+          "PoS": "VERB",
+          "Teacher.ID": "22",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-c1-professional-005.json",
+      "compiled_sha256": "ecd3801c0199c6cea3d033c355c4ecb75dccef9ead7bc970038d347f8c2879f3",
+      "compiled_definition_en": "to develop and express a plan or idea systematically",
+      "compiled_meaning_vi": "xây dựng và diễn đạt rõ ràng một kế hoạch hoặc ý tưởng",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "grid",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 9698,
+          "Word": "grid",
+          "PoS": "NOUN",
+          "Teacher.ID": "8",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 9699,
+          "Word": "grid",
+          "PoS": "NOUN",
+          "Teacher.ID": "12",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 9700,
+          "Word": "grid",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-008.json",
+      "compiled_sha256": "85f575cd828c246dc645ce1bfc65b33cd3e75629851e229021eda71384ae91fd",
+      "compiled_definition_en": "a network of crossing lines or arranged rows and columns",
+      "compiled_meaning_vi": "lưới gồm các hàng, cột hoặc đường giao nhau",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "haul",
+      "pos": "v",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 9959,
+          "Word": "haul",
+          "PoS": "VERB",
+          "Teacher.ID": "3",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 9960,
+          "Word": "haul",
+          "PoS": "VERB",
+          "Teacher.ID": "13",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 9961,
+          "Word": "haul",
+          "PoS": "VERB",
+          "Teacher.ID": "24",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-018.json",
+      "compiled_sha256": "bda263a61d3da9f7f3343a6eac6ded8bc47248128018a884011d92a4d9b51ad4",
+      "compiled_definition_en": "to pull or transport something heavy over a distance",
+      "compiled_meaning_vi": "kéo hoặc chở vật nặng",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "holding",
+      "pos": "n",
+      "stored_level": "A2",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10229,
+          "Word": "holding",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 10230,
+          "Word": "holding",
+          "PoS": "NOUN",
+          "Teacher.ID": "12",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 10231,
+          "Word": "holding",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-024.json",
+      "compiled_sha256": "6c80815fecc9c4989fd348666efe8982d77b486db5ead94f5e05e47b935942fc",
+      "compiled_definition_en": "property or an investment owned by someone",
+      "compiled_meaning_vi": "tài sản nắm giữ",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "i",
+      "pos": "pron",
+      "stored_level": "A1",
+      "survey_level": "A1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10430,
+          "Word": "i",
+          "PoS": "PRON",
+          "Teacher.ID": "4",
+          "Level": "A1"
+        },
+        {
+          "csv_line": 10431,
+          "Word": "i",
+          "PoS": "PRON",
+          "Teacher.ID": "17",
+          "Level": "A1"
+        },
+        {
+          "csv_line": 10432,
+          "Word": "i",
+          "PoS": "PRON",
+          "Teacher.ID": "30",
+          "Level": "A1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-036.json",
+      "compiled_sha256": "ac50c7faade1299dc32ff08e29db148c091255618a517171298762f0e7a5d52c",
+      "compiled_definition_en": "the first-person singular subject pronoun referring to the speaker or writer",
+      "compiled_meaning_vi": "tôi; mình (đại từ chủ ngữ)",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "indication",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10697,
+          "Word": "indication",
+          "PoS": "NOUN",
+          "Teacher.ID": "9",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10698,
+          "Word": "indication",
+          "PoS": "NOUN",
+          "Teacher.ID": "13",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10699,
+          "Word": "indication",
+          "PoS": "NOUN",
+          "Teacher.ID": "27",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-015.json",
+      "compiled_sha256": "bef1797c428c17db35badf5cc83456f91fadc38ffc43fe32416f735e1d1ddd54",
+      "compiled_definition_en": "a sign that suggests something exists or may happen",
+      "compiled_meaning_vi": "dấu hiệu, chỉ báo",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "indicator",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10700,
+          "Word": "indicator",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 10701,
+          "Word": "indicator",
+          "PoS": "NOUN",
+          "Teacher.ID": "12",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 10702,
+          "Word": "indicator",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-008.json",
+      "compiled_sha256": "85f575cd828c246dc645ce1bfc65b33cd3e75629851e229021eda71384ae91fd",
+      "compiled_definition_en": "a measure or sign showing a condition, trend, or level",
+      "compiled_meaning_vi": "chỉ báo dùng để cho thấy trạng thái, xu hướng hoặc mức độ của một vấn đề",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "tsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "inevitably",
+      "pos": "adv",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10736,
+          "Word": "inevitably",
+          "PoS": "ADV",
+          "Teacher.ID": "7",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10737,
+          "Word": "inevitably",
+          "PoS": "ADV",
+          "Teacher.ID": "12",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10738,
+          "Word": "inevitably",
+          "PoS": "ADV",
+          "Teacher.ID": "21",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-018.json",
+      "compiled_sha256": "bda263a61d3da9f7f3343a6eac6ded8bc47248128018a884011d92a4d9b51ad4",
+      "compiled_definition_en": "in a way that cannot reasonably be avoided",
+      "compiled_meaning_vi": "chắc chắn sẽ xảy ra; không thể tránh khỏi",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "institutional",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10886,
+          "Word": "institutional",
+          "PoS": "ADJ",
+          "Teacher.ID": "16",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10887,
+          "Word": "institutional",
+          "PoS": "ADJ",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10888,
+          "Word": "institutional",
+          "PoS": "ADJ",
+          "Teacher.ID": "2",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-c1-professional-004.json",
+      "compiled_sha256": "0d88ac1d0c950d9765d63432ecce9db53c688578e15c06e98d8fd5e67e60de01",
+      "compiled_definition_en": "relating to the structures and practices of an institution",
+      "compiled_meaning_vi": "thuộc cơ cấu hoặc quy định của một tổ chức",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "integrity",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 10919,
+          "Word": "integrity",
+          "PoS": "NOUN",
+          "Teacher.ID": "3",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 10920,
+          "Word": "integrity",
+          "PoS": "NOUN",
+          "Teacher.ID": "16",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 10921,
+          "Word": "integrity",
+          "PoS": "NOUN",
+          "Teacher.ID": "30",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-b2-technology-006.json",
+      "compiled_sha256": "e4e3055527dbf7c6105102f003cb9b9ae4e13d151bc4cfbf1ba05aa210b92e4c",
+      "compiled_definition_en": "the condition of information remaining accurate and complete without unauthorized changes",
+      "compiled_meaning_vi": "tính toàn vẹn và chính xác của dữ liệu",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "irrigation",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 11108,
+          "Word": "irrigation",
+          "PoS": "NOUN",
+          "Teacher.ID": "6",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 11109,
+          "Word": "irrigation",
+          "PoS": "NOUN",
+          "Teacher.ID": "17",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 11110,
+          "Word": "irrigation",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-s1-gap-004.json",
+      "compiled_sha256": "177738c3e85c25cc507e8a4ae995d6669a609c78a4eab9cbef368abdb9d489c9",
+      "compiled_definition_en": "the supply of water to land or crops",
+      "compiled_meaning_vi": "việc tưới tiêu",
+      "preserved_lists": [
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "locally",
+      "pos": "adv",
+      "stored_level": "B2",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 12083,
+          "Word": "locally",
+          "PoS": "ADV",
+          "Teacher.ID": "9",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 12084,
+          "Word": "locally",
+          "PoS": "ADV",
+          "Teacher.ID": "25",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 12085,
+          "Word": "locally",
+          "PoS": "ADV",
+          "Teacher.ID": "18",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-008.json",
+      "compiled_sha256": "85f575cd828c246dc645ce1bfc65b33cd3e75629851e229021eda71384ae91fd",
+      "compiled_definition_en": "in a local area or on a nearby system",
+      "compiled_meaning_vi": "tại địa phương hoặc trên thiết bị, hệ thống gần người dùng",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "tsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "mediate",
+      "pos": "v",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 12665,
+          "Word": "mediate",
+          "PoS": "VERB",
+          "Teacher.ID": "10",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 12666,
+          "Word": "mediate",
+          "PoS": "VERB",
+          "Teacher.ID": "25",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 12667,
+          "Word": "mediate",
+          "PoS": "VERB",
+          "Teacher.ID": "19",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-030.json",
+      "compiled_sha256": "a16a3c044f4c852938be227b987ba355501ac0775a9f9714be8334f2876be1bf",
+      "compiled_definition_en": "to help parties reach agreement during a disagreement",
+      "compiled_meaning_vi": "hòa giải",
+      "preserved_lists": [
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "monitoring",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 13046,
+          "Word": "monitoring",
+          "PoS": "NOUN",
+          "Teacher.ID": "9",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 13047,
+          "Word": "monitoring",
+          "PoS": "NOUN",
+          "Teacher.ID": "14",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 13048,
+          "Word": "monitoring",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-it-core-001.json",
+      "compiled_sha256": "8c624e9a164bcf481e22c28b530232fd1f244b179843f018a31ddb66c267fc7a",
+      "compiled_definition_en": "continuous observation of a system to detect changes or problems",
+      "compiled_meaning_vi": "việc theo dõi liên tục trạng thái hệ thống",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "notably",
+      "pos": "adv",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 13616,
+          "Word": "notably",
+          "PoS": "ADV",
+          "Teacher.ID": "3",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 13617,
+          "Word": "notably",
+          "PoS": "ADV",
+          "Teacher.ID": "11",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 13618,
+          "Word": "notably",
+          "PoS": "ADV",
+          "Teacher.ID": "21",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-015.json",
+      "compiled_sha256": "bef1797c428c17db35badf5cc83456f91fadc38ffc43fe32416f735e1d1ddd54",
+      "compiled_definition_en": "especially or in a way that deserves particular attention",
+      "compiled_meaning_vi": "đáng chú ý là",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "obliged",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 13718,
+          "Word": "obliged",
+          "PoS": "ADJ",
+          "Teacher.ID": "9",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 13719,
+          "Word": "obliged",
+          "PoS": "ADJ",
+          "Teacher.ID": "12",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 13720,
+          "Word": "obliged",
+          "PoS": "ADJ",
+          "Teacher.ID": "29",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-s1-gap-004.json",
+      "compiled_sha256": "177738c3e85c25cc507e8a4ae995d6669a609c78a4eab9cbef368abdb9d489c9",
+      "compiled_definition_en": "required by duty or circumstances to do something",
+      "compiled_meaning_vi": "có nghĩa vụ; buộc phải",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "occupational",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 13763,
+          "Word": "occupational",
+          "PoS": "ADJ",
+          "Teacher.ID": "10",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 13764,
+          "Word": "occupational",
+          "PoS": "ADJ",
+          "Teacher.ID": "20",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 13765,
+          "Word": "occupational",
+          "PoS": "ADJ",
+          "Teacher.ID": "21",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-017.json",
+      "compiled_sha256": "1d437e3b389f014741d5512fe4e806c2c18abe17b65952143e3cd37346b71a12",
+      "compiled_definition_en": "relating to a person's job, profession, or workplace",
+      "compiled_meaning_vi": "thuộc nghề nghiệp hoặc công việc",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "orchard",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 13972,
+          "Word": "orchard",
+          "PoS": "NOUN",
+          "Teacher.ID": "6",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 13973,
+          "Word": "orchard",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 13974,
+          "Word": "orchard",
+          "PoS": "NOUN",
+          "Teacher.ID": "19",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-044.json",
+      "compiled_sha256": "d1ae6fc71dcb6b0cc3c982247cb7e94c34c7ece49b7dbf6fb10c3a1e2727f0be",
+      "compiled_definition_en": "An area of land where fruit or nut trees are grown.",
+      "compiled_meaning_vi": "vườn cây ăn quả",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "petition",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 14570,
+          "Word": "petition",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 14571,
+          "Word": "petition",
+          "PoS": "NOUN",
+          "Teacher.ID": "20",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 14572,
+          "Word": "petition",
+          "PoS": "NOUN",
+          "Teacher.ID": "26",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-025.json",
+      "compiled_sha256": "0120925b175a261a84f6340add818c3297a4bd220ca50309e1c8c508ed4dfa39",
+      "compiled_definition_en": "a formal written request, often signed by many people",
+      "compiled_meaning_vi": "đơn kiến nghị",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "tsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "pixel",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 14702,
+          "Word": "pixel",
+          "PoS": "NOUN",
+          "Teacher.ID": "5",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 14703,
+          "Word": "pixel",
+          "PoS": "NOUN",
+          "Teacher.ID": "14",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 14704,
+          "Word": "pixel",
+          "PoS": "NOUN",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-it-core-002.json",
+      "compiled_sha256": "33e2a2b4d8681fa664f7b35478acb0c3de7ca9f671f105d381242aa1e55d9f2f",
+      "compiled_definition_en": "one of the tiny elements that make up a digital image or display",
+      "compiled_meaning_vi": "điểm ảnh",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "plaintiff",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 14717,
+          "Word": "plaintiff",
+          "PoS": "NOUN",
+          "Teacher.ID": "3",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 14718,
+          "Word": "plaintiff",
+          "PoS": "NOUN",
+          "Teacher.ID": "17",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 14719,
+          "Word": "plaintiff",
+          "PoS": "NOUN",
+          "Teacher.ID": "27",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-027.json",
+      "compiled_sha256": "806292bf2b05a7933cb8023a858aeb90d3c2b80e2ec6b81c8b7e0a5ba410ad1e",
+      "compiled_definition_en": "a person or organization that brings a civil case to court",
+      "compiled_meaning_vi": "nguyên đơn",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "premise",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 15080,
+          "Word": "premise",
+          "PoS": "NOUN",
+          "Teacher.ID": "20",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 15081,
+          "Word": "premise",
+          "PoS": "NOUN",
+          "Teacher.ID": "30",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 15082,
+          "Word": "premise",
+          "PoS": "NOUN",
+          "Teacher.ID": "2",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-033.json",
+      "compiled_sha256": "4057d7a7a4775590cd94477256a06a4a191d496ef06805fd4ed759b7ef35862c",
+      "compiled_definition_en": "an assumption on which an argument or conclusion is based",
+      "compiled_meaning_vi": "tiền đề",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "referendum",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 15941,
+          "Word": "referendum",
+          "PoS": "NOUN",
+          "Teacher.ID": "3",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 15942,
+          "Word": "referendum",
+          "PoS": "NOUN",
+          "Teacher.ID": "15",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 15943,
+          "Word": "referendum",
+          "PoS": "NOUN",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-c1-professional-004.json",
+      "compiled_sha256": "0d88ac1d0c950d9765d63432ecce9db53c688578e15c06e98d8fd5e67e60de01",
+      "compiled_definition_en": "a public vote on a specific political question",
+      "compiled_meaning_vi": "cuộc trưng cầu ý dân về một quyết định chính sách",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "reign",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 16025,
+          "Word": "reign",
+          "PoS": "NOUN",
+          "Teacher.ID": "8",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 16026,
+          "Word": "reign",
+          "PoS": "NOUN",
+          "Teacher.ID": "30",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 16027,
+          "Word": "reign",
+          "PoS": "NOUN",
+          "Teacher.ID": "18",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-032.json",
+      "compiled_sha256": "253631545e837367d9a9e5d37c122d735b9a9d0fbcdab9254317fbf95b91a9ad",
+      "compiled_definition_en": "the period during which a monarch rules",
+      "compiled_meaning_vi": "triều đại; thời kỳ trị vì",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "restoration",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 16346,
+          "Word": "restoration",
+          "PoS": "NOUN",
+          "Teacher.ID": "5",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 16347,
+          "Word": "restoration",
+          "PoS": "NOUN",
+          "Teacher.ID": "13",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 16348,
+          "Word": "restoration",
+          "PoS": "NOUN",
+          "Teacher.ID": "22",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-b2-technology-006.json",
+      "compiled_sha256": "e4e3055527dbf7c6105102f003cb9b9ae4e13d151bc4cfbf1ba05aa210b92e4c",
+      "compiled_definition_en": "the process of returning something to its earlier condition",
+      "compiled_meaning_vi": "quá trình khôi phục về trạng thái trước đó",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "showing",
+      "pos": "n",
+      "stored_level": "A2",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 17408,
+          "Word": "showing",
+          "PoS": "NOUN",
+          "Teacher.ID": "4",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 17409,
+          "Word": "showing",
+          "PoS": "NOUN",
+          "Teacher.ID": "11",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 17410,
+          "Word": "showing",
+          "PoS": "NOUN",
+          "Teacher.ID": "26",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-s1-gap-003.json",
+      "compiled_sha256": "21845eb2d1302fc07d1f0e8a1fe0f6185a9814c5663a8cf7f93bba8145fa72f6",
+      "compiled_definition_en": "an occasion when a film is presented to an audience",
+      "compiled_meaning_vi": "buổi chiếu; suất chiếu",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "sigma",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 17435,
+          "Word": "sigma",
+          "PoS": "NOUN",
+          "Teacher.ID": "8",
+          "Level": "C2"
+        },
+        {
+          "csv_line": 17436,
+          "Word": "sigma",
+          "PoS": "NOUN",
+          "Teacher.ID": "11",
+          "Level": "C2"
+        },
+        {
+          "csv_line": 17437,
+          "Word": "sigma",
+          "PoS": "NOUN",
+          "Teacher.ID": "25",
+          "Level": "C2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-051.json",
+      "compiled_sha256": "e0e0f7fce95a9fd93094beb24ae0f58f3dfc2eeb6cda8e3d2b13bafa2838042f",
+      "compiled_definition_en": "the eighteenth letter of the Greek alphabet",
+      "compiled_meaning_vi": "chữ sigma trong bảng chữ cái Hy Lạp",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "simplified",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 17507,
+          "Word": "simplified",
+          "PoS": "ADJ",
+          "Teacher.ID": "21",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 17508,
+          "Word": "simplified",
+          "PoS": "ADJ",
+          "Teacher.ID": "18",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 17509,
+          "Word": "simplified",
+          "PoS": "ADJ",
+          "Teacher.ID": "2",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-s1-gap-004.json",
+      "compiled_sha256": "177738c3e85c25cc507e8a4ae995d6669a609c78a4eab9cbef368abdb9d489c9",
+      "compiled_definition_en": "made easier to understand or use",
+      "compiled_meaning_vi": "được đơn giản hóa",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "stainless",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 18104,
+          "Word": "stainless",
+          "PoS": "ADJ",
+          "Teacher.ID": "4",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 18105,
+          "Word": "stainless",
+          "PoS": "ADJ",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 18106,
+          "Word": "stainless",
+          "PoS": "ADJ",
+          "Teacher.ID": "19",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-042.json",
+      "compiled_sha256": "d587354f385917efbd0c726c711d3a5f7d8c15780fac848ff9a72efa9fdf8d78",
+      "compiled_definition_en": "resistant to rust and staining, especially when describing steel",
+      "compiled_meaning_vi": "không gỉ",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "stimulus",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 18269,
+          "Word": "stimulus",
+          "PoS": "NOUN",
+          "Teacher.ID": "7",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18270,
+          "Word": "stimulus",
+          "PoS": "NOUN",
+          "Teacher.ID": "20",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18271,
+          "Word": "stimulus",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-018.json",
+      "compiled_sha256": "bda263a61d3da9f7f3343a6eac6ded8bc47248128018a884011d92a4d9b51ad4",
+      "compiled_definition_en": "something that causes a response or encourages activity",
+      "compiled_meaning_vi": "kích thích; yếu tố gây phản ứng",
+      "preserved_lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "tsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "submission",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 18497,
+          "Word": "submission",
+          "PoS": "NOUN",
+          "Teacher.ID": "3",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18498,
+          "Word": "submission",
+          "PoS": "NOUN",
+          "Teacher.ID": "28",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18499,
+          "Word": "submission",
+          "PoS": "NOUN",
+          "Teacher.ID": "19",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-008.json",
+      "compiled_sha256": "85f575cd828c246dc645ce1bfc65b33cd3e75629851e229021eda71384ae91fd",
+      "compiled_definition_en": "something formally sent for review or assessment",
+      "compiled_meaning_vi": "tài liệu hoặc nội dung được gửi để xem xét hay đánh giá",
+      "preserved_lists": [
+        "kaikki-simple",
+        "tsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "suspension",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "C1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 18761,
+          "Word": "suspension",
+          "PoS": "NOUN",
+          "Teacher.ID": "5",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18762,
+          "Word": "suspension",
+          "PoS": "NOUN",
+          "Teacher.ID": "15",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18763,
+          "Word": "suspension",
+          "PoS": "NOUN",
+          "Teacher.ID": "29",
+          "Level": "C1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-032.json",
+      "compiled_sha256": "253631545e837367d9a9e5d37c122d735b9a9d0fbcdab9254317fbf95b91a9ad",
+      "compiled_definition_en": "a temporary stopping of an activity or privilege",
+      "compiled_meaning_vi": "sự đình chỉ; tạm ngưng",
+      "preserved_lists": [
+        "kaikki-simple",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "vegetation",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B1",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 20141,
+          "Word": "vegetation",
+          "PoS": "NOUN",
+          "Teacher.ID": "5",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 20142,
+          "Word": "vegetation",
+          "PoS": "NOUN",
+          "Teacher.ID": "16",
+          "Level": "B1"
+        },
+        {
+          "csv_line": 20143,
+          "Word": "vegetation",
+          "PoS": "NOUN",
+          "Teacher.ID": "24",
+          "Level": "B1"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-general-academic-tech-018.json",
+      "compiled_sha256": "bda263a61d3da9f7f3343a6eac6ded8bc47248128018a884011d92a4d9b51ad4",
+      "compiled_definition_en": "plants growing collectively in a particular area",
+      "compiled_meaning_vi": "thảm thực vật",
+      "preserved_lists": [
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": true,
+      "existing_curriculum_move": null
+    },
+    {
+      "lemma": "whilst",
+      "pos": "conj",
+      "stored_level": "B1",
+      "survey_level": "B2",
+      "level_basis": "unanimous-expert-survey-word-pos",
+      "sense_attestation": false,
+      "human_reviewed": false,
+      "votes": [
+        {
+          "csv_line": 20606,
+          "Word": "whilst",
+          "PoS": "CONJ",
+          "Teacher.ID": "7",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 20607,
+          "Word": "whilst",
+          "PoS": "CONJ",
+          "Teacher.ID": "20",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 20608,
+          "Word": "whilst",
+          "PoS": "CONJ",
+          "Teacher.ID": "23",
+          "Level": "B2"
+        }
+      ],
+      "compiled_file": "content/vocab/words/words-core-024.json",
+      "compiled_sha256": "6c80815fecc9c4989fd348666efe8982d77b486db5ead94f5e05e47b935942fc",
+      "compiled_definition_en": "chiefly British word meaning during the time that something else happens",
+      "compiled_meaning_vi": "trong khi",
+      "preserved_lists": [
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "specialty_member": false,
+      "existing_curriculum_move": null
+    }
+  ],
+  "deferred_uncompiled": [
+    {
+      "lemma": "alloy",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "votes": [
+        {
+          "csv_line": 836,
+          "Word": "alloy",
+          "PoS": "NOUN",
+          "Teacher.ID": "6",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 837,
+          "Word": "alloy",
+          "PoS": "NOUN",
+          "Teacher.ID": "27",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 838,
+          "Word": "alloy",
+          "PoS": "NOUN",
+          "Teacher.ID": "18",
+          "Level": "C1"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "expertise",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "votes": [
+        {
+          "csv_line": 8300,
+          "Word": "expertise",
+          "PoS": "NOUN",
+          "Teacher.ID": "11",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 8301,
+          "Word": "expertise",
+          "PoS": "NOUN",
+          "Teacher.ID": "30",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 8302,
+          "Word": "expertise",
+          "PoS": "NOUN",
+          "Teacher.ID": "2",
+          "Level": "B2"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "interface",
+      "pos": "n",
+      "stored_level": "B2",
+      "survey_level": "B2",
+      "votes": [
+        {
+          "csv_line": 10964,
+          "Word": "interface",
+          "PoS": "NOUN",
+          "Teacher.ID": "9",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10965,
+          "Word": "interface",
+          "PoS": "NOUN",
+          "Teacher.ID": "15",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 10966,
+          "Word": "interface",
+          "PoS": "NOUN",
+          "Teacher.ID": "27",
+          "Level": "B2"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "restructure",
+      "pos": "v",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "votes": [
+        {
+          "csv_line": 16361,
+          "Word": "restructure",
+          "PoS": "VERB",
+          "Teacher.ID": "3",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 16362,
+          "Word": "restructure",
+          "PoS": "VERB",
+          "Teacher.ID": "20",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 16363,
+          "Word": "restructure",
+          "PoS": "VERB",
+          "Teacher.ID": "25",
+          "Level": "B2"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "speculative",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "votes": [
+        {
+          "csv_line": 17942,
+          "Word": "speculative",
+          "PoS": "ADJ",
+          "Teacher.ID": "3",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 17943,
+          "Word": "speculative",
+          "PoS": "ADJ",
+          "Teacher.ID": "25",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 17944,
+          "Word": "speculative",
+          "PoS": "ADJ",
+          "Teacher.ID": "19",
+          "Level": "C1"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "submerged",
+      "pos": "adj",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "votes": [
+        {
+          "csv_line": 18494,
+          "Word": "submerged",
+          "PoS": "ADJ",
+          "Teacher.ID": "6",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18495,
+          "Word": "submerged",
+          "PoS": "ADJ",
+          "Teacher.ID": "15",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 18496,
+          "Word": "submerged",
+          "PoS": "ADJ",
+          "Teacher.ID": "29",
+          "Level": "C1"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "successor",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "B2",
+      "votes": [
+        {
+          "csv_line": 18548,
+          "Word": "successor",
+          "PoS": "NOUN",
+          "Teacher.ID": "3",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 18549,
+          "Word": "successor",
+          "PoS": "NOUN",
+          "Teacher.ID": "13",
+          "Level": "B2"
+        },
+        {
+          "csv_line": 18550,
+          "Word": "successor",
+          "PoS": "NOUN",
+          "Teacher.ID": "25",
+          "Level": "B2"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    },
+    {
+      "lemma": "vocation",
+      "pos": "n",
+      "stored_level": "C1",
+      "survey_level": "C1",
+      "votes": [
+        {
+          "csv_line": 20270,
+          "Word": "vocation",
+          "PoS": "NOUN",
+          "Teacher.ID": "1",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 20271,
+          "Word": "vocation",
+          "PoS": "NOUN",
+          "Teacher.ID": "17",
+          "Level": "C1"
+        },
+        {
+          "csv_line": 20272,
+          "Word": "vocation",
+          "PoS": "NOUN",
+          "Teacher.ID": "26",
+          "Level": "C1"
+        }
+      ],
+      "reason": "No compiled sense to match; authoring and IPA evidence required."
+    }
+  ],
+  "unknowns": [
+    {
+      "lemma": "annualize",
+      "exact_raw_rows": []
+    },
+    {
+      "lemma": "dissatisfy",
+      "exact_raw_rows": []
+    },
+    {
+      "lemma": "housekeep",
+      "exact_raw_rows": []
+    },
+    {
+      "lemma": "ma'am",
+      "exact_raw_rows": []
+    },
+    {
+      "lemma": "repairperson",
+      "exact_raw_rows": []
+    },
+    {
+      "lemma": "unauthorize",
+      "exact_raw_rows": []
+    }
+  ],
+  "counts": {
+    "eligible_compiled": 49,
+    "changed_level": 32,
+    "stored": {
+      "A1": 1051,
+      "A2": 1241,
+      "B2": 2799,
+      "B1": 2203,
+      "C1": 3275,
+      "null": 6
+    },
+    "proposed_effective": {
+      "A1": 1051,
+      "A2": 1237,
+      "B2": 2810,
+      "B1": 2211,
+      "C1": 3259,
+      "null": 6,
+      "C2": 1
+    },
+    "stored_deficits": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "proposed_effective_deficits": {
+      "A2": 63,
+      "B1": 89,
+      "B2": 190
+    },
+    "exact_cefrj_counts": {
+      "A1": 1022,
+      "A2": 1200,
+      "B2": 2370,
+      "B1": 2080
+    },
+    "exact_cefrj_deficits": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "specialty_members_affected": 8
+  }
+}

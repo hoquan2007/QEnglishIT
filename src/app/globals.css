@@ -364,17 +364,20 @@ body {
 @keyframes qe-bar { from { transform: scaleX(0); } }
 
 @media (prefers-reduced-motion: no-preference) {
-  /* Page enter — applied by template.tsx on every navigation */
-  .page-enter { animation: qe-fade-up 0.35s cubic-bezier(0.22, 1, 0.36, 1) both; }
+  /* Page enter — applied by template.tsx on every navigation.
+     Fill-mode is `backwards` (not `both`): a forwards fill would keep a
+     transform on the wrapper after the animation, turning it into the
+     containing block for every `position: fixed` overlay beneath it. */
+  .page-enter { animation: qe-fade-up 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards; }
 
   /* Above-the-fold entrance with optional stagger: style={{ "--d": 2 }} */
-  .enter { animation: qe-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: calc(var(--d, 0) * 80ms); }
+  .enter { animation: qe-fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) backwards; animation-delay: calc(var(--d, 0) * 80ms); }
 
   /* Scroll reveal: pure CSS scroll-driven animation (0 JS). Browsers without
      support simply show the content. */
   @supports (animation-timeline: view()) {
     .reveal {
-      animation: qe-fade-up linear both;
+      animation: qe-fade-up linear backwards;
       animation-timeline: view();
       animation-range: entry 0% entry 45%;
     }

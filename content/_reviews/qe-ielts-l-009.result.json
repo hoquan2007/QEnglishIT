@@ -1,0 +1,53 @@
+{
+  "slug": "qe-ielts-l-009",
+  "revision": "78da7409927632b1718099afb4eabbbb565e1fe6693d9e735f4ae3c922aacd80",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "question": 2,
+      "severity": "variant",
+      "answer": "16",
+      "finding": "The revised exact pack still supplies August in the stem. 16th, sixteenth, 16th of and sixteenth of are also grammatical; the full date duplicates the supplied month."
+    },
+    {
+      "question": 3,
+      "severity": "variant",
+      "answer": "10:30",
+      "finding": "The demonstration is half past ten in the morning; numeric time formats with dot/colon and optional AM, and 'half past 10', convey the correct appointment within the limit."
+    },
+    {
+      "question": 27,
+      "severity": "variant",
+      "answer": "recording",
+      "finding": "'a recording' is supported within two words."
+    },
+    {
+      "question": 28,
+      "severity": "variant",
+      "answer": "answer booklet",
+      "finding": "'booklet' also identifies the stated answer location."
+    },
+    {
+      "question": 29,
+      "severity": "variant",
+      "answer": "random code",
+      "finding": "'code' or 'a code' identifies the same participant identifier, though less specifically."
+    },
+    {
+      "question": 31,
+      "severity": "variant",
+      "answer": "water vapour",
+      "finding": "US spelling 'water vapor' should be supported; 'vapour' or 'vapor' conveys the stated form."
+    }
+  ],
+  "admin_sample": [
+    18,
+    39
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

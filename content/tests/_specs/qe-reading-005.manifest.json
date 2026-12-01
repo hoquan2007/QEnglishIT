@@ -1,0 +1,69 @@
+{
+  "slug": "qe-reading-005",
+  "revision": "8e7db76e54074d186e6f3f514414b92a69fbb066f9156be54944b9f29ae25bb0",
+  "exam_type": "toeic_reading",
+  "source": "original",
+  "total_questions": 100,
+  "part_counts": {
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part7_passage_group_counts": {
+    "single": 10,
+    "double": 2,
+    "triple": 3
+  },
+  "answer_distribution": {
+    "A": 25,
+    "B": 25,
+    "C": 25,
+    "D": 25
+  },
+  "part5_grammar_distribution": {
+    "word-form": 8,
+    "tense": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "vocabulary": 5,
+    "pronoun": 2,
+    "relative-clause": 2
+  },
+  "content_path": "content/tests/toeic_reading/qe-reading-005.json",
+  "spec": "content/tests/_specs/qe-reading-005.json",
+  "blind_pack": "content/_reviews/qe-reading-005.blind.json",
+  "independent_review": "pass",
+  "admin_sample_review": "pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 17170,
+    "other_files_scanned": 508,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore, hidden and raw paths"
+  },
+  "passage_similarity": {
+    "method": "Jaccard word 5-grams",
+    "other_passages_scanned": 1083,
+    "threshold": 0.7,
+    "matches": 0,
+    "maximum_similarity": 0.010869565217391304,
+    "closest": {
+      "question": 143,
+      "file": "content\\tests\\toeic_full\\qe-full-014-reading.json"
+    }
+  },
+  "sha256": {
+    "content/tests/toeic_reading/qe-reading-005.json": "18c669deabd088750f63626a7949fdf92fdc49fddeac8edb99086a22b00e05f8",
+    "content/tests/_specs/qe-reading-005.json": "547025518c7f05d49f87545afc30fa24b87e08f8a84099a7a7e14c72560c4b12",
+    "content/_reviews/qe-reading-005.blind.json": "fac9c2c12df99b0920d77784f4397a01343d1fb6b594fe96da985479675283e2"
+  }
+}

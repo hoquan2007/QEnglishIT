@@ -48,12 +48,22 @@ IPA is stored in `scripts/vocab/ipa/<source>/*.json`, at most 500 rows per file.
 explicit missing lemma lists. Import only named batches, match by `lemma` and
 copy `ipa_us`/`ipa_uk` plus source provenance into the owning agent's word batches.
 They are pronunciation supplements, not full vocabulary seed records. The first
-sourced pronunciation is selected and other variants retained. Heteronyms need
-POS/sense review; every row is `reviewed:false`. US: ipa-dict → mechanical CMU
+sourced pronunciation is selected by default. A curated `ipa_selection` object
+can explicitly select an attested `us` or `uk` variant after POS/sense review;
+the compiler rejects unattested selections and retains the source variants.
+Every row is `reviewed:false`. US: ipa-dict → mechanical CMU
 ARPAbet conversion → explicitly US-tagged Kaikki. UK: ipa-dict → explicitly
-UK-tagged Kaikki. No inferred accent conversion or fabricated IPA. Unstressed
+UK-tagged Kaikki. Source-backed batches exclude inferred accent conversions. Unstressed
 monosyllables are not forced to have stress marks. Regeneration compares bytes
 and removes only stale files bearing this script's exact batch naming scheme.
+
+The separate `fallback` manifest section contains checksum-verified LLM estimates
+per plan §6.2. Each is `status: estimated` and `reviewed: false`, with no claimed
+external source or license. Top-level counts and missing lists remain source-only;
+`fallback.counts` counts estimates and `fallback.both`/`fallback.missing` show
+combined coverage. The compiler accepts these only with `--allow-estimated-ipa`,
+and source-backed pronunciations take precedence. Review the selected POS/sense
+and remaining gaps before authoring new learner records.
 
 ```powershell
 node scripts/vocab/enrich-ipa.mjs --require-complete

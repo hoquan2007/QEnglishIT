@@ -1,0 +1,38 @@
+{
+  "slug": "qe-listening-010",
+  "revision": "73e6436a7f61fd258b597daa7fefaab125ec5daa864b7af90485a639f0ba219b",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 100,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "question": 10,
+      "severity": "minor",
+      "answer": "B",
+      "finding": "Bay four is available, but the reply does not explicitly establish that it is shaded. Specify that bay four is shaded."
+    },
+    {
+      "question": 24,
+      "severity": "minor",
+      "answer": "A",
+      "finding": "Shared language alone does not establish that one interpreter can serve both groups if tours overlap. Clarify that the groups tour together or at different times."
+    },
+    {
+      "question": 46,
+      "severity": "editorial",
+      "answer": "B",
+      "finding": "The man arranges for plain garments to be cleaned at the usual laundry. 'Arranging cleaning for the plain garments' is more precise."
+    }
+  ],
+  "admin_sample": [
+    3,
+    32,
+    44,
+    58,
+    80
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

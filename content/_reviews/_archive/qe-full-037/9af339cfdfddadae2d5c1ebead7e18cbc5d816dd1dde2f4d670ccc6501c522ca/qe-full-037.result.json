@@ -1,0 +1,46 @@
+{
+  "slug": "qe-full-037",
+  "revision": "9af339cfdfddadae2d5c1ebead7e18cbc5d816dd1dde2f4d670ccc6501c522ca",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        171
+      ],
+      "severity": "material",
+      "finding": "C ([3]) is the preferred insertion because the preceding sentence states that devices must be returned before departure, and the inserted sentence explains the rationale. D ([4]) is also naturally coherent: returning the device on first departure and borrowing another on arrival enables staff to check and recharge devices between users. Both locations have a clear antecedent and causal connection. Revise one adjacent sentence or the proposed insertion to make the location unique."
+    },
+    {
+      "questions": [
+        145
+      ],
+      "severity": "minor",
+      "finding": "B (as) is the only suitable option, but the daily rental rate will remain the same as the original agreement compares a rate with an agreement. The same as under the original agreement would be more idiomatic."
+    },
+    {
+      "questions": [
+        111
+      ],
+      "severity": "minor",
+      "finding": "A (to be received) is the only grammatical option in the existing word order. The passive phrasing is somewhat unnatural for a purchasing department awaiting a price list."
+    }
+  ],
+  "admin_sample": [
+    24,
+    37,
+    44,
+    78,
+    84,
+    93,
+    97,
+    106,
+    120,
+    190
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

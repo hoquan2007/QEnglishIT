@@ -52,6 +52,7 @@ export type Test = {
   attempts_count: number;
   sort_order: number;
   exam_type?: ExamType;
+  sw_revision_id?: string | null;
   level?: string | null;
   difficulty?: number | null;
   cefr?: string | null;
@@ -61,6 +62,7 @@ export type Test = {
 
 export type Attempt = {
   id: string;
+  sw_revision_id?: string | null;
   test_id: string;
   mode: "exam" | "practice";
   parts: number[];

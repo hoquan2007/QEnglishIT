@@ -1,0 +1,173 @@
+{
+  "batch": "core-054",
+  "receipt_type": "provenance_and_qa_verification",
+  "created_date": "2026-11-25",
+  "status": "passed_with_two_documented_source_gaps",
+  "independently_reviewed": false,
+  "files": {
+    "curated": {
+      "file": "scripts/vocab/curated/core-054.json",
+      "sha256": "8af9c4b1b2809be2681fbdfacd170569892b7aa6dac49e59d48c345abccaffdc",
+      "bytes": 116732
+    },
+    "compiled": {
+      "file": "content/vocab/words/words-core-054.json",
+      "sha256": "66353a6975ba47d50b0e0058f81053bf9683abe69220fa3c98a18d09ed83be2b",
+      "bytes": 272002
+    },
+    "evidence": {
+      "file": "scripts/vocab/core-054-evidence.json",
+      "sha256": "bfea3a3d304c1f703dd5a725d5f2a6781041854d6e2458b9398645cd07b15cdc",
+      "bytes": 578769
+    },
+    "strict_validation": {
+      "file": "content/_reports/core054-revised-strict-validation.json",
+      "sha256": "cb6032a8e4117d1c4e51ae2214bca435229c21b37188bfbbb48df356fcf081dc",
+      "bytes": 1824
+    },
+    "rereview_report": {
+      "file": "content/_reports/core054-editorial-rereview.json",
+      "sha256": "651e4f06846a31c22045aecc2d70aba99fbdbe7d9a5bd1681c1be0e2c2c05ed1",
+      "bytes": 119104
+    },
+    "resolution_report": {
+      "file": "content/_reports/core054-editorial-rereview-resolution.json",
+      "sha256": "7a7aebd26b329e80c1dd7137ccc943eb5379ecbcdeeb4f841cf290f80caff2b6",
+      "bytes": 9358
+    },
+    "pre_revision_manifest": {
+      "file": "content/_reports/core054-rereview-original-revision/manifest.json",
+      "sha256": "c5c8456b52a44ad9523206d1d180f4926326031b2b4edf7603124bd399175f80",
+      "bytes": 1897
+    },
+    "permanent_receipts": {
+      "file": "content/_reports/core054-original-revision/permanent-sources/receipts.json",
+      "sha256": "d8a4d80613e87e33507dbed50206e386941001e8137e36959a9166a9b060c201",
+      "bytes": 9035
+    },
+    "sense_proofs": {
+      "file": "content/_reports/core054-original-revision/permanent-sources/sense-proofs.json",
+      "sha256": "f4c094a385c3193809b26cf5fc7753c003c4e43f057433208f0aa74c9cd56cd4",
+      "bytes": 12504
+    },
+    "ipa_uk_batch": {
+      "file": "scripts/vocab/ipa/ipa-dict-uk/core054-supplement.json",
+      "sha256": "76ac02568b7be47d6dc0f195a50f12e7e6fbf71b040a58d13a3e7396b913a04a",
+      "bytes": 22655
+    },
+    "ipa_us_batch": {
+      "file": "scripts/vocab/ipa/ipa-dict-us/core054-supplement.json",
+      "sha256": "875b9212b66f64dfa048a24732f885564a4bcea2ccc3ec907e57ec9f4192a290",
+      "bytes": 23231
+    },
+    "wiktionary_ipa_manifest": {
+      "file": "scripts/vocab/ipa/wiktionary-en/core054-editorial.json",
+      "sha256": "2e2aea67f2d8a6d3a55edd159d529ef433ebde48b84c4e7d9a65cff02b0c7b18",
+      "bytes": 1811
+    }
+  },
+  "offline_source_evidence": {
+    "registrar": {
+      "uk_ipa": {
+        "file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "line_number": 46807,
+        "raw_line": "registrar\t/ɹˈɛdʒɪstɹˌɑː/",
+        "line_sha256": "7ec490d780f95b3250e3a44eddf21fb0e5f8644595095f2a0ffe86cae67aecd1"
+      },
+      "archived_dictionary": {
+        "file": "content/_reports/core054-original-revision/permanent-sources/registrar.html",
+        "sha256": "2dab26429c4969ae7bb913a791a124efb37d354abd25a813730aed12c81a1400",
+        "revision_id": 93154357,
+        "excerpt_sha256": "6ad6b964c2eb95ccbf1551b520d28a11463f2efad71846f77c635df717eca9d6"
+      },
+      "scope": "UK source line is exact and retained. Archived Wiktionary context has generic first stress plus Southern England audio label and does not attest standard final stress."
+    },
+    "charisma": {
+      "archived_dictionary": {
+        "file": "content/_reports/core054-original-revision/permanent-sources/charisma.html",
+        "sha256": "78e9ed4f764dc94e6a6e5e7a75a09df4734e154b81da5357519b348020d3ecd8",
+        "revision_id": 95607225,
+        "excerpt_sha256": "0c8f3bf457cc89d845a27302805ef2ff481d7d6f6cab97b8824e223e2622272f"
+      },
+      "us_ipa": {
+        "file": "scripts/vocab/.cache/ipa-dict-us.txt",
+        "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+        "line_number": 19072,
+        "raw_line": "charisma\t/kɝˈɪzmə/",
+        "line_sha256": "db1a790521a7c6ee77cbe18dfbb4ac3d7024eb481e77f6e8107dccabdaa92aa2"
+      },
+      "historical_uk_receipt": {
+        "file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+        "sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+        "line_number": 9114,
+        "raw_line": "charisma\t/kəɹˈɪsmɐ/",
+        "line_sha256": "68c7589124a7cbe8e3fdfb75d5cecfa3480c0f0f8f32dd7bd71f7a9d3e0745a3"
+      },
+      "scope": "Archived Wiktionary IPA is unqualified English with Texas and US audio labels. US data supports /z/. The previous UK line has /s/ and remains historical only."
+    },
+    "catfish": {
+      "source": {
+        "file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)"
+      },
+      "line_number": 53570,
+      "line_sha256": "e9ce4c138bfaad049ffedffa919d710dad11011417d45ce07e91ee9ec8bd4698",
+      "selected_gloss": "A catfish is a order Siluriformes, mainly found in freshwater.",
+      "selected_gloss_sha256": "5f13d65ac093354a30c79aef49ef117d3636571ae8983b540c858d806ec22711",
+      "scope": "Supports order Siluriformes and mainly freshwater habitat. The learner definition corrects the source grammar."
+    }
+  },
+  "integrity_checks": {
+    "pre_revision_snapshot_files_verified": 6,
+    "curated_words": 150,
+    "compiled_words": 150,
+    "identity_and_order_preserved": true,
+    "only_requested_fields_changed": true,
+    "bilingual_examples": 300,
+    "english_examples_unique": true,
+    "vietnamese_examples_unique": true,
+    "compiled_examples_all_source_original": true,
+    "other_core_batches_checked": 37,
+    "cross_batch_lemma_collisions": 0,
+    "cross_batch_english_example_collisions": 0,
+    "cross_batch_vietnamese_example_collisions": 0,
+    "evidence_hashes_match_current_artifacts": true
+  },
+  "validation": {
+    "compiler_check": {
+      "command": "python scripts/vocab/compile-curated.py --curated scripts/vocab/curated/core-054.json --output content/vocab/words/words-core-054.json --check",
+      "exit_code": 0,
+      "passed": true
+    },
+    "strict_content_validation": {
+      "command": "node scripts/validate/validate-content.mjs --strict --json --no-report content/vocab/words/words-core-054.json",
+      "exit_code": 0,
+      "passed": true,
+      "errors": 0,
+      "words": 150,
+      "lemmas": 150,
+      "warnings": [
+        {
+          "code": "db_skipped",
+          "message": "Database duplicate checks not requested; only local duplicates checked"
+        }
+      ]
+    },
+    "database_duplicate_check": "not run; no database access or write requested"
+  },
+  "operation_scope": {
+    "network_access": false,
+    "dns_access": false,
+    "database_writes": false,
+    "seed_operations": false,
+    "live_writes": false
+  },
+  "editorial_status": {
+    "C054-R001": "partially_resolved - missing independently archived UK final-stress transcription for the official-records sense",
+    "C054-R002": "partially_resolved - missing UK-tagged /z/ transcription or UK-labeled audio confirming current stress",
+    "C054-R003": "resolved from cached taxonomic source",
+    "human_review": "pending"
+  }
+}

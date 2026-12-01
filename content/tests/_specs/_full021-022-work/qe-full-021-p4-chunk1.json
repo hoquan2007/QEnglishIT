@@ -1,0 +1,441 @@
+[
+  {
+    "en": "N: Thank you for calling Fenwick Shoe Repairs. We are closed for staff training this Wednesday, but you may collect completed orders from our partner shop on Market Street between ten and four. Bring the collection slip you received when you left your shoes. New repair requests will be accepted at our usual premises again on Thursday.",
+    "vi": "N: Cảm ơn đã gọi dịch vụ sửa giày Fenwick. Chúng tôi đóng cửa thứ Tư để đào tạo nhân viên, nhưng bạn có thể nhận đơn đã sửa ở cửa hàng đối tác trên phố Market từ mười đến bốn. Mang phiếu nhận khi gửi giày. Yêu cầu sửa mới được tiếp nhận tại cơ sở thường lệ từ thứ Năm.",
+    "items": [
+      {
+        "stem": [
+          "Why is the business closing on Wednesday?",
+          "Tại sao cơ sở đóng cửa thứ Tư?"
+        ],
+        "opts": [
+          [
+            "Staff are being trained.",
+            "Nhân viên được đào tạo."
+          ],
+          [
+            "The shop is moving.",
+            "Cửa hàng chuyển địa điểm."
+          ],
+          [
+            "Equipment is being replaced.",
+            "Thiết bị được thay."
+          ],
+          [
+            "A delivery is delayed.",
+            "Giao hàng bị chậm."
+          ]
+        ],
+        "ex": "Thông báo nói đóng cửa để đào tạo.",
+        "tag": "detail",
+        "eng": "The recording says the closure is for training."
+      },
+      {
+        "stem": [
+          "Where can customers collect finished orders?",
+          "Khách nhận đơn đã xong ở đâu?"
+        ],
+        "opts": [
+          [
+            "At a partner shop",
+            "Tại cửa hàng đối tác"
+          ],
+          [
+            "At the railway station",
+            "Tại nhà ga"
+          ],
+          [
+            "At a training centre",
+            "Tại trung tâm đào tạo"
+          ],
+          [
+            "At the usual premises on Wednesday",
+            "Tại cơ sở thường lệ thứ Tư"
+          ]
+        ],
+        "ex": "Cửa hàng đối tác trên phố Market.",
+        "tag": "detail",
+        "eng": "The partner shop is on Market Street."
+      },
+      {
+        "stem": [
+          "What must customers bring?",
+          "Khách phải mang gì?"
+        ],
+        "opts": [
+          [
+            "A collection slip",
+            "Phiếu nhận hàng"
+          ],
+          [
+            "An identity photograph",
+            "Ảnh thẻ"
+          ],
+          [
+            "A new pair of shoes",
+            "Một đôi giày mới"
+          ],
+          [
+            "A payment voucher",
+            "Phiếu thanh toán"
+          ]
+        ],
+        "ex": "Cần phiếu để nhận hàng.",
+        "tag": "detail",
+        "eng": "The slip is required for collection."
+      }
+    ]
+  },
+  {
+    "en": "N: Before we begin the tour of the bottling facility, please leave any loose personal items in the lockers beside reception. You will receive a headset so you can hear our guide over the machinery. We will watch the filling line through a glass partition and then visit the packaging area. At the end, samples of the apple juice will be available in the visitor lounge.",
+    "vi": "N: Trước khi tham quan cơ sở đóng chai, vui lòng để vật dụng cá nhân rời trong tủ cạnh lễ tân. Bạn nhận tai nghe để nghe hướng dẫn viên qua tiếng máy. Ta sẽ xem dây chuyền chiết rót qua vách kính rồi đến khu đóng gói. Cuối chuyến, có mẫu nước táo tại phòng khách.",
+    "items": [
+      {
+        "stem": [
+          "What kind of facility is being visited?",
+          "Đang tham quan loại cơ sở nào?"
+        ],
+        "opts": [
+          [
+            "A beverage bottling facility",
+            "Cơ sở đóng chai đồ uống"
+          ],
+          [
+            "A furniture showroom",
+            "Phòng trưng bày nội thất"
+          ],
+          [
+            "A printing workshop",
+            "Xưởng in"
+          ],
+          [
+            "A clothing factory",
+            "Xưởng may"
+          ]
+        ],
+        "ex": "Người nói xác định cơ sở đóng chai.",
+        "tag": "detail",
+        "eng": "The speaker identifies the bottling facility."
+      },
+      {
+        "stem": [
+          "Why are headsets provided?",
+          "Tại sao phát tai nghe?"
+        ],
+        "opts": [
+          [
+            "To hear the guide clearly",
+            "Để nghe rõ hướng dẫn viên"
+          ],
+          [
+            "To listen to a language lesson",
+            "Để nghe bài học ngôn ngữ"
+          ],
+          [
+            "To record product details",
+            "Để ghi âm chi tiết sản phẩm"
+          ],
+          [
+            "To contact reception privately",
+            "Để liên hệ riêng lễ tân"
+          ]
+        ],
+        "ex": "Máy ồn nên tai nghe giúp nghe.",
+        "tag": "detail",
+        "eng": "The machinery is noisy, so headsets help listeners."
+      },
+      {
+        "stem": [
+          "Where will samples be offered?",
+          "Mẫu thử được cung cấp ở đâu?"
+        ],
+        "opts": [
+          [
+            "In the visitor lounge",
+            "Trong phòng khách"
+          ],
+          [
+            "Beside the filling machine",
+            "Cạnh máy chiết rót"
+          ],
+          [
+            "At the lockers",
+            "Tại tủ đồ"
+          ],
+          [
+            "In the packaging area",
+            "Trong khu đóng gói"
+          ]
+        ],
+        "ex": "Mẫu được phát cuối chuyến tại phòng khách.",
+        "tag": "detail",
+        "eng": "Samples are offered in the visitor lounge at the end."
+      }
+    ]
+  },
+  {
+    "en": "N: This is Elise at the venue booking office. I'm calling about your request for a room for a thirty-person seminar. You require wheelchair access and want to finish by noon. The chart lists the rooms available tomorrow. Please select the least expensive room that can seat the group and meet those conditions. The listed charge covers the full available period.",
+    "vi": "N: Elise ở văn phòng đặt địa điểm đây. Tôi gọi về yêu cầu phòng hội thảo ba mươi người. Bạn cần lối xe lăn và muốn kết thúc trước hoặc lúc trưa. Bảng liệt kê phòng trống ngày mai. Chọn phòng rẻ nhất đủ chỗ và đáp ứng các điều kiện. Giá ghi bao gồm toàn thời gian phòng trống.",
+    "items": [
+      {
+        "stem": [
+          "Why is Elise calling?",
+          "Tại sao Elise gọi?"
+        ],
+        "opts": [
+          [
+            "To discuss a room reservation",
+            "Để trao đổi đặt phòng"
+          ],
+          [
+            "To cancel a training course",
+            "Để hủy khóa đào tạo"
+          ],
+          [
+            "To recruit an instructor",
+            "Để tuyển người hướng dẫn"
+          ],
+          [
+            "To request a refund",
+            "Để yêu cầu hoàn tiền"
+          ]
+        ],
+        "ex": "Cô phản hồi yêu cầu phòng hội thảo.",
+        "tag": "detail",
+        "eng": "She is responding to a request for a seminar room."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which room meets all conditions at the lowest price?",
+          "Nhìn bảng. Phòng nào đáp ứng mọi điều kiện với giá thấp nhất?"
+        ],
+        "opts": [
+          [
+            "Birch",
+            "Birch"
+          ],
+          [
+            "Larch",
+            "Larch"
+          ],
+          [
+            "Cedar",
+            "Cedar"
+          ],
+          [
+            "Spruce",
+            "Spruce"
+          ]
+        ],
+        "ex": "Birch đủ 35 chỗ, tiếp cận xe lăn, kết thúc trưa và giá $85.",
+        "tag": "graphic",
+        "eng": "Birch seats 35, is accessible, ends at noon and costs $85."
+      },
+      {
+        "stem": [
+          "What does the quoted price include?",
+          "Giá báo gồm gì?"
+        ],
+        "opts": [
+          [
+            "Use for the entire available period",
+            "Sử dụng toàn bộ thời gian trống"
+          ],
+          [
+            "Lunch for each attendee",
+            "Bữa trưa mỗi người"
+          ],
+          [
+            "A separate transport service",
+            "Dịch vụ vận chuyển riêng"
+          ],
+          [
+            "Printed seminar materials",
+            "Tài liệu hội thảo in"
+          ]
+        ],
+        "ex": "Phí bao gồm toàn bộ thời gian trống.",
+        "tag": "detail",
+        "eng": "The charge covers the full available period."
+      }
+    ],
+    "graphic": [
+      "Room / Seats / Wheelchair access / Hours / Fee\nLarch / 25 / Yes / 8–12 / $65\nBirch / 35 / Yes / 8–12 / $85\nCedar / 35 / No / 8–12 / $75\nSpruce / 40 / Yes / 10–14 / $100",
+      "Phòng / Chỗ / Lối xe lăn / Giờ / Phí\nLarch / 25 / Có / 8–12 / $65\nBirch / 35 / Có / 8–12 / $85\nCedar / 35 / Không / 8–12 / $75\nSpruce / 40 / Có / 10–14 / $100"
+    ]
+  },
+  {
+    "en": "N: Attention, residents of Alder Court. Contractors will clean the exterior windows on Monday and Tuesday, starting with the west building. Please move objects off your window ledges and keep the windows shut while work is taking place. If you have plants on your balcony, move them away from the railings. The management office will post the daily schedule on the noticeboard by Friday.",
+    "vi": "N: Chú ý cư dân Alder Court. Nhà thầu sẽ lau cửa sổ bên ngoài thứ Hai và thứ Ba, bắt đầu tòa phía tây. Vui lòng dời đồ khỏi bậu cửa và đóng cửa sổ khi làm việc. Nếu có cây trên ban công, chuyển chúng xa lan can. Văn phòng quản lý sẽ đăng lịch hằng ngày trên bảng tin trước thứ Sáu.",
+    "items": [
+      {
+        "stem": [
+          "What work will be carried out?",
+          "Công việc nào sẽ được thực hiện?"
+        ],
+        "opts": [
+          [
+            "Exterior window cleaning",
+            "Lau cửa sổ bên ngoài"
+          ],
+          [
+            "Balcony construction",
+            "Xây ban công"
+          ],
+          [
+            "Replacement of door locks",
+            "Thay khóa cửa"
+          ],
+          [
+            "Painting of interior walls",
+            "Sơn tường trong nhà"
+          ]
+        ],
+        "ex": "Nhà thầu lau cửa sổ bên ngoài.",
+        "tag": "detail",
+        "eng": "Contractors will clean exterior windows."
+      },
+      {
+        "stem": [
+          "Which building will be worked on first?",
+          "Tòa nào được làm đầu tiên?"
+        ],
+        "opts": [
+          [
+            "The west building",
+            "Tòa phía tây"
+          ],
+          [
+            "The east building",
+            "Tòa phía đông"
+          ],
+          [
+            "The reception building",
+            "Tòa lễ tân"
+          ],
+          [
+            "The newest building",
+            "Tòa mới nhất"
+          ]
+        ],
+        "ex": "Thông báo nêu tòa phía tây.",
+        "tag": "detail",
+        "eng": "The announcement specifies the west building."
+      },
+      {
+        "stem": [
+          "Where will the schedule appear?",
+          "Lịch sẽ xuất hiện ở đâu?"
+        ],
+        "opts": [
+          [
+            "On a noticeboard",
+            "Trên bảng tin"
+          ],
+          [
+            "On balcony doors",
+            "Trên cửa ban công"
+          ],
+          [
+            "In a newspaper advertisement",
+            "Trong quảng cáo báo"
+          ],
+          [
+            "On each contractor's invoice",
+            "Trên hóa đơn nhà thầu"
+          ]
+        ],
+        "ex": "Văn phòng sẽ đăng trên bảng tin.",
+        "tag": "detail",
+        "eng": "The office will post it on the noticeboard."
+      }
+    ]
+  },
+  {
+    "en": "N: Welcome to the Greymill Careers Fair. This year's employer presentations will take place in Room Three, while individual interviews are being held in the smaller rooms along the corridor. If you have arranged an interview, collect a numbered ticket at the desk before waiting outside the appropriate room. The ticket system lets us call applicants in numerical order, one at a time. Career advisers are available near the entrance throughout the day.",
+    "vi": "N: Chào mừng hội chợ nghề nghiệp Greymill. Thuyết trình nhà tuyển dụng năm nay diễn ra phòng Ba, phỏng vấn cá nhân ở các phòng nhỏ dọc hành lang. Nếu đã hẹn phỏng vấn, lấy vé số tại bàn trước khi chờ ngoài phòng phù hợp. Hệ thống vé giúp gọi ứng viên theo thứ tự số, mỗi lần một người. Cố vấn nghề nghiệp ở gần lối vào cả ngày.",
+    "items": [
+      {
+        "stem": [
+          "What event is taking place?",
+          "Sự kiện nào đang diễn ra?"
+        ],
+        "opts": [
+          [
+            "A careers fair",
+            "Hội chợ nghề nghiệp"
+          ],
+          [
+            "A school sports day",
+            "Ngày thể thao trường học"
+          ],
+          [
+            "An awards ceremony",
+            "Lễ trao giải"
+          ],
+          [
+            "A trade auction",
+            "Đấu giá thương mại"
+          ]
+        ],
+        "ex": "Lời mở đầu chào khách đến hội chợ nghề nghiệp.",
+        "tag": "detail",
+        "eng": "The opening welcomes attendees to a careers fair."
+      },
+      {
+        "stem": [
+          "What should interview candidates collect?",
+          "Ứng viên phỏng vấn nên lấy gì?"
+        ],
+        "opts": [
+          [
+            "A numbered ticket",
+            "Vé có số"
+          ],
+          [
+            "A printed résumé template",
+            "Mẫu CV in"
+          ],
+          [
+            "A parking voucher",
+            "Phiếu đỗ xe"
+          ],
+          [
+            "A list of presentation topics",
+            "Danh sách chủ đề thuyết trình"
+          ]
+        ],
+        "ex": "Ứng viên phải lấy vé số.",
+        "tag": "detail",
+        "eng": "Candidates must collect a numbered ticket."
+      },
+      {
+        "stem": [
+          "Why is the ticket system used?",
+          "Tại sao sử dụng hệ thống vé?"
+        ],
+        "opts": [
+          [
+            "To manage interview order",
+            "Để quản lý thứ tự phỏng vấn"
+          ],
+          [
+            "To calculate admission charges",
+            "Để tính phí vào cửa"
+          ],
+          [
+            "To reserve seats for presentations",
+            "Để giữ chỗ thuyết trình"
+          ],
+          [
+            "To identify employers by industry",
+            "Để phân loại nhà tuyển dụng theo ngành"
+          ]
+        ],
+        "ex": "Vé đánh số xác định thứ tự gọi từng ứng viên phỏng vấn.",
+        "tag": "detail",
+        "eng": "The numbered tickets establish the order in which applicants are called for interviews."
+      }
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "en": "Text messages\nNora (9:02): Felix, did you get the final measurements for the display cabinet?\nFelix (9:04): Yes. The alcove is 178 centimetres wide. Our usual cabinet is 180, so I've asked the manufacturer about a narrower model.\nNora (9:06): Good. The electrician is installing the socket on Wednesday. Could you send me the cabinet's depth as soon as you know it? I need to confirm the socket position.\nFelix (9:08): I'll call the manufacturer again at lunchtime.",
+    "vi": "Tin nhắn\nNora (9:02): Felix, bạn nhận kích thước cuối cùng của tủ trưng bày chưa?\nFelix (9:04): Rồi. Hốc tường rộng 178 cm. Tủ thường dùng rộng 180 nên tôi đã hỏi nhà sản xuất về mẫu hẹp hơn.\nNora (9:06): Tốt. Thợ điện lắp ổ cắm vào thứ Tư. Gửi tôi chiều sâu tủ ngay khi biết nhé? Tôi cần xác nhận vị trí ổ cắm.\nFelix (9:08): Tôi sẽ gọi lại nhà sản xuất vào giờ trưa.",
+    "items": [
+      {
+        "stem": [
+          "Why has Felix contacted a manufacturer?",
+          "Vì sao Felix liên hệ nhà sản xuất?"
+        ],
+        "opts": [
+          [
+            "The standard cabinet is too wide.",
+            "Tủ tiêu chuẩn quá rộng."
+          ],
+          [
+            "A delivered cabinet is damaged.",
+            "Tủ đã giao bị hỏng."
+          ],
+          [
+            "A socket has been fitted incorrectly.",
+            "Ổ cắm lắp sai."
+          ],
+          [
+            "The display area is being moved.",
+            "Khu trưng bày đang được di chuyển."
+          ]
+        ],
+        "ex": "Tủ thường rộng hơn hốc tường 2 cm.",
+        "tag": "inference",
+        "eng": "The usual cabinet exceeds the alcove width by two centimetres."
+      },
+      {
+        "stem": [
+          "What information does Nora need?",
+          "Nora cần thông tin gì?"
+        ],
+        "opts": [
+          [
+            "The depth of a cabinet",
+            "Chiều sâu của tủ"
+          ],
+          [
+            "The width of the alcove",
+            "Chiều rộng hốc tường"
+          ],
+          [
+            "The cost of the electrical work",
+            "Chi phí công việc điện"
+          ],
+          [
+            "The date of the cabinet delivery",
+            "Ngày giao tủ"
+          ]
+        ],
+        "ex": "Cô hỏi chiều sâu tủ để xác định ổ cắm.",
+        "tag": "detail",
+        "eng": "She asks for the cabinet depth to locate the socket."
+      }
+    ]
+  }
+]

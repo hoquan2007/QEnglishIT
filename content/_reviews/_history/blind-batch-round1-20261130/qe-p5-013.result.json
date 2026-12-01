@@ -1,0 +1,22 @@
+{
+  "slug": "qe-p5-013",
+  "revision": "b73dc606dda7346825d81dc0999d4b2cb69d7f1512f8793d8c32932c3428b3e9",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 40,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 19,
+      "reviewer_answer": "D",
+      "author_answer": "A"
+    }
+  ],
+  "reviewer_notes": "28: waive vs charge both plausible lexically; 'requires an immediate payment' implies charge",
+  "admin_sample": [
+    19,
+    31
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

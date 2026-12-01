@@ -1,0 +1,143 @@
+[
+  {
+    "en": "NOTICE — Greycap Hotel bicycle storage\nGuests may reserve a locked bicycle space for $6 per night. Spaces accommodate standard bicycles only; oversized cargo bicycles must be stored in the covered outdoor rack without charge. Access to the locked room is available from 6 a.m. to 10 p.m. Keys must be returned at checkout.\n\nRESERVATION — Guest: Milo Carr\nStay: August 12–15 (three nights)\nRoom: 208\nSpecial request: two locked bicycle spaces\nNotes: One touring bicycle and one cargo bicycle with a wide front box.\n\nMESSAGE — From: Hotel Reception\nMr. Carr, we have adjusted your bicycle reservation to one locked space. The outdoor rack is visible from the reception desk and is available all day. Please bring a lock for the cargo bicycle. We can lend a pump at no charge if needed.",
+    "vi": "THÔNG BÁO — Chỗ để xe đạp khách sạn Greycap\nKhách có thể đặt chỗ khóa xe đạp với giá 6 đô la mỗi đêm. Chỗ chỉ vừa xe đạp chuẩn; xe chở hàng quá khổ phải để ở giá ngoài trời có mái che miễn phí. Phòng khóa xe mở từ 6 giờ sáng đến 10 giờ tối. Trả chìa khóa khi trả phòng.\n\nĐẶT CHỖ — Khách: Milo Carr\nLưu trú: 12–15 tháng Tám (ba đêm)\nPhòng: 208\nYêu cầu: hai chỗ khóa xe đạp\nGhi chú: Một xe đạp du lịch và một xe chở hàng có thùng trước rộng.\n\nTIN NHẮN — Từ lễ tân khách sạn\nÔng Carr, chúng tôi đã điều chỉnh đặt chỗ xe đạp thành một chỗ khóa. Giá ngoài trời nhìn thấy từ quầy lễ tân và dùng được cả ngày. Vui lòng mang khóa cho xe chở hàng. Chúng tôi có thể cho mượn bơm miễn phí nếu cần.",
+    "items": [
+      {
+        "stem": [
+          "What is a restriction on the locked room?",
+          "Phòng khóa có hạn chế gì?"
+        ],
+        "opts": [
+          [
+            "It cannot be accessed overnight.",
+            "Không thể vào qua đêm."
+          ],
+          [
+            "It is reserved for hotel employees.",
+            "Chỉ dành cho nhân viên khách sạn."
+          ],
+          [
+            "It holds only one bicycle in total.",
+            "Chỉ chứa tổng cộng một xe."
+          ],
+          [
+            "It closes on weekends.",
+            "Đóng cuối tuần."
+          ]
+        ],
+        "ex": "Phòng chỉ vào được từ 6 giờ đến 22 giờ.",
+        "tag": "detail",
+        "eng": "The room is accessible only between 6 a.m. and 10 p.m."
+      },
+      {
+        "stem": [
+          "Why was Mr. Carr's reservation adjusted?",
+          "Tại sao đặt chỗ của ông Carr được điều chỉnh?"
+        ],
+        "opts": [
+          [
+            "One bicycle exceeds the locked-space size limit.",
+            "Một xe vượt giới hạn kích thước chỗ khóa."
+          ],
+          [
+            "His stay was shortened to one night.",
+            "Thời gian ở giảm còn một đêm."
+          ],
+          [
+            "The locked room is undergoing repairs.",
+            "Phòng khóa đang sửa."
+          ],
+          [
+            "He requested a second hotel room.",
+            "Ông yêu cầu phòng khách sạn thứ hai."
+          ]
+        ],
+        "ex": "Đặt chỗ ghi xe chở hàng rộng, chính sách yêu cầu để ngoài.",
+        "tag": "cross-text",
+        "eng": "The reservation lists a wide cargo bicycle, which the policy directs outside."
+      },
+      {
+        "stem": [
+          "How much will locked storage cost for the stay?",
+          "Chỗ khóa xe tốn bao nhiêu trong kỳ lưu trú?"
+        ],
+        "opts": [
+          [
+            "$18",
+            "18 đô la"
+          ],
+          [
+            "$6",
+            "6 đô la"
+          ],
+          [
+            "$12",
+            "12 đô la"
+          ],
+          [
+            "$36",
+            "36 đô la"
+          ]
+        ],
+        "ex": "Một chỗ khóa giá 6 đô la mỗi đêm trong ba đêm.",
+        "tag": "cross-text",
+        "eng": "One locked space costs $6 per night for three nights."
+      },
+      {
+        "stem": [
+          "What should Mr. Carr bring?",
+          "Ông Carr nên mang gì?"
+        ],
+        "opts": [
+          [
+            "A lock for the cargo bicycle",
+            "Khóa cho xe chở hàng"
+          ],
+          [
+            "A bicycle pump",
+            "Bơm xe đạp"
+          ],
+          [
+            "A key for the locked room",
+            "Chìa phòng khóa"
+          ],
+          [
+            "A cover for the outdoor rack",
+            "Tấm phủ giá ngoài trời"
+          ]
+        ],
+        "ex": "Lễ tân yêu cầu mang khóa xe chở hàng.",
+        "tag": "detail",
+        "eng": "Reception asks him to bring a cargo bicycle lock."
+      },
+      {
+        "stem": [
+          "Which service is complimentary?",
+          "Dịch vụ nào miễn phí?"
+        ],
+        "opts": [
+          [
+            "Borrowing a pump",
+            "Mượn bơm"
+          ],
+          [
+            "Reserving a locked space",
+            "Đặt chỗ khóa"
+          ],
+          [
+            "Extending the hotel stay",
+            "Kéo dài lưu trú"
+          ],
+          [
+            "Replacing a lost room key",
+            "Thay chìa phòng bị mất"
+          ]
+        ],
+        "ex": "Khách sạn cho mượn bơm miễn phí.",
+        "tag": "detail",
+        "eng": "The hotel offers a pump at no charge."
+      }
+    ]
+  }
+]

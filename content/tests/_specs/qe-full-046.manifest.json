@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-046",
+  "exam_type": "toeic_full",
+  "level": "850",
+  "difficulty": 4,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full046-p12.txt",
+        "sha256": "3f91ed15fc1a93d8152cdf21568bbf08c9f18106abd732fcee4bc5952aea6640"
+      },
+      {
+        "path": "content/tests/_specs/_full046-p3.txt",
+        "sha256": "05c425c7c00a68c7851a63414b79833393e48f5877444d794df397aefbd1a7e8"
+      },
+      {
+        "path": "content/tests/_specs/_full046-p4.txt",
+        "sha256": "80814ef0aad66c5598925bf20ba80002a2d0bf32a0b24940a7808f01cb825de2"
+      },
+      {
+        "path": "content/tests/_specs/_full046-p5.txt",
+        "sha256": "41cff49e2abc1c71f68784b99f44aee1ae8fbc59a8c779a15e165d0069ffee10"
+      },
+      {
+        "path": "content/tests/_specs/_full046-p6.txt",
+        "sha256": "ba12889f5664248ac1e3bfc5d11d840c4c0dd2c9678577222df566f32f6ca2fd"
+      },
+      {
+        "path": "content/tests/_specs/_full046-p7a.txt",
+        "sha256": "acc89c738198afce9612393af04ec0f261a7f7a8d19b8be17f2bfa0bb998e23e"
+      },
+      {
+        "path": "content/tests/_specs/_full046-p7b.txt",
+        "sha256": "b80fc3ef387b8858e5d25884e5a44e9a4ef11eeda19a00afccebfe0cc97f21d4"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.97,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "water meter chamber",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "staircase lighting",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "ironing station",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "bakery trays",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "rail inspection",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "warehouse wrapping",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "office correspondence",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "lease amendment",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "training records",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "hotel booking",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "menu review",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "software rollout",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "vendor visit",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "stock discrepancy",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "accounting inquiry",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "ticket exchange",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "document deposit",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "loading arrangement",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "research display",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "staffing",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "public notice",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "medical reception",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "quality check",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "sustainability report",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "parking validation",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "press deadline",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "storage space",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "product trial",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "transport change",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "data ownership",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "conference room",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "orchard crate storage",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "dental chair installation",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "footbridge drone survey",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "glaze test firing",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "delivery van rental",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "garden volunteer orientation",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "analytics licence renewal",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "evening class rooms",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "client workshop room",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "podcast studio move",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "apprentice schedule",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "label printer fault",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "bursary interview booking",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "tide-limited group sailing",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "damage photo scanning rule",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "water main shutdown line",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "workshop venue allocation",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "loom demonstration visit",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "anchor day arrangements",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "banner courier selection",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "signal fault gate call",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "twill price threshold",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "cooperative founder interview",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "tense and verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "tense and verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "tense and verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "tense and verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "tense and verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linkers",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linkers",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linkers",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linkers",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "lexis",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "lexis",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "lexis",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "lexis",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "lexis",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "audit timetable memo",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "Fenner Street tram reopening",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "forum slide deadline email",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "home cover renewal letter",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "ferry bicycle carriage notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "workshop change form",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "awards dinner chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "garden cooperative bulletin",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "packaging delay email",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "studio space web page",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "visiting instructor letter",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "paddle rental advertisement",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "scanner replacement memo",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "cannery maker hall article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "trade fair booth fees and exhibitor email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "library equipment loan terms and request",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "freight delay credit claim",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "water utility vacancy and referee note",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "playhouse pass exchange",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    44,
+    56,
+    80,
+    89
+  ],
+  "photo_scenes": [
+    "A technician is lowering a round metal cover onto a circular opening in a paved yard. A second cover is lying flat on a pallet.",
+    "A worker standing on a stepladder is holding a long light tube with both hands below a ceiling fixture. The walls are bare.",
+    "A long strip of fabric hangs from the edge of a broad ironing table. A worker is moving a steam iron across the fabric.",
+    "An employee wearing oven gloves is sliding a tray into an open rack. Three other trays are already resting on separate rails.",
+    "Two workers in reflective vests are kneeling beside a rail. One is holding a ruler against the inner edge, and the other is writing in a small notebook.",
+    "A worker is walking around a pallet of boxes while pulling clear wrapping film from a hand-held roll. The nearest boxes are already partly covered."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-046-listening.json",
+      "sha256": "95365c208a49e2e285ef3cd78e36d3824af4b7e2206c50758689c3a405a4dfa0"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-046-reading.json",
+      "sha256": "b03c62aaebba43719f186fd9540c4f3a083708e760615917ba144446400827a4"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-046.blind.json",
+  "blind_pack_sha256": "3ec21269118a5ab097b31e1fdaa225821214d41afc88e63ee417f4c801294f40",
+  "revision": "dd6eb8c6d0a33c2106e823e554bb36c36571be08cf04f8e8d5cbec12d574e1ae",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 24305,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

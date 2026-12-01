@@ -1,0 +1,33 @@
+{
+  "slug": "qe-vstep-004",
+  "exam_sha256": "51664107ea64d766a8b5e94237ab414d709ec3f2a3a80e177fc9cea1a4dab306",
+  "scope": "Local exam files under content/tests excluding _ directories and target; English passages and transcripts; no database.",
+  "fileCount": 285,
+  "questionCount": 15905,
+  "textCount": 3954,
+  "skippedNonExamFiles": [],
+  "uniqueTargetFingerprints": 75,
+  "targetTexts": 18,
+  "questionFingerprintCollisions": [],
+  "exactTextMatches": [],
+  "nearTextMatches": [],
+  "nearTextThresholds": {
+    "jaccard": 0.25,
+    "containment": 0.5,
+    "minimumFiveGrams": 5
+  },
+  "maxJaccard": {
+    "score": 0.015873015873015872,
+    "group": 3,
+    "other": "content\\tests\\toeic_full\\qe-full-008-listening.json",
+    "otherGroup": 49,
+    "field": "transcript"
+  },
+  "maxContainment": {
+    "score": 0.05,
+    "group": 3,
+    "other": "content\\tests\\qe-test-01-reading.json",
+    "otherGroup": 48,
+    "field": "passage"
+  }
+}

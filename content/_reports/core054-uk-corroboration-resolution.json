@@ -1,0 +1,97 @@
+{
+  "batch": "core-054",
+  "date": "2026-11-26",
+  "status": "addressed_pending_independent_review",
+  "findings": [
+    {
+      "finding_id": "C054-R001",
+      "lemma": "registrar",
+      "status": "addressed_pending_independent_review",
+      "before_uk": "/ɹˈɛdʒɪstɹˌɑː/",
+      "after_uk": "/ˌɹedʒɪˈstɹɑː/",
+      "meaning_vi_before": "viên chức đăng ký, người phụ trách hồ sơ (IPA UK theo nguồn, trọng âm chuẩn Anh chưa xác minh)",
+      "meaning_vi_after": "viên chức đăng ký, người phụ trách hồ sơ",
+      "sources": [
+        {
+          "source": "Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/registrar",
+          "ipa_as_displayed": "/ˌredʒ.ɪˈstrɑː r/",
+          "dialect": "UK"
+        },
+        {
+          "source": "Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/registrar",
+          "ipa_as_displayed": "/ˌredʒɪˈstrɑː(r)/",
+          "dialect": "UK"
+        }
+      ],
+      "basis": "Select final primary stress and initial secondary stress from Cambridge and Oxford. Normalize consonantal r to ɹ, remove syllable separators and omit word-final linking r in isolation; retain the dictionaries' DRESS vowel symbol e.",
+      "remaining_evidence_gap": "Indexed UK transcriptions corroborate this standard variant. Full external pages were not archived; prior licensed source has different stress. Regional variants and independent human/audio verification remain open.",
+      "reviewed": false
+    },
+    {
+      "finding_id": "C054-R002",
+      "lemma": "charisma",
+      "status": "addressed_pending_independent_review",
+      "before_uk": "/kəˈɹɪzmə/",
+      "after_uk": "/kəˈɹɪzmə/",
+      "meaning_vi_before": "sức hút cá nhân (IPA tiếng Anh chung dùng tạm, chưa xác minh riêng giọng Anh)",
+      "meaning_vi_after": "sức hút cá nhân",
+      "sources": [
+        {
+          "source": "Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/charisma",
+          "ipa_as_displayed": "/kəˈrɪz.mə/",
+          "dialect": "UK"
+        },
+        {
+          "source": "Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/charisma",
+          "ipa_as_displayed": "/kəˈrɪzmə/",
+          "dialect": "UK"
+        }
+      ],
+      "basis": "Retain licensed general-English /z/ form; explicit British dictionary transcriptions match after r→ɹ and removal of syllable separators.",
+      "remaining_evidence_gap": "Licensed archived transcription is unqualified English; indexed UK sources corroborate it but full external pages are not archived, and human/audio review remains pending.",
+      "reviewed": false
+    }
+  ],
+  "checks": {
+    "compiler_check": "PASS",
+    "strict_validator": {
+      "errors": 0,
+      "warnings": 1,
+      "warning_codes": [
+        "db_skipped"
+      ],
+      "words": 150,
+      "lemmas": 150
+    },
+    "archive_hashes_verified": true,
+    "current_compiled_evidence_provenance_match": true,
+    "changed_curated_lemmas": [
+      "registrar",
+      "charisma"
+    ],
+    "changed_compiled_lemmas": [
+      "registrar",
+      "charisma"
+    ],
+    "other_148_rows_unchanged": true,
+    "bilingual_examples_preserved": 300,
+    "human_reviewed_words": 0,
+    "seed_executed": false,
+    "database_writes": false
+  },
+  "source_limitations": [
+    "Indexed dictionary pages provided explicit UK transcriptions. Direct Cambridge fetch returned HTTP 403; full pages were not archived.",
+    "Conflicting original source receipts are preserved; selected UK pronunciation is an editorial decision pending independent human/audio review."
+  ],
+  "hashes": {
+    "scripts/vocab/curated/core-054.json": "45b563b1c51e3193d6f1ef167eb0da085324192a789ef6c329ac71380338b240",
+    "content/vocab/words/words-core-054.json": "759b93a0f79e1a9e449f134a32be2e594cf2e2f732f5a2ae063b07c11cd9dd0d",
+    "scripts/vocab/core-054-evidence.json": "4c19a30c078f97f2a7746027542d7907ab35c71ac06adecabfa85172218e4e0a",
+    "content/_reports/core054-uk-corroboration.json": "a2c8853f65375a4dc2d344f9d5c0b4dea78167c18833bb83319232b1a5bd907f",
+    "content/_reports/core054-pre-uk-corroboration/manifest.json": "91f06f2e6427e0dbf457db72ab1e0d28e03b18c124430f81748f7bc0eb8ad5b7"
+  }
+}

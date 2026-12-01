@@ -1,0 +1,371 @@
+{
+  "slug": "qe-sw-005",
+  "revision": "3d357b2af03134a69c07113e4ca61c646428f7e6524d46cdafea7ea274b807e9",
+  "review_type": "independent_productive_blind_review",
+  "method": "Independent responses and expected rubric saved from the two blind packs before accessing source samples or prior review schema; then compared all 19 source tasks, manifest rubrics and SHA-256 revision of JSON.stringify([speaking, writing]).",
+  "media_caveats": [
+    "Seven picture stimuli per exam are descriptions only; rendered photos and their fidelity have not been verified.",
+    "Speaking drafts are text only; pronunciation, intonation, recordings, audio delivery of questions, timing enforcement and UI behavior were not tested."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-005-s01",
+      "task_type": "read_aloud",
+      "prep_seconds": 45,
+      "response_seconds": 45,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Text 60-ish words; feasible in 45 seconds; no audio recording.",
+      "timing_check": "45s preparation / 45s response; Text feasibility only.",
+      "independent_response_or_check": "Read the supplied passage verbatim; pause after entrance, Thursday evening, and opening hours. Stress Tuesday, Thursday, Friday and without a late fee. Pronounce maintenance and inconvenience clearly.",
+      "findings": [
+        "Text 60-ish words; feasible in 45 seconds; no audio recording.",
+        "Source read-aloud sample is verbatim (59 words); no content defect.",
+        "Independent rubric: Pronunciation; intonation and stress (0–3).",
+        "Source rubric: 3 maximum; pronunciation, intonation and stress."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s02",
+      "task_type": "read_aloud",
+      "prep_seconds": 45,
+      "response_seconds": 45,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Feasible read-aloud; pronunciation and intonation cannot be measured from text.",
+      "timing_check": "45s preparation / 45s response; Text feasibility only.",
+      "independent_response_or_check": "Read verbatim, grouping the safety instructions into clauses. Stress insulated jacket, identification card, immediately, numbered shelves and remain clear. Articulate refrigerated, identification and supervisor.",
+      "findings": [
+        "Feasible read-aloud; pronunciation and intonation cannot be measured from text.",
+        "Source read-aloud sample is verbatim (61 words); no content defect.",
+        "Independent rubric: Pronunciation; intonation and stress (0–3).",
+        "Source rubric: 3 maximum; pronunciation, intonation and stress."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s03",
+      "task_type": "describe_picture",
+      "prep_seconds": 45,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Scene supports spatial description; physical image unverified.",
+      "timing_check": "45s preparation / 30s response; Text feasibility only.",
+      "independent_response_or_check": "In this studio, a photographer is standing behind a camera on a tripod. The camera is pointed toward a plate of fruit on a table. An assistant on the left is holding a white reflector. Two lights are directed at the plate, and there is a basket of oranges on a shelf behind them.",
+      "findings": [
+        "Scene supports spatial description; physical image unverified.",
+        "Source sample describes the camera, reflector, lights and fruit. “Taking a picture” slightly exceeds the explicitly visible aiming action; “two large lights” adds an unspecified size. Prefer wording tied to the eventual image.",
+        "Independent rubric: Pronunciation, intonation/stress, grammar, vocabulary, cohesion; accuracy/relevance to scene (0–3).",
+        "Source rubric: 3 maximum; intelligibility, grammar, vocabulary, cohesion, visual relevance.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s04",
+      "task_type": "describe_picture",
+      "prep_seconds": 45,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Scene supports actions and location; physical image unverified.",
+      "timing_check": "45s preparation / 30s response; Text feasibility only.",
+      "independent_response_or_check": "Two workers are near a parked bus inside a garage. One is wearing a reflective vest and cleaning the windshield with a long brush. The other is standing next to a blue bucket near the wheel. Another bus is parked in the next bay, and the garage doors are open.",
+      "findings": [
+        "Scene supports actions and location; physical image unverified.",
+        "Source sample correctly describes cleaning and the garage. “Sunlight” is a slightly stronger claim than the stated daylight; use “daylight” unless the actual image establishes direct sun.",
+        "Independent rubric: Pronunciation, intonation/stress, grammar, vocabulary, cohesion; accuracy/relevance to scene (0–3).",
+        "Source rubric: 3 maximum; intelligibility, grammar, vocabulary, cohesion, visual relevance.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s05",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Frequency explicit; 15 seconds feasible.",
+      "timing_check": "3s post-question interval / 15s response; Text feasibility only.",
+      "independent_response_or_check": "I take the bus about four days a week, mainly to get to work. I usually walk on the other days.",
+      "findings": [
+        "Frequency explicit; 15 seconds feasible.",
+        "Sample gives a frequency and destination. Also accept a zero-frequency answer; frequency is personal.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, relevance/completeness (0–3).",
+        "Source rubric: 3 maximum; relevance, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s06",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Method plus detail; 15 seconds feasible.",
+      "timing_check": "3s post-question interval / 15s response; Text feasibility only.",
+      "independent_response_or_check": "I usually check a transit app on my phone. It tells me the estimated arrival time and whether the bus is running late.",
+      "findings": [
+        "Method plus detail; 15 seconds feasible.",
+        "Sample identifies the transport app and when it is checked. Accept other plausible methods, including timetable or station display.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, relevance/completeness (0–3).",
+        "Source rubric: 3 maximum; relevance, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s07",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "One specific change and reasons; feasible in 30 seconds.",
+      "timing_check": "3s post-question interval / 30s response; Text feasibility only.",
+      "independent_response_or_check": "I would install covered shelters at bus stops. In my neighborhood, people often have to wait outside in the rain, and there is very little shade in summer. A shelter would make waiting much more comfortable, especially for older passengers and people travelling with children.",
+      "findings": [
+        "One specific change and reasons; feasible in 30 seconds.",
+        "Sample proposes covered waiting areas and explains the comfort benefit. Any justified single improvement is valid.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, cohesion, relevance/completeness (0–3).",
+        "Source rubric: 3 maximum; relevance, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s08",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both facts required.",
+      "timing_check": "3s post-question interval / 15s response; 45s shared information reading before S8; S10 asked twice. Text feasibility only.",
+      "independent_response_or_check": "The Cedar Room holds up to twenty people and costs eighteen dollars per hour.",
+      "findings": [
+        "Both facts required.",
+        "Source agrees with independent answer: 20 people, $18/hour.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, accurate and complete information (0–3).",
+        "Source rubric: 3 maximum; information accuracy, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s09",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Correct false premise and condition.",
+      "timing_check": "3s post-question interval / 15s response; 45s shared information reading before S8; S10 asked twice. Text feasibility only.",
+      "independent_response_or_check": "No. If you leave the room tidy, there is no cleaning fee. Otherwise, you will be charged twenty-five dollars.",
+      "findings": [
+        "Correct false premise and condition.",
+        "Source correctly denies mandatory cleaning fee and gives tidy-room exception and $25 otherwise.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, accurate and complete information (0–3).",
+        "Source rubric: 3 maximum; information accuracy, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s10",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both rooms, hours, capacities and fees; approximately 44 words, feasible at 90+ wpm.",
+      "timing_check": "3s post-question interval / 30s response; 45s shared information reading before S8; S10 asked twice. Text feasibility only.",
+      "independent_response_or_check": "Two rooms meet your requirements. Maple is available from two to five, holds thirty people and costs twenty-eight dollars an hour. Birch is available from one to four, holds twenty-four and costs twenty-two dollars an hour. Both have projectors.",
+      "findings": [
+        "Both rooms, hours, capacities and fees; approximately 44 words, feasible at 90+ wpm.",
+        "Source correctly identifies Maple (14–17, 30, $28/h) and Birch (13–16, 24, $22/h). Ash lacks capacity; Elm lacks projector and starts too late; Cedar lacks capacity and projector. No ambiguity.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, accurate and complete information (0–3).",
+        "Source rubric: 3 maximum; information accuracy, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-s11",
+      "task_type": "express_opinion",
+      "prep_seconds": 45,
+      "response_seconds": 60,
+      "time_minutes": null,
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear stance, two reasons, examples, caveat; text draft, approx 114 words.",
+      "timing_check": "45s preparation / 60s response; Text feasibility only.",
+      "independent_response_or_check": "I agree that electronic receipts should be the default, as long as customers can ask for paper ones. First, digital receipts are easier to keep. When I need to return a product, I can search my email instead of looking through a pile of receipts. Second, stores can use less paper and avoid repeatedly refilling receipt printers. For example, a supermarket that serves hundreds of customers a day could reduce waste by sending receipts electronically. However, some customers do not have a smartphone or may not want to share their email address. A printed receipt should therefore remain available without any difficulty. With that choice, electronic receipts can make shopping more convenient while respecting customers' preferences.",
+      "findings": [
+        "Clear stance, two reasons, examples, caveat; text draft, approx 114 words.",
+        "Source 106-word sample gives two supported benefits and preserves paper option; an adequately supported disagreement is equally valid.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, coherence, supported opinion (0–5).",
+        "Source rubric: 5 maximum; position, support, organization, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w01",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 1,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords, accurate scene.",
+      "timing_check": "8 minutes shared for W1–5; 1 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A person is checking a thermometer attached to a wooden post in the greenhouse.",
+      "findings": [
+        "Both keywords, accurate scene.",
+        "Sample uses both terms correctly and matches scene.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w02",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; natural.",
+      "timing_check": "8 minutes shared for W1–5; 2 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A traveler is lifting a blue suitcase off the conveyor belt.",
+      "findings": [
+        "Both keywords; natural.",
+        "Sample uses lift and off in one sentence; scene supports both.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w03",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 1,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; natural.",
+      "timing_check": "8 minutes shared for W1–5; 1 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A library worker is placing a stack of books onto the top shelf of a cart.",
+      "findings": [
+        "Both keywords; natural.",
+        "Sample uses stack as noun and onto as directional preposition; other correct word forms allowed.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w04",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; natural.",
+      "timing_check": "8 minutes shared for W1–5; 2 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A person is guiding striped fabric under the needle of a sewing machine.",
+      "findings": [
+        "Both keywords; natural.",
+        "Sample uses guiding and under; natural visual action.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w05",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; one sentence.",
+      "timing_check": "8 minutes shared for W1–5; 2 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "An employee is putting plates in the lower rack of a dishwasher while cups are sitting in the upper rack.",
+      "findings": [
+        "Both keywords; one sentence.",
+        "Sample uses rack and while; two simultaneous scene details form one sentence.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w06",
+      "task_type": "respond_email",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 10,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Correct slot, no charge conditional on deadline, both preparations.",
+      "timing_check": "10 minutes; matches official writing task allocation.",
+      "independent_response_or_check": "Dear Nina,\nThank you for contacting us about order FW-618. We can reserve the Thursday delivery slot from 8 to 9 a.m., before your school group arrives. There is no extra charge if you confirm the booking by 3 p.m. on Wednesday. Please make sure that the loading entrance is clear and that a staff member is available to sign for the twelve cartons when the driver arrives. Please reply before the deadline so that I can reserve the slot for you.\nBest regards,\nDispatch Coordinator",
+      "findings": [
+        "Correct slot, no charge conditional on deadline, both preparations.",
+        "Source matches independent response: 8–9 a.m. Thursday, free if confirmed by Wednesday 3 p.m., clear entrance and staff signature. Later slot overlaps the school visit and cannot be guaranteed suitable.",
+        "Independent rubric: All requested points, organization, grammar/vocabulary, appropriate tone (0–4).",
+        "Source rubric: 4 maximum; fulfillment of requests, sentence quality, vocabulary, organization, register.",
+        "Extra internal notes make this a supported practice adaptation of the official written-request task; learner must see them, and they add reading load. Source tips should explicitly name sentence quality/variety and vocabulary, which manifest already includes."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w07",
+      "task_type": "respond_email",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 10,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Cancellation, 210 dollars, two business days, void and no payment.",
+      "timing_check": "10 minutes; matches official writing task allocation.",
+      "independent_response_or_check": "Dear Ellis,\nThank you for bringing invoice CS-308 to our attention. I have confirmed that our June 14 visit was cancelled. Since only three visits were completed at $70 each, the corrected total is $210. We will email the revised invoice within two business days. The original invoice will be voided, so please do not pay it. We appreciate your patience and apologize for the billing error.\nBest regards,\nBilling Specialist",
+      "findings": [
+        "Cancellation, 210 dollars, two business days, void and no payment.",
+        "Source matches independent response: confirmed cancellation, 3 × $70 = $210, email within two business days, void original and do not pay.",
+        "Independent rubric: All requested points, organization, grammar/vocabulary, appropriate tone (0–4).",
+        "Source rubric: 4 maximum; fulfillment of requests, sentence quality, vocabulary, organization, register.",
+        "Extra internal notes make this a supported practice adaptation of the official written-request task; learner must see them, and they add reading load. Source tips should explicitly name sentence quality/variety and vocabulary, which manifest already includes."
+      ]
+    },
+    {
+      "slug": "qe-sw-005-w08",
+      "task_type": "opinion_essay",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 30,
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Independent essay >=300 words expected; clear position, examples, qualification.",
+      "timing_check": "30 minutes; matches official writing task allocation.",
+      "independent_response_or_check": "When companies decide how to spend their employee benefit budgets, they should consider which expenses affect workers most directly. Although general benefits can be valuable, I believe that financial assistance for commuting is a better choice for many employers, provided that the program is flexible enough to accommodate different working arrangements.\n\nFirst, commuting assistance can make employment more affordable. Employees who travel to an office every day may spend a significant portion of their income on train tickets, fuel, or parking. For example, a company located in an expensive city could subsidize monthly public transportation passes. A new employee who lives outside the city would then have more money available for necessities. This assistance may be particularly helpful for workers whose salaries are relatively low. It is also a benefit that employees can appreciate regularly, rather than only on special occasions.\n\nSecond, a commuting benefit may help companies recruit and retain staff. A business that is difficult to reach might otherwise struggle to attract qualified applicants. If the business helps cover transportation costs, potential employees can consider a wider range of locations when choosing where to live. For instance, a factory could contribute to bus fares for workers who live in neighboring towns. It might also arrange shared transportation for shifts that end late at night. These measures could reduce lateness and make employees more willing to stay with the company.\n\nHowever, commuting assistance must be designed fairly. A remote employee or someone who walks to work might receive little value from a traditional transportation allowance. Employers could offer a modest flexible mobility budget that also supports bicycle maintenance or occasional trips to the office. They should also survey employees before deciding how much money to allocate. If most staff work remotely, general benefits might be more appropriate for that particular organization.\n\nOverall, I favor commuting assistance because it reduces a recurring expense and can improve access to employment. Companies should review the needs of their workforce and introduce a flexible program rather than assuming that every employee travels in the same way.",
+      "findings": [
+        "Independent essay >=300 words expected; clear position, examples, qualification.",
+        "Source essay 332 words, clear preference, examples and fairness caveat; independent essay 343 words. Either supported choice is valid.",
+        "Independent rubric: Supported position, examples, organization, grammar and vocabulary (0–5).",
+        "Source rubric: 5 maximum; position, development, organization, grammar, vocabulary."
+      ]
+    }
+  ],
+  "overall_findings": [
+    "All 19 prompts answerable from the supplied stimuli. All 19 source samples fulfill core task requirements; no blocking ambiguity or factual error found.",
+    "Speaking: 11 items / approximately 20 minutes, 45s shared reading before S8–10, 3s post-question interval for S5–10, S10 heard twice. Writing: 8 items / approximately 60 minutes; W1–5 share 8 minutes, W6/7 10 each, W8 30; allocations total 58 active writing minutes plus instructions. Both manifest and blind timing match official format.",
+    "Practice rubric maxima match the published task ranges; speaking S3–11 should explicitly retain cumulative pronunciation, intonation/stress and cohesion criteria where applicable. W6–7 internal notes are a deliberate supported adaptation, and are not part of the standard stimulus format. No official scaled score or publication approval.",
+    "Official format references: https://www.ets.org/toeic/about/speaking-writing.html ; https://www.iibc-global.org/english/toeic/test/sw/about/format.html (checked 2026-11-25)."
+  ]
+}

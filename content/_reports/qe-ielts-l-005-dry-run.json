@@ -1,0 +1,25 @@
+{
+  "mode": "dry-run",
+  "paths": [
+    "D:\\QEnglishIT\\content\\tests\\ielts\\qe-ielts-l-005.json"
+  ],
+  "only": null,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "db_skipped",
+      "file": "D:\\QEnglishIT\\content",
+      "path": "$",
+      "message": "Database duplicate checks not requested; only local duplicates checked"
+    }
+  ],
+  "counts": {
+    "files": 1,
+    "tests": 1,
+    "questions": 40,
+    "exercise_questions": 0,
+    "reading_questions": 0,
+    "words": 0,
+    "lemmas": 0
+  }
+}

@@ -1,0 +1,3232 @@
+{
+  "status": "proposal_only_no_relabel",
+  "archive_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+  "rule": "Keep canonical lemma and existing source memberships immutable; preserve minimum attested level and exact raw rows. Separate instructional sense-level layer keyed by lemma, POS, and reviewed stable sense ID; only assign a higher instructional level when exact raw POS/level evidence plus independently checked authored sense supports it. Same-POS polysemy cannot be established from CEFR-J POS alone. For unique curriculum quotas count each lemma once; retain lower-level exposure and never claim a higher instructional placement alters canonical source membership. Estimates remain explicitly separate.",
+  "candidate_screen": "Compiled POS has a higher minimum exact CEFR-J level than canonical lemma minimum. This is only a candidate screen, not verified sense evidence or an applied allocation.",
+  "candidate_counts": {
+    "A2": 37,
+    "B1": 52,
+    "B2": 57
+  },
+  "candidates": {
+    "A2": [
+      {
+        "lemma": "as",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "conj",
+        "compiled_meaning_vi": "khi",
+        "raw_rows": [
+          {
+            "word": "as",
+            "raw_pos": "conjunction",
+            "pos": "conj",
+            "level": "A2"
+          },
+          {
+            "word": "as",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "so",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "rất, đến mức",
+        "raw_rows": [
+          {
+            "word": "so",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          },
+          {
+            "word": "so",
+            "raw_pos": "conjunction",
+            "pos": "conj",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "up",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "lên",
+        "raw_rows": [
+          {
+            "word": "up",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          },
+          {
+            "word": "up",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "need",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "cần",
+        "raw_rows": [
+          {
+            "word": "need",
+            "raw_pos": "modal auxiliary",
+            "pos": null,
+            "level": "A1"
+          },
+          {
+            "word": "need",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "need",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "being",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "sinh vật, thực thể sống",
+        "raw_rows": [
+          {
+            "word": "being",
+            "raw_pos": "be-verb",
+            "pos": null,
+            "level": "A1"
+          },
+          {
+            "word": "being",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "off",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "tắt, ngừng hoạt động",
+        "raw_rows": [
+          {
+            "word": "off",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "off",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          },
+          {
+            "word": "off",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "still",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "vẫn",
+        "raw_rows": [
+          {
+            "word": "still",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "still",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "use",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cách sử dụng; công dụng",
+        "raw_rows": [
+          {
+            "word": "use",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "use",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "lot",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "nhiều, một lượng lớn",
+        "raw_rows": [
+          {
+            "word": "lot",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          },
+          {
+            "word": "lot",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "lot",
+            "raw_pos": "pronoun",
+            "pos": "pron",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "call",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "gọi điện",
+        "raw_rows": [
+          {
+            "word": "call",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "call",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "try",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "cố gắng, thử",
+        "raw_rows": [
+          {
+            "word": "try",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "try",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "kind",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "tử tế",
+        "raw_rows": [
+          {
+            "word": "kind",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "kind",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "early",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "sớm",
+        "raw_rows": [
+          {
+            "word": "early",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "early",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "along",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "prep",
+        "compiled_meaning_vi": "dọc theo",
+        "raw_rows": [
+          {
+            "word": "along",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          },
+          {
+            "word": "along",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "pretty",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "khá",
+        "raw_rows": [
+          {
+            "word": "pretty",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "pretty",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "move",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "di chuyển",
+        "raw_rows": [
+          {
+            "word": "move",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "move",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "front",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "phía trước",
+        "raw_rows": [
+          {
+            "word": "front",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "front",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "study",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "nghiên cứu có hệ thống nhằm tìm hiểu một câu hỏi hoặc hiện tượng",
+        "raw_rows": [
+          {
+            "word": "study",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "study",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "hold",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "giữ",
+        "raw_rows": [
+          {
+            "word": "hold",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "hold",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "middle",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "phần giữa",
+        "raw_rows": [
+          {
+            "word": "middle",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "middle",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "wish",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "mong muốn",
+        "raw_rows": [
+          {
+            "word": "wish",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "wish",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "gold",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "vàng",
+        "raw_rows": [
+          {
+            "word": "gold",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "gold",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "alone",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "một mình",
+        "raw_rows": [
+          {
+            "word": "alone",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "alone",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "stand",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đứng",
+        "raw_rows": [
+          {
+            "word": "stand",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "stand",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "step",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "bước",
+        "raw_rows": [
+          {
+            "word": "step",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "step",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "straight",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "thẳng",
+        "raw_rows": [
+          {
+            "word": "straight",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "straight",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "tonight",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "tối nay",
+        "raw_rows": [
+          {
+            "word": "tonight",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          },
+          {
+            "word": "tonight",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "mobile",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "thuộc thiết bị di động hoặc được thiết kế để dùng khi đang di chuyển",
+        "raw_rows": [
+          {
+            "word": "mobile",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "mobile",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "worry",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "lo lắng",
+        "raw_rows": [
+          {
+            "word": "worry",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "worry",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "throw",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "ném",
+        "raw_rows": [
+          {
+            "word": "throw",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "throw",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "ring",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "nhẫn",
+        "raw_rows": [
+          {
+            "word": "ring",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "ring",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "cry",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "khóc",
+        "raw_rows": [
+          {
+            "word": "cry",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "cry",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "spell",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đánh vần",
+        "raw_rows": [
+          {
+            "word": "spell",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "spell",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "purple",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "màu tím",
+        "raw_rows": [
+          {
+            "word": "purple",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "purple",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "climb",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "leo",
+        "raw_rows": [
+          {
+            "word": "climb",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "climb",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "hurry",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "vội vàng",
+        "raw_rows": [
+          {
+            "word": "hurry",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "hurry",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "surf",
+        "canonical": "A1",
+        "proposed_pos_floor": "A2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "lướt sóng; duyệt nội dung trên Internet",
+        "raw_rows": [
+          {
+            "word": "surf",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "surf",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      }
+    ],
+    "B1": [
+      {
+        "lemma": "please",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "làm hài lòng",
+        "raw_rows": [
+          {
+            "word": "please",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          },
+          {
+            "word": "please",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "public",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "công cộng; dành cho mọi người",
+        "raw_rows": [
+          {
+            "word": "public",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "public",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "hope",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "hy vọng",
+        "raw_rows": [
+          {
+            "word": "hope",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "hope",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "least",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "ít nhất",
+        "raw_rows": [
+          {
+            "word": "least",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "B1"
+          },
+          {
+            "word": "least",
+            "raw_pos": "determiner",
+            "pos": "det",
+            "level": "A2"
+          },
+          {
+            "word": "least",
+            "raw_pos": "pronoun",
+            "pos": "pron",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "human",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "con người, một thành viên của loài người",
+        "raw_rows": [
+          {
+            "word": "human",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "human",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "either",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "det",
+        "compiled_meaning_vi": "một trong hai",
+        "raw_rows": [
+          {
+            "word": "either",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          },
+          {
+            "word": "either",
+            "raw_pos": "conjunction",
+            "pos": "conj",
+            "level": "A2"
+          },
+          {
+            "word": "either",
+            "raw_pos": "determiner",
+            "pos": "det",
+            "level": "B1"
+          },
+          {
+            "word": "either",
+            "raw_pos": "pronoun",
+            "pos": "pron",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "further",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "xa hơn, thêm nữa",
+        "raw_rows": [
+          {
+            "word": "further",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "further",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "act",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "hành động",
+        "raw_rows": [
+          {
+            "word": "act",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "act",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "near",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "gần",
+        "raw_rows": [
+          {
+            "word": "near",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "near",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "B1"
+          },
+          {
+            "word": "near",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "fight",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chiến đấu",
+        "raw_rows": [
+          {
+            "word": "fight",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "fight",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "land",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "đất",
+        "raw_rows": [
+          {
+            "word": "land",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "land",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "record",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "bản ghi lưu giữ thông tin về một sự kiện hoặc hoạt động",
+        "raw_rows": [
+          {
+            "word": "record",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "record",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "round",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "tròn",
+        "raw_rows": [
+          {
+            "word": "round",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "round",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          },
+          {
+            "word": "round",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "round",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "B2"
+          },
+          {
+            "word": "round",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "whatever",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "pron",
+        "compiled_meaning_vi": "bất cứ thứ gì",
+        "raw_rows": [
+          {
+            "word": "whatever",
+            "raw_pos": "determiner",
+            "pos": "det",
+            "level": "A2"
+          },
+          {
+            "word": "whatever",
+            "raw_pos": "pronoun",
+            "pos": "pron",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "release",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "phát hành; giải phóng",
+        "raw_rows": [
+          {
+            "word": "release",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "release",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "judge",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "thẩm phán",
+        "raw_rows": [
+          {
+            "word": "judge",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "judge",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "touch",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chạm",
+        "raw_rows": [
+          {
+            "word": "touch",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "touch",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "male",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "giống đực",
+        "raw_rows": [
+          {
+            "word": "male",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "male",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "wake",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "thức dậy, đánh thức",
+        "raw_rows": [
+          {
+            "word": "wake",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "wake",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "assistant",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "trợ lý, người hỗ trợ công việc cho người hoặc nhóm khác",
+        "raw_rows": [
+          {
+            "word": "assistant",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "assistant",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "flat",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "phẳng",
+        "raw_rows": [
+          {
+            "word": "flat",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "flat",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "B2"
+          },
+          {
+            "word": "flat",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "express",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "bày tỏ",
+        "raw_rows": [
+          {
+            "word": "express",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "express",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "feed",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "cho ăn",
+        "raw_rows": [
+          {
+            "word": "feed",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "feed",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "escape",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "trốn thoát",
+        "raw_rows": [
+          {
+            "word": "escape",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "escape",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "smile",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "mỉm cười",
+        "raw_rows": [
+          {
+            "word": "smile",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "smile",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "chat",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cuộc trò chuyện",
+        "raw_rows": [
+          {
+            "word": "chat",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "chat",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "chemical",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "hóa chất",
+        "raw_rows": [
+          {
+            "word": "chemical",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "chemical",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "burn",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "cháy, đốt",
+        "raw_rows": [
+          {
+            "word": "burn",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "burn",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "lock",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "khóa",
+        "raw_rows": [
+          {
+            "word": "lock",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "lock",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "plastic",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "nhựa",
+        "raw_rows": [
+          {
+            "word": "plastic",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "plastic",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "tie",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "buộc",
+        "raw_rows": [
+          {
+            "word": "tie",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "tie",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "graduate",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "người tốt nghiệp",
+        "raw_rows": [
+          {
+            "word": "graduate",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "graduate",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "rush",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "vội vàng",
+        "raw_rows": [
+          {
+            "word": "rush",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "rush",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "knock",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "gõ, đập nhẹ",
+        "raw_rows": [
+          {
+            "word": "knock",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "knock",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "tear",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "xé, làm rách",
+        "raw_rows": [
+          {
+            "word": "tear",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "tear",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "terrorist",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "kẻ khủng bố",
+        "raw_rows": [
+          {
+            "word": "terrorist",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "terrorist",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "shake",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "lắc, rung",
+        "raw_rows": [
+          {
+            "word": "shake",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "shake",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "bite",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "cắn",
+        "raw_rows": [
+          {
+            "word": "bite",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "bite",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "fool",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đánh lừa",
+        "raw_rows": [
+          {
+            "word": "fool",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "fool",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "dig",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đào",
+        "raw_rows": [
+          {
+            "word": "dig",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "dig",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "sink",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chìm",
+        "raw_rows": [
+          {
+            "word": "sink",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "sink",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "scream",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "la hét",
+        "raw_rows": [
+          {
+            "word": "scream",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "scream",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "sweat",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "mồ hôi",
+        "raw_rows": [
+          {
+            "word": "sweat",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "sweat",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "ski",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "trượt tuyết",
+        "raw_rows": [
+          {
+            "word": "ski",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "ski",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "shout",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "hét, gọi lớn",
+        "raw_rows": [
+          {
+            "word": "shout",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "shout",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "kindly",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "adv",
+        "compiled_meaning_vi": "một cách tử tế; vui lòng",
+        "raw_rows": [
+          {
+            "word": "kindly",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "kindly",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "float",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "nổi, trôi nổi",
+        "raw_rows": [
+          {
+            "word": "float",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "float",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "dislike",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "không thích",
+        "raw_rows": [
+          {
+            "word": "dislike",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "dislike",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "fry",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chiên, rán",
+        "raw_rows": [
+          {
+            "word": "fry",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "fry",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "pardon",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "tha thứ, miễn trách nhiệm hoặc hình phạt",
+        "raw_rows": [
+          {
+            "word": "pardon",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "pardon",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "skate",
+        "canonical": "A2",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "trượt băng hoặc trượt bằng giày có bánh",
+        "raw_rows": [
+          {
+            "word": "skate",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "skate",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "underline",
+        "canonical": "A1",
+        "proposed_pos_floor": "B1",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "gạch chân",
+        "raw_rows": [
+          {
+            "word": "underline",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A1"
+          },
+          {
+            "word": "underline",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      }
+    ],
+    "B2": [
+      {
+        "lemma": "cause",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "nguyên nhân tạo ra một sự kiện hoặc kết quả",
+        "raw_rows": [
+          {
+            "word": "cause",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "cause",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "living",
+        "canonical": "A1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "sinh kế",
+        "raw_rows": [
+          {
+            "word": "living",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "living",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "outside",
+        "canonical": "A1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "bên ngoài",
+        "raw_rows": [
+          {
+            "word": "outside",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "outside",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A1"
+          },
+          {
+            "word": "outside",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "outside",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "inside",
+        "canonical": "A1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "phần bên trong",
+        "raw_rows": [
+          {
+            "word": "inside",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "inside",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          },
+          {
+            "word": "inside",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "inside",
+            "raw_pos": "preposition",
+            "pos": "prep",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "trust",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "sự tin cậy",
+        "raw_rows": [
+          {
+            "word": "trust",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "trust",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "chief",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "người đứng đầu",
+        "raw_rows": [
+          {
+            "word": "chief",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "chief",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "deep",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "sâu hoặc có mức độ, phạm vi lớn",
+        "raw_rows": [
+          {
+            "word": "deep",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "deep",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "mine",
+        "canonical": "A1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "mỏ",
+        "raw_rows": [
+          {
+            "word": "mine",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "mine",
+            "raw_pos": "pronoun",
+            "pos": "pron",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "focus",
+        "canonical": "A1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "trọng tâm hoặc điểm được chú ý nhiều nhất",
+        "raw_rows": [
+          {
+            "word": "focus",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "focus",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A1"
+          }
+        ]
+      },
+      {
+        "lemma": "individual",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cá nhân",
+        "raw_rows": [
+          {
+            "word": "individual",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "individual",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "sort",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "sắp xếp các mục theo một thứ tự xác định",
+        "raw_rows": [
+          {
+            "word": "sort",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "sort",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "mass",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "khối lượng",
+        "raw_rows": [
+          {
+            "word": "mass",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "mass",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "fat",
+        "canonical": "A1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "chất béo",
+        "raw_rows": [
+          {
+            "word": "fat",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A1"
+          },
+          {
+            "word": "fat",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "spread",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "lan truyền hoặc mở rộng trên một khu vực hay nhóm",
+        "raw_rows": [
+          {
+            "word": "spread",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "spread",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "roll",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "lăn",
+        "raw_rows": [
+          {
+            "word": "roll",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "roll",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "treat",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đối xử",
+        "raw_rows": [
+          {
+            "word": "treat",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "treat",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "guard",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "bảo vệ",
+        "raw_rows": [
+          {
+            "word": "guard",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "guard",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "initial",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "ban đầu, xảy ra ở giai đoạn đầu",
+        "raw_rows": [
+          {
+            "word": "initial",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "initial",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "finance",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "tài chính và việc quản lý tiền, vốn hoặc nguồn quỹ",
+        "raw_rows": [
+          {
+            "word": "finance",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "finance",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "split",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chia",
+        "raw_rows": [
+          {
+            "word": "split",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "A2"
+          },
+          {
+            "word": "split",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "split",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "counter",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "quầy",
+        "raw_rows": [
+          {
+            "word": "counter",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "counter",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "latter",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "sau",
+        "raw_rows": [
+          {
+            "word": "latter",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "latter",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          },
+          {
+            "word": "latter",
+            "raw_pos": "pronoun",
+            "pos": "pron",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "worldwide",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "trên toàn thế giới hoặc liên quan đến nhiều quốc gia",
+        "raw_rows": [
+          {
+            "word": "worldwide",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "worldwide",
+            "raw_pos": "adverb",
+            "pos": "adv",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "suspect",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "nghi ngờ",
+        "raw_rows": [
+          {
+            "word": "suspect",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "suspect",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "harm",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "tổn hại",
+        "raw_rows": [
+          {
+            "word": "harm",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "harm",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "moral",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "thuộc đạo đức",
+        "raw_rows": [
+          {
+            "word": "moral",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "moral",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "flash",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "tia chớp",
+        "raw_rows": [
+          {
+            "word": "flash",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "flash",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "flash",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "select",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chọn một mục hoặc phương án từ nhiều lựa chọn",
+        "raw_rows": [
+          {
+            "word": "select",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "select",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "chase",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đuổi theo",
+        "raw_rows": [
+          {
+            "word": "chase",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "chase",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "soil",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "đất",
+        "raw_rows": [
+          {
+            "word": "soil",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "soil",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "resident",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cư dân",
+        "raw_rows": [
+          {
+            "word": "resident",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B1"
+          },
+          {
+            "word": "resident",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "regard",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "sự tôn trọng",
+        "raw_rows": [
+          {
+            "word": "regard",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "regard",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "praise",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "khen ngợi",
+        "raw_rows": [
+          {
+            "word": "praise",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "praise",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "slide",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "trượt",
+        "raw_rows": [
+          {
+            "word": "slide",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "slide",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "tap",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "chạm nhẹ, gõ nhẹ",
+        "raw_rows": [
+          {
+            "word": "tap",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "A2"
+          },
+          {
+            "word": "tap",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "oral",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "bằng lời nói hoặc liên quan đến miệng",
+        "raw_rows": [
+          {
+            "word": "oral",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "oral",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "slight",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "adj",
+        "compiled_meaning_vi": "nhẹ, nhỏ",
+        "raw_rows": [
+          {
+            "word": "slight",
+            "raw_pos": "adjective",
+            "pos": "adj",
+            "level": "B2"
+          },
+          {
+            "word": "slight",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "highlight",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "điểm nổi bật",
+        "raw_rows": [
+          {
+            "word": "highlight",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "highlight",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "collapse",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "sụp đổ",
+        "raw_rows": [
+          {
+            "word": "collapse",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "collapse",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "scratch",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "cào, làm xước",
+        "raw_rows": [
+          {
+            "word": "scratch",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "scratch",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "urge",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "thúc giục, khuyến nghị mạnh mẽ",
+        "raw_rows": [
+          {
+            "word": "urge",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "urge",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "hug",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cái ôm",
+        "raw_rows": [
+          {
+            "word": "hug",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "hug",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "scan",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "quét dữ liệu hoặc tệp để tìm mẫu, lỗi hay mối đe dọa",
+        "raw_rows": [
+          {
+            "word": "scan",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "scan",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "cough",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cơn ho",
+        "raw_rows": [
+          {
+            "word": "cough",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "cough",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "sigh",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "thở dài",
+        "raw_rows": [
+          {
+            "word": "sigh",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "sigh",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "splash",
+        "canonical": "A2",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "tiếng nước bắn; vệt nước bắn",
+        "raw_rows": [
+          {
+            "word": "splash",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "splash",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "A2"
+          }
+        ]
+      },
+      {
+        "lemma": "yell",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "hét",
+        "raw_rows": [
+          {
+            "word": "yell",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "yell",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "nod",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "gật đầu",
+        "raw_rows": [
+          {
+            "word": "nod",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "nod",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "whisper",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "thì thầm, nói rất nhỏ",
+        "raw_rows": [
+          {
+            "word": "whisper",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "whisper",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "remark",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "lời nhận xét",
+        "raw_rows": [
+          {
+            "word": "remark",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "remark",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "thirst",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "cơn khát",
+        "raw_rows": [
+          {
+            "word": "thirst",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "thirst",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "tease",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "trêu chọc",
+        "raw_rows": [
+          {
+            "word": "tease",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "tease",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "blush",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "đỏ mặt",
+        "raw_rows": [
+          {
+            "word": "blush",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "blush",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "safeguard",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "bảo vệ",
+        "raw_rows": [
+          {
+            "word": "safeguard",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "safeguard",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "haunt",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "ám ảnh",
+        "raw_rows": [
+          {
+            "word": "haunt",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "haunt",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      },
+      {
+        "lemma": "riddle",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "n",
+        "compiled_meaning_vi": "câu đố",
+        "raw_rows": [
+          {
+            "word": "riddle",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B2"
+          },
+          {
+            "word": "riddle",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B1"
+          }
+        ]
+      },
+      {
+        "lemma": "sneeze",
+        "canonical": "B1",
+        "proposed_pos_floor": "B2",
+        "compiled_pos": "v",
+        "compiled_meaning_vi": "hắt hơi",
+        "raw_rows": [
+          {
+            "word": "sneeze",
+            "raw_pos": "noun",
+            "pos": "n",
+            "level": "B1"
+          },
+          {
+            "word": "sneeze",
+            "raw_pos": "verb",
+            "pos": "v",
+            "level": "B2"
+          }
+        ]
+      }
+    ]
+  },
+  "additional_source_audit": [
+    {
+      "name": "EFLLex",
+      "url": "https://cental.uclouvain.be/cefrlex/efllex/download/",
+      "license": "CC BY-NC-SA 4.0",
+      "decision": "Corpus frequency by CEFR level rather than a single attested level; noncommercial restriction; no canonical use."
+    },
+    {
+      "name": "English Vocabulary Profile",
+      "url": "https://englishprofile.org/?menu=evp-terms-of-use",
+      "license": "Personal noncommercial research/teaching or internal circulation only per terms",
+      "decision": "Sense-level resource; no bulk redistribution permission established; seek a license before adopting."
+    },
+    {
+      "name": "LexiCore-5000",
+      "url": "https://github.com/X-Trivle/LexiCore",
+      "license": "CC BY 4.0 with third-party terms retained",
+      "decision": "3898 CEFR-J v1.5 labels, 665 Octanove labels, 437 model labels; no independent new attested A2/B1/B2 source. Known POS and classifier quality issues."
+    },
+    {
+      "name": "Word Atlas",
+      "url": "https://github.com/designfuchen/word-atlas/blob/main/README.en.md",
+      "license": "CC BY 4.0 vocabulary assets",
+      "decision": "AI-generated content, no complete manual review; source-level CEFR attribution not established."
+    },
+    {
+      "name": "Openjam",
+      "url": "https://github.com/amirj4m/openjam",
+      "license": "MIT claimed",
+      "decision": "README describes cross-reference with multiple public lists, lacks sufficient row-level authority in inspected material; investigate pinned attribution before using."
+    },
+    {
+      "name": "CEFR-J v1.5 plus Octanove C1/C2",
+      "url": "https://github.com/openlanguageprofiles/olp-en-cefrj",
+      "license": "CEFR-J permits research/commercial use with citation",
+      "decision": "Same CEFR-J family and advanced supplement; cannot treat as an independent lower-level authority. Version 1.5 exact new rows not audited in this batch."
+    }
+  ],
+  "decision": "No new independently verified, redistribution-compatible exact A2/B1/B2 lexical labels found in this screen; no canonical membership changed."
+}

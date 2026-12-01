@@ -1,0 +1,143 @@
+[
+  {
+    "en": "E-MAIL\nFrom: Arun Pike, Estates Officer\nTo: Facilities contractors\nSubject: Tender for roof maintenance\n\nWe are inviting quotations for routine roof maintenance at three of our properties. The work will involve clearing gutters and examining roof coverings. Contractors should provide separate prices for each building, as we may award the work to more than one firm. A site visit is compulsory for the warehouse, where access is restricted by neighbouring buildings. Visits can be arranged through me up to 16 April. Quotations are due on 23 April.\n\nREPLY\nFrom: Grace Choi, Hartmere Roofing\nTo: Arun Pike\nSubject: RE: Tender for roof maintenance\n\nWe would like to quote for the warehouse and the administration building. We have carried out maintenance at the administration building previously, so we already know the access arrangements there. Our surveyor can visit the warehouse on the morning of 15 April. Could you confirm whether a temporary platform will be needed for the section facing the railway? This could affect the equipment we include in our price.",
+    "vi": "THƯ ĐIỆN TỬ\nTừ: Arun Pike, Cán bộ quản lý tài sản\nĐến: Nhà thầu cơ sở vật chất\nChủ đề: Đấu thầu bảo dưỡng mái\n\nChúng tôi mời báo giá bảo dưỡng mái định kỳ tại ba cơ sở. Công việc gồm làm sạch máng xối và kiểm tra lớp phủ mái. Nhà thầu cần báo giá riêng từng tòa vì có thể giao việc cho nhiều công ty. Bắt buộc khảo sát kho vì lối tiếp cận bị hạn chế bởi tòa nhà lân cận. Có thể hẹn khảo sát qua tôi đến 16 tháng Tư. Hạn báo giá ngày 23 tháng Tư.\n\nTRẢ LỜI\nTừ: Grace Choi, Hartmere Roofing\nĐến: Arun Pike\nChủ đề: RE: Đấu thầu bảo dưỡng mái\n\nChúng tôi muốn báo giá cho kho và tòa hành chính. Từng bảo dưỡng tòa hành chính nên đã biết cách tiếp cận. Nhân viên khảo sát có thể đến kho sáng 15 tháng Tư. Xin xác nhận có cần sàn tạm cho phần hướng về đường sắt không? Điều này có thể ảnh hưởng thiết bị tính vào giá.",
+    "items": [
+      {
+        "stem": [
+          "What is Mr. Pike requesting?",
+          "Ông Pike yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "Prices for building maintenance services",
+            "Giá dịch vụ bảo dưỡng tòa nhà"
+          ],
+          [
+            "Plans for new warehouse construction",
+            "Bản thiết kế xây kho mới"
+          ],
+          [
+            "Applications for an estates officer position",
+            "Hồ sơ ứng tuyển quản lý tài sản"
+          ],
+          [
+            "Recommendations for railway contractors",
+            "Đề xuất nhà thầu đường sắt"
+          ]
+        ],
+        "ex": "Ông yêu cầu báo giá bảo dưỡng mái.",
+        "tag": "detail",
+        "eng": "He requests quotations for roof maintenance."
+      },
+      {
+        "stem": [
+          "Why should contractors quote separately for each building?",
+          "Vì sao nhà thầu phải báo giá riêng từng tòa?"
+        ],
+        "opts": [
+          [
+            "Different firms may be selected for different buildings.",
+            "Có thể chọn công ty khác nhau cho từng tòa."
+          ],
+          [
+            "The properties have different owners.",
+            "Các cơ sở có chủ khác nhau."
+          ],
+          [
+            "Each building has a different submission deadline.",
+            "Mỗi tòa có hạn nộp riêng."
+          ],
+          [
+            "The quotations will be assessed on different dates.",
+            "Báo giá sẽ được xét vào các ngày khác nhau."
+          ]
+        ],
+        "ex": "Công việc có thể chia cho nhiều công ty.",
+        "tag": "detail",
+        "eng": "The work may be divided among firms."
+      },
+      {
+        "stem": [
+          "What is indicated about Hartmere Roofing?",
+          "Điều gì được nêu về Hartmere Roofing?"
+        ],
+        "opts": [
+          [
+            "It has worked at one of the properties before.",
+            "Đã làm việc tại một trong các cơ sở."
+          ],
+          [
+            "It intends to bid on all three properties.",
+            "Định đấu thầu cả ba cơ sở."
+          ],
+          [
+            "It has already inspected the warehouse roof.",
+            "Đã kiểm tra mái kho."
+          ],
+          [
+            "It specializes in railway maintenance.",
+            "Chuyên bảo dưỡng đường sắt."
+          ]
+        ],
+        "ex": "Công ty từng bảo dưỡng tòa hành chính.",
+        "tag": "detail",
+        "eng": "It previously maintained the administration building."
+      },
+      {
+        "stem": [
+          "What requirement would the proposed April 15 visit fulfill?",
+          "Chuyến khảo sát đề xuất 15 tháng Tư đáp ứng yêu cầu nào?"
+        ],
+        "opts": [
+          [
+            "A mandatory warehouse inspection before quoting",
+            "Khảo sát kho bắt buộc trước báo giá"
+          ],
+          [
+            "A meeting to submit the final quotation",
+            "Cuộc họp nộp báo giá cuối"
+          ],
+          [
+            "A review of previous administrative work",
+            "Xem xét công việc hành chính trước đây"
+          ],
+          [
+            "An inspection of all three roofs together",
+            "Kiểm tra cả ba mái cùng lúc"
+          ]
+        ],
+        "ex": "Khảo sát kho bắt buộc và ngày 15 trong thời hạn.",
+        "tag": "cross-text",
+        "eng": "The warehouse visit is compulsory and April 15 is within the visit window."
+      },
+      {
+        "stem": [
+          "Why does Ms. Choi ask about a platform?",
+          "Vì sao bà Choi hỏi về sàn tạm?"
+        ],
+        "opts": [
+          [
+            "It could influence the quoted cost.",
+            "Có thể ảnh hưởng giá báo."
+          ],
+          [
+            "It could change the deadline for visits.",
+            "Có thể đổi hạn khảo sát."
+          ],
+          [
+            "She wants to hire a surveyor for another project.",
+            "Bà muốn thuê khảo sát viên dự án khác."
+          ],
+          [
+            "She wishes to inspect the railway itself.",
+            "Bà muốn kiểm tra chính đường sắt."
+          ]
+        ],
+        "ex": "Sàn tạm có thể cần thiết bị tính vào báo giá.",
+        "tag": "inference",
+        "eng": "A platform may require equipment included in the quotation."
+      }
+    ]
+  }
+]

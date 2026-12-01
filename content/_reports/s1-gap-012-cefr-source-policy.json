@@ -1,0 +1,178 @@
+{
+  "status": "research_only_no_canonical_change",
+  "as_of": "2026-11-26",
+  "stored_headwords_sha256": "6fde540df5cd23feaa42552570f1719bb479b622f82de16c00b3d6637d5659e6",
+  "survey": {
+    "source": "https://doi.org/10.5281/zenodo.12501",
+    "license": "CC BY 4.0 (archived metadata)",
+    "raw_csv": "scripts/vocab/sources/s1-cefr-survey-12501/SurveyResults.csv",
+    "raw_sha256": "1105841fab231920de46c994d1b9df24ad4f25c80adff00e5ec4e05241e897b9",
+    "policy": "Exact case-sensitive lemma + POS, no CEFR-J membership, existing compiled rank-estimate, unique teacher votes, reject contradictory votes from same teacher. Apply every eligible row in simulation including adverse moves; word/POS evidence has no individual sense annotation. No relabeling.",
+    "sensitivity": [
+      {
+        "min_distinct_teachers": 3,
+        "min_agreement": 1,
+        "eligible": 49,
+        "changes": 32,
+        "deficits": {
+          "A2": 63,
+          "B1": 89,
+          "B2": 190
+        },
+        "total_deficit": 342,
+        "policy": "existing Gap010 proposed overlay, not applied"
+      },
+      {
+        "min_distinct_teachers": 4,
+        "min_agreement": 1,
+        "eligible": 0,
+        "changes": 0,
+        "deficits": {
+          "A2": 59,
+          "B1": 97,
+          "B2": 201
+        },
+        "total_deficit": 357,
+        "policy": "exploratory, not applied"
+      },
+      {
+        "min_distinct_teachers": 5,
+        "min_agreement": 1,
+        "eligible": 0,
+        "changes": 0,
+        "deficits": {
+          "A2": 59,
+          "B1": 97,
+          "B2": 201
+        },
+        "total_deficit": 357,
+        "policy": "exploratory, not applied"
+      },
+      {
+        "min_distinct_teachers": 5,
+        "min_agreement": 0.8,
+        "eligible": 0,
+        "changes": 0,
+        "deficits": {
+          "A2": 59,
+          "B1": 97,
+          "B2": 201
+        },
+        "total_deficit": 357,
+        "policy": "exploratory, not applied"
+      },
+      {
+        "min_distinct_teachers": 5,
+        "min_agreement": 0.75,
+        "eligible": 0,
+        "changes": 0,
+        "deficits": {
+          "A2": 59,
+          "B1": 97,
+          "B2": 201
+        },
+        "total_deficit": 357,
+        "policy": "exploratory, not applied"
+      },
+      {
+        "min_distinct_teachers": 4,
+        "min_agreement": 0.75,
+        "eligible": 0,
+        "changes": 0,
+        "deficits": {
+          "A2": 59,
+          "B1": 97,
+          "B2": 201
+        },
+        "total_deficit": 357,
+        "policy": "exploratory, not applied"
+      },
+      {
+        "min_distinct_teachers": 2,
+        "min_agreement": 1,
+        "eligible": 49,
+        "changes": 32,
+        "deficits": {
+          "A2": 63,
+          "B1": 89,
+          "B2": 190
+        },
+        "total_deficit": 342,
+        "policy": "exploratory, not applied"
+      }
+    ],
+    "unknowns": [
+      {
+        "lemma": "annualize",
+        "exact_raw_rows": 0
+      },
+      {
+        "lemma": "dissatisfy",
+        "exact_raw_rows": 0
+      },
+      {
+        "lemma": "housekeep",
+        "exact_raw_rows": 0
+      },
+      {
+        "lemma": "ma'am",
+        "exact_raw_rows": 0
+      },
+      {
+        "lemma": "repairperson",
+        "exact_raw_rows": 0
+      },
+      {
+        "lemma": "unauthorize",
+        "exact_raw_rows": 0
+      }
+    ]
+  },
+  "additional_public_sources": [
+    {
+      "url": "https://huggingface.co/datasets/w3nabil/english-cefr-wordlist",
+      "observed": "Dataset card describes CEFR-J v1.5 and Octanove C1/C2 merge; highest level wins, no independent A1-B2 ratings.",
+      "decision": "Not supplemental independent attestation."
+    },
+    {
+      "url": "https://github.com/amirj4m/openjam",
+      "observed": "README claims MIT, CEFR cross-referenced to multiple public lists, no per-entry CEFR source/method in README.",
+      "decision": "Do not adopt until exact source/level/POS provenance and source rights independently verified."
+    },
+    {
+      "url": "https://github.com/bonkey/words-cefr-dataset",
+      "observed": "README describes assignment from CEFR-J, stem/lemma/POS and frequency.",
+      "decision": "Computed estimates, not independent level attestation."
+    },
+    {
+      "url": "https://huggingface.co/datasets/cstr/grundwortschatz-voc-en",
+      "observed": "Dataset card describes CEFR-J v1.5 levels, school word lists and estimated grades.",
+      "decision": "School grade signals are not CEFR ratings; no new independent A1-B2 attestation established."
+    }
+  ],
+  "stored_counts": {
+    "A1": 1051,
+    "A2": 1241,
+    "B2": 2799,
+    "B1": 2203,
+    "C1": 3275,
+    "null": 6
+  },
+  "stored_deficits": {
+    "A2": 59,
+    "B1": 97,
+    "B2": 201
+  },
+  "exact_cefrj_counts": {
+    "A1": 1022,
+    "A2": 1200,
+    "B2": 2370,
+    "B1": 2080
+  },
+  "exact_cefrj_deficits": {
+    "A2": 100,
+    "B1": 220,
+    "B2": 630
+  },
+  "conclusion": "Keep stored canonical levels and memberships. Teacher survey provides a bounded proposed overlay only; stricter 4+ distinct teacher thresholds contribute no qualifying records under the existing eligibility policy. Two-vote sensitivity is not recommended as a replacement simply to reduce deficits. Separate official exact CEFR-J and survey classifications. No source-backed new canonical assignments."
+}

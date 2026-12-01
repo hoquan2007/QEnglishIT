@@ -1,0 +1,8 @@
+
+> qenglishit@0.1.0 content:qa
+> node --env-file-if-exists=.env.local scripts/qa/report.mjs --db
+
+content_sources count: network retry 1/3
+content_sources count: network retry 2/3
+content_sources count: network retry 3/3
+content_sources count: TypeError: fetch failed

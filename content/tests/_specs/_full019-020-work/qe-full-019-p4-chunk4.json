@@ -1,0 +1,89 @@
+[
+  {
+    "en": "N: Attention passengers travelling to Mosswick. Because of track repairs, the direct service departing at ten fifteen has been cancelled. Passengers can take the next train to Glenford and transfer there to a replacement bus. Tickets for the cancelled train will be accepted on both services. Please allow at least forty minutes longer for your journey. If you prefer to travel tomorrow, staff at the ticket office can change your booking without an additional fee.",
+    "vi": "N: Chú ý hành khách đi Mosswick. Do sửa đường ray, chuyến trực tiếp khởi hành lúc 10 giờ 15 bị hủy. Hành khách có thể đi chuyến tiếp theo đến Glenford rồi chuyển sang xe buýt thay thế. Vé chuyến bị hủy được chấp nhận trên cả hai phương tiện. Hãy dự trù thêm ít nhất 40 phút. Nếu muốn đi ngày mai, nhân viên quầy vé có thể đổi đặt chỗ miễn phí.",
+    "items": [
+      {
+        "stem": [
+          "What has caused a service cancellation?",
+          "Điều gì gây hủy chuyến?"
+        ],
+        "opts": [
+          [
+            "Repairs to railway tracks",
+            "Sửa đường ray"
+          ],
+          [
+            "A shortage of bus drivers",
+            "Thiếu tài xế xe buýt"
+          ],
+          [
+            "A problem at a ticket office",
+            "Vấn đề tại quầy vé"
+          ],
+          [
+            "Poor visibility at a station",
+            "Tầm nhìn kém tại ga"
+          ]
+        ],
+        "ex": "Sửa đường ray là lý do được nêu.",
+        "tag": "detail",
+        "eng": "Track repairs are the stated reason."
+      },
+      {
+        "stem": [
+          "Where should passengers change to a bus?",
+          "Hành khách nên chuyển sang xe buýt ở đâu?"
+        ],
+        "opts": [
+          [
+            "At Glenford",
+            "Tại Glenford"
+          ],
+          [
+            "At Mosswick",
+            "Tại Mosswick"
+          ],
+          [
+            "At the departure station",
+            "Tại ga khởi hành"
+          ],
+          [
+            "At the airport",
+            "Tại sân bay"
+          ]
+        ],
+        "ex": "Xe buýt thay thế khởi hành từ Glenford.",
+        "tag": "detail",
+        "eng": "The replacement bus departs from Glenford."
+      },
+      {
+        "stem": [
+          "What can ticket office staff do?",
+          "Nhân viên quầy vé có thể làm gì?"
+        ],
+        "opts": [
+          [
+            "Change a booking to the next day for free.",
+            "Đổi đặt chỗ sang ngày mai miễn phí."
+          ],
+          [
+            "Reserve a seat on a different railway company's train.",
+            "Đặt ghế trên tàu hãng khác."
+          ],
+          [
+            "Provide a meal voucher for delayed passengers.",
+            "Cấp phiếu ăn cho khách trễ."
+          ],
+          [
+            "Arrange a direct taxi to Mosswick.",
+            "Bố trí taxi trực tiếp đến Mosswick."
+          ]
+        ],
+        "ex": "Đổi đặt chỗ ngày mai không mất thêm phí.",
+        "tag": "detail",
+        "eng": "Tomorrow's booking change has no additional fee."
+      }
+    ]
+  }
+]

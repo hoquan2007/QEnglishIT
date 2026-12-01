@@ -1,0 +1,36 @@
+{
+  "slug": "qe-ielts-l-014",
+  "revision": "204e20a032cade71ccd5fd1037ffc207744626fc329e015f16748dcecfa1b6e0",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        5,
+        6,
+        10
+      ],
+      "severity": "minor",
+      "finding": "Accept numeric and spelled variants: 3 / three / 3:00 / 03:00 (p.m. printed); 12 / twelve (pound sign printed); email / e-mail."
+    },
+    {
+      "questions": [
+        8,
+        28,
+        29,
+        30
+      ],
+      "severity": "minor",
+      "finding": "Consider cloth / soft cloth, notebook / a notebook, torch / a torch, bibliography / draft bibliography. Full phrases preferred; shorter answers still identify the objects. Case-insensitive matching appropriate for form fields."
+    }
+  ],
+  "admin_sample": [
+    21,
+    31
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "en": "W: We need to reserve a room for our six-person interview panel on Thursday morning. All the rooms in this list are free.\nM: Choose the smallest room that seats everyone and has a video screen. One panel member may have to join remotely.\nW: All right. I’ll book it from nine to eleven.\nM: Please ask reception to check the internet connection beforehand.",
+    "vi": "Nữ: Ta cần đặt phòng cho hội đồng phỏng vấn sáu người sáng thứ Năm. Mọi phòng trong danh sách này đều trống.\nNam: Chọn phòng nhỏ nhất đủ chỗ và có màn hình video. Một thành viên có thể phải tham gia từ xa.\nNữ: Được. Tôi sẽ đặt từ chín đến mười một giờ.\nNam: Nhờ lễ tân kiểm tra kết nối mạng trước nhé.",
+    "items": [
+      {
+        "stem": [
+          "What is being arranged?",
+          "Việc gì đang được sắp xếp?"
+        ],
+        "opts": [
+          [
+            "A job interview session",
+            "Buổi phỏng vấn tuyển dụng"
+          ],
+          [
+            "A staff lunch",
+            "Bữa trưa nhân viên"
+          ],
+          [
+            "A product display",
+            "Trưng bày sản phẩm"
+          ],
+          [
+            "A computer repair visit",
+            "Buổi sửa máy tính"
+          ]
+        ],
+        "ex": "Hai người cần phòng cho hội đồng phỏng vấn.",
+        "tag": "detail",
+        "eng": "The speakers need a room for an interview panel."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which room should the woman choose?",
+          "Nhìn bảng. Người nữ nên chọn phòng nào?"
+        ],
+        "opts": [
+          [
+            "Maple",
+            "Maple"
+          ],
+          [
+            "Birch",
+            "Birch"
+          ],
+          [
+            "Oak",
+            "Oak"
+          ],
+          [
+            "Elm",
+            "Elm"
+          ]
+        ],
+        "ex": "Maple là phòng nhỏ nhất có ít nhất sáu chỗ và màn hình video.",
+        "tag": "graphic",
+        "eng": "Maple is the smallest room with at least six seats and a video screen."
+      },
+      {
+        "stem": [
+          "Look at the graphic. How much will the selected room cost for two hours?",
+          "Nhìn bảng. Phòng đã chọn có giá bao nhiêu cho hai giờ?"
+        ],
+        "opts": [
+          [
+            "$50",
+            "50 đô la"
+          ],
+          [
+            "$30",
+            "30 đô la"
+          ],
+          [
+            "$70",
+            "70 đô la"
+          ],
+          [
+            "$25",
+            "25 đô la"
+          ]
+        ],
+        "ex": "Maple giá 25 đô la mỗi giờ, tức 50 đô la cho hai giờ.",
+        "tag": "graphic",
+        "eng": "Maple costs $25 per hour, or $50 for two hours."
+      }
+    ],
+    "graphic": [
+      "| Room | Seats | Video screen | Per hour |\n|---|---|---|---|\n| Birch | 4 | Yes | $15 |\n| Maple | 6 | Yes | $25 |\n| Oak | 8 | No | $20 |\n| Elm | 12 | Yes | $35 |",
+      "| Phòng | Chỗ ngồi | Màn hình video | Mỗi giờ |\n|---|---|---|---|\n| Birch | 4 | Có | 15 đô la |\n| Maple | 6 | Có | 25 đô la |\n| Oak | 8 | Không | 20 đô la |\n| Elm | 12 | Có | 35 đô la |"
+    ]
+  }
+]

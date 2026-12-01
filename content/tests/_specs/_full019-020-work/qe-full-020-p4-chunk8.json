@@ -1,0 +1,89 @@
+[
+  {
+    "en": "N: Our shop is introducing a weekend tool-sharpening service for customers who maintain their own garden equipment. Tools left at the counter before ten on Saturday can usually be collected after three the same day. However, we cannot sharpen blades that are cracked or severely bent, so an employee will inspect each item before accepting it. Please bring a protective cover for any sharp edge. Prices depend on the length of the blade and will be confirmed before work begins. A list of accepted tool types is displayed beside the entrance.",
+    "vi": "N: Cửa hàng giới thiệu dịch vụ mài dụng cụ cuối tuần cho khách tự bảo dưỡng thiết bị làm vườn. Dụng cụ để tại quầy trước mười giờ thứ Bảy thường có thể nhận sau ba giờ cùng ngày. Tuy nhiên, không thể mài lưỡi nứt hoặc cong nghiêm trọng, nên nhân viên kiểm tra từng món trước khi nhận. Vui lòng mang vỏ bảo vệ cạnh sắc. Giá phụ thuộc độ dài lưỡi và được xác nhận trước khi làm. Danh sách loại dụng cụ được nhận trưng bày cạnh lối vào.",
+    "items": [
+      {
+        "stem": [
+          "What service is being introduced?",
+          "Dịch vụ nào được giới thiệu?"
+        ],
+        "opts": [
+          [
+            "Sharpening garden tools",
+            "Mài dụng cụ làm vườn"
+          ],
+          [
+            "Renting gardening machinery",
+            "Cho thuê máy làm vườn"
+          ],
+          [
+            "Delivering replacement blades",
+            "Giao lưỡi thay thế"
+          ],
+          [
+            "Teaching garden maintenance",
+            "Dạy bảo dưỡng vườn"
+          ]
+        ],
+        "ex": "Cửa hàng công bố dịch vụ mài dụng cụ cuối tuần.",
+        "tag": "detail",
+        "eng": "The shop announces a weekend tool-sharpening service."
+      },
+      {
+        "stem": [
+          "Why will employees inspect tools before accepting them?",
+          "Tại sao nhân viên kiểm tra dụng cụ trước khi nhận?"
+        ],
+        "opts": [
+          [
+            "Certain damaged blades cannot be sharpened.",
+            "Một số lưỡi hỏng không thể mài."
+          ],
+          [
+            "They must verify the original purchase date.",
+            "Họ phải xác minh ngày mua ban đầu."
+          ],
+          [
+            "They need to identify the manufacturer for warranty claims.",
+            "Họ cần xác định hãng để bảo hành."
+          ],
+          [
+            "Some tools must be cleaned by customers first.",
+            "Một số dụng cụ phải được khách vệ sinh trước."
+          ]
+        ],
+        "ex": "Lưỡi nứt hoặc cong nặng bị loại khỏi dịch vụ.",
+        "tag": "detail",
+        "eng": "Cracked or severely bent blades are excluded from the service."
+      },
+      {
+        "stem": [
+          "What determines the price?",
+          "Điều gì quyết định giá?"
+        ],
+        "opts": [
+          [
+            "The blade length",
+            "Độ dài lưỡi"
+          ],
+          [
+            "The age of the tool",
+            "Tuổi dụng cụ"
+          ],
+          [
+            "The collection time",
+            "Giờ nhận"
+          ],
+          [
+            "The type of protective cover",
+            "Loại vỏ bảo vệ"
+          ]
+        ],
+        "ex": "Giá phụ thuộc độ dài lưỡi.",
+        "tag": "detail",
+        "eng": "Prices depend on blade length."
+      }
+    ]
+  }
+]

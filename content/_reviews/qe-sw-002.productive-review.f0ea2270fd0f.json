@@ -1,0 +1,170 @@
+{
+  "slug": "qe-sw-002",
+  "revision": "f0ea2270fd0fa033d4301cf5b3538fdf88b06d50971fe1a2a85d5423ca7bc6ee",
+  "review_type": "independent_productive_review",
+  "verdict": "pass_with_minor_revisions",
+  "findings": [
+    "All 19 tasks answerable from blind text or image description, with fictional role-play assumptions for W6/W7.",
+    "Rubric fields are present in speaking_timing.tasks[].rubric and writing_timing.tasks[].rubric. Only field names inspected; rubric contents excluded and unused. Remove rubric fields from future independent blind packs.",
+    "No answer-key or sample-response fields observed in the inspected schema.",
+    "Speaking timing is consistent across task and timing records, including 45-second shared information preview and Q10 repeated. Writing shared picture allocation totals eight minutes; two ten-minute emails and 30-minute essay total 58 minutes of task time. Shared picture timing should remain pooled in full simulation.",
+    "S10: $18 + $12 = $30 before deposits. Speaker return 17:00, display stand return 16:30. No missing data.",
+    "W6 requires hypothetical catalogue dimensions and delivery assumptions; supply data or explicitly authorize plausible fictional details. W7 is open role-play; hypothetical offers and practical limits should be accepted. S5–7 should allow hypothetical responses for candidates without workplace experience.",
+    "Estimated CEFR levels are editorial estimates, not validated score mappings. Actual rendered photographs, audio, pronunciation performance, timing enforcement and UI presentation were not verified."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-002-s01",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Complete collection notice with a coherent exception and location change.",
+      "timing_check": "45 seconds allows the passage to be read at an intelligible pace.",
+      "independent_response_or_check": "Read verbatim; group the identification and confirmation requirements, and pause before the exception beginning with “unless.” Check pronunciation of identification, temporarily, inspected, specified and Marlow."
+    },
+    {
+      "slug": "qe-sw-002-s02",
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Coherent business introduction; more complex vocabulary and phrasing than S1.",
+      "timing_check": "45 seconds is feasible; longer noun phrases warrant careful pacing.",
+      "independent_response_or_check": "Read verbatim; use natural phrase boundaries around the three client priorities and the final proposal details. Check architectural, renovations, consultation, coordinator, preliminary and estimated."
+    },
+    {
+      "slug": "qe-sw-002-s03",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Description supplies distinct actions and useful foreground/background details; actual photograph unverified.",
+      "timing_check": "30 seconds allows approximately 45–60 words.",
+      "independent_response_or_check": "Two employees are inspecting patterned fabric on a long, illuminated table. One is leaning forward with a magnifying glass, while the other is holding a pen above a checklist. Several rolls of fabric are standing in a rack beside the table, and there are large windows in the background."
+    },
+    {
+      "slug": "qe-sw-002-s04",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear simultaneous actions, tools and surrounding setting; actual photograph unverified.",
+      "timing_check": "30 seconds appropriate for a concise description.",
+      "independent_response_or_check": "On a rooftop terrace, a gardener is kneeling beside a raised planter and trimming a shrub with hand shears. Another worker is pushing a cart carrying bags of soil along the path. Wooden planters line the railing, and several office buildings can be seen beyond the terrace."
+    },
+    {
+      "slug": "qe-sw-002-s05",
+      "level_estimate": "A2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Direct frequency question; candidates without workplace experience can answer hypothetically or explain they do not currently attend meetings.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I usually attend two meetings a week with my colleagues, one for planning and another to discuss our progress."
+    },
+    {
+      "slug": "qe-sw-002-s06",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear question about routine preparation; allows personal or hypothetical examples.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I read the agenda, review my notes and prepare any questions I need to ask during the meeting."
+    },
+    {
+      "slug": "qe-sw-002-s07",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "One practical change and reason requested; same survey context is consistent.",
+      "timing_check": "30 seconds sufficient.",
+      "independent_response_or_check": "I would send everyone a short agenda before each meeting. That way, participants could prepare useful information in advance. We would spend less time discussing issues that are unrelated to the main topic, and we could finish meetings earlier."
+    },
+    {
+      "slug": "qe-sw-002-s08",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Collection window explicitly distinguished from return deadline.",
+      "timing_check": "45-second shared preview and 15-second response appropriate.",
+      "independent_response_or_check": "You can collect the digital recorder on Saturday between ten in the morning and noon."
+    },
+    {
+      "slug": "qe-sw-002-s09",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Free adapter and advance-request condition explicitly stated.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "No, the adapter is free of charge, provided you request it in advance."
+    },
+    {
+      "slug": "qe-sw-002-s10",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both rental charges and deadlines stated; before-deposit wording removes arithmetic ambiguity. Schedule matches S8/S9.",
+      "timing_check": "30 seconds sufficient; repeated question and shared preview specified.",
+      "independent_response_or_check": "The portable speaker costs eighteen dollars and the folding display stand costs twelve dollars, so the total rental charge is thirty dollars before deposits. Please return the speaker by five p.m. and the display stand by four thirty p.m."
+    },
+    {
+      "slug": "qe-sw-002-s11",
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear policy question; candidates can support either view with workplace examples and discuss safeguards.",
+      "timing_check": "45-second planning and 60-second response appropriate.",
+      "independent_response_or_check": "I think frontline employees should be allowed to resolve small complaints without consulting a manager every time. First, it helps customers receive a faster response. For example, if a coffee shop gives someone the wrong drink, an employee should be able to replace it immediately. Second, this policy allows managers to focus on more serious problems and shows trust in employees. However, businesses need clear limits. Employees could be authorized to issue refunds up to a certain amount, while larger claims would still require approval. With proper training and clear guidelines, this approach can improve customer satisfaction without creating unnecessary financial risks for the business."
+    },
+    {
+      "slug": "qe-sw-002-w01",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Action and object directly support both words.",
+      "timing_check": "One minute feasible within shared allocation.",
+      "independent_response_or_check": "A technician is fastening a microphone to a tall stand."
+    },
+    {
+      "slug": "qe-sw-002-w02",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Simultaneous actions support while-clause.",
+      "timing_check": "Two minutes feasible within shared allocation.",
+      "independent_response_or_check": "One volunteer is using a screwdriver on a radio while the other sorts small screws into a container."
+    },
+    {
+      "slug": "qe-sw-002-w03",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Employee at foot of staircase supports beside; checklist explicitly visible.",
+      "timing_check": "One minute feasible within shared allocation.",
+      "independent_response_or_check": "An employee is examining a safety checklist beside a metal staircase."
+    },
+    {
+      "slug": "qe-sw-002-w04",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Measurement and drawer explicitly supported.",
+      "timing_check": "Two minutes feasible within shared allocation.",
+      "independent_response_or_check": "A salesperson is measuring the width of an open drawer with a tape measure."
+    },
+    {
+      "slug": "qe-sw-002-w05",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Rain and continued trolley movement support a natural concessive clause.",
+      "timing_check": "Two minutes feasible within shared allocation.",
+      "independent_response_or_check": "Although it is raining outside, a worker is pushing a covered trolley toward the loading bay."
+    },
+    {
+      "slug": "qe-sw-002-w06",
+      "level_estimate": "B1–B2",
+      "verdict": "revise_minor",
+      "prompt_and_stimulus": "Directions specify an alternative, dimensions and delivery effect, but no catalogue, dimensions, inventory or delivery information is provided. Explicitly permit fictional role-play facts or provide a mini catalogue and lead-time data.",
+      "timing_check": "Ten minutes appropriate.",
+      "independent_response_or_check": "Dear Hana,\nThank you for letting us know about the entrance. As an alternative, I suggest our compact folding table, which measures 120 by 60 centimetres. If you choose that model, we expect to keep the original delivery date, subject to a stock check when you approve the revised quotation. Could you confirm the clear width of the entrance with the door fully open? This will help us check whether the tables can be carried into the room safely. Once I have that measurement, I can send you an updated quotation.\nKind regards,\nSales Representative"
+    },
+    {
+      "slug": "qe-sw-002-w07",
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Support, limitation and two information requests are clear. No actual company resource policy is supplied, so hypothetical commitments should be accepted as part of the role.",
+      "timing_check": "Ten minutes appropriate.",
+      "independent_response_or_check": "Dear Leon,\nThank you for inviting us to support your repair workshop. We would be interested in providing two volunteer instructors to help visitors with basic repairs on November 21. However, our volunteers would be available only during the morning session. Before confirming, could you send us the event timetable and let us know what kinds of repairs you expect visitors to bring? We can then check our volunteers' availability and expertise and respond before your October 30 printing deadline.\nBest regards,\nPartnerships Coordinator"
+    },
+    {
+      "slug": "qe-sw-002-w08",
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear cost-versus-reliability comparison; allows reasoned qualification and concrete examples. 300 words framed as typical guidance.",
+      "timing_check": "Thirty minutes appropriate.",
+      "independent_response_or_check": "When selecting a supplier, I believe companies should generally give greater priority to reliable service than to the lowest price. Price is important, especially for small businesses with limited budgets, but an inexpensive supplier can create additional costs if its products arrive late or do not meet the required standard.\n\nFirst, reliability helps a company maintain its operations. Consider a bakery that orders flour from a wholesaler every week. If the wholesaler regularly delivers late, the bakery may be unable to produce enough bread to satisfy its customers. The owner might have to buy flour at a higher price from another business or cancel orders altogether. A supplier that charges slightly more but consistently delivers on time can therefore save the bakery money in the long run.\n\nSecond, reliable suppliers make it easier to plan and maintain good relationships with customers. A furniture company, for example, needs to know when materials will arrive so that it can give buyers accurate delivery dates. If its supplier communicates promptly about shortages and provides reasonable alternatives, the furniture company can adjust its production schedule and inform customers early. This kind of cooperation can prevent complaints and protect the company's reputation.\n\nHowever, reliability does not mean that businesses should ignore price. They should compare several suppliers, request references and consider the total cost of purchasing, including transport, defects and delays. For ordinary items that are widely available and easy to replace, choosing the lowest-priced supplier may be perfectly reasonable. For important materials that are difficult to obtain at short notice, paying extra for dependable service is often a better investment.\n\nIn conclusion, companies should consider the risks associated with each purchase and select suppliers that offer good overall value. A slightly higher price can be justified when dependable deliveries and effective communication prevent expensive disruptions. By evaluating service and cost together, businesses can control expenses while maintaining the quality and consistency that their customers expect.",
+      "response_word_count": 321
+    }
+  ]
+}

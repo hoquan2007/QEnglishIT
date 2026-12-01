@@ -1,0 +1,143 @@
+[
+  {
+    "en": "NOTICE — Employee travel expenses\nFrom 1 November, staff travelling to other branches must submit travel claims through the employee portal. Claims must include the date, destination, reason for the journey, and a receipt for each expense. Taxi fares are reimbursed only when public transport is unavailable or when equipment is too heavy to carry. Claims received by the 20th of the month will be paid at the end of that month.\n\nEMAIL\nTo: Finance Department\nFrom: Lewis Moore\nDate: 18 November\nI visited our Farnley branch yesterday to deliver two heavy demonstration units. I travelled there by taxi because I could not carry the units on the bus. I have uploaded the taxi receipt and completed the other fields in the portal. Could you confirm whether I need approval from my supervisor as well?",
+    "vi": "THÔNG BÁO — Chi phí đi lại của nhân viên\nTừ ngày 1/11, nhân viên đi đến các chi nhánh khác phải nộp yêu cầu hoàn chi phí qua cổng nhân viên. Yêu cầu phải gồm ngày, điểm đến, lý do chuyến đi và biên lai từng khoản. Phí taxi chỉ được hoàn khi không có phương tiện công cộng hoặc thiết bị quá nặng để mang. Yêu cầu nhận trước hoặc vào ngày 20 trong tháng sẽ được trả vào cuối tháng đó.\n\nEMAIL\nĐến: Phòng tài chính\nTừ: Lewis Moore\nNgày: 18/11\nHôm qua tôi đến chi nhánh Farnley để giao hai thiết bị trình diễn nặng. Tôi đi taxi vì không thể mang thiết bị lên xe buýt. Tôi đã tải biên lai taxi và điền các mục khác trên cổng. Xin xác nhận tôi có cần sự chấp thuận của giám sát nữa không?",
+    "items": [
+      {
+        "stem": [
+          "What change started on 1 November?",
+          "Thay đổi gì bắt đầu ngày 1/11?"
+        ],
+        "opts": [
+          [
+            "Travel claims must be submitted online.",
+            "Yêu cầu hoàn chi phí đi lại phải nộp trực tuyến."
+          ],
+          [
+            "Taxi fares have increased.",
+            "Giá taxi tăng."
+          ],
+          [
+            "Branch visits have been cancelled.",
+            "Các chuyến đến chi nhánh bị hủy."
+          ],
+          [
+            "All staff must use public transport.",
+            "Mọi nhân viên phải dùng phương tiện công cộng."
+          ]
+        ],
+        "ex": "Cổng nhân viên hiện bắt buộc khi yêu cầu hoàn phí.",
+        "tag": "detail",
+        "eng": "The employee portal is now required for claims."
+      },
+      {
+        "stem": [
+          "What must accompany each claimed expense?",
+          "Mỗi khoản yêu cầu hoàn phải kèm gì?"
+        ],
+        "opts": [
+          [
+            "A receipt",
+            "Biên lai"
+          ],
+          [
+            "A photograph of the destination",
+            "Ảnh điểm đến"
+          ],
+          [
+            "A copy of a timetable",
+            "Bản sao lịch trình"
+          ],
+          [
+            "A signed travel contract",
+            "Hợp đồng đi lại có chữ ký"
+          ]
+        ],
+        "ex": "Mỗi khoản chi phải có biên lai.",
+        "tag": "detail",
+        "eng": "Each expense must be supported by a receipt."
+      },
+      {
+        "stem": [
+          "Why is Mr. Moore’s taxi fare eligible under the stated rules?",
+          "Vì sao phí taxi của ông Moore đủ điều kiện theo quy định?"
+        ],
+        "opts": [
+          [
+            "He carried heavy equipment.",
+            "Ông mang thiết bị nặng."
+          ],
+          [
+            "No buses served Farnley.",
+            "Không có xe buýt đến Farnley."
+          ],
+          [
+            "His supervisor booked the taxi.",
+            "Giám sát đặt taxi."
+          ],
+          [
+            "He travelled outside business hours.",
+            "Ông đi ngoài giờ làm việc."
+          ]
+        ],
+        "ex": "Quy định cho hoàn phí taxi khi thiết bị quá nặng.",
+        "tag": "cross-text",
+        "eng": "The policy allows taxi fares when equipment is too heavy to carry."
+      },
+      {
+        "stem": [
+          "When should an accepted claim submitted on 18 November be paid?",
+          "Yêu cầu được chấp nhận nộp ngày 18/11 sẽ được trả khi nào?"
+        ],
+        "opts": [
+          [
+            "At the end of November",
+            "Cuối tháng 11"
+          ],
+          [
+            "On 20 November",
+            "Ngày 20/11"
+          ],
+          [
+            "At the end of December",
+            "Cuối tháng 12"
+          ],
+          [
+            "On 1 November",
+            "Ngày 1/11"
+          ]
+        ],
+        "ex": "Yêu cầu đến tài chính trước hạn ngày 20 của tháng.",
+        "tag": "cross-text",
+        "eng": "The claim reaches finance before the monthly twentieth-day cutoff."
+      },
+      {
+        "stem": [
+          "What information does Mr. Moore still need?",
+          "Ông Moore vẫn cần thông tin gì?"
+        ],
+        "opts": [
+          [
+            "Whether a supervisor must approve the claim",
+            "Liệu giám sát phải duyệt yêu cầu không"
+          ],
+          [
+            "Whether the branch is open",
+            "Liệu chi nhánh có mở không"
+          ],
+          [
+            "Whether a taxi receipt is needed",
+            "Liệu cần biên lai taxi không"
+          ],
+          [
+            "Whether he should visit Farnley again",
+            "Liệu ông nên đến Farnley lần nữa không"
+          ]
+        ],
+        "ex": "Ông hỏi về việc giám sát phê duyệt.",
+        "tag": "detail",
+        "eng": "He asks about supervisor approval."
+      }
+    ]
+  }
+]

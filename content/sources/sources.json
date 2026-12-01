@@ -161,7 +161,7 @@
     "url": "https://kaikki.org/dictionary/rawdata.html",
     "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
     "attribution": "Simple English Wiktionary contributors; extraction by Tatu Ylonen / Wiktextract and Kaikki.org.",
-    "notes": "Only lemma/POS/form/label metadata used; no copied definitions/examples. Per-word attribution: https://simple.wiktionary.org/wiki/<lemma> and its page history. Kaikki explicitly retains Wiktionary licenses; do not relabel as MIT or invent a version. Redistribution must retain applicable upstream share-alike terms.",
+    "notes": "Lemma, POS, form and label metadata are used; source-specific evidence archives also retain short sense glosses and accent-tagged IPA receipts for editorial verification. Learner definitions and examples are independently written. Per-word attribution: https://simple.wiktionary.org/wiki/<lemma> and its page history. Kaikki retains applicable upstream Wiktionary licenses; preserve share-alike terms and source attribution for redistributed extracts.",
     "verified_at": "2026-11-23T16:40:24Z",
     "license_evidence": [
       {
@@ -288,5 +288,38 @@
       }
     ],
     "revision": "912caf64b657478d1dff1138efdc078947d54bb1"
+  },
+  {
+    "key": "editorial-corroboration",
+    "title": "Editorial corroboration of pronunciation facts",
+    "url": null,
+    "license": "Source-specific terms; factual IPA notation only, no third-party open-license claim",
+    "attribution": "Individual dictionary sources are identified by URL in the IPA provenance and batch evidence receipts.",
+    "notes": "Editorial normalization and corroboration of individual pronunciation facts. No dictionary definitions, examples, or page text are licensed by this record. Retain the original IPA dataset provenance and its terms, and retain source-specific licenses and attribution for any licensed extracts."
+  },
+  {
+    "key": "wiktionary-en",
+    "title": "English Wiktionary (manually verified lexical evidence)",
+    "url": "https://en.wiktionary.org/",
+    "license": "CC BY-SA 4.0",
+    "attribution": "English Wiktionary contributors; individual entries and permanent revision links in the vocabulary batch evidence files, including scripts/vocab/core-032-evidence.json and scripts/vocab/core-056-rereview-overlay.json.",
+    "notes": "Manually inspected lexical metadata, sense excerpts and explicitly tagged accent IPA are recorded in source-specific evidence; learner definitions and examples are independently written. Retain CC BY-SA 4.0 for source-specific extracts with entry/revision attribution. Evidence note hashes identify local editorial notes unless explicitly identified as upstream page bytes.",
+    "verified_at": "2026-11-24",
+    "license_evidence": [
+      {
+        "url": "https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+        "sha256": "8133cd7caa7778c4c03e35e8aebbb928a59a6802eb9278a6186f72315dd02719",
+        "notice_path": "scripts/vocab/notices/wiktionary-en-core032.txt",
+        "method": "manual-web-inspection"
+      }
+    ]
+  },
+  {
+    "key": "llm-fallback",
+    "title": "Model-generated IPA fallback (pending human verification)",
+    "url": null,
+    "license": "Original (QEnglishIT); no third-party license",
+    "attribution": "QEnglishIT editorial pipeline",
+    "notes": "IPA transcriptions produced by a language model only where no dictionary source had the word. Not dictionary-sourced; should be verified against a dictionary before being treated as authoritative. Used only inside ipa_provenance."
   }
 ]

@@ -1,0 +1,72 @@
+{
+  "slug": "qe-listening-009",
+  "revision": "8956e1cc3f5abfebaafb8f01a2fe4fed8b18ab668c1adafd074a0d5dd7be2db2",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening009-p1-p2.txt",
+        "sha256": "9305ee6e5ffc07a9a864b9ec72bfa6df2c08efd72471a5471145c2f8aee1bff1"
+      },
+      {
+        "path": "content/tests/_specs/_listening009-p3.txt",
+        "sha256": "dfc5bb1f2c85a6c4f30b8d3f7da9710433fb3018e648677a3e32e036373b0661"
+      },
+      {
+        "path": "content/tests/_specs/_listening009-p4.txt",
+        "sha256": "c2a1ddf1b36879ec3c9582d7d03a1bfcada602a85c1ea967ff3c374b204bf252"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-US": 35,
+    "en-CA": 20,
+    "en-AU": 20,
+    "en-GB": 25
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-009.json",
+  "spec": "content/tests/_specs/qe-listening-009.json",
+  "blind_pack": "content/_reviews/qe-listening-009.blind.json",
+  "hashes": {
+    "content_sha256": "0a2f33512da238166b21aadf0a68d9e85cc17ee585d01f419b9da1aa51a575ed",
+    "blind_sha256": "5602687636830d9139bb84778cc8cb3d5e7ff05ea80a077619ec56205750c07d",
+    "spec_sha256": "d9be8bf7cdc27b265d5ce7808697c9a0570710b1cb13200fc5a5580ea06fd619"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 22355,
+    "other_transcripts_scanned": 3693,
+    "collisions": 0
+  },
+  "editorial_revision": {
+    "previous_revision": "572cfe8e82bc52478dc2053e58132ecddce383c6d358762da6f430c65393c9a8",
+    "archive": "content/_reviews/_archive/qe-listening-009/572cfe8e82bc/",
+    "scope": "Q71–73 transcript (EN/VI) and Q72 explanation; all questions and keys retained",
+    "review_status": "pending fresh independent review"
+  }
+}

@@ -1,0 +1,93 @@
+[
+  {
+    "en": "M: Good morning, repair team. A customer has asked us to return the pump with the faulty pressure switch by noon. The other two pumps can be returned tomorrow. We have one test bench available from eight thirty, and replacing the switch and testing the pump will take ninety minutes altogether. Only a technician qualified for electrical work can perform this repair. Please look at today's job and staff schedule and allocate the urgent work before starting the other jobs.",
+    "vi": "M: Chào buổi sáng, đội sửa chữa. Một khách hàng yêu cầu trả máy bơm có công tắc áp suất hỏng trước 12 giờ trưa. Hai máy bơm còn lại có thể trả ngày mai. Có một bàn thử từ 8 giờ 30, và việc thay công tắc và thử máy mất tổng cộng 90 phút. Chỉ kỹ thuật viên đủ chuyên môn điện mới được sửa. Hãy xem lịch việc và nhân sự hôm nay rồi phân công việc khẩn trước.",
+    "items": [
+      {
+        "stem": [
+          "What is the purpose of the announcement?",
+          "Mục đích thông báo là gì?"
+        ],
+        "opts": [
+          [
+            "To prioritize a repair",
+            "Ưu tiên một việc sửa chữa"
+          ],
+          [
+            "To announce new equipment",
+            "Thông báo thiết bị mới"
+          ],
+          [
+            "To explain a warranty change",
+            "Giải thích thay đổi bảo hành"
+          ],
+          [
+            "To schedule a staff training course",
+            "Lên lịch đào tạo nhân viên"
+          ]
+        ],
+        "ex": "Người nói muốn phân công sửa chữa khẩn trước.",
+        "tag": "purpose",
+        "eng": "The speaker wants the urgent repair allocated first."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which job must be completed first?",
+          "Xem bảng. Việc nào phải hoàn tất trước?"
+        ],
+        "opts": [
+          [
+            "Job 842",
+            "Việc 842"
+          ],
+          [
+            "Job 841",
+            "Việc 841"
+          ],
+          [
+            "Job 843",
+            "Việc 843"
+          ],
+          [
+            "Job 844",
+            "Việc 844"
+          ]
+        ],
+        "ex": "Việc 842 có công tắc áp suất hỏng.",
+        "tag": "graphic",
+        "eng": "Job 842 has the faulty pressure switch."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Who can complete the urgent job by noon?",
+          "Xem bảng. Ai có thể hoàn tất việc khẩn trước trưa?"
+        ],
+        "opts": [
+          [
+            "M. Shah",
+            "M. Shah"
+          ],
+          [
+            "A. Beck",
+            "A. Beck"
+          ],
+          [
+            "L. Price",
+            "L. Price"
+          ],
+          [
+            "T. Wells",
+            "T. Wells"
+          ]
+        ],
+        "ex": "Shah đủ chuyên môn và rảnh lúc 8:30; Price bắt đầu quá muộn.",
+        "tag": "graphic",
+        "eng": "Shah is qualified and available at 8:30; Price starts too late."
+      }
+    ],
+    "graphic": [
+      "| Job | Equipment | Fault |\n|---|---|---|\n|841|Pump|Loose handle|\n|842|Pump|Pressure switch|\n|843|Pump|No fault found|\n|844|Fan|Motor|\n\n| Technician | Electrical qualification | Available from |\n|---|---|---|\n|A. Beck|No|8:30|\n|M. Shah|Yes|8:30|\n|L. Price|Yes|11:00|\n|T. Wells|No|9:00|",
+      "| Việc | Thiết bị | Lỗi |\n|---|---|---|\n|841|Máy bơm|Tay cầm lỏng|\n|842|Máy bơm|Công tắc áp suất|\n|843|Máy bơm|Không phát hiện lỗi|\n|844|Quạt|Động cơ|\n\n| Kỹ thuật viên | Chuyên môn điện | Rảnh từ |\n|---|---|---|\n|A. Beck|Không|8:30|\n|M. Shah|Có|8:30|\n|L. Price|Có|11:00|\n|T. Wells|Không|9:00|"
+    ]
+  }
+]

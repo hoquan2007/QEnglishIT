@@ -23,11 +23,13 @@ export function listeningJobs(input) {
   if (!input || !input.slug) throw new Error('Expected a test object or listening lesson(s) with slug');
   safeName(input.slug);
   if (input.groups) return input.groups.flatMap((group, index) => {
-    if (group.section === 'reading' || Number(group.part) > 4) return [];
+    const toeic = !input.exam_type || input.exam_type.startsWith('toeic_');
+    if (group.section && group.section !== 'listening') return [];
+    if (toeic && Number(group.part) > 4) return [];
     const order = group.group_order ?? index + 1;
     if (!Number.isInteger(order) || order < 1) throw new Error('group_order must be positive integer');
-    const turns = transcriptTurns(group.transcript,Number(group.part));
-    if ([3, 4].includes(Number(group.part))) {
+    const turns = transcriptTurns(group.transcript, toeic ? Number(group.part) : undefined);
+    if (toeic && [3, 4].includes(Number(group.part))) {
       for (const question of group.questions || []) {
         if (!question.question_text) throw new Error('Part 3/4 question text required for audio');
         const text = [question.question_text, ...(question.options || []).map(o => `${o.key}. ${o.text}`)].join('\n');
@@ -41,6 +43,32 @@ export function listeningJobs(input) {
   if (!Array.isArray(input.segments) || !input.segments.length) throw new Error(`No segments in lesson ${input.slug}`);
   return [{ relative: `listening/${input.slug}.mp3`, turns: input.segments, difficulty: Number(input.difficulty ?? 3), speakers: input.speaker_voices || {},
     owner_table: 'listening_lessons', owner_key: { slug: input.slug }, url_field: 'audio_url' }];
+}
+
+export function synthesisPieces(turn) {
+  // Long monologues and question blocks can exceed the inference timeout.
+  // Keep option boundaries and prefer whole sentences before splitting at spaces.
+  if (turn.en.length <= 250) return [turn.en];
+  const lines = turn.question ? turn.en.split(/\r?\n/) : [turn.en];
+  const segmenter = new Intl.Segmenter('en', { granularity: 'sentence' });
+  const pieces = [];
+  for (const line of lines.filter(value => value.trim())) {
+    if (line.length <= 250) {
+      pieces.push(line);
+      continue;
+    }
+    for (const { segment } of segmenter.segment(line)) {
+      let rest = segment.trim();
+      while (rest.length > 250) {
+        const boundary = rest.slice(0, 251).search(/\s+\S*$/u);
+        if (boundary <= 0) throw new Error('Cannot split an overlong TTS token');
+        pieces.push(rest.slice(0, boundary));
+        rest = rest.slice(boundary).trimStart();
+      }
+      if (rest) pieces.push(rest);
+    }
+  }
+  return pieces;
 }
 
 async function main() {
@@ -76,12 +104,29 @@ async function main() {
       const raw = path.join(work, `raw-${index}.wav`), pcm = path.join(work, `turn-${index}.wav`), receipt = pcm + '.json';
       const turnSignature = hash(JSON.stringify({ cfg, voice, text: turn.en }));
       if (!cached(fs.existsSync(receipt) ? json(receipt) : null, turnSignature, pcm)) {
+        const parts = synthesisPieces(turn);
+        const clips = [];
+        const clipList = path.join(work, `turn-${index}-concat.txt`);
         try {
-          synthesize(cfg, voice, turn.en, raw);
-          run(cfg.ffmpeg, ['-y', '-v', 'error', '-i', raw, '-map', '0:a:0', '-vn', '-ac', '1', '-ar', '24000', '-c:a', 'pcm_s16le', pcm]);
+          for (const [partIndex, text] of parts.entries()) {
+            const clip = parts.length === 1 ? pcm : path.join(work, `turn-${index}-piece-${partIndex}.wav`);
+            clips.push(clip);
+            synthesize(cfg, voice, text, raw);
+            run(cfg.ffmpeg, ['-y', '-v', 'error', '-i', raw, '-map', '0:a:0', '-vn', '-ac', '1', '-ar', '24000', '-c:a', 'pcm_s16le', clip]);
+            probe(cfg, clip);
+          }
+          if (parts.length > 1) {
+            const quote = p => p.replaceAll('\\', '/').replaceAll("'", "'\\''");
+            fs.writeFileSync(clipList, clips.map(p => `file '${quote(p)}'`).join('\n') + '\n');
+            run(cfg.ffmpeg, ['-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', clipList, '-c:a', 'pcm_s16le', pcm]);
+          }
           probe(cfg, pcm);
-          save(receipt, { signature: turnSignature, sha256: hash(fs.readFileSync(pcm)) });
-        } finally { fs.rmSync(raw, { force: true }); }
+          save(receipt, { signature: turnSignature, sha256: hash(fs.readFileSync(pcm)), synthesis_pieces: parts.length });
+        } finally {
+          fs.rmSync(raw, { force: true });
+          fs.rmSync(clipList, { force: true });
+          for (const clip of clips) if (clip !== pcm) fs.rmSync(clip, { force: true });
+        }
       }
       pieces.push(pcm);
       const pause = turn.question ? (job.difficulty <= 2 ? 8 : 5) : 0.6;

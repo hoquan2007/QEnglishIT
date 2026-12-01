@@ -1,0 +1,6 @@
+{
+  "slug": "qe-full-045",
+  "date": "2026-11-30",
+  "round1": {"disagreements": [133, 146], "flagged": [28], "action": "Q28 distractor C replaced (word-association distractor); Q133 key changed to 'because' with 'as soon as' replacing 'before' and 'even though' removed; Q146 'provided that' replaced by 'rather than'. Spec files edited and test rebuilt."},
+  "round2": {"revision": "edfe1ec536f0655fe3a15a2c2f7085c0fd62ce54da5a07736ccd6a134acd38a7", "disagreements": [20, 21, 124], "verdict": "key_correct for all three (Q20 'Only if it's fixed to the ceiling', Q21 'I'll keep both versions in separate folders', Q124 'either of which'); round-1 solver answered all three as keyed. Treated as solver error; status left as fail for admin review.", "flagged": [146, 72], "note": "Q146 'even if' is the only grammatical/logical option but solver 2 considered the item unnatural; admin to review wording."}
+}

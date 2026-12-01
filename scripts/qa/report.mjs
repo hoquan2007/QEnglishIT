@@ -3,7 +3,8 @@ import { readdirSync, readFileSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { fetchAll, request } from '../db-ops.mjs';
-import { goalMatrix } from './goal-matrix.mjs';
+import { goalMatrix, headwordCoverage } from './goal-matrix.mjs';
+import { databaseSwSummary, isNativeSwTask, inventorySwDrafts, swSummary } from '../seed-sw.mjs';
 
 export const sections = ['sources','words','vocab','collections','tests','grammar','reading','listening','speaking','writing','blog','documents','courses','phrases','pronunciation','irregular'];
 export const root = join(import.meta.dirname, '../../content');
@@ -68,7 +69,7 @@ export function report(entries, { fingerprint, validation, mode = 'local files; 
   const ws = [...words.values()];
   console.log(`QA — ${mode}`);
   console.table(Object.entries(totals).map(([section,items]) => ({ section,items })));
-  console.log(JSON.stringify({ questions, uniqueWordPos: ws.length, uniqueLemmas: new Set(ws.map(w => w.lemma ?? w.word.toLowerCase())).size, missingSources, missingIpaUS: ws.filter(w => !w.ipa_us).length, missingIpaUK: ws.filter(w => !w.ipa_uk).length, missingAudioUS: ws.filter(w => !w.audio_us_url).length, missingAudioUK: ws.filter(w => !w.audio_uk_url).length, fewerThanTwoExamples: ws.filter(w => (w.examples?.length ?? 0) < 2).length, duplicateQuestions: fingerprint ? duplicates : 'NOT CHECKED' },null,2));
+  console.log(JSON.stringify({ questions, uniqueWordPos: ws.length, uniqueLemmas: new Set(ws.map(w => w.lemma ?? w.word.toLowerCase())).size, ...headwordCoverage(ws), missingSources, missingIpaUS: ws.filter(w => !w.ipa_us).length, missingIpaUK: ws.filter(w => !w.ipa_uk).length, missingAudioUS: ws.filter(w => !w.audio_us_url).length, missingAudioUK: ws.filter(w => !w.audio_uk_url).length, fewerThanTwoExamples: ws.filter(w => (w.examples?.length ?? 0) < 2).length, duplicateQuestions: fingerprint ? duplicates : 'NOT CHECKED' },null,2));
   console.log('Exam types:',JSON.stringify(exams));
   console.log('Answers (all question types):',JSON.stringify(answers));
   if (validation) console.log(`Validation: ${validation.errors.length} errors, ${validation.warnings.length} warnings`);
@@ -84,13 +85,34 @@ export async function databaseReport(sb,{ fetchAll,request,fingerprint }) {
     counts.push({ table,rows:count });
   }
   const words = await fetchAll(sb,'vocab_words','id,word,pos,lemma,ipa_us,ipa_uk,audio_us_url,audio_uk_url,examples,source_id');
-  const tests = await fetchAll(sb,'tests','id,exam_type,is_published,total_questions');
+  let tests, swSchemaAvailable = true;
+  try {
+    tests = await fetchAll(sb,'tests','id,slug,exam_type,is_published,total_questions,duration_minutes,sw_revision_id');
+  } catch (error) {
+    if (!['42703','PGRST204'].includes(error.cause?.code)) throw error;
+    swSchemaAvailable = false;
+    tests = await fetchAll(sb,'tests','id,slug,exam_type,is_published,total_questions,duration_minutes');
+  }
   const questions = await fetchAll(sb,'questions','id,test_id,number,part,question_type,question_text,options,correct_answer,fingerprint');
   const phrases = await fetchAll(sb,'phrases','id,kind');
   const pronunciation = await fetchAll(sb,'pronunciation_lessons','id,slug,symbol,kind,minimal_pairs,audio_url');
   const listening = await fetchAll(sb,'listening_lessons','id,kind,audio_url');
   const reading = await fetchAll(sb,'reading_passages','id,level');
   const grammarQuestions = await fetchAll(sb,'grammar_questions','topic_id,kind');
+  const standaloneSpeaking = await fetchAll(sb,'speaking_tasks','id,slug');
+  const standaloneWriting = await fetchAll(sb,'writing_tasks','id,slug');
+  const swParents = tests.filter(t => t.exam_type === 'toeic_sw');
+  const swParentIds = new Set(swParents.map(t=>t.id));
+  const sw = swSchemaAvailable
+    ? databaseSwSummary(tests,await fetchAll(sb,'sw_exam_revisions'),await fetchAll(sb,'sw_exam_reviews'),questions,
+        swParents.length ? await fetchAll(sb,'question_groups','id,test_id',q => q.in('test_id',swParents.map(t=>t.id))) : [],
+        await fetchAll(sb,'sw_exam_media_requirements'))
+    : {...databaseSwSummary(tests,[],[],questions,[]),schemaUnavailable:true};
+  const goalCounts = counts.map(row => ({ ...row, rows: row.table === 'tests' ? row.rows-swParents.length+sw.sets
+    : row.table === 'questions' ? row.rows-questions.filter(q=>swParentIds.has(q.test_id)).length
+    : row.table === 'speaking_tasks' ? standaloneSpeaking.filter(t=>!isNativeSwTask(t.slug)).length+sw.speaking
+    : row.table === 'writing_tasks' ? standaloneWriting.filter(t=>!isNativeSwTask(t.slug)).length+sw.writing
+    : row.rows }));
   const exams = {}, kinds = {}, answers = {}, hashes = new Set();
   let duplicateQuestions = 0;
   for (const t of tests) {
@@ -111,6 +133,7 @@ export async function databaseReport(sb,{ fetchAll,request,fingerprint }) {
     if (hashes.has(hash)) duplicateQuestions++;
     hashes.add(hash);
   }
+  if (swParents.length) exams.toeic_sw = { tests:sw.sets,published:sw.published,actualQuestions:exams.toeic_sw.actualQuestions,productiveTasks:sw.tasks };
   phrases.forEach(p => { kinds[p.kind] = (kinds[p.kind] ?? 0) + 1; });
   const partCounts = Object.fromEntries(Array.from({length:7},(_,index) => [
     index + 1,[...partTests.values()].filter(parts => parts.size === 1 && parts.has(index + 1)).length,
@@ -145,6 +168,7 @@ export async function databaseReport(sb,{ fetchAll,request,fingerprint }) {
   };
   const coverage = {
     distinctExplicitLemmas:new Set(words.filter(w => w.lemma).map(w => w.lemma)).size,
+    ...headwordCoverage(words),
     missingLemma:words.filter(w => !w.lemma).length,
     missingIpaUS:words.filter(w => !w.ipa_us).length,
     missingIpaUK:words.filter(w => !w.ipa_uk).length,
@@ -166,7 +190,9 @@ export async function databaseReport(sb,{ fetchAll,request,fingerprint }) {
   console.log('Phrase kinds:',JSON.stringify(kinds));
   console.log('MCQ answers:',JSON.stringify(answers));
   console.log('Grammar topics with >=10 exercises and >=10 quiz questions:',grammar.qualifiedTopics);
-  const goals = goalMatrix({ counts,coverage,exams,phrases:kinds,pronunciation:pronunciationStats,media,grammar });
+  console.log('Native TOEIC SW:',JSON.stringify(sw,null,2));
+  console.log('Plan counts exclude invalid SW parents and standalone SW copies; native tasks counted once.');
+  const goals = goalMatrix({ counts:goalCounts,coverage,exams,phrases:kinds,pronunciation:pronunciationStats,media,grammar });
   const readingLevels = Object.fromEntries(Object.entries({A2:100,B1:150,B2:150,C1:100})
     .map(([level,target]) => [level,{actual:reading.filter(p => p.level === level).length,target}]));
   const listeningKinds = Object.fromEntries(['bilingual','syllabus'].map(kind => [
@@ -180,10 +206,10 @@ export async function databaseReport(sb,{ fetchAll,request,fingerprint }) {
   console.log('Reading CEFR distribution:',JSON.stringify(readingLevels));
   console.log('Listening lesson types:',JSON.stringify(listeningKinds));
   console.log('Supplemental pronunciation:',JSON.stringify(pronunciationStats.extensionLessons));
-  console.log('Vocabulary row quality:');
+  console.log('Vocabulary quality (IPA/audio: headword rows; examples/provenance: all rows):');
   console.table(goals.wordQuality);
   console.log('Integrity:',JSON.stringify(goals.integrity));
-  return { counts,coverage,exams,partCounts,readingLevels,listeningKinds,phrases:kinds,answers,pronunciation:pronunciationStats,media,grammar,goals };
+  return { counts,goalCounts,sw,coverage,exams,partCounts,readingLevels,listeningKinds,phrases:kinds,answers,pronunciation:pronunciationStats,media,grammar,goals };
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
@@ -203,6 +229,12 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
       const { createClient } = await import('@supabase/supabase-js');
       const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SECRET_KEY,{ auth:{ persistSession:false,autoRefreshToken:false } });
       await databaseReport(sb,{ fetchAll,request,fingerprint });
-    } else report(entries,{ fingerprint });
+    } else {
+      report(entries,{ fingerprint });
+      if ((!only || /^qe-sw-\d{3}$/.test(only)) && (!selected.length || selected.includes('tests') || (selected.includes('speaking') && selected.includes('writing')))) {
+        const { drafts,incomplete } = inventorySwDrafts(root,only);
+        console.log('Native TOEIC SW local drafts:',JSON.stringify({...swSummary(drafts),incomplete},null,2));
+      }
+    }
   } catch (e) { console.error(e.message); process.exitCode = 1; }
 }

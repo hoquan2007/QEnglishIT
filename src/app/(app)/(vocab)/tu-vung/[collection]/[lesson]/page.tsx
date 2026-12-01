@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { supabasePublic } from "@/lib/supabase/public";
 import { VocabLesson } from "@/components/vocab/VocabLesson";
+import { NgslAttribution } from "@/components/vocab/NgslAttribution";
 import type { VocabWord } from "@/lib/types";
 import { FAMILIES } from "@/lib/vocab";
 
@@ -49,6 +50,7 @@ export default async function Page({ params }: { params: Promise<{ collection: s
       </h1>
       <p className="text-sm text-ui-muted">{d.words.length} từ vựng</p>
       <VocabLesson lessonId={d.les.id} words={d.words} nextHref={next ? `/tu-vung/${collection}/${next.slug}` : undefined} />
+      {d.col.family === "ngsl" && <NgslAttribution />}
     </>
   );
 }

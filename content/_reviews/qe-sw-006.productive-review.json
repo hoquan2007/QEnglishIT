@@ -1,0 +1,371 @@
+{
+  "slug": "qe-sw-006",
+  "revision": "18ae439a3f59fc452bc771f199cafedf8c190608795cc530bd03f2e9706be704",
+  "review_type": "independent_productive_blind_review",
+  "method": "Independent responses and expected rubric saved from the two blind packs before accessing source samples or prior review schema; then compared all 19 source tasks, manifest rubrics and SHA-256 revision of JSON.stringify([speaking, writing]).",
+  "media_caveats": [
+    "Seven picture stimuli per exam are descriptions only; rendered photos and their fidelity have not been verified.",
+    "Speaking drafts are text only; pronunciation, intonation, recordings, audio delivery of questions, timing enforcement and UI behavior were not tested."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-006-s01",
+      "task_type": "read_aloud",
+      "prep_seconds": 45,
+      "response_seconds": 45,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Feasible within 45 seconds; no recording.",
+      "timing_check": "45s preparation / 45s response; Text feasibility only.",
+      "independent_response_or_check": "Read the notice verbatim. Group the inspection schedule, identification and access conditions. Stress next week, eight, five, do not need and appointment; pronounce residential, technicians and accessible clearly.",
+      "findings": [
+        "Feasible within 45 seconds; no recording.",
+        "Source read-aloud sample is verbatim (61 words); no content defect.",
+        "Independent rubric: Pronunciation; intonation and stress (0–3).",
+        "Source rubric: 3 maximum; pronunciation, intonation and stress."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s02",
+      "task_type": "read_aloud",
+      "prep_seconds": 45,
+      "response_seconds": 45,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Feasible 45-second script; technical vocabulary appropriate for harder test.",
+      "timing_check": "45s preparation / 45s response; Text feasibility only.",
+      "independent_response_or_check": "Read the full passage with pauses at sentence boundaries and after scanned, assigned and checked. Stress searchable file name, secure online transfer, encrypted storage device and written estimate. Articulate digitization and legibility.",
+      "findings": [
+        "Feasible 45-second script; technical vocabulary appropriate for harder test.",
+        "Source read-aloud sample is verbatim (62 words); digitization, legibility and encrypted provide appropriate challenge.",
+        "Independent rubric: Pronunciation; intonation and stress (0–3).",
+        "Source rubric: 3 maximum; pronunciation, intonation and stress."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s03",
+      "task_type": "describe_picture",
+      "prep_seconds": 45,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Scene coherent; glazing details depend on rendered image.",
+      "timing_check": "45s preparation / 30s response; Text feasibility only.",
+      "independent_response_or_check": "In a pottery studio, a person in a gray apron is dipping a small bowl into a container. Another worker is placing bowls on a wire rack. Several cups are lined up on a wooden table nearby, and there is a large window behind the workers.",
+      "findings": [
+        "Scene coherent; glazing details depend on rendered image.",
+        "Source sample uses simple alternatives for technical terms and describes visible actions. Verify drying rack and glazing action in image.",
+        "Independent rubric: Pronunciation, intonation/stress, grammar, vocabulary, cohesion; accuracy/relevance to scene (0–3).",
+        "Source rubric: 3 maximum; intelligibility, grammar, vocabulary, cohesion, visual relevance.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s04",
+      "task_type": "describe_picture",
+      "prep_seconds": 45,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Scene coherent; tag visibility should be checked.",
+      "timing_check": "45s preparation / 30s response; Text feasibility only.",
+      "independent_response_or_check": "Two workers are standing beside a tree on a wide sidewalk. One is holding a measuring tape around the trunk, while the other is looking at a tablet. A small numbered tag is attached to the tree. A vehicle is parked behind the trees, and a pedestrian is walking past.",
+      "findings": [
+        "Scene coherent; tag visibility should be checked.",
+        "Source sample correctly describes tape, tablet, vehicle and pedestrian. Numbered tag should be legible enough to recognize as a tag; exact number need not be readable.",
+        "Independent rubric: Pronunciation, intonation/stress, grammar, vocabulary, cohesion; accuracy/relevance to scene (0–3).",
+        "Source rubric: 3 maximum; intelligibility, grammar, vocabulary, cohesion, visual relevance.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s05",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Direct timing/frequency answer.",
+      "timing_check": "3s post-question interval / 15s response; Text feasibility only.",
+      "independent_response_or_check": "I usually listen to podcasts during my commute or when I am cooking dinner. I rarely listen to them at work.",
+      "findings": [
+        "Direct timing/frequency answer.",
+        "Source gives a listening time and notes non-listeners are valid.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, relevance/completeness (0–3).",
+        "Source rubric: 3 maximum; relevance, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s06",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Direct selection criteria.",
+      "timing_check": "3s post-question interval / 15s response; Text feasibility only.",
+      "independent_response_or_check": "I read the episode descriptions and listen to a short preview. If the subject interests me and the speaker is clear, I subscribe.",
+      "findings": [
+        "Direct selection criteria.",
+        "Source gives selection criteria. Non-listeners may answer hypothetically; avoid penalizing a relevant non-listener response.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, relevance/completeness (0–3).",
+        "Source rubric: 3 maximum; relevance, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s07",
+      "task_type": "respond_questions",
+      "prep_seconds": 3,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear choice, reason and example; 30 seconds feasible.",
+      "timing_check": "3s post-question interval / 30s response; Text feasibility only.",
+      "independent_response_or_check": "I prefer interviews because I like hearing more than one perspective. For instance, when a podcast discusses a new technology, an interviewer can ask the expert to explain difficult ideas or give examples. That makes the conversation easier to follow and more interesting than a long lecture.",
+      "findings": [
+        "Clear choice, reason and example; 30 seconds feasible.",
+        "Source gives interview preference with reasons; a supported preference for monologue also valid.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, cohesion, relevance/completeness (0–3).",
+        "Source rubric: 3 maximum; relevance, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s08",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both times correct.",
+      "timing_check": "3s post-question interval / 15s response; 45s shared information reading before S8; S10 asked twice. Text feasibility only.",
+      "independent_response_or_check": "The first ferry leaves North Pier at eight ten in the morning and arrives at South Wharf at eight forty-five.",
+      "findings": [
+        "Both times correct.",
+        "Source agrees: North Pier 08:10, South Wharf 08:45.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, accurate and complete information (0–3).",
+        "Source rubric: 3 maximum; information accuracy, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s09",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 15,
+      "time_minutes": null,
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Correct false premise and fee.",
+      "timing_check": "3s post-question interval / 15s response; 45s shared information reading before S8; S10 asked twice. Text feasibility only.",
+      "independent_response_or_check": "No, you must reserve a bicycle space in advance because spaces are limited. There is no extra charge for bringing a bicycle.",
+      "findings": [
+        "Correct false premise and fee.",
+        "Source correctly states advance reservation required even though bicycles travel free.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, accurate and complete information (0–3).",
+        "Source rubric: 3 maximum; information accuracy, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s10",
+      "task_type": "respond_info",
+      "prep_seconds": 3,
+      "response_seconds": 30,
+      "time_minutes": null,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both departures and arrivals, correct direction.",
+      "timing_check": "3s post-question interval / 30s response; 45s shared information reading before S8; S10 asked twice. Text feasibility only.",
+      "independent_response_or_check": "You have two choices. The first ferry leaves South Wharf at three ten and reaches North Pier at three forty-five. The second leaves at four thirty and arrives at five oh five. Both arrive before five thirty.",
+      "findings": [
+        "Both departures and arrivals, correct direction.",
+        "Source agrees: South Wharf 15:10→North Pier 15:45 and 16:30→17:05. Both meet the arrival limit. No unstated boarding cutoff should be imposed.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, accurate and complete information (0–3).",
+        "Source rubric: 3 maximum; information accuracy, completeness, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-s11",
+      "task_type": "express_opinion",
+      "prep_seconds": 45,
+      "response_seconds": 60,
+      "time_minutes": null,
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear stance, practical examples and qualification; text draft.",
+      "timing_check": "45s preparation / 60s response; Text feasibility only.",
+      "independent_response_or_check": "I agree that electronic products should come with a short printed guide. A customer may need help setting up a device before it can connect to the internet. For example, someone installing a new router cannot necessarily open the manufacturer's online manual if the old connection has stopped working. Printed instructions can also make important safety information easier to find. A guide can include a few diagrams and basic steps without reproducing the entire manual. Customers who need more detailed troubleshooting can then visit the company's website. Printing a small guide would use some paper, but I think the convenience and safety benefits justify it. Companies could use recycled paper and keep the guide concise.",
+      "findings": [
+        "Clear stance, practical examples and qualification; text draft.",
+        "Source 102-word sample supports printed guides with setup and safety examples; a supported disagreement is equally valid.",
+        "Independent rubric: Intelligibility, grammar, vocabulary, coherence, supported opinion (0–5).",
+        "Source rubric: 5 maximum; position, support, organization, intelligibility, grammar, vocabulary.",
+        "Source practice rubric has suitable core criteria; explicitly carry forward pronunciation, intonation/stress and cohesion where applicable, rather than relying solely on intelligibility. No recorded audio evaluated."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w01",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 1,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; scene accurate.",
+      "timing_check": "8 minutes shared for W1–5; 1 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A worker is putting a parcel with a green label into a green bin.",
+      "findings": [
+        "Both keywords; scene accurate.",
+        "Sample includes label and into and matches visible sorting action.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w02",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Both keywords; scene accurate.",
+      "timing_check": "8 minutes shared for W1–5; 2 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A person in a white coat is adjusting a knob on a digital balance.",
+      "findings": [
+        "Both keywords; scene accurate.",
+        "Sample uses adjusting and balance correctly. Verify rendered digital balance has a visible adjustable knob; many modern balances have buttons.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w03",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 1,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; scene accurate.",
+      "timing_check": "8 minutes shared for W1–5; 1 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "Two workers are stacking black chairs along the wall.",
+      "findings": [
+        "Both keywords; scene accurate.",
+        "Sample uses stacking and along naturally; one complete sentence.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w04",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; scene accurate.",
+      "timing_check": "8 minutes shared for W1–5; 2 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "One worker is pointing at a bicycle lane sign while a colleague is writing on a clipboard.",
+      "findings": [
+        "Both keywords; scene accurate.",
+        "Sample includes pointing and while; both workers’ actions supported.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w05",
+      "task_type": "sentence_picture",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 2,
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords; scene accurate.",
+      "timing_check": "8 minutes shared for W1–5; 2 minute(s) individual practice allocation only.",
+      "independent_response_or_check": "A person is wrapping protective foam around a rectangular mirror.",
+      "findings": [
+        "Both keywords; scene accurate.",
+        "Sample uses wrapping and around; scene supports it.",
+        "Independent rubric: Grammar and relevance to image; both keywords (0–3).",
+        "Source rubric: 3 maximum; one complete sentence, both supplied terms, grammar, scene relevance."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w06",
+      "task_type": "respond_email",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 10,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Deadline, fee, four details and limited late changes.",
+      "timing_check": "10 minutes; matches official writing task allocation.",
+      "independent_response_or_check": "Dear Adrian,\nWe can accommodate a late update to your July listing. Please submit the event title, date, location and contact number by June 7 as usual. You may then send the final performer names by noon on June 10 for an additional fee of $15. Please note that only the performer names can be changed after June 7; the other listing details must be finalized by the regular deadline. Let me know if you would like to use this option.\nBest regards,\nEditorial Coordinator",
+      "findings": [
+        "Deadline, fee, four details and limited late changes.",
+        "Source matches independent response: initial title/date/location/contact number due June 7; only names may change until noon June 10 for $15.",
+        "Independent rubric: All requested points, organization, grammar/vocabulary, appropriate tone (0–4).",
+        "Source rubric: 4 maximum; fulfillment of requests, sentence quality, vocabulary, organization, register.",
+        "Extra internal notes make this a supported practice adaptation of the official written-request task; learner must see them, and they add reading load. Source tips should explicitly name sentence quality/variety and vocabulary, which manifest already includes."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w07",
+      "task_type": "respond_email",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 10,
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Both formats, accessibility, total cost and delivery, choice request.",
+      "timing_check": "10 minutes; matches official writing task allocation.",
+      "independent_response_or_check": "Dear Robin,\nBoth annual reports are available as tagged PDFs or accessible HTML files. Both formats have been checked for compatibility with screen-reading software. The two HTML reports are free, and we can send the links within one business day. The tagged PDFs cost $8 each, or $16 for both, and will be emailed within three business days after payment. Please let me know which format your team prefers, and I will arrange the order.\nBest regards,\nPublications Assistant",
+      "findings": [
+        "Both formats, accessibility, total cost and delivery, choice request.",
+        "Source matches independent response: both accessible formats, HTML free within one business day, PDF $8 each/$16 total within three business days after payment, requests choice.",
+        "Independent rubric: All requested points, organization, grammar/vocabulary, appropriate tone (0–4).",
+        "Source rubric: 4 maximum; fulfillment of requests, sentence quality, vocabulary, organization, register.",
+        "Extra internal notes make this a supported practice adaptation of the official written-request task; learner must see them, and they add reading load. Source tips should explicitly name sentence quality/variety and vocabulary, which manifest already includes."
+      ]
+    },
+    {
+      "slug": "qe-sw-006-w08",
+      "task_type": "opinion_essay",
+      "prep_seconds": null,
+      "response_seconds": null,
+      "time_minutes": 30,
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Independent essay >=300 words expected; clear stance, examples, counterargument.",
+      "timing_check": "30 minutes; matches official writing task allocation.",
+      "independent_response_or_check": "Employees who understand their own jobs well are essential to any successful company. Nevertheless, I believe that allowing employees to observe colleagues in other departments for short periods usually brings greater benefits than concentrating exclusively on their current responsibilities. A carefully planned job-shadowing program can improve communication and reveal opportunities to make work more efficient.\n\nOne major advantage is that employees gain a better understanding of the problems their colleagues face. For example, a salesperson who spends an afternoon with the shipping department might learn that changing an order shortly before dispatch creates extra work for warehouse employees. The salesperson could then agree on more realistic deadlines with customers. Likewise, a warehouse employee who observes customer service staff might discover why accurate tracking information is so important. These experiences would encourage departments to cooperate rather than blame each other when problems arise.\n\nAnother advantage is that job shadowing can help employees develop their careers. A person who has worked in accounting for several years might become interested in purchasing after observing how suppliers are selected. Even if that employee never changes departments, the experience could provide useful knowledge about how the company spends money. Managers could also discover employees with interests or abilities that they had not previously noticed. In the long term, this may make it easier to fill vacant positions internally and retain talented workers.\n\nOf course, job shadowing takes time away from regular duties. It would be unreasonable to ask employees to spend several weeks outside their departments during a particularly busy season. A company can avoid this problem by scheduling short observation sessions when workloads are manageable and setting clear learning objectives. Employees should still receive training related to their own jobs and have enough time to practice their specialist skills.\n\nIn conclusion, I support short cross-department observation because it helps employees understand the broader organization and creates opportunities for professional growth. Companies should design these programs around operational needs and encourage participants to share what they have learned with their teams.",
+      "findings": [
+        "Independent essay >=300 words expected; clear stance, examples, counterargument.",
+        "Source essay 339 words, clear stance, workplace examples and trade-off; independent essay 336 words. Either supported choice is valid.",
+        "Independent rubric: Supported position, examples, organization, grammar and vocabulary (0–5).",
+        "Source rubric: 5 maximum; position, development, organization, grammar, vocabulary."
+      ]
+    }
+  ],
+  "overall_findings": [
+    "All 19 prompts answerable from the supplied stimuli. All 19 source samples fulfill core task requirements; no blocking ambiguity or factual error found.",
+    "Speaking: 11 items / approximately 20 minutes, 45s shared reading before S8–10, 3s post-question interval for S5–10, S10 heard twice. Writing: 8 items / approximately 60 minutes; W1–5 share 8 minutes, W6/7 10 each, W8 30; allocations total 58 active writing minutes plus instructions. Both manifest and blind timing match official format.",
+    "Practice rubric maxima match the published task ranges; speaking S3–11 should explicitly retain cumulative pronunciation, intonation/stress and cohesion criteria where applicable. W6–7 internal notes are a deliberate supported adaptation, and are not part of the standard stimulus format. No official scaled score or publication approval.",
+    "Official format references: https://www.ets.org/toeic/about/speaking-writing.html ; https://www.iibc-global.org/english/toeic/test/sw/about/format.html (checked 2026-11-25)."
+  ]
+}

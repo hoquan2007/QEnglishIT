@@ -1,0 +1,62 @@
+{
+  "slug": "qe-full-035",
+  "revision": "cbe69d2130d42c14adcf83af846f168c798fbd73cfe94f20e5893192432cac12",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        4,
+        85,
+        119,
+        189
+      ],
+      "severity": "resolved",
+      "finding": "Q4 B: plant explicitly on the floor beside the bench. Q85 A: unreadable card triggers stopping picking and requesting a replacement. Q119 B: the revised unless distractor removes the competing reading. Q189 A: only the replacement part incurs an additional charge; follow-up is included in the original fee."
+    },
+    {
+      "questions": [
+        8,
+        12,
+        24,
+        28,
+        30,
+        31
+      ],
+      "severity": "resolved",
+      "finding": "Part 2 revised distractors are more topical while retaining unique best answers. Q24 B and Q30 C provide contextual information but do not directly answer the respective timing and access-card questions."
+    },
+    {
+      "questions": [
+        7,
+        11,
+        13,
+        17,
+        19
+      ],
+      "severity": "minor",
+      "finding": "Some Part 2 distractors remain easy to eliminate by topic or response type; no competing supported answer."
+    },
+    {
+      "severity": "limitation",
+      "finding": "Listening review used supplied transcripts, textual photo descriptions and graphic data; actual audio and rendered images were not assessed. No author keys consulted and no grading performed."
+    }
+  ],
+  "admin_sample": [
+    4,
+    12,
+    24,
+    75,
+    76,
+    138,
+    141,
+    145,
+    159,
+    163
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

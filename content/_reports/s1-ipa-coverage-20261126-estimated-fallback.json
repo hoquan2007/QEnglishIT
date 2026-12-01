@@ -1,0 +1,181 @@
+{
+  "scope": "S1 supplemental pronunciation coverage, 2026-11-26; no headword, compiled vocabulary, database or seed writes",
+  "headwords": 10560,
+  "headwords_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+  "manifest_sha256": "48b6c9c3a4fbdba8d31abfdd09c7ed31f918eb817a3efeb6e95e85160a3a09db",
+  "source_only_before": {
+    "us": 10467,
+    "uk": 10279,
+    "both": 10229
+  },
+  "source_only_after": {
+    "us": 10467,
+    "uk": 10304,
+    "both": 10254,
+    "missing_counts": {
+      "us": 93,
+      "uk": 256
+    }
+  },
+  "new_source_batches": [
+    {
+      "file": "wiktionary-en/s1-coverage-20261126-uk-enpr.json",
+      "sha256": "e3732618da719cd39bd453aa68343472824a0875a09c37646753640a2c51589b",
+      "rows": 14,
+      "source": "wiktionary-en",
+      "dialect": "uk"
+    },
+    {
+      "file": "wiktionary-en/s1-coverage-20261126-uk-sense-variants.json",
+      "sha256": "5470cfde69c3fb3dfd78b77ffb6428eb031ebbf6b81848a63c993b17048f273d",
+      "rows": 11,
+      "source": "wiktionary-en",
+      "dialect": "uk"
+    }
+  ],
+  "prior_s1_source_batches_preserved": {
+    "wiktionary-en/s1-coverage-20261126-us.json": "5eafe46819f279118c23e0917512827fd9dc1865f29e895d3529cbbd21e7e230",
+    "wiktionary-en/s1-coverage-20261126-uk.json": "0cb21ca53d4e00f96ec45ea14cbf75e367ac1a9e2bdba6be8840ab42e0df5088"
+  },
+  "estimated_fallback": {
+    "method": "LLM broad phonemic estimates, manually authored per dialect; no source attestation or human review. Common citation forms; compound stress can vary with syntax.",
+    "batches": [
+      {
+        "file": "llm-fallback/s1-coverage-20261126-us.json",
+        "sha256": "a8c1e478af4d02a8cd0441a076b8568f780e45a4a18570f5765461b7fbc3f397",
+        "rows": 83,
+        "source": "llm-ipa-fallback",
+        "dialect": "us",
+        "status": "estimated"
+      },
+      {
+        "file": "llm-fallback/s1-coverage-20261126-uk.json",
+        "sha256": "d28941ab365a1fa94633f13ca4c85f1b98464bf4ed1a6c87a5d6623039cc580b",
+        "rows": 173,
+        "source": "llm-ipa-fallback",
+        "dialect": "uk",
+        "status": "estimated"
+      }
+    ],
+    "counts": {
+      "us": 83,
+      "uk": 173
+    },
+    "missing": {
+      "us": [
+        "ordinate",
+        "glocal",
+        "habitant",
+        "wornout",
+        "cyberaddict",
+        "cyberpet",
+        "cyberschool",
+        "housekeep",
+        "netsurfer",
+        "unauthorize"
+      ],
+      "uk": [
+        "house",
+        "re",
+        "lead",
+        "reading",
+        "increase",
+        "pre",
+        "impact",
+        "address",
+        "update",
+        "et",
+        "affect",
+        "multi",
+        "aged",
+        "discount",
+        "sec",
+        "invite",
+        "estimate",
+        "bass",
+        "upgrade",
+        "blessed",
+        "legitimate",
+        "sue",
+        "implement",
+        "thou",
+        "rebel",
+        "elaborate",
+        "intimate",
+        "insult",
+        "aggregate",
+        "refund",
+        "overhead",
+        "relay",
+        "exploit",
+        "inland",
+        "outright",
+        "replay",
+        "raven",
+        "invalid",
+        "initiate",
+        "digest",
+        "confederate",
+        "underestimate",
+        "addict",
+        "defect",
+        "downhill",
+        "crooked",
+        "gill",
+        "alloy",
+        "repost",
+        "woah",
+        "windy",
+        "misuse",
+        "nana",
+        "recreate",
+        "tao",
+        "rethink",
+        "recap",
+        "inverse",
+        "coop",
+        "rampage",
+        "dino",
+        "reprint",
+        "imprint",
+        "intrigue",
+        "incense",
+        "uplift",
+        "prefix",
+        "incline",
+        "compress",
+        "stingy",
+        "predicate",
+        "confound",
+        "overcharge",
+        "indent",
+        "habitant",
+        "wornout",
+        "outdate",
+        "cyberaddict",
+        "cyberpet",
+        "cyberschool",
+        "housekeep",
+        "netsurfer",
+        "unauthorize"
+      ]
+    },
+    "both": 10475,
+    "complete": false
+  },
+  "combined_counts": {
+    "us": 10550,
+    "uk": 10477
+  },
+  "combined_dual_coverage_percent": 99.1951,
+  "remaining_uncertainty": "Exact unresolved lemma lists are in estimated_fallback.missing. They include heteronyms requiring sense-specific choices, dialect evidence gaps, unusual spellings and compounds; absence of a selected form does not establish that no valid pronunciation exists. Estimated IPA is unreviewed, lacks external dialect attestation and can vary by sense or compound stress. Source-backed entries retain exact attested variants and still require editorial sense selection.",
+  "validation": {
+    "source_batch_hashes_verified": 54,
+    "new_pinned_wiktionary_rows_verified_against_cached_revision": 25,
+    "pipeline_tests": "11/11 passed",
+    "default_compile_check": "passed byte-for-byte",
+    "opt_in_compile_check": "passed byte-for-byte",
+    "targeted_strict_content_validation": "passed for words-it-core-001.json"
+  },
+  "compiler_policy": "Source-only default; --allow-estimated-ipa explicitly opts into separately checksum-verified estimates only when source-backed pronunciation is absent."
+}

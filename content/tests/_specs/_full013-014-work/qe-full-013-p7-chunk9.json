@@ -1,0 +1,143 @@
+[
+  {
+    "en": "VENUE INFORMATION — Elmbridge Arts Centre\nStudio A: 20 seats, $40 per hour, no projector.\nStudio B: 35 seats, $55 per hour, projector included.\nMain Hall: 80 seats, $90 per hour, projector included.\nAll rooms may be booked for a minimum of two hours. A deposit of $30 is required to confirm any booking.\n\nEMAIL\nTo: Elmbridge Arts Centre\nFrom: June Park, North Street Bookshop\nWe are planning a book discussion for approximately thirty customers on 8 April. The author will show photographs during the talk, so a projector is essential. We need the room from 6 to 8 P.M. and would like the least expensive suitable option.\n\nBOOKING CONFIRMATION\nDate: 8 April\nRoom: Studio B\nTime: 6–8 P.M.\nDeposit received: $30\nPlease arrive fifteen minutes before the booking to collect the room key from reception. The remaining fee is payable on the day.",
+    "vi": "THÔNG TIN ĐỊA ĐIỂM — Trung tâm nghệ thuật Elmbridge\nStudio A: 20 chỗ, 40 đô la/giờ, không có máy chiếu.\nStudio B: 35 chỗ, 55 đô la/giờ, gồm máy chiếu.\nHội trường chính: 80 chỗ, 90 đô la/giờ, gồm máy chiếu.\nMọi phòng đặt tối thiểu hai giờ. Cần đặt cọc 30 đô la để xác nhận.\n\nEMAIL\nĐến: Trung tâm nghệ thuật Elmbridge\nTừ: June Park, Nhà sách North Street\nChúng tôi dự định tổ chức thảo luận sách cho khoảng ba mươi khách ngày 8/4. Tác giả sẽ chiếu ảnh trong buổi nói chuyện nên máy chiếu là thiết yếu. Cần phòng từ 18 đến 20 giờ và muốn lựa chọn phù hợp rẻ nhất.\n\nXÁC NHẬN ĐẶT PHÒNG\nNgày: 8/4\nPhòng: Studio B\nGiờ: 18–20 giờ\nĐã nhận cọc: 30 đô la\nVui lòng đến trước giờ đặt mười lăm phút để nhận chìa khóa tại lễ tân. Phần phí còn lại trả trong ngày.",
+    "items": [
+      {
+        "stem": [
+          "What is the minimum rental period?",
+          "Thời gian thuê tối thiểu là bao lâu?"
+        ],
+        "opts": [
+          [
+            "Two hours",
+            "Hai giờ"
+          ],
+          [
+            "One hour",
+            "Một giờ"
+          ],
+          [
+            "Three hours",
+            "Ba giờ"
+          ],
+          [
+            "Four hours",
+            "Bốn giờ"
+          ]
+        ],
+        "ex": "Địa điểm yêu cầu đặt tối thiểu hai giờ.",
+        "tag": "detail",
+        "eng": "The venue requires bookings of at least two hours."
+      },
+      {
+        "stem": [
+          "Why is Studio A unsuitable for the event?",
+          "Vì sao Studio A không phù hợp sự kiện?"
+        ],
+        "opts": [
+          [
+            "It has too few seats and no projector.",
+            "Nó có quá ít chỗ và không có máy chiếu."
+          ],
+          [
+            "It is too expensive for the organiser.",
+            "Nó quá đắt với người tổ chức."
+          ],
+          [
+            "It is only open during the day.",
+            "Nó chỉ mở ban ngày."
+          ],
+          [
+            "It is reserved for art exhibitions.",
+            "Nó dành riêng cho triển lãm nghệ thuật."
+          ]
+        ],
+        "ex": "Studio A có hai mươi chỗ và thiếu máy chiếu cần thiết.",
+        "tag": "cross-text",
+        "eng": "Studio A seats twenty and lacks the required projector."
+      },
+      {
+        "stem": [
+          "What is the remaining fee payable on the day?",
+          "Phí còn lại phải trả trong ngày là bao nhiêu?"
+        ],
+        "opts": [
+          [
+            "$80",
+            "80 đô la"
+          ],
+          [
+            "$55",
+            "55 đô la"
+          ],
+          [
+            "$110",
+            "110 đô la"
+          ],
+          [
+            "$30",
+            "30 đô la"
+          ]
+        ],
+        "ex": "Hai giờ giá 55 đô la là 110 đô la, trừ cọc 30 đô la còn 80 đô la.",
+        "tag": "cross-text",
+        "eng": "Two hours at $55 cost $110, minus the $30 deposit leaves $80."
+      },
+      {
+        "stem": [
+          "When should Ms. Park arrive to collect the key?",
+          "Bà Park nên đến khi nào để nhận chìa khóa?"
+        ],
+        "opts": [
+          [
+            "5:45 P.M.",
+            "17 giờ 45"
+          ],
+          [
+            "6:15 P.M.",
+            "18 giờ 15"
+          ],
+          [
+            "5:30 P.M.",
+            "17 giờ 30"
+          ],
+          [
+            "8:00 P.M.",
+            "20 giờ"
+          ]
+        ],
+        "ex": "Mười lăm phút trước 18 giờ là 17 giờ 45.",
+        "tag": "detail",
+        "eng": "Fifteen minutes before 6 P.M. is 5:45 P.M."
+      },
+      {
+        "stem": [
+          "Who will show photographs at the event?",
+          "Ai sẽ chiếu ảnh tại sự kiện?"
+        ],
+        "opts": [
+          [
+            "The author",
+            "Tác giả"
+          ],
+          [
+            "The receptionist",
+            "Lễ tân"
+          ],
+          [
+            "The venue manager",
+            "Quản lý địa điểm"
+          ],
+          [
+            "A photographer from the bookshop",
+            "Nhiếp ảnh gia của nhà sách"
+          ]
+        ],
+        "ex": "Email nói tác giả sẽ chiếu ảnh.",
+        "tag": "detail",
+        "eng": "The email says the author will show photographs."
+      }
+    ]
+  }
+]

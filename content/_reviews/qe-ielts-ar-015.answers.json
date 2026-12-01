@@ -1,0 +1,76 @@
+{
+  "slug": "qe-ielts-ar-015",
+  "revision": "8e8793153b60684bb65c7adfad4ad27dec5695335e1d3d644d59d43f4398d43d",
+  "blind_sha256": "3ac85cafbbd0e818574af4e303f968f03a06dabab1379c075d645f38baf86344",
+  "answers": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "NG",
+    "6": "T",
+    "7": "F",
+    "8": "spring",
+    "9": "measuring guide",
+    "10": "materials",
+    "11": "instruction card",
+    "12": "one month",
+    "13": "technicians",
+    "14": "D",
+    "15": "C",
+    "16": "F",
+    "17": "A",
+    "18": "E",
+    "19": "removable tape",
+    "20": "reference measurement",
+    "21": "predictable expressions",
+    "22": "diary",
+    "23": "B",
+    "24": "D",
+    "25": "A",
+    "26": "C",
+    "27": "B",
+    "28": "E",
+    "29": "C",
+    "30": "F",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "C",
+    "38": "A",
+    "39": "D",
+    "40": "B"
+  },
+  "notes": [
+    {
+      "questions": [
+        12
+      ],
+      "severity": "minor",
+      "finding": "Revised instructions explicitly permit numbers in words or figures; both one month and 1 month are valid."
+    },
+    {
+      "questions": [
+        9,
+        11,
+        19,
+        22
+      ],
+      "severity": "minor",
+      "finding": "Possible passage-based shorter variants: guide, card, tape; diary / a diary / short diary. Verify rubric coverage separately."
+    },
+    {
+      "questions": [
+        5
+      ],
+      "severity": "minor",
+      "finding": "NOT GIVEN: customers may leave and return, but no proportion staying is stated."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Text-only review; no author key, grading or rubric inspection."
+}

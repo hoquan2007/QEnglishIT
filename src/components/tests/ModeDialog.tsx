@@ -19,7 +19,8 @@ export function ModeDialog({
   onClose: () => void;
 }) {
   const router = useRouter();
-  const [mode, setMode] = useState(initialMode);
+  const placement = test.exam_type === "cefr_placement";
+  const [mode, setMode] = useState(placement ? "exam" : initialMode);
   const [parts, setParts] = useState<number[]>(fixedParts ?? []);
   const [customTime, setCustomTime] = useState(false);
   const [minutes, setMinutes] = useState(0);
@@ -51,13 +52,13 @@ export function ModeDialog({
           <button onClick={onClose} className="rounded-lg p-1 hover:bg-ui-subtle" aria-label="Đóng"><X className="h-5 w-5" /></button>
         </div>
 
-        <div className="mt-5 grid grid-cols-2 rounded-xl bg-ui-subtle p-1">
+        {!placement && <div className="mt-5 grid grid-cols-2 rounded-xl bg-ui-subtle p-1">
           {([["exam", "Luyện thi", GraduationCap], ["practice", "Luyện tập", Dumbbell]] as const).map(([m, label, Icon]) => (
             <button key={m} onClick={() => setMode(m)} className={cn("flex items-center justify-center gap-2 rounded-lg py-2 text-sm font-semibold", mode === m ? "bg-ui-surface shadow" : "text-ui-muted")}>
               <Icon className="h-4 w-4" />{label}
             </button>
           ))}
-        </div>
+        </div>}
         <p className="mt-2 text-xs text-ui-muted">
           {mode === "exam" ? "Mô phỏng đề thi thật, đáp án ẩn cho đến khi nộp bài." : "Kiểm tra đáp án và xem giải thích ngay sau mỗi câu."}
         </p>

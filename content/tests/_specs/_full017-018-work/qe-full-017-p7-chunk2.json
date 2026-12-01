@@ -1,0 +1,62 @@
+[
+  {
+    "en": "From: Keira Holt\nTo: Customer Support, Marwick Office Supplies\nSubject: Order 5148\nHello,\nI received the desktop filing trays this morning. The order is complete, and all the trays are in good condition. However, I need a receipt showing our company registration number for the accounts department. I have attached our registration certificate. Could you issue a corrected receipt by e-mail? There is no need to send a paper copy.\nThank you,\nKeira",
+    "vi": "Từ: Keira Holt\nĐến: Hỗ trợ khách hàng, Marwick Office Supplies\nChủ đề: Đơn 5148\nXin chào,\nTôi nhận khay hồ sơ để bàn sáng nay. Đơn đầy đủ và mọi khay đều trong tình trạng tốt. Tuy nhiên, tôi cần biên nhận ghi số đăng ký công ty cho phòng kế toán. Tôi đính kèm giấy chứng nhận đăng ký. Quý vị có thể cấp biên nhận đã sửa qua email không? Không cần gửi bản giấy.\nCảm ơn,\nKeira",
+    "items": [
+      {
+        "stem": [
+          "What does Ms. Holt request?",
+          "Cô Holt yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "An updated receipt",
+            "Biên nhận được cập nhật"
+          ],
+          [
+            "A replacement filing tray",
+            "Khay hồ sơ thay thế"
+          ],
+          [
+            "A copy of the order form",
+            "Bản sao mẫu đặt hàng"
+          ],
+          [
+            "An additional delivery",
+            "Giao hàng bổ sung"
+          ]
+        ],
+        "ex": "Cô yêu cầu biên nhận ghi số đăng ký công ty.",
+        "tag": "detail",
+        "eng": "She requests a receipt including the company registration number."
+      },
+      {
+        "stem": [
+          "What is attached to the message?",
+          "Tài liệu nào được đính kèm?"
+        ],
+        "opts": [
+          [
+            "A company registration certificate",
+            "Giấy chứng nhận đăng ký công ty"
+          ],
+          [
+            "A photograph of damaged goods",
+            "Ảnh hàng hỏng"
+          ],
+          [
+            "A list of missing items",
+            "Danh sách hàng thiếu"
+          ],
+          [
+            "A bank transfer confirmation",
+            "Xác nhận chuyển khoản"
+          ]
+        ],
+        "ex": "Giấy chứng nhận đăng ký được nêu rõ là tệp đính kèm.",
+        "tag": "detail",
+        "eng": "The registration certificate is explicitly mentioned as an attachment."
+      }
+    ]
+  }
+]

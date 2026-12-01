@@ -1,0 +1,139 @@
+
+> qenglishit@0.1.0 content:qa
+> node --env-file-if-exists=.env.local scripts/qa/report.mjs --db
+
+QA — GLOBAL DATABASE (live reads; media URL presence only, not audio existence/duration)
+┌─────────┬─────────────────────────┬───────┐
+│ (index) │ table                   │ rows  │
+├─────────┼─────────────────────────┼───────┤
+│ 0       │ 'content_sources'       │ 144   │
+│ 1       │ 'tests'                 │ 327   │
+│ 2       │ 'question_groups'       │ 9474  │
+│ 3       │ 'questions'             │ 22965 │
+│ 4       │ 'grammar_topics'        │ 120   │
+│ 5       │ 'grammar_questions'     │ 2400  │
+│ 6       │ 'vocab_words'           │ 12230 │
+│ 7       │ 'vocab_collections'     │ 22    │
+│ 8       │ 'vocab_lessons'         │ 445   │
+│ 9       │ 'vocab_lesson_words'    │ 16630 │
+│ 10      │ 'reading_passages'      │ 552   │
+│ 11      │ 'listening_lessons'     │ 547   │
+│ 12      │ 'speaking_tasks'        │ 239   │
+│ 13      │ 'writing_tasks'         │ 150   │
+│ 14      │ 'courses'               │ 12    │
+│ 15      │ 'course_lessons'        │ 124   │
+│ 16      │ 'blog_posts'            │ 100   │
+│ 17      │ 'documents'             │ 61    │
+│ 18      │ 'phrases'               │ 3200  │
+│ 19      │ 'pronunciation_lessons' │ 115   │
+│ 20      │ 'irregular_verbs'       │ 200   │
+└─────────┴─────────────────────────┴───────┘
+Coverage: {
+  "distinctExplicitLemmas": 12209,
+  "headwordRows": 10635,
+  "excludedNonHeadwordRows": 1595,
+  "distinctHeadwordLemmas": 10614,
+  "missingHeadwordIpaUS": 0,
+  "missingHeadwordIpaUK": 0,
+  "missingHeadwordAudioUS": 3313,
+  "missingHeadwordAudioUK": 3313,
+  "missingLemma": 0,
+  "missingIpaUS": 1424,
+  "missingIpaUK": 1595,
+  "missingAudioUS": 4908,
+  "missingAudioUK": 4908,
+  "fewerThanTwoExamples": 0,
+  "missingWordSources": 0,
+  "missingStoredFingerprints": 0,
+  "duplicateComputedFingerprints": 0,
+  "staleStoredFingerprints": 0
+}
+Exam types: {"toeic_full":{"tests":42,"published":2,"actualQuestions":8400},"toeic_part":{"tests":90,"published":83,"actualQuestions":2670},"ielts_academic_reading":{"tests":15,"published":0,"actualQuestions":600},"cefr_placement":{"tests":5,"published":0,"actualQuestions":300},"vocab_test":{"tests":30,"published":30,"actualQuestions":1500},"toeic_reading":{"tests":15,"published":0,"actualQuestions":1500},"thpt":{"tests":25,"published":11,"actualQuestions":1250},"grammar_test":{"tests":44,"published":44,"actualQuestions":1760},"ielts_listening":{"tests":14,"published":0,"actualQuestions":560},"vstep":{"tests":11,"published":0,"actualQuestions":825},"toeic_listening":{"tests":15,"published":0,"actualQuestions":1500},"toeic_mini":{"tests":21,"published":1,"actualQuestions":2100}}
+Phrase kinds: {"phrasal_verb":800,"collocation":1500,"idiom":500,"expression":400}
+MCQ answers: {"C":5663,"D":4934,"B":5668,"A":5655}
+Grammar topics with >=10 exercises and >=10 quiz questions: 120
+Native TOEIC SW: {
+  "sets": 0,
+  "speaking": 0,
+  "writing": 0,
+  "tasks": 0,
+  "objectiveQuestions": 0,
+  "independent": {
+    "pending": 0,
+    "fail": 0,
+    "pass": 0,
+    "pass_with_notes": 0
+  },
+  "adminPending": 0,
+  "revisions": [],
+  "adminApproved": 0,
+  "published": 0,
+  "draft": 0,
+  "mediaReady": 0,
+  "media": [],
+  "invalid": [],
+  "historicalRevisions": 0,
+  "schemaUnavailable": true
+}
+Plan counts exclude invalid SW parents and standalone SW copies; native tasks counted once.
+Plan thresholds (verified DB counts; media only URL coverage, not file validity):
+┌─────────┬───────────────────────────────┬────────┬────────┬─────────┬────────┐
+│ (index) │ metric                        │ actual │ target │ missing │ passed │
+├─────────┼───────────────────────────────┼────────┼────────┼─────────┼────────┤
+│ 0       │ 'tests'                       │ 327    │ 300    │ 0       │ true   │
+│ 1       │ 'questions'                   │ 22965  │ 25000  │ 2035    │ false  │
+│ 2       │ 'distinct_lemmas'             │ 10614  │ 10000  │ 0       │ true   │
+│ 3       │ 'grammar_topics'              │ 120    │ 120    │ 0       │ true   │
+│ 4       │ 'grammar_topics_qualified'    │ 120    │ 120    │ 0       │ true   │
+│ 5       │ 'grammar_questions'           │ 2400   │ 2400   │ 0       │ true   │
+│ 6       │ 'reading_passages'            │ 552    │ 500    │ 0       │ true   │
+│ 7       │ 'listening_lessons'           │ 547    │ 400    │ 0       │ true   │
+│ 8       │ 'speaking_tasks'              │ 239    │ 200    │ 0       │ true   │
+│ 9       │ 'writing_tasks'               │ 150    │ 150    │ 0       │ true   │
+│ 10      │ 'blog_posts'                  │ 100    │ 100    │ 0       │ true   │
+│ 11      │ 'documents'                   │ 61     │ 60     │ 0       │ true   │
+│ 12      │ 'courses'                     │ 12     │ 12     │ 0       │ true   │
+│ 13      │ 'distinct_ipa_sounds'         │ 44     │ 44     │ 0       │ true   │
+│ 14      │ 'irregular_verbs'             │ 200    │ 200    │ 0       │ true   │
+│ 15      │ 'distinct_minimal_pairs'      │ 625    │ 300    │ 0       │ true   │
+│ 16      │ 'pronunciation_audio_lessons' │ 44     │ 44     │ 0       │ true   │
+│ 17      │ 'listening_audio_lessons'     │ 547    │ 400    │ 0       │ true   │
+│ 18      │ 'phrasal_verb'                │ 800    │ 800    │ 0       │ true   │
+│ 19      │ 'idiom'                       │ 500    │ 500    │ 0       │ true   │
+│ 20      │ 'collocation'                 │ 1500   │ 1500   │ 0       │ true   │
+│ 21      │ 'expression'                  │ 400    │ 400    │ 0       │ true   │
+└─────────┴───────────────────────────────┴────────┴────────┴─────────┴────────┘
+Exam distribution (317 total including two legacy full tests):
+┌─────────┬──────────────────────────┬────────┬────────┬─────────┬────────┐
+│ (index) │ metric                   │ actual │ target │ missing │ passed │
+├─────────┼──────────────────────────┼────────┼────────┼─────────┼────────┤
+│ 0       │ 'toeic_full'             │ 42     │ 62     │ 20      │ false  │
+│ 1       │ 'toeic_mini'             │ 21     │ 30     │ 9       │ false  │
+│ 2       │ 'toeic_listening'        │ 15     │ 15     │ 0       │ true   │
+│ 3       │ 'toeic_reading'          │ 15     │ 15     │ 0       │ true   │
+│ 4       │ 'toeic_part'             │ 90     │ 70     │ 0       │ true   │
+│ 5       │ 'toeic_sw'               │ 0      │ 10     │ 10      │ false  │
+│ 6       │ 'thpt'                   │ 25     │ 25     │ 0       │ true   │
+│ 7       │ 'vstep'                  │ 11     │ 15     │ 4       │ false  │
+│ 8       │ 'ielts_academic_reading' │ 15     │ 15     │ 0       │ true   │
+│ 9       │ 'ielts_listening'        │ 14     │ 15     │ 1       │ false  │
+│ 10      │ 'cefr_placement'         │ 5      │ 5      │ 0       │ true   │
+│ 11      │ 'grammar_test'           │ 44     │ 20     │ 0       │ true   │
+│ 12      │ 'vocab_test'             │ 30     │ 20     │ 0       │ true   │
+└─────────┴──────────────────────────┴────────┴────────┴─────────┴────────┘
+TOEIC single-part tests (target 10 each): {"1":10,"2":10,"3":10,"4":10,"5":20,"6":10,"7":20}
+Reading CEFR distribution: {"A2":{"actual":111,"target":100},"B1":{"actual":167,"target":150},"B2":{"actual":164,"target":150},"C1":{"actual":110,"target":100}}
+Listening lesson types: {"bilingual":{"actual":240,"withAudio":240},"syllabus":{"actual":307,"withAudio":307}}
+Supplemental pronunciation: {"stress":10,"intonation":6,"linking":6,"endings":4}
+Vocabulary quality (IPA/audio: headword rows; examples/provenance: all rows):
+┌─────────┬───────────────────────────────┬────────┬────────┬─────────┬────────┐
+│ (index) │ metric                        │ actual │ target │ missing │ passed │
+├─────────┼───────────────────────────────┼────────┼────────┼─────────┼────────┤
+│ 0       │ 'ipa_us coverage'             │ 10635  │ 10635  │ 0       │ true   │
+│ 1       │ 'ipa_uk coverage'             │ 10635  │ 10635  │ 0       │ true   │
+│ 2       │ 'audio_us_url coverage'       │ 7322   │ 10635  │ 3313    │ false  │
+│ 3       │ 'audio_uk_url coverage (90%)' │ 7322   │ 9572   │ 2250    │ false  │
+│ 4       │ '>=2 bilingual examples'      │ 12230  │ 12230  │ 0       │ true   │
+│ 5       │ 'word source provenance'      │ 12230  │ 12230  │ 0       │ true   │
+└─────────┴───────────────────────────────┴────────┴────────┴─────────┴────────┘
+Integrity: {"duplicateFingerprints":0,"missingFingerprints":0,"staleFingerprints":0}

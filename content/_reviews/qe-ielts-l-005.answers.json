@@ -1,0 +1,195 @@
+{
+  "slug": "qe-ielts-l-005",
+  "revision": "93156496465e5fd4ae29bfb7a520dfc6578ed93fb3fab63eb85ffe5456a308f5",
+  "blind_sha256": "1d6f52b1ceb3192f5c736db2e3f8aa78f415190fb6d1c760b9836955ccc1ba21",
+  "review_method": "Independent re-solve of all 40 items using only the revised blind pack. No source exam or author key consulted.",
+  "verdict": "PASS",
+  "counts": {
+    "total": 40,
+    "parts": [
+      10,
+      10,
+      10,
+      10
+    ]
+  },
+  "answers": {
+    "1": "Trevick",
+    "2": "26",
+    "3": "bakery",
+    "4": "6:45",
+    "5": "86",
+    "6": "notebook",
+    "7": "6",
+    "8": "lock",
+    "9": "20",
+    "10": "email address",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "E",
+    "17": "C",
+    "18": "F",
+    "19": "A",
+    "20": "D",
+    "21": "A",
+    "22": "C",
+    "23": "B",
+    "24": "A",
+    "25": "C",
+    "26": "clipboard",
+    "27": "reference code",
+    "28": "acoustic calibrator",
+    "29": "descriptive labels",
+    "30": "scatter plot",
+    "31": "infrared radiation",
+    "32": "surface temperature",
+    "33": "morning",
+    "34": "direct sunlight",
+    "35": "viewing angle",
+    "36": "smoke pencils",
+    "37": "moisture meter",
+    "38": "colour scale",
+    "39": "energy consumption",
+    "40": "trial"
+  },
+  "evidence": {
+    "1": "The surname is spelled T-R-E-V-I-C-K.",
+    "2": "The first block on the nineteenth is full; the second starts on the twenty-sixth.",
+    "3": "The annex entrance is beside a bakery.",
+    "4": "Arrival for the first class is quarter to seven, before the advertised 7 p.m. start.",
+    "5": "The current fee is eighty-six pounds.",
+    "6": "The only item to bring is a notebook.",
+    "7": "Class size is capped at six despite eight workstands.",
+    "8": "The rack is unsupervised; bring a lock.",
+    "9": "A twenty-pound deposit secures the place.",
+    "10": "Joining instructions require an email address.",
+    "11": "Stage lighting still needs testing.",
+    "12": "Visitors previously crowded into the same small rooms.",
+    "13": "The new balcony handrail has not arrived.",
+    "14": "Visitors may touch the garments displayed on separate stands.",
+    "15": "Interested visitors are asked to talk to a volunteer coordinator.",
+    "16": "Poster design has moved to the foyer.",
+    "17": "Sound effects demonstration is in the old ticket office.",
+    "18": "Costume mending takes place in the dressing room.",
+    "19": "Archive photographs will be shown in the rehearsal studio.",
+    "20": "The carpenter will use the loading bay.",
+    "21": "The tutor recommends investigating perceptions rather than causation.",
+    "22": "The two rooms have the same layout and furniture.",
+    "23": "The students agree to use the time average.",
+    "24": "They will visit both rooms in each time slot and alternate the order.",
+    "25": "Invite every fifth eligible departing person, counting only those who stayed at least twenty minutes.",
+    "26": "The manager requests a clipboard.",
+    "27": "An anonymous reference code is recorded on both forms.",
+    "28": "The device produces a known sound level.",
+    "29": "The tutor requests descriptive labels at both ends.",
+    "30": "A scatter plot will show measured averages and student ratings.",
+    "31": "The thermal imaging instrument detects infrared radiation.",
+    "32": "The radiation is converted into an estimate of surface temperature.",
+    "33": "The project arranged access early in the morning.",
+    "34": "Direct sunlight is identified immediately before the statement that a facade exposed to the sun retains heat.",
+    "35": "Changing the viewing angle helps detect reflections.",
+    "36": "Smoke pencils reveal the movement of air near joints.",
+    "37": "The team takes moisture-meter measurements and consults maintenance records.",
+    "38": "Changing the colour scale can exaggerate temperature differences.",
+    "39": "Compare energy consumption for space heating over longer periods.",
+    "40": "The team recommends a trial in a less sensitive location first."
+  },
+  "accepted_variants": {
+    "2": [
+      "26th",
+      "twenty-sixth"
+    ],
+    "4": [
+      "6.45",
+      "06:45",
+      "06.45",
+      "6 45"
+    ],
+    "5": [
+      "eighty-six"
+    ],
+    "7": [
+      "six"
+    ],
+    "9": [
+      "twenty"
+    ],
+    "26": [
+      "a clipboard"
+    ],
+    "28": [
+      "calibrator"
+    ],
+    "29": [
+      "labels"
+    ],
+    "30": [
+      "scatterplot"
+    ],
+    "34": [
+      "sunlight",
+      "sun",
+      "the sun"
+    ],
+    "35": [
+      "angle"
+    ],
+    "38": [
+      "color scale",
+      "scale"
+    ]
+  },
+  "material_ambiguities": [],
+  "prior_findings": [
+    {
+      "question": 4,
+      "status": "variant_required",
+      "finding": "Numeric time formats remain defensible; the stem already supplies p.m. 'Quarter to seven' exceeds the two-word limit. Actual grading variants cannot be inspected blind."
+    },
+    {
+      "question": 25,
+      "status": "resolved",
+      "finding": "The revised transcript explicitly counts only eligible departing people who have stayed at least twenty minutes, matching option C."
+    },
+    {
+      "question": 27,
+      "status": "resolved_by_stem",
+      "finding": "The stem supplies anonymous; reference code fits the two-word rule."
+    },
+    {
+      "question": 34,
+      "status": "variant_required",
+      "finding": "Both direct sunlight and the sun remain in the transcript and fit the blank and word limit; sunlight and sun are defensible as well. Acceptance must be checked against the unseen rubric before grading."
+    },
+    {
+      "question": 36,
+      "status": "resolved",
+      "finding": "Revised transcript states plume deflection towards or away from the gap."
+    },
+    {
+      "question": 39,
+      "status": "resolved",
+      "finding": "Revised transcript explicitly narrows energy consumption to space heating. The two-word answer remains energy consumption."
+    }
+  ],
+  "notes": [
+    {
+      "scope": "Answer variants",
+      "severity": "minor",
+      "finding": "Variants are independent recommendations, not confirmed author-key entries. Preserve word limits and normal spelling/case normalization; ensure Q34 accepts all four defensible forms."
+    },
+    {
+      "scope": "Difficulty",
+      "severity": "quality",
+      "finding": "Several Part 4 completions are near-verbatim retrieval. The corrections and alternatives across Parts 1–3 are plausible and no competing MCQ or matching answer was found."
+    },
+    {
+      "scope": "Limitations",
+      "severity": "limitation",
+      "finding": "PASS concerns transcript-based answerability only. Author-key agreement and variant coverage, actual recording quality, pronunciation, delivery timing, and originality against external sources have not been verified."
+    }
+  ]
+}

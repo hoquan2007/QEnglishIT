@@ -1,0 +1,176 @@
+[
+  {
+    "en": "M: I need to collect a repaired camera, but I’ve lost the collection slip.\nW: Do you remember your repair number?\nM: No, but the technician sent me a text this morning saying it was ready.\nW: That will do. Could you show me the message and a photo ID?",
+    "vi": "Nam: Tôi cần lấy máy ảnh đã sửa, nhưng tôi mất phiếu nhận.\nNữ: Anh nhớ mã sửa chữa không?\nNam: Không, nhưng kỹ thuật viên nhắn sáng nay rằng máy đã sẵn sàng.\nNữ: Thế là được. Anh cho tôi xem tin nhắn và giấy tờ có ảnh nhé?",
+    "items": [
+      {
+        "stem": [
+          "Why is the man at the shop?",
+          "Vì sao người nam đến cửa hàng?"
+        ],
+        "opts": [
+          [
+            "To pick up a camera",
+            "Để lấy máy ảnh"
+          ],
+          [
+            "To buy a battery",
+            "Để mua pin"
+          ],
+          [
+            "To return a lens",
+            "Để trả ống kính"
+          ],
+          [
+            "To request a repair estimate",
+            "Để xin báo giá sửa chữa"
+          ]
+        ],
+        "ex": "Anh đến lấy máy đã sửa.",
+        "tag": "detail",
+        "eng": "He wants to collect his repaired camera."
+      },
+      {
+        "stem": [
+          "What has the man lost?",
+          "Người nam đã mất gì?"
+        ],
+        "opts": [
+          [
+            "A collection slip",
+            "Phiếu nhận"
+          ],
+          [
+            "A memory card",
+            "Thẻ nhớ"
+          ],
+          [
+            "A phone",
+            "Điện thoại"
+          ],
+          [
+            "A photo ID",
+            "Giấy tờ có ảnh"
+          ]
+        ],
+        "ex": "Anh nói mất phiếu nhận.",
+        "tag": "detail",
+        "eng": "He explicitly says he lost the collection slip."
+      },
+      {
+        "stem": [
+          "What will the man probably show the woman?",
+          "Người nam có lẽ sẽ cho người nữ xem gì?"
+        ],
+        "opts": [
+          [
+            "A text message",
+            "Tin nhắn"
+          ],
+          [
+            "A bank statement",
+            "Sao kê ngân hàng"
+          ],
+          [
+            "A repair manual",
+            "Sách hướng dẫn sửa chữa"
+          ],
+          [
+            "A photograph of the camera",
+            "Ảnh chụp máy ảnh"
+          ]
+        ],
+        "ex": "Cô yêu cầu xem tin nhắn của kỹ thuật viên.",
+        "tag": "inference",
+        "eng": "She asks to see the repair notification."
+      }
+    ]
+  },
+  {
+    "en": "W: The library is going to close the reading room for painting next week. Where should our study group meet instead?\nM: We can use the room above the café. It’s usually quiet in the afternoon.\nW: Is there a charge?\nM: Only if we want refreshments brought upstairs. I’ll call to reserve the room for Wednesday.",
+    "vi": "Nữ: Thư viện sẽ đóng phòng đọc để sơn vào tuần tới. Nhóm học của ta nên họp ở đâu thay thế?\nNam: Có thể dùng phòng phía trên quán cà phê. Buổi chiều thường yên tĩnh.\nNữ: Có mất phí không?\nNam: Chỉ khi muốn mang đồ ăn thức uống lên tầng. Tôi sẽ gọi đặt phòng cho thứ Tư.",
+    "items": [
+      {
+        "stem": [
+          "Why is the usual meeting place unavailable?",
+          "Vì sao địa điểm họp thường lệ không dùng được?"
+        ],
+        "opts": [
+          [
+            "It will be painted.",
+            "Nơi đó sẽ được sơn."
+          ],
+          [
+            "It is being used for an exam.",
+            "Nơi đó dùng để thi."
+          ],
+          [
+            "Its furniture is being delivered.",
+            "Đồ nội thất đang được giao."
+          ],
+          [
+            "Its opening hours have changed permanently.",
+            "Giờ mở cửa thay đổi vĩnh viễn."
+          ]
+        ],
+        "ex": "Phòng đọc đóng để sơn.",
+        "tag": "detail",
+        "eng": "The library is closing the room for painting."
+      },
+      {
+        "stem": [
+          "When would the alternative room be quiet?",
+          "Khi nào phòng thay thế sẽ yên tĩnh?"
+        ],
+        "opts": [
+          [
+            "In the afternoon",
+            "Vào buổi chiều"
+          ],
+          [
+            "Early in the morning",
+            "Sáng sớm"
+          ],
+          [
+            "During the lunch rush",
+            "Trong giờ trưa đông khách"
+          ],
+          [
+            "Late at night",
+            "Đêm muộn"
+          ]
+        ],
+        "ex": "Anh nói buổi chiều thường yên tĩnh.",
+        "tag": "detail",
+        "eng": "The man says it is usually quiet in the afternoon."
+      },
+      {
+        "stem": [
+          "When would the group need to pay?",
+          "Khi nào nhóm cần trả phí?"
+        ],
+        "opts": [
+          [
+            "If they request refreshments upstairs",
+            "Nếu yêu cầu phục vụ đồ ăn thức uống trên tầng"
+          ],
+          [
+            "If they reserve the room by phone",
+            "Nếu đặt phòng qua điện thoại"
+          ],
+          [
+            "If they meet on Wednesday",
+            "Nếu họp thứ Tư"
+          ],
+          [
+            "If they bring their own books",
+            "Nếu mang sách riêng"
+          ]
+        ],
+        "ex": "Phí chỉ phát sinh khi yêu cầu mang đồ ăn uống lên.",
+        "tag": "detail",
+        "eng": "The charge applies only to refreshments brought upstairs."
+      }
+    ]
+  }
+]

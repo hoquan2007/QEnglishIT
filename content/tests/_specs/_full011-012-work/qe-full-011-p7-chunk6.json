@@ -1,0 +1,138 @@
+[
+  {
+    "en": "BRIARHILL CONFERENCE CENTRE — ROOM HIRE\nBookings include standard seating and a wireless microphone. A projector may be hired for $45 per day. Light refreshments cost $9 per person and must be ordered at least three business days in advance. The centre provides free parking for up to twenty vehicles per booking. Additional drivers may use the municipal car park opposite the building.\n---\nFrom: Elliot Park\nTo: Briarhill Conference Centre\nSubject: May 23 booking\nWe have reserved the Cedar Room for twenty-eight participants. Our trainer has decided to bring a portable projector, so we no longer need to hire yours. Please arrange refreshments for twenty-six people, as two attendees will join after the break. We expect twenty-two vehicles to arrive. Could you send us directions to the municipal car park to include in our reminder email?",
+    "vi": "TRUNG TÂM HỘI NGHỊ BRIARHILL — THUÊ PHÒNG\nĐặt phòng gồm ghế tiêu chuẩn và micro không dây. Thuê máy chiếu 45 đô mỗi ngày. Đồ ăn nhẹ giá 9 đô/người và phải đặt trước ít nhất ba ngày làm việc. Trung tâm có đỗ miễn phí tối đa 20 xe mỗi lượt đặt. Tài xế thêm có thể dùng bãi công cộng đối diện tòa nhà.\n---\nTừ: Elliot Park\nĐến: Trung tâm Briarhill\nChủ đề: Đặt phòng 23/5\nChúng tôi đặt phòng Cedar cho 28 người. Giảng viên mang máy chiếu di động nên không cần thuê của trung tâm. Hãy chuẩn bị đồ ăn nhẹ cho 26 người vì hai người đến sau giờ nghỉ. Dự kiến 22 xe đến. Xin gửi chỉ đường đến bãi công cộng để đưa vào email nhắc.",
+    "items": [
+      {
+        "stem": [
+          "What is included in the standard room hire?",
+          "Thuê phòng tiêu chuẩn gồm gì?"
+        ],
+        "opts": [
+          [
+            "A wireless microphone",
+            "Micro không dây"
+          ],
+          [
+            "A projector",
+            "Máy chiếu"
+          ],
+          [
+            "Light refreshments",
+            "Đồ ăn nhẹ"
+          ],
+          [
+            "Unlimited parking",
+            "Đỗ xe không giới hạn"
+          ]
+        ],
+        "ex": "Micro không dây đã bao gồm.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Why does Elliot no longer require a projector rental?",
+          "Vì sao Elliot không cần thuê máy chiếu nữa?"
+        ],
+        "opts": [
+          [
+            "The trainer will supply one.",
+            "Giảng viên sẽ mang máy."
+          ],
+          [
+            "The room has a built-in projector.",
+            "Phòng có máy gắn sẵn."
+          ],
+          [
+            "The presentation was cancelled.",
+            "Buổi trình bày bị hủy."
+          ],
+          [
+            "The rental fee was increased.",
+            "Phí thuê tăng."
+          ]
+        ],
+        "ex": "Giảng viên mang máy di động.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "How much will the requested refreshments cost?",
+          "Đồ ăn nhẹ được yêu cầu giá bao nhiêu?"
+        ],
+        "opts": [
+          [
+            "$234",
+            "234 đô"
+          ],
+          [
+            "$252",
+            "252 đô"
+          ],
+          [
+            "$180",
+            "180 đô"
+          ],
+          [
+            "$279",
+            "279 đô"
+          ]
+        ],
+        "ex": "26 người nhân 9 đô = 234 đô.",
+        "tag": "cross-text"
+      },
+      {
+        "stem": [
+          "Why are refreshments requested for fewer people than the room booking?",
+          "Vì sao đặt đồ ăn nhẹ ít người hơn số dự?"
+        ],
+        "opts": [
+          [
+            "Some participants will arrive after the break.",
+            "Một số người đến sau giờ nghỉ."
+          ],
+          [
+            "Two participants requested dietary alternatives.",
+            "Hai người yêu cầu món thay thế."
+          ],
+          [
+            "Some people will attend remotely.",
+            "Một số người tham gia từ xa."
+          ],
+          [
+            "The room booking was reduced.",
+            "Đặt phòng đã giảm số người."
+          ]
+        ],
+        "ex": "Hai người đến sau giờ nghỉ.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What is Elliot likely to include in the reminder email?",
+          "Elliot có thể đưa gì vào email nhắc?"
+        ],
+        "opts": [
+          [
+            "Directions to an alternative parking facility",
+            "Chỉ đường đến bãi đỗ thay thế"
+          ],
+          [
+            "A revised training agenda",
+            "Chương trình đào tạo mới"
+          ],
+          [
+            "A request to bring microphones",
+            "Yêu cầu mang micro"
+          ],
+          [
+            "A list of catering providers",
+            "Danh sách nơi phục vụ ăn uống"
+          ]
+        ],
+        "ex": "Dự kiến 22 xe trong khi miễn phí 20, nên cần chỉ đường bãi đối diện.",
+        "tag": "cross-text"
+      }
+    ]
+  }
+]

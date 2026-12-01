@@ -1,0 +1,89 @@
+[
+  {
+    "en": "SERVICE FORM — Merrow Commercial Kitchens\nClient: Amble Food Studio\nEquipment: HX-4 convection oven\nReported issue: Temperature fluctuates after approximately 20 minutes of operation.\nPreferred appointment: Tuesday after 1 p.m.\nSite access: Rear service entrance; call reception on arrival.\nService plan: Standard, labor included; replacement parts charged separately.\nAdditional note: Do not arrange an inspection before Tuesday, as the kitchen is reserved for a filming project until Monday evening. A technician should bring a calibrated thermometer to compare the oven's display with the actual internal temperature.",
+    "vi": "PHIẾU DỊCH VỤ — Merrow Commercial Kitchens\nKhách: Amble Food Studio\nThiết bị: Lò đối lưu HX-4\nLỗi báo: Nhiệt độ dao động sau khoảng 20 phút vận hành.\nLịch ưu tiên: Thứ Ba sau 13 giờ.\nLối vào: Cửa dịch vụ phía sau; gọi lễ tân khi đến.\nGói dịch vụ: Tiêu chuẩn, gồm công thợ; phụ tùng thay thế tính riêng.\nGhi chú: Không sắp xếp kiểm tra trước thứ Ba vì bếp dành cho dự án quay phim đến tối thứ Hai. Kỹ thuật viên nên mang nhiệt kế hiệu chuẩn để so sánh màn hình lò với nhiệt độ thực bên trong.",
+    "items": [
+      {
+        "stem": [
+          "What issue is the client experiencing?",
+          "Khách gặp vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "The oven does not maintain a stable temperature.",
+            "Lò không giữ nhiệt độ ổn định."
+          ],
+          [
+            "The oven fails to switch on.",
+            "Lò không bật được."
+          ],
+          [
+            "The display is completely blank.",
+            "Màn hình trống hoàn toàn."
+          ],
+          [
+            "The oven door does not close securely.",
+            "Cửa lò không đóng chắc."
+          ]
+        ],
+        "ex": "Nhiệt độ báo dao động sau hai mươi phút vận hành.",
+        "tag": "detail",
+        "eng": "The reported temperature fluctuates after twenty minutes of operation."
+      },
+      {
+        "stem": [
+          "Why is an earlier appointment unsuitable?",
+          "Tại sao lịch sớm hơn không phù hợp?"
+        ],
+        "opts": [
+          [
+            "The kitchen is being used for filming.",
+            "Bếp đang dùng quay phim."
+          ],
+          [
+            "The technician is attending a training course.",
+            "Kỹ thuật viên đang học đào tạo."
+          ],
+          [
+            "Replacement parts will arrive on Tuesday.",
+            "Phụ tùng sẽ đến thứ Ba."
+          ],
+          [
+            "The client's service plan begins on Tuesday.",
+            "Gói dịch vụ khách bắt đầu thứ Ba."
+          ]
+        ],
+        "ex": "Địa điểm dành cho quay phim đến tối thứ Hai.",
+        "tag": "detail",
+        "eng": "The site is reserved for filming through Monday evening."
+      },
+      {
+        "stem": [
+          "What expense might the client have to pay separately?",
+          "Khách có thể phải trả riêng chi phí nào?"
+        ],
+        "opts": [
+          [
+            "Replacement components",
+            "Linh kiện thay thế"
+          ],
+          [
+            "The technician's labor",
+            "Công kỹ thuật viên"
+          ],
+          [
+            "The initial booking fee",
+            "Phí đặt lịch ban đầu"
+          ],
+          [
+            "Use of a calibrated thermometer",
+            "Sử dụng nhiệt kế hiệu chuẩn"
+          ]
+        ],
+        "ex": "Gói tiêu chuẩn gồm công thợ nhưng tính riêng phụ tùng.",
+        "tag": "detail",
+        "eng": "The standard service plan includes labor but charges separately for parts."
+      }
+    ]
+  }
+]

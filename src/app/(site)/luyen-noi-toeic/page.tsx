@@ -21,6 +21,7 @@ export default async function Page() {
     <div className="mx-auto max-w-7xl px-4 py-8">
       <PageHero badge="TOEIC Speaking" icon={<Mic className="h-3.5 w-3.5" />} title={<>Luyện nói <span className="text-ui-brand-bright">TOEIC</span></>}
         desc="Mô phỏng 11 câu Speaking: đếm giờ chuẩn bị & trả lời, ghi âm giọng nói ngay trên trình duyệt, nghe lại và so sánh với bài mẫu." />
+      <Link href="/luyen-de-toeic-sw" className="card mb-6 block p-4 font-semibold hover:shadow-lg">Làm đề Speaking &amp; Writing đầy đủ (19 câu)</Link>
       {Object.entries(SPEAKING_TYPES).map(([k, t]) => (
         <section key={k} className="mb-8">
           <div className="mb-3 flex items-baseline gap-2">

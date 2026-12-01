@@ -1,0 +1,747 @@
+{
+  "batch": "core-053",
+  "review_type": "independent_second_editorial_rereview",
+  "reviewed_at": "2026-11-25T02:04:45.234Z",
+  "status": "pass_with_notes",
+  "human_reviewed": false,
+  "independently_reviewed": true,
+  "compiled_sha256": "0d9fa025dc341d33119c619790d0a4450d6dbbe26f027908410b78edf63d47e7",
+  "curated_sha256": "2ba2231d8d2b3857f8d1ecf51521ee7aa5643b78447af594d72149d51420eb03",
+  "evidence_sha256": "5270152bfc0cb3eeb7e1906e5b96197bf4e112c72ded7ff212b0750b41a71be0",
+  "scope": "Independent editorial assessment of all eight outstanding findings; full 150-entry structural regression comparison with the exact previously reviewed revision. Source file integrity rechecked; unchanged source receipts and unchanged entries retain prior review evidence. No fresh full editorial reread of 142 unchanged entries.",
+  "inputs": {
+    "scripts/vocab/curated/core-053.json": {
+      "sha256": "2ba2231d8d2b3857f8d1ecf51521ee7aa5643b78447af594d72149d51420eb03",
+      "previous_path": "content/_reports/core053-second-editorial-original-revision/core-053.json",
+      "previous_sha256": "3b8f027f75cbd5ae8decc2b2d7cd8dec793b7328d6c66203fded772561637448"
+    },
+    "content/vocab/words/words-core-053.json": {
+      "sha256": "0d9fa025dc341d33119c619790d0a4450d6dbbe26f027908410b78edf63d47e7",
+      "previous_path": "content/_reports/core053-second-editorial-original-revision/words-core-053.json",
+      "previous_sha256": "f98e9df925552c7f7c411f4af12c1b7db05e3228b73cacb077e5031c402af3c4"
+    },
+    "scripts/vocab/core-053-evidence.json": {
+      "sha256": "5270152bfc0cb3eeb7e1906e5b96197bf4e112c72ded7ff212b0750b41a71be0",
+      "previous_path": "content/_reports/core053-second-editorial-original-revision/core-053-evidence.json",
+      "previous_sha256": "a774584658f503b4d3401d11425c4f06d76435d2d7c2324e2e5dae4ae64f3321"
+    },
+    "content/_reports/core053-editorial-rereview.json": {
+      "sha256": "270be1746c5b454f5cdcaa7ad50ed42cd94c6cf8fa475536121a14af5ca46c0e"
+    },
+    "content/_reports/core053-editorial-rereview-resolution.json": {
+      "sha256": "44677becf58302d6e56371b40326e575af1becdd1adf7e867f4fedfe21dd1cd7"
+    }
+  },
+  "counts": {
+    "headwords": 150,
+    "unique_lemmas": 150,
+    "english_examples": 300,
+    "vietnamese_examples": 300,
+    "collocations": 150,
+    "ipa_provenance_links": 300,
+    "changed_entries": 8,
+    "unchanged_entries": 142,
+    "prior_material_resolved": 2,
+    "prior_minor_resolved": 6,
+    "remaining_material": 0,
+    "remaining_minor": 0,
+    "new_material": 0,
+    "new_minor": 0,
+    "retained_source_caveats": 3
+  },
+  "prior_finding_dispositions": [
+    {
+      "id": "C053-RR-001",
+      "lemma": "smack",
+      "original_severity": "P2",
+      "previous_review_severity": "P2",
+      "previous_review_classification": "material",
+      "prior_finding": "The revised English definition and first example explicitly teach an intransitive sound, but the standalone VI meaning đánh, vỗ mạnh only teaches hitting. This is a new bilingual alignment finding distinct from the resolved source-attestation issue C053-007.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The revised standalone Vietnamese meaning now covers both hitting and producing a sharp slapping sound. Both transitive and intransitive uses are represented in the examples and are supported by the pinned English dictionary excerpt. The shutter translation is clear.",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The loose shutter would smack loudly whenever the wind gusted.",
+              "vi": "Cánh chớp lỏng phát ra tiếng đập mạnh mỗi khi gió thổi giật."
+            },
+            {
+              "en": "Please don't smack the desk during the recording.",
+              "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm."
+            }
+          ],
+          "after": [
+            {
+              "en": "The loose shutter would smack loudly whenever the wind gusted.",
+              "vi": "Cánh cửa chớp bị lỏng phát ra tiếng đập mạnh mỗi khi gió thổi giật."
+            },
+            {
+              "en": "Please don't smack the desk during the recording.",
+              "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm."
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "đánh, vỗ mạnh",
+          "after": "đánh, vỗ mạnh; phát ra tiếng đập hoặc vỗ mạnh"
+        }
+      },
+      "current_entry": {
+        "pos": "v",
+        "definition_en": "To hit sharply or make a loud slapping sound.",
+        "meaning_vi": "đánh, vỗ mạnh; phát ra tiếng đập hoặc vỗ mạnh",
+        "examples": [
+          {
+            "en": "The loose shutter would smack loudly whenever the wind gusted.",
+            "vi": "Cánh cửa chớp bị lỏng phát ra tiếng đập mạnh mỗi khi gió thổi giật.",
+            "source": "original"
+          },
+          {
+            "en": "Please don't smack the desk during the recording.",
+            "vi": "Xin đừng đập mạnh bàn trong lúc ghi âm.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "smack the desk",
+            "vi": "đập mạnh vào bàn"
+          }
+        ],
+        "ipa_us": "/ˈsmæk/",
+        "ipa_uk": "/smˈæk/",
+        "cefr": "C1",
+        "cefr_basis": "rank-estimate"
+      },
+      "sense_evidence": {
+        "lemma": "smack",
+        "url": "https://en.wiktionary.org/w/index.php?title=smack&oldid=95739393",
+        "revision_id": 95739393,
+        "file": "scripts/vocab/.cache/core053-permanent/smack.html",
+        "sha256": "88b007dc28d3d7989ef4ea05c56536d7bd8d50ab2f709df86b4e1a08e1cae640",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/smack.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "To slap or hit someone. To make a smacking sound.",
+        "excerpt_sha256": "007e647b93aa3b30ad7447eea41aac172758cde33c83a0d92e7393d391e9ecfd",
+        "pos": "v",
+        "scope": "Verb senses support sharp striking and the intransitive production of a slapping sound. The first example teaches the sound explicitly."
+      }
+    },
+    {
+      "id": "C053-RR-004",
+      "lemma": "ecstasy",
+      "original_severity": "P3",
+      "previous_review_severity": "P3",
+      "previous_review_classification": "minor",
+      "prior_finding": "Bùng lên trong niềm hân hoan sounds like a literal calque.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The revised Vietnamese crowd example uses the idiomatic expression for erupting in joy and preserves the emotional sense.",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The crowd erupted in ecstasy when the team won.",
+              "vi": "Đám đông bùng lên trong niềm hân hoan khi đội chiến thắng."
+            },
+            {
+              "en": "She was in ecstasy after hearing the good news.",
+              "vi": "Cô vui sướng tột độ sau khi nghe tin tốt."
+            }
+          ],
+          "after": [
+            {
+              "en": "The crowd erupted in ecstasy when the team won.",
+              "vi": "Đám đông vỡ òa trong niềm hân hoan khi đội giành chiến thắng."
+            },
+            {
+              "en": "She was in ecstasy after hearing the good news.",
+              "vi": "Cô vui sướng tột độ sau khi nghe tin tốt."
+            }
+          ]
+        }
+      },
+      "current_entry": {
+        "pos": "n",
+        "definition_en": "An overwhelming feeling of happiness or delight.",
+        "meaning_vi": "niềm hân hoan tột độ",
+        "examples": [
+          {
+            "en": "The crowd erupted in ecstasy when the team won.",
+            "vi": "Đám đông vỡ òa trong niềm hân hoan khi đội giành chiến thắng.",
+            "source": "original"
+          },
+          {
+            "en": "She was in ecstasy after hearing the good news.",
+            "vi": "Cô vui sướng tột độ sau khi nghe tin tốt.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "in ecstasy",
+            "vi": "trong niềm hân hoan tột độ"
+          }
+        ],
+        "ipa_us": "/ˈɛkstəsi/",
+        "ipa_uk": "/ˈɛkstəsi/",
+        "cefr": "B1",
+        "cefr_basis": "cefrj-1.6"
+      },
+      "sense_evidence": {
+        "scope": "POS-only evidence; selected sense assessed editorially",
+        "pos_evidence": {
+          "catalog_file": "content/vocab/headwords.json",
+          "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+          "pos_candidates": [
+            "n"
+          ],
+          "source": "cefrj-1.6",
+          "source_file": "scripts/vocab/.cache/cefrj-1.6.zip",
+          "source_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+          "license": "TUFS Tono Laboratory terms: free research/educational/commercial use with citation",
+          "source_url": "https://www.cefr-j.org/download.html",
+          "raw_rows": [
+            [
+              "ecstasy",
+              "noun",
+              "B1"
+            ]
+          ],
+          "scope": "Headword and POS only; definition authored independently."
+        }
+      }
+    },
+    {
+      "id": "C053-RR-003",
+      "lemma": "inter",
+      "original_severity": "P3",
+      "previous_review_severity": "P3",
+      "previous_review_classification": "minor",
+      "prior_finding": "The definition mentions burying a dead person, whereas both examples include ashes or remains.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The English definition now explicitly includes remains, consistent with both burial examples and the dictionary sense.",
+      "changes": {
+        "definition_en": {
+          "before": "To bury a dead person in a grave.",
+          "after": "To bury a dead person or their remains, typically in a grave or burial place."
+        }
+      },
+      "current_entry": {
+        "pos": "v",
+        "definition_en": "To bury a dead person or their remains, typically in a grave or burial place.",
+        "meaning_vi": "chôn cất",
+        "examples": [
+          {
+            "en": "The family decided to inter the ashes beside the chapel.",
+            "vi": "Gia đình quyết định an táng tro cốt bên cạnh nhà nguyện.",
+            "source": "original"
+          },
+          {
+            "en": "The cemetery will inter the remains on Friday.",
+            "vi": "Nghĩa trang sẽ an táng hài cốt vào thứ Sáu.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "inter the remains",
+            "vi": "an táng hài cốt"
+          }
+        ],
+        "ipa_us": "/ˌɪnˈtɝ/",
+        "ipa_uk": "/ɪnˈtɜː/",
+        "cefr": "B2",
+        "cefr_basis": "rank-estimate"
+      },
+      "sense_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/inter",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "To bury in a grave."
+        ],
+        "sense_gloss_sha256": [
+          "bb3c566e4cff817c8fc9d4e18e6ff0528f36d00b2789ad1a0e00b97ac22e7ab9"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 23421,
+            "line_sha256": "a0b242d5c5a549599f8beedb38e51ef86a8175ad06d2cc22c961c60439afd7b2",
+            "pos": "verb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-019",
+      "lemma": "armful",
+      "original_severity": "P2",
+      "previous_review_severity": "P3",
+      "previous_review_classification": "minor",
+      "prior_finding": "Definition/gloss are clearer, but both VI examples and the books collocation still use awkward ôm đầy tay syntax. Rewrite using ôm trên tay or a quantity carried in the arms.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The two revised Vietnamese examples express carrying an armful of flowers or blankets naturally. The book collocation conveys a quantity that fits in the arms. The original severity was P2; the immediately preceding review classified the remaining translation issue as minor.",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "She arrived with an armful of fresh flowers.",
+              "vi": "Cô đến với một bó hoa tươi ôm đầy tay."
+            },
+            {
+              "en": "The volunteer carried an armful of blankets upstairs.",
+              "vi": "Tình nguyện viên ôm đầy tay chăn mang lên tầng."
+            }
+          ],
+          "after": [
+            {
+              "en": "She arrived with an armful of fresh flowers.",
+              "vi": "Cô đến, trên tay ôm một bó hoa tươi lớn."
+            },
+            {
+              "en": "The volunteer carried an armful of blankets upstairs.",
+              "vi": "Tình nguyện viên ôm một chồng chăn lớn mang lên tầng trên."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "an armful of books",
+              "vi": "một chồng sách ôm đầy tay"
+            }
+          ],
+          "after": [
+            {
+              "en": "an armful of books",
+              "vi": "một chồng sách đủ ôm trong tay"
+            }
+          ]
+        }
+      },
+      "current_entry": {
+        "pos": "n",
+        "definition_en": "An amount that can be carried in one or both arms.",
+        "meaning_vi": "lượng đồ có thể ôm bằng một hoặc hai tay",
+        "examples": [
+          {
+            "en": "She arrived with an armful of fresh flowers.",
+            "vi": "Cô đến, trên tay ôm một bó hoa tươi lớn.",
+            "source": "original"
+          },
+          {
+            "en": "The volunteer carried an armful of blankets upstairs.",
+            "vi": "Tình nguyện viên ôm một chồng chăn lớn mang lên tầng trên.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "an armful of books",
+            "vi": "một chồng sách đủ ôm trong tay"
+          }
+        ],
+        "ipa_us": "/ˈɑrmˌfʊl/",
+        "ipa_uk": "/ˈɑːmfəl/",
+        "cefr": "B2",
+        "cefr_basis": "cefrj-1.6"
+      },
+      "sense_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/armful",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "A quantity of items that a person can hold in his arm or arms is called an armful."
+        ],
+        "sense_gloss_sha256": [
+          "af6c8b76ba7f839fe4bde89b87250574b621d3674cd8d929247a3c0b02203eab"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 29137,
+            "line_sha256": "9059c0073da9c73adf969ce2fa07ca59b6198b3363eac76daa7f0040a9aca26f",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-021",
+      "lemma": "midland",
+      "original_severity": "P2",
+      "previous_review_severity": "P2",
+      "previous_review_classification": "material",
+      "prior_finding": "Geographical translation is improved, but both examples and the collocation use midland solely before region. That can be adjectival and gives no clear demonstration of the selected noun. Use attested noun usage (often plural midlands) or explicitly select/review the adjective POS if the project permits.",
+      "independent_disposition": "resolved",
+      "independent_reason": "Both new examples and the collocation use the plural noun midlands independently, matching the selected noun POS and attested interior-region sense. The Vietnamese geographic translations preserve this meaning.",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The survey compared coastal villages with towns in the midland region.",
+              "vi": "Khảo sát so sánh các làng ven biển với thị trấn ở vùng nội địa trung tâm."
+            },
+            {
+              "en": "Several ancient trade routes crossed the midland region.",
+              "vi": "Một số tuyến thương mại cổ đi qua vùng nội địa trung tâm."
+            }
+          ],
+          "after": [
+            {
+              "en": "Farmers in the midlands faced a longer drought than those near the coast.",
+              "vi": "Nông dân ở các vùng nội địa trung tâm chịu hạn hán lâu hơn những người sống gần bờ biển."
+            },
+            {
+              "en": "The railway brought goods from the ports to the midlands.",
+              "vi": "Tuyến đường sắt vận chuyển hàng hóa từ các cảng đến các vùng nội địa trung tâm."
+            }
+          ]
+        },
+        "collocations": {
+          "before": [
+            {
+              "en": "the midland region",
+              "vi": "vùng nội địa trung tâm"
+            }
+          ],
+          "after": [
+            {
+              "en": "in the midlands",
+              "vi": "ở các vùng nội địa trung tâm"
+            }
+          ]
+        }
+      },
+      "current_entry": {
+        "pos": "n",
+        "definition_en": "An inland region near the middle of a country.",
+        "meaning_vi": "vùng nội địa trung tâm",
+        "examples": [
+          {
+            "en": "Farmers in the midlands faced a longer drought than those near the coast.",
+            "vi": "Nông dân ở các vùng nội địa trung tâm chịu hạn hán lâu hơn những người sống gần bờ biển.",
+            "source": "original"
+          },
+          {
+            "en": "The railway brought goods from the ports to the midlands.",
+            "vi": "Tuyến đường sắt vận chuyển hàng hóa từ các cảng đến các vùng nội địa trung tâm.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "in the midlands",
+            "vi": "ở các vùng nội địa trung tâm"
+          }
+        ],
+        "ipa_us": "/ˈmɪdˌɫænd/",
+        "ipa_uk": "/mˈɪdlənd/",
+        "cefr": "C1",
+        "cefr_basis": "rank-estimate"
+      },
+      "sense_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/midland",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "The region of a country not near the borders; the interior."
+        ],
+        "sense_gloss_sha256": [
+          "4ade278d38eb3bb26f78bf9dc4fafb132e1897f95b3ec66a98e6c53a0a8d00d7"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 16904,
+            "line_sha256": "4dc9498cebcc43f41a8fed19530fde7ab14f8164e3a71e24befd7e10d29654e7",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-RR-005",
+      "lemma": "mover",
+      "original_severity": "P3",
+      "previous_review_severity": "P3",
+      "previous_review_classification": "minor",
+      "prior_finding": "Người chuyển đồ chuyên nghiệp is broader than the explicitly residential-moving sense.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The Vietnamese collocation explicitly identifies a residential moving worker, matching the definition and pinned dictionary sense.",
+      "changes": {
+        "collocations": {
+          "before": [
+            {
+              "en": "professional mover",
+              "vi": "người chuyển đồ chuyên nghiệp"
+            }
+          ],
+          "after": [
+            {
+              "en": "professional mover",
+              "vi": "nhân viên chuyển nhà chuyên nghiệp"
+            }
+          ]
+        }
+      },
+      "current_entry": {
+        "pos": "n",
+        "definition_en": "A worker who helps transport belongings when people move home.",
+        "meaning_vi": "nhân viên chuyển nhà",
+        "examples": [
+          {
+            "en": "A professional mover wrapped the antique mirror carefully.",
+            "vi": "Nhân viên chuyển nhà chuyên nghiệp bọc chiếc gương cổ cẩn thận.",
+            "source": "original"
+          },
+          {
+            "en": "The mover carried our boxes down three flights of stairs.",
+            "vi": "Nhân viên chuyển nhà mang các thùng đồ của chúng tôi xuống ba tầng cầu thang.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "professional mover",
+            "vi": "nhân viên chuyển nhà chuyên nghiệp"
+          }
+        ],
+        "ipa_us": "/ˈmuvɝ/",
+        "ipa_uk": "/mˈuːvɐ/",
+        "cefr": "B2",
+        "cefr_basis": "cefrj-1.6"
+      },
+      "sense_evidence": {
+        "lemma": "mover",
+        "url": "https://en.wiktionary.org/w/index.php?title=mover&oldid=93600291",
+        "revision_id": 93600291,
+        "file": "scripts/vocab/.cache/core053-permanent/mover.html",
+        "sha256": "e637d682e7233c4562aa386ff5f8b6297a09c31f17c23c97c682a508b6af6f01",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/mover.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "A person employed to help people move their possessions from one residence to another.",
+        "excerpt_sha256": "d243b0027be383fa7fb66bb3c93a5d118635941313613c0b99609154750b0992",
+        "pos": "n",
+        "scope": "Personal removal worker sense, definition and example narrowed accordingly."
+      }
+    },
+    {
+      "id": "C053-052",
+      "lemma": "ecologically",
+      "original_severity": "P3",
+      "previous_review_severity": "P3",
+      "previous_review_classification": "minor",
+      "prior_finding": "Vật liệu có trách nhiệm với hệ sinh thái still attributes responsibility to the material; use vật liệu thân thiện với hệ sinh thái or vật liệu giúp giảm tác động đến hệ sinh thái.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The revised materials example expresses reduced impact on the ecosystem instead of attributing responsibility to materials. It remains compatible with the ecological sense.",
+      "changes": {
+        "examples": {
+          "before": [
+            {
+              "en": "The wetland is ecologically important for migrating birds.",
+              "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư."
+            },
+            {
+              "en": "The architect chose materials that are ecologically responsible.",
+              "vi": "Kiến trúc sư chọn vật liệu có trách nhiệm với hệ sinh thái."
+            }
+          ],
+          "after": [
+            {
+              "en": "The wetland is ecologically important for migrating birds.",
+              "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư."
+            },
+            {
+              "en": "The architect chose materials that are ecologically responsible.",
+              "vi": "Kiến trúc sư chọn các vật liệu giúp giảm tác động đến hệ sinh thái."
+            }
+          ]
+        }
+      },
+      "current_entry": {
+        "pos": "adv",
+        "definition_en": "In a way relating to ecosystems or their environmental relationships.",
+        "meaning_vi": "về mặt sinh thái",
+        "examples": [
+          {
+            "en": "The wetland is ecologically important for migrating birds.",
+            "vi": "Vùng đất ngập nước có ý nghĩa sinh thái quan trọng đối với chim di cư.",
+            "source": "original"
+          },
+          {
+            "en": "The architect chose materials that are ecologically responsible.",
+            "vi": "Kiến trúc sư chọn các vật liệu giúp giảm tác động đến hệ sinh thái.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "ecologically sensitive",
+            "vi": "nhạy cảm về mặt sinh thái"
+          }
+        ],
+        "ipa_us": "/ɛkəˈɫɑdʒɪkɫi/",
+        "ipa_uk": "/ˌɛkəlˈɒdʒɪkli/",
+        "cefr": "B2",
+        "cefr_basis": "cefrj-1.6"
+      },
+      "sense_evidence": {
+        "scope": "POS-only evidence; selected sense assessed editorially",
+        "pos_evidence": {
+          "catalog_file": "content/vocab/headwords.json",
+          "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+          "pos_candidates": [
+            "adv"
+          ],
+          "source": "cefrj-1.6",
+          "source_file": "scripts/vocab/.cache/cefrj-1.6.zip",
+          "source_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+          "license": "TUFS Tono Laboratory terms: free research/educational/commercial use with citation",
+          "source_url": "https://www.cefr-j.org/download.html",
+          "raw_rows": [
+            [
+              "ecologically",
+              "adverb",
+              "B2"
+            ]
+          ],
+          "scope": "Headword and POS only; definition authored independently."
+        }
+      }
+    },
+    {
+      "id": "C053-RR-002",
+      "lemma": "bombard",
+      "original_severity": "P3",
+      "previous_review_severity": "P3",
+      "previous_review_classification": "minor",
+      "prior_finding": "Dồn dập gửi câu hỏi hoặc thông tin is awkward with câu hỏi and does not explicitly include requests.",
+      "independent_disposition": "resolved",
+      "independent_reason": "The standalone Vietnamese gloss now uses natural verbs for questions, messages and requests, and explicitly identifies the recipient. It matches the figurative sense and definition.",
+      "changes": {
+        "meaning_vi": {
+          "before": "dồn dập gửi câu hỏi hoặc thông tin",
+          "after": "dồn dập đặt câu hỏi, gửi tin nhắn hoặc đưa ra yêu cầu cho ai đó"
+        }
+      },
+      "current_entry": {
+        "pos": "v",
+        "definition_en": "To overwhelm someone with a large number of questions, messages or requests.",
+        "meaning_vi": "dồn dập đặt câu hỏi, gửi tin nhắn hoặc đưa ra yêu cầu cho ai đó",
+        "examples": [
+          {
+            "en": "Reporters began to bombard the spokesperson with questions.",
+            "vi": "Phóng viên bắt đầu dồn dập đặt câu hỏi cho người phát ngôn.",
+            "source": "original"
+          },
+          {
+            "en": "Please do not bombard customers with daily promotional emails.",
+            "vi": "Xin đừng gửi dồn dập email quảng cáo hằng ngày cho khách hàng.",
+            "source": "original"
+          }
+        ],
+        "collocations": [
+          {
+            "en": "bombard with questions",
+            "vi": "dồn dập đặt câu hỏi"
+          }
+        ],
+        "ipa_us": "/ˌbɑmˈbɑɹd/",
+        "ipa_uk": "/ˌbɒmˈbɑːd/",
+        "cefr": "B2",
+        "cefr_basis": "editorial-sense-estimate"
+      },
+      "sense_evidence": {
+        "lemma": "bombard",
+        "url": "https://en.wiktionary.org/w/index.php?title=bombard&oldid=93956418",
+        "revision_id": 93956418,
+        "file": "scripts/vocab/.cache/core053-permanent/bombard.html",
+        "sha256": "0db5181bda50479bd2cb00c3d57e87ba35a1e36f0622bbdc0c6a615f58e3c769",
+        "archived_file": "content/_reports/core053-original-revision/permanent-sources/bombard.html",
+        "source": "wiktionary-en",
+        "license": "CC BY-SA 4.0",
+        "excerpt": "( figuratively ) To continuously send or direct (at someone)",
+        "excerpt_sha256": "688f1c54c0104f2c5a775b204cdf9789e128709b21fd6a46b783e72ea000d5a0",
+        "pos": "v",
+        "scope": "Figurative verb sense supports messages and questions."
+      }
+    }
+  ],
+  "new_findings": [],
+  "regression_checks": {
+    "exact_current_and_archived_hashes_match": true,
+    "all_150_curated_and_compiled_entries_compared": true,
+    "identity_order_pos_and_source_fields_unchanged": true,
+    "only_eight_expected_entries_and_author_declared_fields_changed": true,
+    "all_declared_before_after_values_verified": true,
+    "compiled_example_source_unchanged": true,
+    "curated_compiled_content_alignment": true,
+    "evidence_entries_deep_equal": true,
+    "evidence_changed_top_level_fields": [
+      "compiled_sha256",
+      "curated_sha256",
+      "second_editorial_revision"
+    ],
+    "evidence_revision_metadata_matches": true,
+    "all_compiled_reviewed_false": true,
+    "unique_examples_per_language": 300,
+    "compiler_check": {
+      "status": "pass",
+      "basis": "author resolution receipt; not rerun for this editorial review"
+    },
+    "strict_validator": {
+      "status": "pass",
+      "basis": "author resolution receipt; not rerun for this editorial review"
+    }
+  },
+  "source_verification": {
+    "current_ipa_provenance_links_verified": 300,
+    "unchanged_raw_ipa_receipts_previously_verified": 300,
+    "previous_raw_receipt_integrity_errors": 0,
+    "ipa_batch_hashes_rechecked": 39,
+    "raw_source_hashes_rechecked": 3,
+    "cefrj_workbook_hash_rechecked": true,
+    "permanent_pages_cache_and_archive_hashes_and_revision_markers_rechecked": 15,
+    "hash_mismatches": 0,
+    "previous_sense_coverage": {
+      "kaikki": 97,
+      "pinned_wiktionary": 10,
+      "pos_only": 43
+    },
+    "limitations": [
+      "Gymnastic English IPA is adjacent to Southern England audio, but the transcription is not explicitly UK-tagged. Audio was not listened to.",
+      "Source attestation confirms a form exists, not that every listed variant is preferred for learners. IPA-dict stress-mark placement and transcription conventions vary; source-preserved variants are not silently rewritten.",
+      "CEFR-J POS evidence and frequency ranks do not independently certify a selected sense’s level. No sense-level norming was performed.",
+      "97 entries have Kaikki sense evidence, 10 pinned English Wiktionary sense excerpts, and 43 CEFR-J POS-only entries. The 43 are assessed editorially, not represented as dictionary-attested definitions."
+    ],
+    "retained_caveats": [
+      {
+        "id": "C053-004",
+        "lemma": "gymnastic",
+        "note": "The English IPA with TRAP vowel is directly attested and the next visible item is Southern England audio. It is not independently UK-labeled; author explicitly documents that limitation."
+      },
+      {
+        "id": "C053-055",
+        "lemma": "twitter",
+        "note": "B2 is transparently an editorial estimate for the bird-call verb. The pinned source verifies the verb sense, not CEFR. Mixed-sense frequency is explicitly acknowledged."
+      },
+      {
+        "id": "C053-056",
+        "lemma": "ma",
+        "note": "B1 remains a rank estimate for informal mother address; raw source confirms colloquial address, not a sense-level CEFR grade."
+      }
+    ]
+  },
+  "decision": "All eight outstanding editorial findings are resolved on the exact supplied revision. No new material or minor issue identified in the changed entries, and no structural or source regression detected across the 150-entry batch. Prior source caveats remain documented; retain reviewed=false and human_reviewed=false."
+}

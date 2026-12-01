@@ -1,0 +1,34 @@
+{
+  "slug": "qe-listening-013",
+  "revision": "888e6f2da278df086e16ced2a53fffa2b33ec093b7f929602500d12ffb62f3f6",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 100,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        21
+      ],
+      "severity": "minor",
+      "finding": "C gives a duration per instrument, while the question could ask for the duration of the entire calibration. Specify per instrument in the question for exact scope."
+    },
+    {
+      "questions": [
+        44
+      ],
+      "severity": "minor",
+      "finding": "A is the only supported choice, but Recording songs played on air could imply making audio recordings. Prefer Logging which songs are played on air to match the administrative task in the transcript."
+    }
+  ],
+  "admin_sample": [
+    1,
+    26,
+    35,
+    64,
+    94
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "en": "W: The training provider quoted for twenty employees, but only seventeen have completed the enrolment form.\nM: The other three are transferring to a different department next month. I doubt they will need this training.\nW: The price per participant increases for groups below twenty. I'll ask the provider for an updated quote.\nM: Before you do that, let's check whether anyone on the waiting list can take those places.",
+    "vi": "W: Đơn vị đào tạo báo giá cho hai mươi nhân viên nhưng chỉ mười bảy người hoàn thành mẫu đăng ký.\nM: Ba người còn lại chuyển phòng ban tháng tới. Tôi không nghĩ họ cần khóa này.\nW: Giá mỗi người tăng cho nhóm dưới hai mươi. Tôi sẽ xin báo giá cập nhật.\nM: Trước khi làm vậy, hãy xem ai trong danh sách chờ có thể nhận chỗ đó.",
+    "items": [
+      {
+        "stem": [
+          "Why might three employees be removed from the course?",
+          "Vì sao ba nhân viên có thể bị rút khỏi khóa?"
+        ],
+        "opts": [
+          [
+            "They are moving to another department.",
+            "Họ chuyển phòng ban."
+          ],
+          [
+            "They have already completed the same course.",
+            "Họ đã hoàn thành khóa tương tự."
+          ],
+          [
+            "They refused to pay the fee.",
+            "Họ từ chối trả phí."
+          ],
+          [
+            "They cannot attend the scheduled dates.",
+            "Họ không thể dự đúng ngày."
+          ]
+        ],
+        "ex": "Việc chuyển phòng ban có thể khiến khóa không cần thiết.",
+        "tag": "detail",
+        "eng": "Their upcoming transfer may make the training unnecessary."
+      },
+      {
+        "stem": [
+          "What could happen if only seventeen people attend?",
+          "Điều gì có thể xảy ra nếu chỉ mười bảy người dự?"
+        ],
+        "opts": [
+          [
+            "The cost for each participant could rise.",
+            "Chi phí mỗi người có thể tăng."
+          ],
+          [
+            "The course duration could be extended.",
+            "Thời lượng khóa có thể kéo dài."
+          ],
+          [
+            "The provider could change instructors.",
+            "Đơn vị có thể đổi giảng viên."
+          ],
+          [
+            "The venue could be moved to headquarters.",
+            "Địa điểm có thể chuyển về trụ sở."
+          ]
+        ],
+        "ex": "Nhóm dưới hai mươi trả giá mỗi người cao hơn.",
+        "tag": "detail",
+        "eng": "Groups below twenty pay a higher per-person rate."
+      },
+      {
+        "stem": [
+          "Why does the man mention the waiting list?",
+          "Vì sao anh nhắc danh sách chờ?"
+        ],
+        "opts": [
+          [
+            "Filling the empty places might preserve the group rate.",
+            "Lấp chỗ trống có thể giữ mức giá nhóm."
+          ],
+          [
+            "It includes employees transferring out of the company.",
+            "Nó gồm nhân viên chuyển khỏi công ty."
+          ],
+          [
+            "The provider requires a separate list for billing.",
+            "Đơn vị yêu cầu danh sách riêng để lập hóa đơn."
+          ],
+          [
+            "It will be used to schedule a second course.",
+            "Nó sẽ dùng để lên lịch khóa thứ hai."
+          ]
+        ],
+        "ex": "Thêm ba người thay có thể khôi phục nhóm hai mươi.",
+        "tag": "inference",
+        "eng": "Adding three replacements could restore the group size of twenty."
+      }
+    ]
+  }
+]

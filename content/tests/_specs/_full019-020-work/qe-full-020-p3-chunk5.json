@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: Have you had a chance to test the draft of the online booking form?\nW: Yes. It works well on a desktop, but on a phone the confirmation button disappears when the keyboard opens.\nM: That's probably because the button is fixed at the bottom of the screen. I'll ask the developer to make it move with the page content.\nW: Good. We're expecting a large proportion of bookings from mobile users once the advertising campaign starts next week. Could we test the change on several screen sizes before then?",
+    "vi": "M: Bạn đã thử bản nháp mẫu đặt chỗ trực tuyến chưa?\nW: Rồi. Hoạt động tốt trên máy tính, nhưng trên điện thoại nút xác nhận biến mất khi bàn phím mở.\nM: Có lẽ vì nút cố định dưới màn hình. Tôi sẽ yêu cầu lập trình viên cho nó di chuyển cùng nội dung trang.\nW: Tốt. Dự kiến nhiều đặt chỗ từ người dùng di động khi chiến dịch quảng cáo bắt đầu tuần tới. Ta có thể thử thay đổi trên vài cỡ màn hình trước đó không?",
+    "items": [
+      {
+        "stem": [
+          "What problem did the woman discover?",
+          "Người phụ nữ phát hiện vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "A control becomes inaccessible on mobile devices.",
+            "Một nút điều khiển không thể truy cập trên thiết bị di động."
+          ],
+          [
+            "The form accepts duplicate reservations.",
+            "Mẫu chấp nhận đặt chỗ trùng."
+          ],
+          [
+            "The confirmation e-mail is sent too late.",
+            "Thư xác nhận gửi quá muộn."
+          ],
+          [
+            "A desktop browser displays incorrect prices.",
+            "Trình duyệt máy tính hiển thị giá sai."
+          ]
+        ],
+        "ex": "Nút xác nhận biến mất khi bàn phím điện thoại mở.",
+        "tag": "detail",
+        "eng": "The confirmation button disappears when the phone keyboard opens."
+      },
+      {
+        "stem": [
+          "What change does the man suggest?",
+          "Người đàn ông đề xuất thay đổi gì?"
+        ],
+        "opts": [
+          [
+            "Allow the button to scroll with the content.",
+            "Cho nút cuộn cùng nội dung."
+          ],
+          [
+            "Remove the confirmation step altogether.",
+            "Bỏ hẳn bước xác nhận."
+          ],
+          [
+            "Add a separate desktop booking form.",
+            "Thêm mẫu đặt chỗ riêng cho máy tính."
+          ],
+          [
+            "Require users to enter fewer details.",
+            "Yêu cầu người dùng nhập ít thông tin hơn."
+          ]
+        ],
+        "ex": "Ông đề xuất nút di chuyển cùng trang thay vì cố định.",
+        "tag": "detail",
+        "eng": "He proposes making the button move with the page instead of being fixed."
+      },
+      {
+        "stem": [
+          "Why is the woman concerned about the timing?",
+          "Tại sao người phụ nữ lo về thời điểm?"
+        ],
+        "opts": [
+          [
+            "A marketing campaign is about to begin.",
+            "Chiến dịch tiếp thị sắp bắt đầu."
+          ],
+          [
+            "A software subscription is expiring.",
+            "Gói phần mềm sắp hết hạn."
+          ],
+          [
+            "The development team is moving offices.",
+            "Nhóm lập trình sắp chuyển văn phòng."
+          ],
+          [
+            "A phone manufacturer is launching a new model.",
+            "Hãng điện thoại sắp ra mẫu mới."
+          ]
+        ],
+        "ex": "Chiến dịch tuần tới dự kiến tạo nhiều đặt chỗ di động.",
+        "tag": "inference",
+        "eng": "The campaign next week is expected to generate many mobile bookings."
+      }
+    ]
+  }
+]

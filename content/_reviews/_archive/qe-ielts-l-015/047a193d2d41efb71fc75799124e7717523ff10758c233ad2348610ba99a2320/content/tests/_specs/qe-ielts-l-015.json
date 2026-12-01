@@ -1,0 +1,244 @@
+{
+  "slug": "qe-ielts-l-015",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions for community teaching kitchen induction, heritage workshop open day, reusable transport crate research project, and urban bus shelter thermal-comfort lecture. No copied IELTS items. The academic lecture is authored educational content.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l015-p12.json",
+        "sha256": "e7f0c0f505519576badc6aaee7341269f1fc96fe9180672d8a038c2bb64c9988"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l015-p3.json",
+        "sha256": "8b0affd4f4b7750f75e7933a6f1e2744dec885ad9b9ef05c24ac8760ef544431"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l015-p4.json",
+        "sha256": "9650b41510222a477588f8dc783772b10a882679ce2c23978b682f8e3d5da07b"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l015-build.mjs",
+        "sha256": "8cae597bbf6141691965642985f0a09718f3232ad54ab72b72e7fb83b3aa225c"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Booking an induction at a community teaching kitchen",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 306,
+        "turn_count": 20,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 158,
+        "planned_media_path": "media/tests/qe-ielts-l-015/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Introducing visitors to a textile conservation open day",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 368,
+        "turn_count": 6,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 167,
+        "planned_media_path": "media/tests/qe-ielts-l-015/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Planning a research project on reusable transport crates",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 370,
+        "turn_count": 20,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 170,
+        "planned_media_path": "media/tests/qe-ielts-l-015/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "TUTOR": "uk_f",
+          "RINA": "us_f",
+          "OWEN": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Evaluating thermal comfort at urban bus shelters",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 408,
+        "turn_count": 6,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 172,
+        "planned_media_path": "media/tests/qe-ielts-l-015/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "LECTURER": "uk_m"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Halden",
+    "2": "adults",
+    "3": "6",
+    "4": "Saturday",
+    "5": "11:30",
+    "6": "18",
+    "7": "hairnet",
+    "8": "library",
+    "9": "temperatures",
+    "10": "7",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "A",
+    "16": "C",
+    "17": "A",
+    "18": "F",
+    "19": "B",
+    "20": "D",
+    "21": "C",
+    "22": "B",
+    "23": "A",
+    "24": "C",
+    "25": "B",
+    "26": "names",
+    "27": "removable stickers",
+    "28": "clipboard",
+    "29": "bar chart",
+    "30": "observation sheet",
+    "31": "radiation",
+    "32": "roof designs",
+    "33": "shade",
+    "34": "intervals",
+    "35": "globe thermometer",
+    "36": "seated",
+    "37": "time",
+    "38": "site sketch",
+    "39": "wind direction",
+    "40": "visibility"
+  },
+  "mcq_distribution": {
+    "A": 3,
+    "B": 4,
+    "C": 3
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 369,
+    "scanned_questions": 22965,
+    "scanned_transcripts": 4593,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "047a193d2d41efb71fc75799124e7717523ff10758c233ad2348610ba99a2320",
+    "exam_sha256": "6129a7172979b081afd5df05a6e34c21c3e2add890a165deb3fc284fd8f7815c",
+    "blind_sha256": "72b41c6341590b5a394d5e8eccb070b18ed6eb2b843c6467c1200fba10005feb",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

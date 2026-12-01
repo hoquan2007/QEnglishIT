@@ -1,0 +1,161 @@
+{
+  "slug": "qe-ielts-l-010",
+  "revision": "da46314eab004feed9b3b1ab0282fcb78deb6d8767f7b7641e4b220baa15e73b",
+  "blind_sha256": "f8d9080ed7bd28f489ec8cadf7a13c6b8043cc8c5101e0c56449d87a4bb6ba5c",
+  "answers": {
+    "1": "Calder",
+    "2": "courtyard",
+    "3": "Tuesday",
+    "4": "6",
+    "5": "32",
+    "6": "folding table",
+    "7": "recorder",
+    "8": "membership card",
+    "9": "locker",
+    "10": "windows",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "E",
+    "17": "A",
+    "18": "C",
+    "19": "F",
+    "20": "D",
+    "21": "C",
+    "22": "A",
+    "23": "B",
+    "24": "C",
+    "25": "A",
+    "26": "a pencil",
+    "27": "numbered stickers",
+    "28": "locked drawer",
+    "29": "a tally",
+    "30": "the instructor",
+    "31": "spatial patterns",
+    "32": "emissivity",
+    "33": "material type",
+    "34": "temperature scales",
+    "35": "plan",
+    "36": "categories",
+    "37": "time",
+    "38": "cloud cover",
+    "39": "wet",
+    "40": "spread"
+  },
+  "evidence": {
+    "1": "Surname spelled C-A-L-D-E-R.",
+    "2": "Smaller room in the courtyard building.",
+    "3": "Tuesday evening offered and chosen.",
+    "4": "Official booking begins at six; five thirty is setup only.",
+    "5": "Community groups pay thirty-two pounds.",
+    "6": "Rehearsal room has a folding table available without advance request.",
+    "7": "Bring your own recorder; centre microphones reserved.",
+    "8": "Key collector must show a membership card.",
+    "9": "Valuables should go in the locker.",
+    "10": "Please close the windows.",
+    "11": "Main work is preserving documents and making them available for research.",
+    "12": "Selection favours dated images linked to a place or activity.",
+    "13": "Practise opening a supported volume while a supervisor watches.",
+    "14": "Record original spelling in the transcription field.",
+    "15": "Draft a response and ask an experienced volunteer to check it.",
+    "16": "Intake room assigns newly donated material a temporary reference.",
+    "17": "Conservation bench checks loose pages and other physical damage.",
+    "18": "Scanning desk photographs documents cleared for digitisation.",
+    "19": "Catalogue terminal enters searchable descriptions.",
+    "20": "Interview booth transfers spoken recordings to text.",
+    "21": "Focus on whether people become more confident about repairing garments themselves.",
+    "22": "Second centre can recruit people new to its workshops.",
+    "23": "How likely participants are to attempt specific tasks independently.",
+    "24": "Note when participants request assistance.",
+    "25": "Several people uncomfortable being filmed.",
+    "26": "Classmates underline unfamiliar terms with a pencil.",
+    "27": "Prepare numbered stickers; use the same number on both forms.",
+    "28": "Keep forms in a locked drawer until data entry.",
+    "29": "Use a tally for each request for help.",
+    "30": "Ratings may be more positive because participants want to please the instructor.",
+    "31": "Chief advantage in a preliminary survey is recognising spatial patterns.",
+    "32": "Property describing how effectively material emits thermal radiation.",
+    "33": "Record material type for each measurement.",
+    "34": "Avoid comparing colours from images produced with different temperature scales.",
+    "35": "Photograph location and mark position on a plan.",
+    "36": "Treat distinct paving materials as separate categories.",
+    "37": "Alternate frequently and record the exact time.",
+    "38": "A passing cloud may change conditions; note cloud cover.",
+    "39": "Record whether the surface is wet before comparison.",
+    "40": "Include a measure of the spread of readings alongside the mean."
+  },
+  "proposed_variants": {
+    "3": [
+      "Tuesday evening"
+    ],
+    "4": [
+      "6:00",
+      "6.00",
+      "six",
+      "six o'clock"
+    ],
+    "5": [
+      "thirty-two"
+    ],
+    "6": [
+      "table"
+    ],
+    "26": [
+      "pencil"
+    ],
+    "27": [
+      "stickers"
+    ],
+    "28": [
+      "drawer",
+      "a drawer"
+    ],
+    "29": [
+      "tally"
+    ],
+    "30": [
+      "instructor"
+    ],
+    "31": [
+      "patterns"
+    ],
+    "34": [
+      "scales"
+    ],
+    "40": [
+      "variation"
+    ]
+  },
+  "notes": [
+    {
+      "questions": [
+        3,
+        4,
+        5,
+        6,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        34,
+        40
+      ],
+      "severity": "minor",
+      "finding": "Check rubric coverage for proposed variants. Q3 Tuesday evening is explicitly offered and selected; Q4 time notation and Q5 number spelling are equivalent. Shorter noun forms and article variants preserve meaning within the word limit. Q40 variation occurs in the same paragraph and conveys spread of readings. These are proposed variants from the blind pack; author rubric was not inspected."
+    },
+    {
+      "questions": [
+        39
+      ],
+      "severity": "minor",
+      "finding": "Wet is uniquely supported by the explicit instruction to record wetness. Cooler appears earlier as a consequence of evaporation, so the final clause about recording the condition is essential to disambiguation."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Solved from blind transcript and questions only; no author key, rubric, or rendered audio inspected."
+}

@@ -6,7 +6,7 @@
 import { readFile, readdir, mkdir, mkdtemp, writeFile, rm, lstat } from 'node:fs/promises';
 import { join, resolve, dirname } from 'node:path';
 import { tmpdir } from 'node:os';
-import { createHash } from 'node:crypto';
+import * as nodeCrypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { questionFingerprint, validateContent } from './validate/validate-content.mjs';
 
@@ -21,7 +21,9 @@ const norm = s => String(s ?? '').normalize('NFC').toLowerCase().replace(/[^\p{L
 const compare = (a, b) => a < b ? -1 : a > b ? 1 : 0;
 const json = async p => JSON.parse((await readFile(p, 'utf8')).replace(/^\uFEFF/, ''));
 const original = row => row.source === undefined || row.source === 'original';
-const hashRank = (...parts) => createHash('sha256').update(JSON.stringify(parts)).digest('hex');
+const createHash = nodeCrypto.createHash;
+const oneShotHash = nodeCrypto.hash; // faster one-shot digest on Node >= 21.7
+const hashRank = (...parts) => (oneShotHash ? oneShotHash('sha256', JSON.stringify(parts), 'hex') : createHash('sha256').update(JSON.stringify(parts)).digest('hex'));
 
 function answerSchedule(size, seed) {
   // Shuffle a balanced multiset, rather than enforcing balance in predictable
@@ -114,20 +116,31 @@ function vocabQuestions(rows) {
     e.word = e.rows.find(w => original(w) && nonempty(w.meaning_vi) && MATRIX.vocab_test.levels.includes(w.cefr));
     return !!e.word;
   });
+  const usable_by_pos = new Map();
+  for (const e of usable) {
+    const list = usable_by_pos.get(e.word.pos) ?? [];
+    list.push(e); usable_by_pos.set(e.word.pos, list);
+  }
   const questions = [];
   for (const entry of usable) {
     const choices = [entry];
     // Keep POS matched; prefer the target CEFR before falling back to other
     // levels. Target-specific hashes vary choices without bank-order bias or
     // dependence on which tests/count are requested.
-    const candidates = usable.filter(other => other !== entry && other.word.pos === entry.word.pos)
-      .map(other => ({ other, tier: other.word.cefr === entry.word.cefr ? 0 : 1,
-        rank: hashRank('vocab-distractor', entry.head, entry.word.cefr, entry.word.pos, other.head) }))
-      .sort((a, b) => a.tier - b.tier || compare(a.rank, b.rank) || compare(a.other.head, b.other.head));
-    for (const { other } of candidates) {
-      if (!choices.every(c => safePair(c, other))) continue;
-      choices.push(other);
+    // Rank lazily per tier: tier 0 (same CEFR) is hashed and tried first, and the
+    // larger tier 1 pool is only ranked when tier 0 cannot fill four safe choices.
+    // Order is identical to sorting both tiers together by (tier, rank, head).
+    const pos = usable_by_pos.get(entry.word.pos) ?? [];
+    for (const tier of [0, 1]) {
       if (choices.length === 4) break;
+      const candidates = pos.filter(other => other !== entry && (other.word.cefr === entry.word.cefr) === (tier === 0))
+        .map(other => ({ other, rank: hashRank('vocab-distractor', entry.head, entry.word.cefr, entry.word.pos, other.head) }))
+        .sort((a, b) => compare(a.rank, b.rank) || compare(a.other.head, b.other.head));
+      for (const { other } of candidates) {
+        if (!choices.every(c => safePair(c, other))) continue;
+        choices.push(other);
+        if (choices.length === 4) break;
+      }
     }
     if (choices.length < 4) continue;
     const w = entry.word;

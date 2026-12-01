@@ -1,0 +1,180 @@
+[
+  {
+    "en": "W: Could I book a massage for tomorrow afternoon? I’m staying at the hotel for a conference.\nM: Certainly. The therapist who offers the shoulder treatment will finish at three. We have a two-thirty opening for that treatment and a four o’clock opening for the full-body massage.\nW: My shoulders are quite stiff. I’ll take the earlier appointment.",
+    "vi": "Nữ: Tôi đặt lịch mát-xa chiều mai được không? Tôi ở khách sạn để dự hội nghị.\nNam: Được. Chuyên viên trị liệu vai kết thúc lúc ba giờ. Có lịch hai giờ rưỡi cho trị liệu đó và bốn giờ cho mát-xa toàn thân.\nNữ: Vai tôi khá cứng. Tôi chọn lịch sớm hơn.",
+    "items": [
+      {
+        "stem": [
+          "Where is the woman most likely staying?",
+          "Người phụ nữ nhiều khả năng ở đâu?"
+        ],
+        "opts": [
+          [
+            "At a conference hotel",
+            "Tại khách sạn hội nghị"
+          ],
+          [
+            "At a private clinic",
+            "Tại phòng khám tư"
+          ],
+          [
+            "At a training college",
+            "Tại trường đào tạo"
+          ],
+          [
+            "At a sports stadium",
+            "Tại sân vận động"
+          ]
+        ],
+        "ex": "Cô nói đang ở khách sạn để dự hội nghị.",
+        "tag": "detail",
+        "eng": "She says she is staying at the hotel for a conference."
+      },
+      {
+        "stem": [
+          "What treatment does the woman select?",
+          "Người phụ nữ chọn dịch vụ nào?"
+        ],
+        "opts": [
+          [
+            "A shoulder treatment",
+            "Trị liệu vai"
+          ],
+          [
+            "A full-body massage",
+            "Mát-xa toàn thân"
+          ],
+          [
+            "A foot treatment",
+            "Trị liệu chân"
+          ],
+          [
+            "A skin consultation",
+            "Tư vấn da"
+          ]
+        ],
+        "ex": "Cô nhắc vai cứng và chọn lịch trị liệu vai sớm hơn.",
+        "tag": "inference",
+        "eng": "She mentions stiff shoulders and chooses the earlier shoulder-treatment slot."
+      },
+      {
+        "stem": [
+          "When will the appointment begin?",
+          "Lịch hẹn bắt đầu khi nào?"
+        ],
+        "opts": [
+          [
+            "2:30 P.M.",
+            "14:30"
+          ],
+          [
+            "3:00 P.M.",
+            "15:00"
+          ],
+          [
+            "4:00 P.M.",
+            "16:00"
+          ],
+          [
+            "4:30 P.M.",
+            "16:30"
+          ]
+        ],
+        "ex": "Lịch sớm hơn là hai giờ rưỡi.",
+        "tag": "detail",
+        "eng": "The earlier opening is at two thirty."
+      }
+    ]
+  },
+  {
+    "en": "M: I need a room for a small group to practice a presentation. There will be seven of us and we need a screen.\nW: The rooms marked available on the schedule can be booked immediately. Which one would suit you?\nM: We have a strict budget of thirty dollars per hour. I’ll take the room that fits all three requirements.\nW: I can reserve it for two hours.",
+    "vi": "Nam: Tôi cần phòng cho nhóm nhỏ tập thuyết trình. Có bảy người và cần màn hình.\nNữ: Các phòng ghi còn trống trong lịch có thể đặt ngay. Phòng nào phù hợp?\nNam: Ngân sách tối đa ba mươi đô la mỗi giờ. Tôi chọn phòng đáp ứng cả ba yêu cầu.\nNữ: Tôi có thể đặt trong hai giờ.",
+    "items": [
+      {
+        "stem": [
+          "What will the group do in the room?",
+          "Nhóm sẽ làm gì trong phòng?"
+        ],
+        "opts": [
+          [
+            "Rehearse a presentation",
+            "Tập thuyết trình"
+          ],
+          [
+            "Conduct a job interview",
+            "Phỏng vấn tuyển dụng"
+          ],
+          [
+            "Watch a public film",
+            "Xem phim công cộng"
+          ],
+          [
+            "Store some equipment",
+            "Cất thiết bị"
+          ]
+        ],
+        "ex": "Anh nói nhóm cần tập thuyết trình.",
+        "tag": "detail",
+        "eng": "The man says the group needs to practice a presentation."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which room will the man book?",
+          "Xem bảng. Người đàn ông sẽ đặt phòng nào?"
+        ],
+        "opts": [
+          [
+            "Juniper",
+            "Juniper"
+          ],
+          [
+            "Elm",
+            "Elm"
+          ],
+          [
+            "Birch",
+            "Birch"
+          ],
+          [
+            "Cedar",
+            "Cedar"
+          ]
+        ],
+        "ex": "Juniper còn trống, có tám chỗ, màn hình và giá 28 đô la mỗi giờ.",
+        "tag": "graphic",
+        "eng": "Juniper is available, seats eight, has a screen and costs $28 per hour."
+      },
+      {
+        "stem": [
+          "Look at the graphic. How much will the room cost for two hours?",
+          "Xem bảng. Phòng giá bao nhiêu trong hai giờ?"
+        ],
+        "opts": [
+          [
+            "$56",
+            "56 đô la"
+          ],
+          [
+            "$40",
+            "40 đô la"
+          ],
+          [
+            "$60",
+            "60 đô la"
+          ],
+          [
+            "$70",
+            "70 đô la"
+          ]
+        ],
+        "ex": "Juniper giá 28 đô la mỗi giờ trong hai giờ.",
+        "tag": "graphic",
+        "eng": "Juniper costs $28 an hour for two hours."
+      }
+    ],
+    "graphic": [
+      "| Room | Seats | Screen | Rate/h | Status |\n|---|---:|---|---:|---|\n| Elm | 6 | Yes | $20 | Available |\n| Birch | 10 | Yes | $35 | Available |\n| Juniper | 8 | Yes | $28 | Available |\n| Cedar | 8 | No | $30 | Available |",
+      "| Phòng | Ghế | Màn hình | Giá/giờ | Trạng thái |\n|---|---:|---|---:|---|\n| Elm | 6 | Có | $20 | Còn trống |\n| Birch | 10 | Có | $35 | Còn trống |\n| Juniper | 8 | Có | $28 | Còn trống |\n| Cedar | 8 | Không | $30 | Còn trống |"
+    ]
+  }
+]

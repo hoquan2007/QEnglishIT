@@ -1,0 +1,260 @@
+{
+  "status": "strict_local_pass",
+  "scope": "Gap010 local authoring and supplemental CEFR evidence. No DB or seed.",
+  "counts": {
+    "new_words": 11,
+    "bilingual_example_pairs": 22,
+    "exact_cefrj_pos_level": {
+      "B2": 10,
+      "B1": 1
+    },
+    "explicit_dialect_ipa_observations": 22,
+    "new_ipa_or_cefr_estimates": 0,
+    "human_reviewed": 0,
+    "expanded_before": 10609,
+    "expanded_after": 10620,
+    "remaining_absent_total": 596,
+    "remaining_absent_by_cefr": {
+      "A1": 34,
+      "A2": 12,
+      "B1": 33,
+      "B2": 78,
+      "C1": 433,
+      "null": 6
+    }
+  },
+  "disjointness": {
+    "exact_prior_expanded_legacy_cached_db": 0,
+    "spacing_hyphen_normalized_collisions": 0,
+    "within_batch_duplicate_lemmas": 0,
+    "duplicate_english_or_vietnamese_examples_within_batch": 0,
+    "english_examples_duplicate_prior_expanded": 0
+  },
+  "canonical": {
+    "eligible_compiled": 49,
+    "changed_level": 32,
+    "stored": {
+      "A1": 1051,
+      "A2": 1241,
+      "B2": 2799,
+      "B1": 2203,
+      "C1": 3275,
+      "null": 6
+    },
+    "proposed_effective": {
+      "A1": 1051,
+      "A2": 1237,
+      "B2": 2810,
+      "B1": 2211,
+      "C1": 3259,
+      "null": 6,
+      "C2": 1
+    },
+    "stored_deficits": {
+      "A2": 59,
+      "B1": 97,
+      "B2": 201
+    },
+    "proposed_effective_deficits": {
+      "A2": 63,
+      "B1": 89,
+      "B2": 190
+    },
+    "exact_cefrj_counts": {
+      "A1": 1022,
+      "A2": 1200,
+      "B2": 2370,
+      "B1": 2080
+    },
+    "exact_cefrj_deficits": {
+      "A2": 100,
+      "B1": 220,
+      "B2": 630
+    },
+    "specialty_members_affected": 8
+  },
+  "curriculum": {
+    "compiled_allocation": {
+      "A1": 739,
+      "A2": 1116,
+      "B1": 2000,
+      "B2": 2642,
+      "C1": 1780,
+      "specialty": 548
+    },
+    "headwords_without_compiled_record": 1750,
+    "estimate_moves": 223,
+    "exact_cefrj_pos_moves": 138
+  },
+  "survey": {
+    "source": {
+      "doi": "10.5281/zenodo.12501",
+      "title": "Classification of word levels with usage frequency, expert opinions and machine learning",
+      "creators": [
+        {
+          "name": "Guzey, Onur",
+          "affiliation": "Istanbul Sehir University"
+        },
+        {
+          "name": "Sohsah, Gihad ",
+          "affiliation": "Istanbul Sehir University"
+        },
+        {
+          "name": "Unal, Muhammed",
+          "affiliation": "Istanbul Sehir University"
+        }
+      ],
+      "publication_date": "2014-10-30",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "archive_url": "https://zenodo.org/api/records/12501/files/word-level-survey.tar.gz/content",
+      "archive_sha256": "95eccf38b5bb11d54d23960ce8e45055cc03c88edf8361d5c096e3182182c90c",
+      "archive_published_md5": "md5:5971216225ddddc0ac18e757e24daa1f",
+      "raw_csv_sha256": "1105841fab231920de46c994d1b9df24ad4f25c80adff00e5ec4e05241e897b9",
+      "metadata_sha256": "7d23fdb31a5f65e696ebf4a61860bc9bd40c3c63fbb52651deb46f45ba36c146",
+      "modifications": "SurveyResults.csv and metadata copied verbatim. Overlay filters raw teacher votes, maps POS and joins existing records."
+    },
+    "raw_votes": 21000,
+    "word_pos_groups": 6973,
+    "distinct_teachers": 30,
+    "deferred_uncompiled": 8,
+    "six_unclassified": [
+      {
+        "lemma": "annualize",
+        "exact_raw_rows": []
+      },
+      {
+        "lemma": "dissatisfy",
+        "exact_raw_rows": []
+      },
+      {
+        "lemma": "housekeep",
+        "exact_raw_rows": []
+      },
+      {
+        "lemma": "ma'am",
+        "exact_raw_rows": []
+      },
+      {
+        "lemma": "repairperson",
+        "exact_raw_rows": []
+      },
+      {
+        "lemma": "unauthorize",
+        "exact_raw_rows": []
+      }
+    ]
+  },
+  "entries": [
+    {
+      "lemma": "digest",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈdaɪ.dʒest/",
+      "ipa_uk": "/ˈdaɪ.dʒest/"
+    },
+    {
+      "lemma": "indent",
+      "pos": "v",
+      "cefr": "B2",
+      "ipa_us": "/ɪnˈdent/",
+      "ipa_uk": "/ɪnˈdent/"
+    },
+    {
+      "lemma": "transitive",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ˈtræn.sə.t̬ɪv/",
+      "ipa_uk": "/ˈtræn.sə.tɪv/"
+    },
+    {
+      "lemma": "intransitive",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ɪnˈtræn.sə.t̬ɪv/",
+      "ipa_uk": "/ɪnˈtræn.sə.tɪv/"
+    },
+    {
+      "lemma": "skateboarder",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/ˈskeɪtˌbɔːr.dɚ/",
+      "ipa_uk": "/ˈskeɪtˌbɔː.də/"
+    },
+    {
+      "lemma": "windscreen",
+      "pos": "n",
+      "cefr": "B1",
+      "ipa_us": "/ˈwɪnd.skriːn/",
+      "ipa_uk": "/ˈwɪnd.skriːn/"
+    },
+    {
+      "lemma": "subjunctive",
+      "pos": "n",
+      "cefr": "B2",
+      "ipa_us": "/səbˈdʒʌŋk.tɪv/",
+      "ipa_uk": "/səbˈdʒʌŋk.tɪv/"
+    },
+    {
+      "lemma": "impermanent",
+      "pos": "adj",
+      "cefr": "B2",
+      "ipa_us": "/ɪmˈpɝː.mə.nənt/",
+      "ipa_uk": "/ɪmˈpɜː.mə.nənt/"
+    },
+    {
+      "lemma": "unimaginably",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ˌʌn.ɪˈmædʒ.ə.nə.bli/",
+      "ipa_uk": "/ˌʌn.ɪˈmædʒ.ɪ.nə.bli/"
+    },
+    {
+      "lemma": "crossly",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ˈkrɑːs.li/",
+      "ipa_uk": "/ˈkrɒs.li/"
+    },
+    {
+      "lemma": "wordlessly",
+      "pos": "adv",
+      "cefr": "B2",
+      "ipa_us": "/ˈwɝːd.ləs.li/",
+      "ipa_uk": "/ˈwɜːd.ləs.li/"
+    }
+  ],
+  "verification": {
+    "compiler_check": "PASS byte-for-byte",
+    "survey_overlay_check": "PASS byte-for-byte",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "curriculum_cache": "PASS raw_cache_verified=true",
+    "strict_content": {
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      },
+      "files": 75,
+      "words": 10620,
+      "lemmas": 10620
+    }
+  },
+  "files_sha256": {
+    "content/vocab/words/words-s1-gap-010.json": "ef193fe41f8a80e4a25fbdc101b80d8da6d9e3335b283b8353e1bf616e323a50",
+    "scripts/vocab/curated/s1-gap-010.json": "5f69acde1c12b943e7fa168cb453d1836ad4fda094f47056e66230c74e2fd6ab",
+    "scripts/vocab/s1-gap-010-ipa-receipts.json": "525032696520d26f9209da8cb48ef12233b8e47249bf1e7f59d803decc7fd38e",
+    "scripts/vocab/s1-gap-010-compile.py": "de43ee1d6205948f1553542cee167963ff9d89d3e21c5aebe8c174a2040957d3",
+    "scripts/vocab/s1-gap-010-evidence.json": "61b9d2312ea29d484955642721b0f6f8d8bf1d857d56fd77fda210ced3ce01ea",
+    "scripts/vocab/s1-gap-010-cefr-survey.py": "bcdb3226b6fd837d675dc16b67ae0876744e846c1f63dc381e07837a18a74f15",
+    "scripts/vocab/s1-gap-010-cefr-survey-overlay.json": "5eea7969384a279ad2e18765244a0027e2b5093422c30b4ab1e241a4d8e16847",
+    "scripts/vocab/sources/s1-cefr-survey-12501/attribution.json": "327eb631d5a7e6858a69e23ac434c6997dfec6723bfc24f49d2eaddf8381e248",
+    "scripts/vocab/sources/s1-cefr-survey-12501/metadata.json": "7d23fdb31a5f65e696ebf4a61860bc9bd40c3c63fbb52651deb46f45ba36c146",
+    "scripts/vocab/sources/s1-cefr-survey-12501/SurveyResults.csv": "1105841fab231920de46c994d1b9df24ad4f25c80adff00e5ec4e05241e897b9"
+  },
+  "limitations": [
+    "Cambridge factual IPA corroboration only; no Cambridge content redistribution license claimed. Three direct opens returned HTTP 403; both dialects confirmed by indexed text.",
+    "Survey is CC BY 4.0 raw word/POS expert opinions, lacks sense-specific labels, and is separate from CEFR-J. The proposed effective counts are not applied to canonical headwords or curriculum allocation. Specialty membership remains preserved.",
+    "Six unknowns have no exact survey rows. Cached DB comparison only; no live DB checks or seed."
+  ]
+}

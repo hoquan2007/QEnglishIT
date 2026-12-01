@@ -1,0 +1,235 @@
+{
+  "slug": "qe-ielts-l-007",
+  "exam_type": "ielts_listening",
+  "difficulty": 4,
+  "duration_minutes": 30,
+  "total_questions": 40,
+  "provenance": {
+    "source_key": "original",
+    "notes": "Original bilingual scripts and questions. Fictional organizations and scenarios, illustrative study and historic timber investigation; no copied IELTS material.",
+    "source_files": [
+      {
+        "path": "content/tests/_specs/_ielts-l007-p12.json",
+        "sha256": "bd5b4236c8b0b37a4117d0205a4b91d6a0acd701a3703269b461852b78378fb5"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-l007-p34.json",
+        "sha256": "ce41cedab3b156028ff986d2db5ac4f00a29ff0503a56c0e288168201a7ad0fa"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "part": 1,
+      "topic": "Arranging an in-home piano tuning appointment",
+      "questions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 1,
+        "word_count": 465,
+        "turn_count": 24,
+        "target_wpm": 125,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 237,
+        "planned_media_path": "media/tests/qe-ielts-l-007/g1.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "uk_f",
+          "M": "us_m"
+        }
+      }
+    },
+    {
+      "part": 2,
+      "topic": "Orientation for visitors at a municipal weather station",
+      "questions": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "formats": {
+        "mcq": 5,
+        "matching": 5
+      },
+      "audio": {
+        "part": 2,
+        "word_count": 530,
+        "turn_count": 7,
+        "target_wpm": 135,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 239,
+        "planned_media_path": "media/tests/qe-ielts-l-007/g2.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 3,
+      "topic": "Designing a study of museum object labels",
+      "questions": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "formats": {
+        "mcq": 5,
+        "short_answer": 5
+      },
+      "audio": {
+        "part": 3,
+        "word_count": 743,
+        "turn_count": 22,
+        "target_wpm": 140,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 331,
+        "planned_media_path": "media/tests/qe-ielts-l-007/g3.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "W": "us_f",
+          "M": "uk_m"
+        }
+      }
+    },
+    {
+      "part": 4,
+      "topic": "Using tree rings to date historic timber structures",
+      "questions": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "formats": {
+        "gap_fill": 10
+      },
+      "audio": {
+        "part": 4,
+        "word_count": 741,
+        "turn_count": 8,
+        "target_wpm": 145,
+        "inter_turn_pause_seconds": 0.6,
+        "estimated_speech_seconds": 311,
+        "planned_media_path": "media/tests/qe-ielts-l-007/g4.mp3",
+        "audio_status": "pending_generation",
+        "audio_url": null,
+        "actual_duration_seconds": null,
+        "speaker_voices": {
+          "N": "us_m"
+        }
+      }
+    }
+  ],
+  "answer_bank": {
+    "1": "Hensley",
+    "2": "23",
+    "3": "11:30",
+    "4": "visitor bay",
+    "5": "95",
+    "6": "piano cover",
+    "7": "serial number",
+    "8": "90",
+    "9": "condition report",
+    "10": "booking number",
+    "11": "B",
+    "12": "A",
+    "13": "C",
+    "14": "A",
+    "15": "B",
+    "16": "D",
+    "17": "A",
+    "18": "F",
+    "19": "B",
+    "20": "E",
+    "21": "C",
+    "22": "A",
+    "23": "B",
+    "24": "A",
+    "25": "C",
+    "26": "information sheet",
+    "27": "participant code",
+    "28": "stopwatch",
+    "29": "background noise",
+    "30": "box plot",
+    "31": "reference chronology",
+    "32": "species",
+    "33": "sample code",
+    "34": "core",
+    "35": "fine sandpaper",
+    "36": "statistical software",
+    "37": "sapwood",
+    "38": "bark",
+    "39": "property records",
+    "40": "uncertainty"
+  },
+  "mcq_distribution": {
+    "A": 4,
+    "B": 3,
+    "C": 3
+  },
+  "duplicate_audit": {
+    "unique_fingerprints": 40,
+    "scanned_files": 321,
+    "scanned_questions": 18960,
+    "scanned_transcripts": 3451,
+    "exact_fingerprint_collisions": 0,
+    "exact_transcript_collisions": 0
+  },
+  "audio_plan": {
+    "status": "pending_generation",
+    "target_session_seconds": 1800,
+    "notes": "Speech durations are estimates. Allow question preview, checking and transitions; verify timing after synthesis. Questions are not spoken by TTS."
+  },
+  "review_status": {
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  },
+  "review": {
+    "revision": "3deca11dc748fabb9c3898417ada86bbf550a4464a2e601796299d230be3c5b8",
+    "exam_sha256": "3f3c287933e35514b07710be9c41b3020b7f7439cb4f387b5b3f5657f3abfbde",
+    "blind_sha256": "b69e22e4fe95f226e81042c494fb60a300f44b53cc728d37680877085c457e43",
+    "independent_review": "pending",
+    "admin_sample_review": "pending",
+    "publication_ready": false
+  }
+}

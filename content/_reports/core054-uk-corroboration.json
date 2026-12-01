@@ -1,0 +1,54 @@
+{
+  "batch": "core-054",
+  "date": "2026-11-26",
+  "method": "UK-labelled factual IPA from indexed dictionary pages; Cambridge direct page opens returned HTTP 403. No full third-party page archived or redistributed.",
+  "entries": [
+    {
+      "lemma": "registrar",
+      "pos": "n",
+      "dialect": "uk",
+      "before": "/ɹˈɛdʒɪstɹˌɑː/",
+      "after": "/ˌɹedʒɪˈstɹɑː/",
+      "sources": [
+        {
+          "source": "Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/registrar",
+          "ipa_as_displayed": "/ˌredʒ.ɪˈstrɑː r/",
+          "dialect": "UK"
+        },
+        {
+          "source": "Oxford Advanced Learner's Dictionary",
+          "url": "https://www.oxfordlearnersdictionaries.com/definition/english/registrar",
+          "ipa_as_displayed": "/ˌredʒɪˈstrɑː(r)/",
+          "dialect": "UK"
+        }
+      ],
+      "basis": "Select final primary stress and initial secondary stress from Cambridge and Oxford. Normalize consonantal r to ɹ, remove syllable separators and omit word-final linking r in isolation; retain the dictionaries' DRESS vowel symbol e.",
+      "normalization_guide": "https://dictionary.cambridge.org/us/help/phonetics",
+      "uncertainty": "Indexed UK transcriptions corroborate this standard variant. Full external pages were not archived; prior licensed source has different stress. Regional variants and independent human/audio verification remain open."
+    },
+    {
+      "lemma": "charisma",
+      "pos": "n",
+      "dialect": "uk",
+      "before": "/kəˈɹɪzmə/",
+      "after": "/kəˈɹɪzmə/",
+      "sources": [
+        {
+          "source": "Cambridge Dictionary",
+          "url": "https://dictionary.cambridge.org/pronunciation/english/charisma",
+          "ipa_as_displayed": "/kəˈrɪz.mə/",
+          "dialect": "UK"
+        },
+        {
+          "source": "Collins English Dictionary",
+          "url": "https://www.collinsdictionary.com/dictionary/english/charisma",
+          "ipa_as_displayed": "/kəˈrɪzmə/",
+          "dialect": "UK"
+        }
+      ],
+      "basis": "Retain licensed general-English /z/ form; explicit British dictionary transcriptions match after r→ɹ and removal of syllable separators.",
+      "uncertainty": "Licensed archived transcription is unqualified English; indexed UK sources corroborate it but full external pages are not archived, and human/audio review remains pending."
+    }
+  ]
+}

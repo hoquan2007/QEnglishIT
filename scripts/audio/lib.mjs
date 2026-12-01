@@ -28,6 +28,11 @@ export function safeName(value) {
   if (typeof value !== 'string' || !/^[a-z0-9]+(?:['-][a-z0-9]+)*$/.test(value)) throw new Error(`Unsafe media identifier: ${value}`);
   return value;
 }
+export function wordMediaName(lemma) {
+  if (typeof lemma !== 'string' || lemma !== lemma.normalize('NFC') || !/^[\p{Ll}0-9]+(?:['-][\p{Ll}0-9]+)*$/u.test(lemma)) throw new Error(`Unsafe word lemma: ${lemma}`);
+  if (/^[a-z0-9]+(?:['-][a-z0-9]+)*$/.test(lemma)) return lemma;
+  return `unicode_${Buffer.from(lemma, 'utf8').toString('hex')}`;
+}
 export function confined(base, relative) {
   const target = path.resolve(base, relative);
   if (target === path.resolve(base) || !target.startsWith(path.resolve(base) + path.sep)) throw new Error('Media path escapes output directory');
@@ -70,6 +75,9 @@ export function synthesize(cfg, voice, text, wav) {
   const values = { output: wav, voice: voice.id, text };
   const args = cfg.args.map(arg => arg.replace(/\{(output|voice|text)\}/g, (_, key) => values[key]));
   run(cfg.command, args, text + '\n', cfg.timeout_ms ?? 120000);
+  validateWav(wav);
+}
+export function validateWav(wav) {
   if (!fs.existsSync(wav) || fs.statSync(wav).size <= 44) throw new Error('TTS exited without producing a nonempty WAV file');
   const header = fs.readFileSync(wav).subarray(0, 12);
   if (header.toString('ascii', 0, 4) !== 'RIFF' || header.toString('ascii', 8, 12) !== 'WAVE') throw new Error('Backend output is not RIFF/WAVE audio');
@@ -82,10 +90,15 @@ export function probe(cfg, file) {
 }
 export function encode(cfg, input, output, word = false) {
   const args = ['-y', '-v', 'error', '-i', input, '-map', '0:a:0', '-vn', '-ac', '1', '-ar', '24000'];
-  if (word) args.push('-af', 'silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB:stop_periods=-1:stop_duration=0.12:stop_threshold=-45dB');
-  args.push('-codec:a', 'libmp3lame', '-b:a', '48k', '-f', 'mp3', output);
-  run(cfg.ffmpeg, args, undefined, 180000);
-  const info = probe(cfg, output);
+  const trim = 'silenceremove=start_periods=1:start_duration=0.02:start_threshold=-45dB:stop_periods=-1:stop_duration=0.12:stop_threshold=-45dB';
+  const format = ['-codec:a', 'libmp3lame', '-b:a', '48k', '-f', 'mp3', output];
+  run(cfg.ffmpeg, [...args, ...(word ? ['-af', trim] : []), ...format], undefined, 180000);
+  let info = probe(cfg, output);
+  if (word && info.duration < 0.3) {
+    // Short spoken words can be valid; add a small trailing pause without stretching speech.
+    run(cfg.ffmpeg, [...args, '-af', `${trim},apad=whole_dur=0.33`, ...format], undefined, 180000);
+    info = probe(cfg, output);
+  }
   if (info.streams.filter(s => s.codec_type === 'audio').some(s => s.channels !== 1 || s.codec_name !== 'mp3')) throw new Error('Expected mono MP3');
   if (word && (info.duration < 0.3 || info.duration > 3 || info.bytes > 25000)) throw new Error(`Word audio fails QA (${info.duration.toFixed(2)}s, ${info.bytes} bytes); required 0.3–3s, <=25000 bytes`);
   return info;

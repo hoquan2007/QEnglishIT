@@ -1,0 +1,143 @@
+[
+  {
+    "en": "Document 1 — Product announcement\nMORLAND DATA SERVICES\nOur new ArchiveLink subscription provides small businesses with encrypted online storage for documents they rarely need to access but must retain. The Standard plan includes 500 GB of storage for $24 per month. The Professional plan offers 2 TB for $69 per month and includes scheduled exports of account activity reports. Both plans allow administrators to set individual access permissions. Standard subscribers may request an activity report manually for $8 per report. Subscriptions can be upgraded at any time, with the higher rate taking effect at the beginning of the next billing cycle. A one-time transfer service is available for $95 if customers wish to have existing files moved from another provider.\n\nDocument 2 — Support ticket response\nTicket AL-3817\nTo: Owen Pierce, Delmar Engineering\nThank you for contacting us about your ArchiveLink Standard account. I understand that you currently store approximately 420 GB and expect the amount to increase by about 150 GB when your legacy project records are uploaded next month. Your compliance department has also requested a monthly activity report delivered automatically. As discussed, I have scheduled an account upgrade to take effect on July 1. We will not charge for moving the legacy records because your IT team will handle the upload itself. Your existing permissions will carry over automatically.\nZadie Cole, Account Support",
+    "vi": "Tài liệu 1 — Thông báo sản phẩm\nMORLAND DATA SERVICES\nGói ArchiveLink mới cung cấp lưu trữ trực tuyến mã hóa cho doanh nghiệp nhỏ với tài liệu ít truy cập nhưng phải lưu giữ. Gói Standard gồm 500 GB với 24 đô la/tháng. Gói Professional cung cấp 2 TB với 69 đô la/tháng và gồm xuất báo cáo hoạt động tài khoản theo lịch. Cả hai cho phép quản trị viên đặt quyền truy cập riêng. Người dùng Standard có thể yêu cầu báo cáo thủ công với 8 đô la/báo cáo. Có thể nâng cấp bất kỳ lúc nào, mức giá cao hơn có hiệu lực đầu chu kỳ thanh toán tiếp theo. Dịch vụ chuyển dữ liệu một lần giá 95 đô la nếu khách muốn chuyển tệp từ nhà cung cấp khác.\n\nTài liệu 2 — Phản hồi phiếu hỗ trợ\nPhiếu AL-3817\nĐến: Owen Pierce, Delmar Engineering\nCảm ơn đã liên hệ về tài khoản ArchiveLink Standard. Tôi hiểu hiện ông lưu khoảng 420 GB và dự kiến tăng khoảng 150 GB khi tải hồ sơ dự án cũ lên tháng tới. Phòng tuân thủ cũng yêu cầu báo cáo hoạt động hằng tháng tự động gửi. Theo trao đổi, tôi đã lên lịch nâng cấp tài khoản có hiệu lực ngày 1 tháng 7. Chúng tôi không tính phí chuyển hồ sơ cũ vì đội CNTT của ông tự tải lên. Quyền hiện có tự động được giữ lại.\nZadie Cole, Hỗ trợ tài khoản",
+    "items": [
+      {
+        "stem": [
+          "What type of material is ArchiveLink intended to store?",
+          "ArchiveLink được thiết kế lưu loại tài liệu nào?"
+        ],
+        "opts": [
+          [
+            "Records that need to be kept but are infrequently consulted",
+            "Hồ sơ cần lưu nhưng hiếm khi được xem"
+          ],
+          [
+            "Live streams of customer support conversations",
+            "Luồng trực tiếp cuộc trò chuyện hỗ trợ khách"
+          ],
+          [
+            "Software that requires continuous real-time processing",
+            "Phần mềm cần xử lý thời gian thực liên tục"
+          ],
+          [
+            "Files that must be deleted immediately after use",
+            "Tệp phải xóa ngay sau khi dùng"
+          ]
+        ],
+        "ex": "Dịch vụ hướng đến tài liệu ít truy cập nhưng cần lưu.",
+        "tag": "detail",
+        "eng": "The service targets rarely accessed documents subject to retention needs."
+      },
+      {
+        "stem": [
+          "What feature is common to both subscription plans?",
+          "Tính năng nào có ở cả hai gói?"
+        ],
+        "opts": [
+          [
+            "Control over individual users' access",
+            "Kiểm soát quyền truy cập từng người dùng"
+          ],
+          [
+            "Automatic monthly activity reports",
+            "Báo cáo hoạt động hằng tháng tự động"
+          ],
+          [
+            "A free transfer of existing files",
+            "Chuyển tệp hiện có miễn phí"
+          ],
+          [
+            "Two terabytes of storage",
+            "Hai terabyte lưu trữ"
+          ]
+        ],
+        "ex": "Cả hai gói cho quản trị viên đặt quyền riêng.",
+        "tag": "detail",
+        "eng": "Both plans allow administrators to assign individual permissions."
+      },
+      {
+        "stem": [
+          "What is expected to happen when Delmar's old records are uploaded?",
+          "Điều gì dự kiến xảy ra khi hồ sơ cũ Delmar được tải lên?"
+        ],
+        "opts": [
+          [
+            "Its storage needs will exceed the Standard plan allowance.",
+            "Nhu cầu lưu trữ vượt mức của Standard."
+          ],
+          [
+            "The account will no longer require encryption.",
+            "Tài khoản không còn cần mã hóa."
+          ],
+          [
+            "The company will need to remove 150 GB of existing data first under Professional.",
+            "Công ty cần xóa 150 GB dữ liệu hiện có trước với Professional."
+          ],
+          [
+            "The existing permissions will be automatically revoked.",
+            "Quyền hiện có tự động bị thu hồi."
+          ]
+        ],
+        "ex": "420 cộng 150 là 570 GB, vượt giới hạn Standard 500 GB.",
+        "tag": "cross-text",
+        "eng": "420 plus 150 is 570 GB, above the 500 GB Standard limit."
+      },
+      {
+        "stem": [
+          "Why is the Professional plan suitable for Delmar besides its higher capacity?",
+          "Ngoài dung lượng cao hơn, vì sao Professional phù hợp Delmar?"
+        ],
+        "opts": [
+          [
+            "It supports automatic scheduled activity reports.",
+            "Nó hỗ trợ báo cáo hoạt động tự động theo lịch."
+          ],
+          [
+            "It allows more than one department to upload files.",
+            "Nó cho hơn một phòng ban tải tệp lên."
+          ],
+          [
+            "It provides a dedicated IT employee to manage uploads.",
+            "Nó cung cấp nhân viên CNTT riêng quản lý tải lên."
+          ],
+          [
+            "It includes an annual audit of customer documents.",
+            "Nó gồm kiểm toán tài liệu khách hằng năm."
+          ]
+        ],
+        "ex": "Xuất theo lịch đáp ứng yêu cầu báo cáo tự động của phòng tuân thủ.",
+        "tag": "cross-text",
+        "eng": "Scheduled exports satisfy the compliance department's automatic reporting request."
+      },
+      {
+        "stem": [
+          "How much will the upgraded monthly subscription cost starting July 1?",
+          "Gói nâng cấp sẽ có giá bao nhiêu mỗi tháng từ ngày 1 tháng 7?"
+        ],
+        "opts": [
+          [
+            "$69",
+            "69 đô la"
+          ],
+          [
+            "$24",
+            "24 đô la"
+          ],
+          [
+            "$77",
+            "77 đô la"
+          ],
+          [
+            "$95",
+            "95 đô la"
+          ]
+        ],
+        "ex": "Professional giá 69 đô la mỗi tháng, không cần dịch vụ chuyển tệp.",
+        "tag": "cross-text",
+        "eng": "The Professional subscription is $69 a month, and no transfer service is needed."
+      }
+    ]
+  }
+]

@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: Your reservation is for three nights in a room overlooking the courtyard.\nW: That's correct. My train arrives at eleven in the morning. Will I be able to check in then?\nM: Check-in begins at two, and the room is occupied tonight. We can store your luggage in the meantime.\nW: That would be helpful. I have an appointment at one, so I'll leave my bag and return later.\nM: Certainly. Just ask for a luggage receipt at reception.",
+    "vi": "M: Đặt phòng của quý khách là ba đêm tại phòng nhìn ra sân.\nW: Đúng vậy. Tàu của tôi đến lúc 11 giờ sáng. Tôi có thể nhận phòng khi đó không?\nM: Nhận phòng bắt đầu lúc hai giờ, và tối nay phòng đang có khách. Chúng tôi có thể giữ hành lý trong lúc đó.\nW: Thật hữu ích. Tôi có cuộc hẹn lúc một giờ, nên sẽ gửi túi và quay lại sau.\nM: Được. Chỉ cần yêu cầu phiếu gửi hành lý tại lễ tân.",
+    "items": [
+      {
+        "stem": [
+          "Why is early check-in unavailable?",
+          "Vì sao không thể nhận phòng sớm?"
+        ],
+        "opts": [
+          [
+            "The room is currently booked by another guest.",
+            "Phòng đang được khách khác đặt."
+          ],
+          [
+            "The reception desk opens at two.",
+            "Quầy lễ tân mở lúc hai giờ."
+          ],
+          [
+            "The hotel has lost the reservation.",
+            "Khách sạn mất thông tin đặt phòng."
+          ],
+          [
+            "The courtyard is being renovated.",
+            "Sân đang được cải tạo."
+          ]
+        ],
+        "ex": "Phòng có khách đêm trước.",
+        "tag": "detail",
+        "eng": "The room is occupied the preceding night."
+      },
+      {
+        "stem": [
+          "What service does the man offer?",
+          "Người đàn ông cung cấp dịch vụ gì?"
+        ],
+        "opts": [
+          [
+            "Luggage storage",
+            "Giữ hành lý"
+          ],
+          [
+            "Transport from the train station",
+            "Vận chuyển từ ga tàu"
+          ],
+          [
+            "An appointment booking",
+            "Đặt cuộc hẹn"
+          ],
+          [
+            "A room upgrade",
+            "Nâng hạng phòng"
+          ]
+        ],
+        "ex": "Ông đề nghị giữ hành lý.",
+        "tag": "detail",
+        "eng": "The man offers to store luggage."
+      },
+      {
+        "stem": [
+          "What should the woman request at reception?",
+          "Người phụ nữ nên yêu cầu gì tại lễ tân?"
+        ],
+        "opts": [
+          [
+            "A receipt for her luggage",
+            "Phiếu gửi hành lý"
+          ],
+          [
+            "A train timetable",
+            "Lịch tàu"
+          ],
+          [
+            "A courtyard room key",
+            "Chìa khóa phòng nhìn ra sân"
+          ],
+          [
+            "A hotel restaurant menu",
+            "Thực đơn nhà hàng khách sạn"
+          ]
+        ],
+        "ex": "Cô nên xin phiếu gửi hành lý.",
+        "tag": "detail",
+        "eng": "She should ask for a luggage receipt."
+      }
+    ]
+  }
+]

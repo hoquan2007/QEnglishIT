@@ -1,0 +1,315 @@
+{
+  "status": "curriculum_targets_met_canonical_and_compiled_coverage_incomplete",
+  "date": "2026-11-26",
+  "plan": "Plandataenglish.md sections 6.1 and 6.2",
+  "database_writes": false,
+  "headwords": {
+    "unique": 10575,
+    "base": 10560,
+    "cumulative_added": 19,
+    "cumulative_retired": 4,
+    "this_revision_added": [
+      "queen",
+      "screw",
+      "beaver",
+      "clam",
+      "rim",
+      "nut",
+      "ram",
+      "fairy"
+    ],
+    "retired": [
+      "non",
+      "multi",
+      "neo",
+      "capita"
+    ],
+    "pos_missing": 0,
+    "rank_missing": 65,
+    "cefr_j_exact_metadata": 6672,
+    "rank_estimated_metadata": 3895,
+    "cefr_unknown": 8,
+    "canonical_level_counts": {
+      "A1": 1051,
+      "A2": 1241,
+      "B2": 2799,
+      "B1": 2203,
+      "C1": 3273,
+      "null": 8
+    }
+  },
+  "canonical_disjoint_allocation": {
+    "A1": {
+      "target": 900,
+      "actual": 1051,
+      "deficit": 0,
+      "surplus": 151
+    },
+    "A2": {
+      "target": 1300,
+      "actual": 1241,
+      "deficit": 59,
+      "surplus": 0
+    },
+    "B1": {
+      "target": 2300,
+      "actual": 2203,
+      "deficit": 97,
+      "surplus": 0
+    },
+    "B2": {
+      "target": 3000,
+      "actual": 2799,
+      "deficit": 201,
+      "surplus": 0
+    },
+    "C1": {
+      "target": 2200,
+      "actual": 2473,
+      "deficit": 0,
+      "surplus": 273
+    },
+    "specialty": {
+      "target": 800,
+      "actual": 800,
+      "deficit": 0,
+      "surplus": 0
+    }
+  },
+  "curriculum_disjoint_allocation": {
+    "A1": {
+      "target": 900,
+      "actual": 917,
+      "deficit": 0,
+      "surplus": 17
+    },
+    "A2": {
+      "target": 1300,
+      "actual": 1300,
+      "deficit": 0,
+      "surplus": 0
+    },
+    "B1": {
+      "target": 2300,
+      "actual": 2300,
+      "deficit": 0,
+      "surplus": 0
+    },
+    "B2": {
+      "target": 3000,
+      "actual": 3000,
+      "deficit": 0,
+      "surplus": 0
+    },
+    "C1": {
+      "target": 2200,
+      "actual": 2250,
+      "deficit": 0,
+      "surplus": 50
+    },
+    "specialty": {
+      "target": 800,
+      "actual": 800,
+      "deficit": 0,
+      "surplus": 0
+    }
+  },
+  "curriculum_without_new_model_estimates": {
+    "A1": {
+      "target": 900,
+      "actual": 917,
+      "deficit": 0,
+      "surplus": 17
+    },
+    "A2": {
+      "target": 1300,
+      "actual": 1300,
+      "deficit": 0,
+      "surplus": 0
+    },
+    "B1": {
+      "target": 2300,
+      "actual": 2272,
+      "deficit": 28,
+      "surplus": 0
+    },
+    "B2": {
+      "target": 3000,
+      "actual": 2805,
+      "deficit": 195,
+      "surplus": 0
+    },
+    "C1": {
+      "target": 2200,
+      "actual": 2473,
+      "deficit": 0,
+      "surplus": 273
+    },
+    "specialty": {
+      "target": 800,
+      "actual": 800,
+      "deficit": 0,
+      "surplus": 0
+    }
+  },
+  "curriculum_assignment_basis": {
+    "cefrj_exact_lemma_pos": 6672,
+    "rank_estimate": 2872,
+    "osf-imputed-cefr-estimate": 201,
+    "specialty_source_membership": 800,
+    "bonkey-computed-cefr-estimate": 22,
+    "unknown": 8
+  },
+  "curriculum_moves": {
+    "total": 361,
+    "exact_cefrj_pos_rows": 138,
+    "compiled_pos_aligned": 62,
+    "alternate_teaching_senses": 76,
+    "original_bilingual_examples_added": 152,
+    "published_osf_estimates": 201,
+    "bonkey_estimates": 22,
+    "all_moves_reviewed": false,
+    "model_assignments_by_level": {
+      "B2": 195,
+      "B1": 28
+    },
+    "unknown_unassigned": 8
+  },
+  "specialty": {
+    "unique": 800,
+    "bsl_only": 454,
+    "nawl_only": 197,
+    "both_lists": 149,
+    "note": "Existing C1 records with evidenced business/academic list membership; no C2 certification."
+  },
+  "ipa_headwords": {
+    "source_backed_us": 10482,
+    "source_backed_uk": 10329,
+    "source_backed_both": 10279,
+    "fallback_us": 93,
+    "fallback_uk": 246,
+    "fallback_both_dialects": 43,
+    "at_least_one_fallback": 296,
+    "combined_both": 10575,
+    "combined_missing_us": 0,
+    "combined_missing_uk": 0,
+    "source_breakdown": {
+      "us": 10482,
+      "ipa-dict-us:us": 10437,
+      "kaikki-simple:us": 12,
+      "wiktionary-en:us": 25,
+      "cmudict:us": 8,
+      "uk": 10329,
+      "ipa-dict-uk:uk": 9971,
+      "kaikki-simple:uk": 233,
+      "wiktionary-en:uk": 125
+    },
+    "notes": [
+      "Source-backed includes generated eSpeak UK dictionary and CMU ARPABET conversion; neither is direct human dialect validation.",
+      "LLM fallback is explicitly unreviewed; source-backed coverage excludes fallback."
+    ]
+  },
+  "compiled": {
+    "all_records": 10135,
+    "unique": 10135,
+    "explicit_dual_ipa": 8861,
+    "phrase_rows_without_explicit_dual_ipa": 1274,
+    "headword_records": 8340,
+    "outside_headwords": 1795,
+    "headwords_without_compiled_record": 2235,
+    "all_records_with_pos": 10135,
+    "all_records_with_two_bilingual_examples": 10135,
+    "audio_us": 0,
+    "audio_uk": 0,
+    "headword_curriculum_coverage": {
+      "A1": {
+        "target": 900,
+        "actual": 736,
+        "deficit": 164,
+        "surplus": 0
+      },
+      "A2": {
+        "target": 1300,
+        "actual": 1070,
+        "deficit": 230,
+        "surplus": 0
+      },
+      "B1": {
+        "target": 2300,
+        "actual": 1882,
+        "deficit": 418,
+        "surplus": 0
+      },
+      "B2": {
+        "target": 3000,
+        "actual": 2436,
+        "deficit": 564,
+        "surplus": 0
+      },
+      "C1": {
+        "target": 2200,
+        "actual": 1687,
+        "deficit": 513,
+        "surplus": 0
+      },
+      "specialty": {
+        "target": 800,
+        "actual": 529,
+        "deficit": 271,
+        "surplus": 0
+      }
+    }
+  },
+  "validation": {
+    "python_pipeline": "15 passed, zero skipped",
+    "node_validator_unit": "25 passed",
+    "curriculum_source_cache": "PASS, exact archived rows and checksums",
+    "new_batch_compiler": "PASS byte-for-byte 8 words",
+    "default_compiler": "PASS both strict source-only and allow-estimated-ipa",
+    "core055_compiler": "PASS",
+    "core056_compiler": "PASS",
+    "core057_compiler": "PASS",
+    "strict_expanded_words": {
+      "files": 65,
+      "words": 10135,
+      "lemmas": 10135,
+      "errors": 0,
+      "warnings": {
+        "db_skipped": 1
+      }
+    },
+    "strict_full_vocab_directory": {
+      "files": 87,
+      "errors": 4736,
+      "warning": 1,
+      "error_counts": {
+        "ipa": 2464,
+        "source_missing": 199,
+        "lemma": 1503,
+        "examples_min": 191,
+        "duplicate_word": 377,
+        "example_lemma": 2
+      },
+      "note": "Broader legacy vocabulary collections have outstanding validation errors; expanded words pass."
+    }
+  },
+  "limitations": [
+    "Canonical plan section 6.1 uses CEFR-J and rank. Disjoint curriculum allocation preserves that metadata and attains numeric targets with 223 unreviewed model estimates; canonical deficits remain.",
+    "CEFR-J exact POS rows do not independently attest each sense. Alternate learning senses and inherited same-lemma pronunciations are editorial judgments, reviewed=false.",
+    "Bonkey repository MIT notice is retained; upstream data licensing was not independently verified. Only factual identifiers and computed scores were retained.",
+    "Curriculum overlay is a local reproducible allocation. Application consumption, missing 2235 headword records, audio and legacy collection repair are outstanding."
+  ],
+  "hashes": {
+    "content/vocab/headwords.json": "bc364dcc2d820c0fde266efca34bf1efca66619ecba03f30c76fd0bce6e161e1",
+    "scripts/vocab/coverage-wordlist.json": "f5efe7bc822fd21d07578d3c475df34af11657bb2bac02655aa35aa06e46a82f",
+    "scripts/vocab/coverage-ipa.json": "0d3c86616a2607a5ea442cf5a181b5db5ab7125bc597744e17dd3419aac5fbc3",
+    "scripts/vocab/s1-allocation-evidence-20261126-v2.json": "59436bc2f9d5dee1d8329f561cae9ec59848605f13396173de1b35e9add65f9b",
+    "scripts/vocab/s1-curriculum-allocation-20261126.json": "ec0b80258c8cde7262cabe1380bd4c7b2c890fd6865f6d43679f0e4e800f6403",
+    "scripts/vocab/validate-curriculum-allocation.py": "cf6ed5dfdbf3bb654d9d19a38e282faf80be74cbae87b360ff20ed19b449e6fe",
+    "scripts/vocab/test_pipeline.py": "e4b47998c2fc48b63bf841b2cf7a261aa937e3e60c8ffc2dae13f2a088f7b981",
+    "scripts/vocab/curated/s1-allocation-v2.json": "ed5cc9628bf38c0570932339aef80f35683865ae2003c37211bdf9c5b43a7460",
+    "content/vocab/words/words-s1-allocation-v2.json": "b3a083a07de11b8dc4e52cd89213cc9e811f2ccc07b526252c3e71f0efe9c768",
+    "scripts/vocab/ipa/cmudict/s1-allocation-v2-20261126-us.json": "d80967d724bb29a801403a3b3521cda5635977caae0e752068636fd4640d3d3c",
+    "scripts/vocab/ipa/ipa-dict-uk/s1-allocation-v2-20261126-uk.json": "211ac83054ee19c0a8e6b7ba0ad0d4c0ff0ff8120e4e7334dd217e36fffcce14"
+  }
+}

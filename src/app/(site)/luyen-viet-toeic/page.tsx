@@ -19,6 +19,7 @@ export default async function Page() {
     <div className="mx-auto max-w-7xl px-4 py-8">
       <PageHero badge="TOEIC Writing" icon={<PenLine className="h-3.5 w-3.5" />} title={<>Luyện viết <span className="text-ui-brand-bright">TOEIC</span></>}
         desc="Mô phỏng 8 câu Writing với đồng hồ đếm ngược, đếm từ, kiểm tra từ khoá bắt buộc, lưu bài làm và so sánh với bài mẫu." />
+      <Link href="/luyen-de-toeic-sw" className="card mb-6 block p-4 font-semibold hover:shadow-lg">Làm đề Speaking &amp; Writing đầy đủ (19 câu)</Link>
       {Object.entries(TYPES).map(([k, t]) => (
         <section key={k} className="mb-8">
           <div className="mb-3 flex items-baseline gap-2">

@@ -1,0 +1,93 @@
+[
+  {
+    "en": "M: I'm preparing a field visit for the survey team. We need a vehicle for five people and the bulky measuring equipment.\nW: Here is the rental chart. Our insurer requires a separate enclosed cargo area. Also, the rental must cost no more than $115 a day.\nM: The team is collecting the equipment at seven, so we can pick up the vehicle at eight or later.\nW: Please reserve the least expensive model that satisfies all the requirements.",
+    "vi": "M: Tôi chuẩn bị chuyến khảo sát hiện trường. Ta cần xe cho năm người và thiết bị đo cồng kềnh.\nW: Đây là bảng thuê xe. Bên bảo hiểm yêu cầu khoang hàng kín riêng. Ngoài ra, phí thuê không quá 115 đô mỗi ngày.\nM: Nhóm nhận thiết bị lúc bảy, nên ta có thể lấy xe từ tám giờ trở đi.\nW: Hãy đặt mẫu rẻ nhất đáp ứng mọi yêu cầu.",
+    "items": [
+      {
+        "stem": [
+          "Why do the speakers need a vehicle?",
+          "Vì sao họ cần xe?"
+        ],
+        "opts": [
+          [
+            "For a field survey",
+            "Cho chuyến khảo sát hiện trường"
+          ],
+          [
+            "For an insurance inspection",
+            "Cho kiểm tra bảo hiểm"
+          ],
+          [
+            "For a customer delivery",
+            "Cho giao hàng khách"
+          ],
+          [
+            "For a staff social event",
+            "Cho sự kiện giao lưu"
+          ]
+        ],
+        "ex": "Anh chuẩn bị chuyến thực địa cho nhóm khảo sát.",
+        "tag": "detail",
+        "eng": "The man is preparing a field visit for the survey team."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which model should they reserve?",
+          "Nhìn bảng. Họ nên đặt mẫu nào?"
+        ],
+        "opts": [
+          [
+            "Denton",
+            "Denton"
+          ],
+          [
+            "Arlen",
+            "Arlen"
+          ],
+          [
+            "Bexor",
+            "Bexor"
+          ],
+          [
+            "Carven",
+            "Carven"
+          ]
+        ],
+        "ex": "Denton là mẫu duy nhất đáp ứng chỗ ngồi, khoang hàng, giờ lấy và giá.",
+        "tag": "graphic",
+        "eng": "Denton is the only model meeting the seat, cargo, pickup and price conditions."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Why is Bexor unsuitable?",
+          "Nhìn bảng. Vì sao Bexor không phù hợp?"
+        ],
+        "opts": [
+          [
+            "Its daily rate is too high.",
+            "Giá mỗi ngày quá cao."
+          ],
+          [
+            "It has too few seats.",
+            "Xe quá ít chỗ."
+          ],
+          [
+            "It lacks enclosed cargo space.",
+            "Xe thiếu khoang hàng kín."
+          ],
+          [
+            "It cannot be collected until after noon.",
+            "Xe chỉ lấy được sau trưa."
+          ]
+        ],
+        "ex": "Bexor giá 130 đô, vượt giới hạn 115 đô.",
+        "tag": "graphic",
+        "eng": "Bexor costs $130, above the $115 limit."
+      }
+    ],
+    "graphic": [
+      "| Model | Seats | Separate enclosed cargo | Pickup from | Daily rate |\n|---|---|---|---|---|\n| Arlen | 4 | Yes | 8 A.M. | $85 |\n| Bexor | 6 | Yes | 8 A.M. | $130 |\n| Carven | 5 | No | 9 A.M. | $95 |\n| Denton | 5 | Yes | 8 A.M. | $110 |",
+      "| Mẫu | Chỗ | Khoang hàng kín riêng | Có thể lấy từ | Giá/ngày |\n|---|---|---|---|---|\n| Arlen | 4 | Có | 8 giờ | $85 |\n| Bexor | 6 | Có | 8 giờ | $130 |\n| Carven | 5 | Không | 9 giờ | $95 |\n| Denton | 5 | Có | 8 giờ | $110 |"
+    ]
+  }
+]

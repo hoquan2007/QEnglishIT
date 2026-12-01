@@ -1,0 +1,176 @@
+[
+  {
+    "en": "W: We sold more jars of jam than expected at the food festival. I think we should order more labels before the next one.\nM: Good idea. We still have plenty of jars and lids in the storeroom.\nW: Can you ask the designer to make the list of ingredients larger? Several customers said it was difficult to read.\nM: I’ll send her an email today.",
+    "vi": "Nữ: Ta bán nhiều lọ mứt hơn dự kiến ở lễ hội ẩm thực. Tôi nghĩ nên đặt thêm nhãn trước lễ hội sau.\nNam: Ý hay. Ta vẫn còn nhiều lọ và nắp trong kho.\nNữ: Anh có thể nhờ nhà thiết kế làm danh sách thành phần lớn hơn không? Vài khách nói khó đọc.\nNam: Tôi sẽ gửi email cho cô ấy hôm nay.",
+    "items": [
+      {
+        "stem": [
+          "What did the speakers sell at the festival?",
+          "Hai người bán gì ở lễ hội?"
+        ],
+        "opts": [
+          [
+            "Jam",
+            "Mứt"
+          ],
+          [
+            "Fresh fruit",
+            "Trái cây tươi"
+          ],
+          [
+            "Glass dishes",
+            "Đĩa thủy tinh"
+          ],
+          [
+            "Baked bread",
+            "Bánh mì nướng"
+          ]
+        ],
+        "ex": "Họ đã bán các lọ mứt.",
+        "tag": "detail",
+        "eng": "They sold jars of jam."
+      },
+      {
+        "stem": [
+          "What does the woman want to order?",
+          "Người nữ muốn đặt gì?"
+        ],
+        "opts": [
+          [
+            "Labels",
+            "Nhãn"
+          ],
+          [
+            "Lids",
+            "Nắp"
+          ],
+          [
+            "Jars",
+            "Lọ"
+          ],
+          [
+            "Shelves",
+            "Kệ"
+          ]
+        ],
+        "ex": "Cô muốn thêm nhãn cho lễ hội tiếp theo.",
+        "tag": "detail",
+        "eng": "She wants more labels for the next festival."
+      },
+      {
+        "stem": [
+          "Why will the man contact the designer?",
+          "Vì sao người nam sẽ liên hệ nhà thiết kế?"
+        ],
+        "opts": [
+          [
+            "To make some print easier to read",
+            "Để làm chữ dễ đọc hơn"
+          ],
+          [
+            "To change the product name",
+            "Để đổi tên sản phẩm"
+          ],
+          [
+            "To add a new flavour",
+            "Để thêm hương vị mới"
+          ],
+          [
+            "To reduce the number of labels",
+            "Để giảm số nhãn"
+          ]
+        ],
+        "ex": "Khách gặp khó khăn khi đọc thành phần.",
+        "tag": "detail",
+        "eng": "Customers had difficulty reading the ingredients."
+      }
+    ]
+  },
+  {
+    "en": "M: The elevator in the east wing is out of service. A repair technician is coming at two.\nW: We have a group of visitors arriving at one thirty, including someone who uses a wheelchair.\nM2: I can meet the group at the west entrance. There is a working elevator there.\nW: Thank you. I’ll text the group leader with the new entrance details.",
+    "vi": "Nam: Thang máy ở khu phía đông bị hỏng. Kỹ thuật viên sẽ đến lúc hai giờ.\nNữ: Có đoàn khách đến lúc một giờ rưỡi, gồm một người dùng xe lăn.\nNam 2: Tôi có thể đón đoàn ở lối vào phía tây. Ở đó có thang máy hoạt động.\nNữ: Cảm ơn. Tôi sẽ nhắn trưởng đoàn thông tin lối vào mới.",
+    "items": [
+      {
+        "stem": [
+          "What equipment is unavailable?",
+          "Thiết bị nào không sử dụng được?"
+        ],
+        "opts": [
+          [
+            "An elevator",
+            "Thang máy"
+          ],
+          [
+            "A wheelchair",
+            "Xe lăn"
+          ],
+          [
+            "A security camera",
+            "Camera an ninh"
+          ],
+          [
+            "An automatic door",
+            "Cửa tự động"
+          ]
+        ],
+        "ex": "Thang máy khu đông đang hỏng.",
+        "tag": "detail",
+        "eng": "The east-wing elevator is out of service."
+      },
+      {
+        "stem": [
+          "Why does the woman mention a wheelchair user?",
+          "Vì sao người nữ nhắc người dùng xe lăn?"
+        ],
+        "opts": [
+          [
+            "The group needs an accessible route.",
+            "Đoàn cần lối đi dễ tiếp cận."
+          ],
+          [
+            "The group wants to rent equipment.",
+            "Đoàn muốn thuê thiết bị."
+          ],
+          [
+            "A visitor needs a medical appointment.",
+            "Một khách cần lịch khám."
+          ],
+          [
+            "A technician needs help with a repair.",
+            "Kỹ thuật viên cần hỗ trợ sửa chữa."
+          ]
+        ],
+        "ex": "Thang máy hoạt động rất quan trọng với vị khách.",
+        "tag": "inference",
+        "eng": "A working elevator is important for the visitor."
+      },
+      {
+        "stem": [
+          "What will the woman do?",
+          "Người nữ sẽ làm gì?"
+        ],
+        "opts": [
+          [
+            "Send revised arrival directions",
+            "Gửi hướng dẫn đến nơi đã sửa"
+          ],
+          [
+            "Move the repair appointment",
+            "Đổi lịch sửa chữa"
+          ],
+          [
+            "Wait at the west entrance",
+            "Đợi ở lối vào tây"
+          ],
+          [
+            "Print visitor badges",
+            "In thẻ khách"
+          ]
+        ],
+        "ex": "Cô sẽ nhắn trưởng đoàn về lối vào mới.",
+        "tag": "detail",
+        "eng": "She will text the leader about the new entrance."
+      }
+    ]
+  }
+]

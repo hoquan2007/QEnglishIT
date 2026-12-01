@@ -1,0 +1,137 @@
+{
+  "slug": "qe-ielts-ar-008",
+  "exam_type": "ielts_academic_reading",
+  "source": "original",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or answer keys used.",
+    "scenario_status": "Passages 1 and 2 use fictional named projects; passage 3 uses an imaginary advice centre and original argument.",
+    "source_key": "original"
+  },
+  "word_count": {
+    "method": "English body words, excluding headings and paragraph labels; hyphenated words and contractions counted as one",
+    "per_passage": [
+      852,
+      856,
+      886
+    ],
+    "total": 2594
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "A library of living seeds",
+      "focus": "Fictional community seed conservation and distribution",
+      "blocks": [
+        {
+          "first": 1,
+          "last": 7,
+          "type": "tfng"
+        },
+        {
+          "first": 8,
+          "last": 13,
+          "type": "gap_fill",
+          "max_words": 2
+        }
+      ],
+      "evidence": "Batch identity, storage, viability, regeneration and voluntary reporting. Photograph requirement and opening days unstated."
+    },
+    {
+      "part": 2,
+      "title": "Aligning maps of a vanished canal",
+      "focus": "Fictional historical cartography project",
+      "blocks": [
+        {
+          "first": 14,
+          "last": 18,
+          "type": "matching"
+        },
+        {
+          "first": 19,
+          "last": 22,
+          "type": "short_answer",
+          "max_words": 2
+        },
+        {
+          "first": 23,
+          "last": 26,
+          "type": "mcq"
+        }
+      ],
+      "evidence": "Reference selection, withheld check points, documentary independence, corridor uncertainty."
+    },
+    {
+      "part": 3,
+      "title": "When indicators become targets",
+      "focus": "Argument on indicators, targets and accountability",
+      "blocks": [
+        {
+          "first": 27,
+          "last": 30,
+          "type": "matching"
+        },
+        {
+          "first": 31,
+          "last": 36,
+          "type": "ynng"
+        },
+        {
+          "first": 37,
+          "last": 40,
+          "type": "mcq"
+        }
+      ],
+      "evidence": "Distinguish factual records from interpretation, case adjustment and professional judgement. National audit and five-year retention unstated."
+    }
+  ],
+  "answer_bank": {
+    "1": "T",
+    "2": "F",
+    "3": "NG",
+    "4": "T",
+    "5": "F",
+    "6": "T",
+    "7": "NG",
+    "8": "accession number",
+    "9": "humidity",
+    "10": "damp paper",
+    "11": "normal",
+    "12": "pollen",
+    "13": "demonstration",
+    "14": "E",
+    "15": "D",
+    "16": "B",
+    "17": "A",
+    "18": "G",
+    "19": "stone",
+    "20": "check points",
+    "21": "land transaction",
+    "22": "source genealogy",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "B",
+    "27": "C",
+    "28": "B",
+    "29": "E",
+    "30": "A",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "B",
+    "38": "D",
+    "39": "A",
+    "40": "C"
+  },
+  "review_status": {
+    "author_checks": "completed",
+    "independent_answer_review": "pending",
+    "admin_sample_review": "pending"
+  }
+}

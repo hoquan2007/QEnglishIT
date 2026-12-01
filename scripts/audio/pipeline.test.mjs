@@ -3,8 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { cached, config, confined, hash, run, safeName, root } from './lib.mjs';
-import { transcriptTurns, listeningJobs } from './tts-listening.mjs';
+import { cached, config, confined, hash, run, safeName, wordMediaName, root } from './lib.mjs';
+import { transcriptTurns, listeningJobs, synthesisPieces } from './tts-listening.mjs';
 
 test('Part 2 splits three responses from the question voice', () => {
   assert.deepEqual(transcriptTurns('Q: Where is it?\n(A) Near the lift.\n(B) At noon.\n(C) Three days.',2),[
@@ -35,6 +35,29 @@ test('speaker continuation, third speaker and question pauses preserve input', (
   assert.equal(jobs[0].turns.at(-1).en, 'Where?\nA. At work.');
   assert.equal(jobs[0].relative, 'tests/qe-test-01/g1.mp3');
 });
+test('long question synthesis retains every question and option in order', () => {
+  const en = ['What would the customer do?', ...['A', 'B', 'C', 'D'].map(key => `${key}. ${'A complete answer choice with meaningful text. '.repeat(2).trim()}`)].join('\n');
+  assert.ok(en.length > 250);
+  assert.deepEqual(synthesisPieces({ question: true, en }), en.split('\n'));
+  assert.deepEqual(synthesisPieces({ question: true, en: 'Where?\nA. At work.' }), ['Where?\nA. At work.']);
+});
+test('long listening monologues split without losing content', () => {
+  const sentence = 'The research team reviewed the results and explained how the changes affected the community. ';
+  const en = sentence.repeat(7).trim() + ' ' + 'a lengthy clause '.repeat(20).trim() + '.';
+  const pieces = synthesisPieces({ en });
+  assert.ok(pieces.length > 1);
+  assert.ok(pieces.every(piece => piece.length <= 250));
+  assert.equal(pieces.join(' '), en);
+});
+test('placement audio uses original group order, includes level five and reads only the transcript', () => {
+  const jobs = listeningJobs({ slug: 'qe-placement-test', exam_type: 'cefr_placement', groups: [
+    { part: 1, section: 'grammar' },
+    { part: 3, section: 'listening', transcript: 'M: Hello.', questions: [{ question_text: 'Where?' }] },
+    { part: 5, section: 'listening', transcript: 'N: Welcome.' },
+  ] });
+  assert.deepEqual(jobs.map(job => job.owner_key.group_order), [2, 3]);
+  assert.deepEqual(jobs.flatMap(job => job.turns), [{ speaker: 'M', en: 'Hello.' }, { speaker: 'N', en: 'Welcome.' }]);
+});
 test('path traversal rejected; manifest bytes and signature control resume', () => {
   assert.throws(() => safeName('../escape'), /Unsafe/);
   assert.throws(() => confined(root, '../escape'), /escapes/);
@@ -49,6 +72,13 @@ test('path traversal rejected; manifest bytes and signature control resume', () 
     fs.writeFileSync(file, 'changed');
     assert.equal(cached(record, 'config-a', file), false);
   } finally { fs.rmSync(file, { force: true }); }
+});
+test('Unicode headwords retain owner identity and use disjoint ASCII media names', () => {
+  assert.equal(wordMediaName('resume'), 'resume');
+  assert.equal(wordMediaName('résumé'), 'unicode_72c3a973756dc3a9');
+  assert.throws(() => wordMediaName('re\u0301sume\u0301'), /Unsafe/);
+  assert.throws(() => wordMediaName('unicode_72c3a973756dc3a9'), /Unsafe/);
+  assert.throws(() => wordMediaName('../résumé'), /Unsafe/);
 });
 test('uploader rejects an ungenerated or changed asset before any network request', () => {
   const dir = path.join(root, 'scripts/audio/.cache/tests');

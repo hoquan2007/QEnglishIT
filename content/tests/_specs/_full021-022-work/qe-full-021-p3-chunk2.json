@@ -1,0 +1,528 @@
+[
+  {
+    "en": "M: The company car needs its annual service. I booked it at Westford Garage for tomorrow morning.\nW: Tomorrow is when I have to visit our client in Brookham. Can I use another car?\nM: The other car is reserved by the sales team. You could take the train and claim the fare.\nW: I'll do that. The client's office is close to the station.",
+    "vi": "M: Xe công ty cần bảo dưỡng hằng năm. Tôi đặt lịch tại gara Westford sáng mai.\nW: Mai tôi phải đến gặp khách ở Brookham. Tôi dùng xe khác được không?\nM: Xe kia đội bán hàng đặt rồi. Bạn có thể đi tàu và xin hoàn vé.\nW: Tôi sẽ đi vậy. Văn phòng khách gần ga.",
+    "items": [
+      {
+        "stem": [
+          "Why will the car be unavailable?",
+          "Tại sao xe không dùng được?"
+        ],
+        "opts": [
+          [
+            "It will undergo routine maintenance.",
+            "Xe sẽ được bảo dưỡng định kỳ."
+          ],
+          [
+            "It has been sold.",
+            "Xe đã được bán."
+          ],
+          [
+            "Its insurance expired.",
+            "Bảo hiểm hết hạn."
+          ],
+          [
+            "It is being used for a delivery.",
+            "Xe đang giao hàng."
+          ]
+        ],
+        "ex": "Bảo dưỡng hằng năm được đặt sáng mai.",
+        "tag": "detail",
+        "eng": "Annual service is booked for tomorrow."
+      },
+      {
+        "stem": [
+          "Where does the woman need to go?",
+          "Người phụ nữ cần đi đâu?"
+        ],
+        "opts": [
+          [
+            "A client's office",
+            "Văn phòng khách hàng"
+          ],
+          [
+            "A railway garage",
+            "Gara đường sắt"
+          ],
+          [
+            "A sales conference",
+            "Hội nghị bán hàng"
+          ],
+          [
+            "An insurance agency",
+            "Đại lý bảo hiểm"
+          ]
+        ],
+        "ex": "Cô phải gặp khách ở Brookham.",
+        "tag": "detail",
+        "eng": "She must visit a client in Brookham."
+      },
+      {
+        "stem": [
+          "How will the woman travel?",
+          "Người phụ nữ sẽ đi bằng gì?"
+        ],
+        "opts": [
+          [
+            "By train",
+            "Bằng tàu"
+          ],
+          [
+            "By rental car",
+            "Bằng xe thuê"
+          ],
+          [
+            "By taxi",
+            "Bằng taxi"
+          ],
+          [
+            "By company van",
+            "Bằng xe tải công ty"
+          ]
+        ],
+        "ex": "Cô đồng ý đề xuất đi tàu.",
+        "tag": "detail",
+        "eng": "She accepts the suggestion to take the train."
+      }
+    ]
+  },
+  {
+    "en": "W: Our branch has received three complaints about the same model of desk fan. Customers say the switch is difficult to turn.\nM: We should remove the remaining fans from the display until the manufacturer responds.\nW: I'll put them in the stockroom and attach a note to the cartons.\nM: Good. I'll send the manufacturer the complaint details and the batch number.",
+    "vi": "W: Chi nhánh nhận ba khiếu nại về cùng mẫu quạt bàn. Khách nói công tắc khó xoay.\nM: Ta nên bỏ các quạt còn lại khỏi trưng bày đến khi hãng phản hồi.\nW: Tôi đưa vào kho và dán ghi chú lên thùng.\nM: Tốt. Tôi sẽ gửi hãng chi tiết khiếu nại và mã lô.",
+    "items": [
+      {
+        "stem": [
+          "What problem have customers reported?",
+          "Khách báo vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "A switch is hard to operate.",
+            "Công tắc khó sử dụng."
+          ],
+          [
+            "A fan is too noisy.",
+            "Quạt quá ồn."
+          ],
+          [
+            "The packaging is torn.",
+            "Bao bì rách."
+          ],
+          [
+            "A cable is too short.",
+            "Dây quá ngắn."
+          ]
+        ],
+        "ex": "Khách báo khó xoay công tắc.",
+        "tag": "detail",
+        "eng": "Customers reported difficulty turning the switch."
+      },
+      {
+        "stem": [
+          "What will the woman do with the fans?",
+          "Người phụ nữ sẽ làm gì với các quạt?"
+        ],
+        "opts": [
+          [
+            "Move them to storage",
+            "Chuyển vào kho"
+          ],
+          [
+            "Offer them at a discount",
+            "Bán giảm giá"
+          ],
+          [
+            "Send them to customers",
+            "Gửi cho khách"
+          ],
+          [
+            "Repair them on the display shelf",
+            "Sửa trên kệ trưng bày"
+          ]
+        ],
+        "ex": "Cô định đưa vào kho.",
+        "tag": "detail",
+        "eng": "She plans to put them in the stockroom."
+      },
+      {
+        "stem": [
+          "What information will the man provide?",
+          "Người đàn ông sẽ cung cấp thông tin nào?"
+        ],
+        "opts": [
+          [
+            "A production batch number",
+            "Mã lô sản xuất"
+          ],
+          [
+            "A new shop address",
+            "Địa chỉ cửa hàng mới"
+          ],
+          [
+            "A list of staff shifts",
+            "Danh sách ca làm"
+          ],
+          [
+            "A refund policy",
+            "Chính sách hoàn tiền"
+          ]
+        ],
+        "ex": "Anh gửi mã lô cùng khiếu nại.",
+        "tag": "detail",
+        "eng": "He will send the batch number with the complaints."
+      }
+    ]
+  },
+  {
+    "en": "M: We have a booking for a guided kayak trip on Saturday. The customers requested a morning departure and a trip lasting no more than two hours.\nW: One of them is a beginner, so we must choose a trip rated easy.\nM: I'll reserve the appropriate departure now and send them the equipment list.",
+    "vi": "M: Ta có lượt đặt chèo kayak có hướng dẫn thứ Bảy. Khách muốn khởi hành buổi sáng và chuyến không quá hai giờ.\nW: Một người mới bắt đầu, nên phải chọn chuyến mức dễ.\nM: Tôi sẽ đặt chuyến phù hợp và gửi danh sách thiết bị.",
+    "items": [
+      {
+        "stem": [
+          "What activity have customers booked?",
+          "Khách đặt hoạt động gì?"
+        ],
+        "opts": [
+          [
+            "A guided kayak trip",
+            "Chuyến chèo kayak có hướng dẫn"
+          ],
+          [
+            "A swimming lesson",
+            "Buổi học bơi"
+          ],
+          [
+            "A fishing equipment rental",
+            "Thuê đồ câu cá"
+          ],
+          [
+            "A sightseeing flight",
+            "Chuyến bay ngắm cảnh"
+          ]
+        ],
+        "ex": "Lượt đặt dành cho chuyến kayak.",
+        "tag": "detail",
+        "eng": "The booking is for a kayak trip."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which trip is appropriate?",
+          "Nhìn bảng. Chuyến nào phù hợp?"
+        ],
+        "opts": [
+          [
+            "Reed Cove",
+            "Reed Cove"
+          ],
+          [
+            "North Rocks",
+            "North Rocks"
+          ],
+          [
+            "Sandbank",
+            "Sandbank"
+          ],
+          [
+            "Pine Inlet",
+            "Pine Inlet"
+          ]
+        ],
+        "ex": "Reed Cove đi buổi sáng, dài 90 phút và mức dễ.",
+        "tag": "graphic",
+        "eng": "Reed Cove departs in the morning, lasts 90 minutes and is easy."
+      },
+      {
+        "stem": [
+          "What will the man send to the customers?",
+          "Người đàn ông gửi gì cho khách?"
+        ],
+        "opts": [
+          [
+            "A list of equipment",
+            "Danh sách thiết bị"
+          ],
+          [
+            "A discount code",
+            "Mã giảm giá"
+          ],
+          [
+            "A route cancellation",
+            "Thông báo hủy tuyến"
+          ],
+          [
+            "A weather report",
+            "Bản tin thời tiết"
+          ]
+        ],
+        "ex": "Anh nói sẽ gửi danh sách thiết bị.",
+        "tag": "detail",
+        "eng": "He says he will send the equipment list."
+      }
+    ],
+    "graphic": [
+      "Trip / Departure / Duration / Difficulty\nNorth Rocks / 9:00 / 2 h / Advanced\nSandbank / 10:00 / 3 h / Easy\nReed Cove / 10:30 / 90 min / Easy\nPine Inlet / 13:00 / 90 min / Easy",
+      "Chuyến / Khởi hành / Thời lượng / Độ khó\nNorth Rocks / 9:00 / 2 giờ / Nâng cao\nSandbank / 10:00 / 3 giờ / Dễ\nReed Cove / 10:30 / 90 phút / Dễ\nPine Inlet / 13:00 / 90 phút / Dễ"
+    ]
+  },
+  {
+    "en": "W: Dr. Hsu's appointments on Thursday need to be moved. She'll be attending a medical conference.\nM: I'll phone the patients. We have openings on Friday afternoon and Monday morning.\nW2: I've already rescheduled the first two patients because they called earlier.\nW: Thanks, Tara. Please mark their names on the list so we don't contact them twice.",
+    "vi": "W: Các lịch khám của bác sĩ Hsu thứ Năm cần chuyển. Cô sẽ dự hội nghị y khoa.\nM: Tôi sẽ gọi bệnh nhân. Ta có lịch trống chiều thứ Sáu và sáng thứ Hai.\nW2: Tôi đã chuyển lịch hai bệnh nhân đầu vì họ gọi trước.\nW: Cảm ơn Tara. Đánh dấu tên họ trên danh sách để không gọi hai lần.",
+    "items": [
+      {
+        "stem": [
+          "Why must appointments be moved?",
+          "Tại sao phải chuyển lịch hẹn?"
+        ],
+        "opts": [
+          [
+            "A doctor will attend a conference.",
+            "Bác sĩ sẽ dự hội nghị."
+          ],
+          [
+            "A clinic is changing its address.",
+            "Phòng khám đổi địa chỉ."
+          ],
+          [
+            "The booking system is being replaced.",
+            "Hệ thống đặt lịch được thay."
+          ],
+          [
+            "Patients requested longer visits.",
+            "Bệnh nhân yêu cầu khám lâu hơn."
+          ]
+        ],
+        "ex": "Bác sĩ Hsu dự hội nghị.",
+        "tag": "detail",
+        "eng": "Dr. Hsu will be at a conference."
+      },
+      {
+        "stem": [
+          "What has Tara already done?",
+          "Tara đã làm gì?"
+        ],
+        "opts": [
+          [
+            "Rescheduled two patients",
+            "Chuyển lịch hai bệnh nhân"
+          ],
+          [
+            "Sent conference invitations",
+            "Gửi lời mời hội nghị"
+          ],
+          [
+            "Booked a meeting room",
+            "Đặt phòng họp"
+          ],
+          [
+            "Changed the doctor's travel plans",
+            "Đổi kế hoạch đi lại của bác sĩ"
+          ]
+        ],
+        "ex": "Tara nói đã chuyển lịch hai người đầu.",
+        "tag": "detail",
+        "eng": "Tara says she rescheduled the first two patients."
+      },
+      {
+        "stem": [
+          "Why should names be marked?",
+          "Tại sao nên đánh dấu tên?"
+        ],
+        "opts": [
+          [
+            "To avoid duplicate calls",
+            "Để tránh gọi trùng"
+          ],
+          [
+            "To calculate medical fees",
+            "Để tính phí khám"
+          ],
+          [
+            "To prepare conference badges",
+            "Để chuẩn bị thẻ hội nghị"
+          ],
+          [
+            "To organize patient records by age",
+            "Để xếp hồ sơ theo tuổi"
+          ]
+        ],
+        "ex": "Người nói muốn tránh gọi hai lần.",
+        "tag": "detail",
+        "eng": "The speaker wants to avoid calling them twice."
+      }
+    ]
+  },
+  {
+    "en": "M: We received the survey results from last month's employee lunch service. Most respondents liked the food, but several said the queue was too long.\nW: We can move the drinks to a separate counter. People buying only a drink won't need to join the main queue.\nM: Let's try that for two weeks and record the waiting times.\nW: I'll explain the arrangement to the catering staff.",
+    "vi": "M: Ta nhận kết quả khảo sát dịch vụ ăn trưa nhân viên tháng trước. Hầu hết thích món ăn nhưng một số nói xếp hàng quá lâu.\nW: Ta có thể chuyển đồ uống sang quầy riêng. Người chỉ mua nước không cần vào hàng chính.\nM: Thử hai tuần và ghi thời gian chờ.\nW: Tôi sẽ giải thích cho nhân viên phục vụ.",
+    "items": [
+      {
+        "stem": [
+          "What did several survey respondents complain about?",
+          "Một số người khảo sát phàn nàn điều gì?"
+        ],
+        "opts": [
+          [
+            "Lengthy queues",
+            "Hàng chờ dài"
+          ],
+          [
+            "Small meal portions",
+            "Khẩu phần nhỏ"
+          ],
+          [
+            "A limited choice of drinks",
+            "Ít lựa chọn đồ uống"
+          ],
+          [
+            "High lunch prices",
+            "Giá ăn trưa cao"
+          ]
+        ],
+        "ex": "Một số người báo hàng chờ dài.",
+        "tag": "detail",
+        "eng": "Several respondents reported long queues."
+      },
+      {
+        "stem": [
+          "What change is suggested?",
+          "Thay đổi nào được đề xuất?"
+        ],
+        "opts": [
+          [
+            "Setting up a separate drinks counter",
+            "Lập quầy đồ uống riêng"
+          ],
+          [
+            "Opening a second kitchen",
+            "Mở bếp thứ hai"
+          ],
+          [
+            "Reducing the number of meals",
+            "Giảm số suất ăn"
+          ],
+          [
+            "Offering free lunches",
+            "Cung cấp bữa trưa miễn phí"
+          ]
+        ],
+        "ex": "Quầy nước riêng có thể giảm hàng chờ.",
+        "tag": "detail",
+        "eng": "A separate drinks counter may reduce queues."
+      },
+      {
+        "stem": [
+          "What will be measured during the trial?",
+          "Điều gì sẽ được đo trong thử nghiệm?"
+        ],
+        "opts": [
+          [
+            "Waiting times",
+            "Thời gian chờ"
+          ],
+          [
+            "Food temperatures",
+            "Nhiệt độ món ăn"
+          ],
+          [
+            "Drink prices",
+            "Giá đồ uống"
+          ],
+          [
+            "Number of suppliers",
+            "Số nhà cung cấp"
+          ]
+        ],
+        "ex": "Anh yêu cầu ghi thời gian chờ.",
+        "tag": "detail",
+        "eng": "The man asks to record waiting times."
+      }
+    ]
+  },
+  {
+    "en": "W: The water meter at our warehouse shows a much higher reading than last month. We haven't increased production.\nM: I noticed water collecting under the outside tap yesterday. The valve might be leaking.\nW: Could you ask maintenance to inspect it today? We should also photograph the meter reading.\nM: I'll do both before the afternoon shift begins.",
+    "vi": "W: Đồng hồ nước kho cho chỉ số cao hơn nhiều tháng trước. Ta không tăng sản xuất.\nM: Hôm qua tôi thấy nước đọng dưới vòi bên ngoài. Van có thể rò.\nW: Bạn nhờ bảo trì kiểm tra hôm nay nhé? Ta cũng nên chụp chỉ số.\nM: Tôi sẽ làm cả hai trước ca chiều.",
+    "items": [
+      {
+        "stem": [
+          "What is unusual about the meter reading?",
+          "Chỉ số đồng hồ có gì bất thường?"
+        ],
+        "opts": [
+          [
+            "It indicates increased water use.",
+            "Nó cho thấy dùng nhiều nước hơn."
+          ],
+          [
+            "It is lower than expected.",
+            "Nó thấp hơn dự kiến."
+          ],
+          [
+            "It has been reset to zero.",
+            "Nó đã được đặt về không."
+          ],
+          [
+            "It shows the wrong date.",
+            "Nó hiển thị sai ngày."
+          ]
+        ],
+        "ex": "Chỉ số tăng nhiều dù sản xuất không tăng.",
+        "tag": "detail",
+        "eng": "The reading is much higher without increased production."
+      },
+      {
+        "stem": [
+          "What does the man suspect?",
+          "Người đàn ông nghi ngờ điều gì?"
+        ],
+        "opts": [
+          [
+            "A leaking valve",
+            "Van bị rò"
+          ],
+          [
+            "A blocked loading door",
+            "Cửa bốc hàng bị chặn"
+          ],
+          [
+            "An incorrect electricity bill",
+            "Hóa đơn điện sai"
+          ],
+          [
+            "A broken production motor",
+            "Động cơ sản xuất hỏng"
+          ]
+        ],
+        "ex": "Anh thấy nước dưới vòi.",
+        "tag": "detail",
+        "eng": "He noticed water beneath the tap."
+      },
+      {
+        "stem": [
+          "What does the woman ask him to photograph?",
+          "Người phụ nữ yêu cầu anh chụp gì?"
+        ],
+        "opts": [
+          [
+            "The meter reading",
+            "Chỉ số đồng hồ"
+          ],
+          [
+            "A maintenance uniform",
+            "Đồng phục bảo trì"
+          ],
+          [
+            "The warehouse roof",
+            "Mái kho"
+          ],
+          [
+            "The shift timetable",
+            "Lịch ca"
+          ]
+        ],
+        "ex": "Cô yêu cầu ảnh chỉ số đồng hồ.",
+        "tag": "detail",
+        "eng": "She requests a photo of the meter reading."
+      }
+    ]
+  }
+]

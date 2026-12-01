@@ -1,0 +1,92 @@
+{
+  "status": "candidate_only_strict_pass",
+  "date": "2026-11-26",
+  "prior_research_sha256": "2ca49481759ed414d630f4a7025f5c3e61291fa2edae11d4f0a194c964e969a1",
+  "candidate_counts": {
+    "examples": 20,
+    "individual_factual_ipa_pending_reuse_review": 8,
+    "human_reviewed": 0,
+    "supplemental": 10,
+    "exact_cefrj": 0,
+    "total": 10,
+    "open_dual_ipa": 2,
+    "A2": 0,
+    "B2": 6,
+    "B1": 4
+  },
+  "candidate_open_licensed_dual_ipa": [
+    "exceedingly",
+    "fairway"
+  ],
+  "candidate_pending_additional_ipa_reuse_review": [
+    "famously",
+    "helplessness",
+    "hygienic",
+    "workstation",
+    "conversational",
+    "defuse",
+    "funding",
+    "investigative"
+  ],
+  "collision_checks": {
+    "legacy": true,
+    "normalized_lemma_collisions": 0,
+    "cefrj_raw_normalized_collisions": 0,
+    "cached_db_snapshot": "scripts/vocab/.cache/s1-db-headwords-20261126.json",
+    "duplicate_example_sentences_against_expanded": 0,
+    "catalog": 10575,
+    "expanded": 10685
+  },
+  "validation": {
+    "validator_tests": "25/25 PASS",
+    "candidate": "0 errors, 1 db_skipped",
+    "deterministic_rebuild": "PASS candidate, catalog, evidence",
+    "pipeline_tests": "15/15 PASS",
+    "expanded": "10685/10685 unique, 0 errors, 1 db_skipped",
+    "audio": "not verified"
+  },
+  "allocation": {
+    "B2_source_eligible_lowercase": 2728,
+    "cefrj_membership_deficits": {
+      "A1": 0,
+      "A2": 100,
+      "B1": 220,
+      "B2": 630,
+      "C1": 2200
+    },
+    "stored_deficits": {
+      "A1": 0,
+      "A2": 59,
+      "B1": 97,
+      "B2": 201,
+      "C1": 0
+    },
+    "policy_changed": false,
+    "B2_source_minimum_shortfall": 228,
+    "unclassified": 6,
+    "catalog_changed": false,
+    "B2_source_unique_raw_spellings": 2772
+  },
+  "evidence_policy_proposal": [
+    "Keep exact raw CEFR-J word/POS/level separate from supplemental survey; retain original memberships and allocation.",
+    "Use CC BY 4.0 Guzey et al raw survey DOI 10.5281/zenodo.12501; require at least three distinct teachers, identical level across all records for exact word/POS, no contradictory teacher vote, independent lexical sense/POS support, both explicit dialect IPA, normalized disjointness, and source-specific attribution.",
+    "Require explicit human acceptance of supplemental policy before catalog admission; retain separate proposed_cefr, vote IDs and CSV lines, source version/hash, sense_level_attested=false and reviewed=false. Never count as exact CEFR-J.",
+    "Prefer pinned open licensed dialect receipts; where only copyrighted reference is available, retain individual factual transcription as evidence and require IPA reuse review or open-source corroboration before catalog admission. No dictionary definition/examples/audio copied.",
+    "Three-vote threshold yields 55 groups outside normalized existing sets, including these 10; remaining 45 groups need lexical, sense and pronunciation screening. Four- and five-vote thresholds yield zero outside existing sets. No claim of official or sense-level equivalence.",
+    "Prior research did not establish a reusable independent official CEFR single-level source: EFLLex frequencies and noncommercial license, EVP commercial restrictions, Oxford/Israel redistribution unclear, YAKKI derived levels with upstream rights uncertainty. Retain these as research signals."
+  ],
+  "limits": [
+    "Direct Cambridge fetch returned HTTP 403; indexed page excerpts provided individual labelled IPA facts. Wiktionary funding fetch returned HTTP 429; Cambridge indexed noun evidence used.",
+    "No additional exact CEFR-J candidate claimed; spelling variants, inflections and questionable senses excluded by normalized/sense criteria. Source capacity alone cannot fill B2 target.",
+    "No live DB checks or writes; collision check uses cached snapshot, run current preflight only after approval.",
+    "Only two candidates have both open licensed dialect receipts; eight are draft pending reuse review. No human or audio verification."
+  ],
+  "sha256": {
+    "build.py": "75f9d783e7fc0b37f95adc6ae6d47ca5a0a298cd2b1406b11cc4c55b14ea2aab",
+    "vocab/words/gap-016-candidate.json": "b36bc47a4ea726847f0be49284bc77d6d30a80f0b3256a23f92ed3347d166fe8",
+    "candidate-catalog.json": "4e999f94afe87bcab10ed8e15e470b51b5a5dc46396bcd32254da0ca46cdf56b",
+    "evidence.json": "bb4bd8eb4ec5db99536b73b28b89629b980601e9f866733c5dd6fa736553e35a",
+    "sources/sources.json": "3093943e8ad893fc54047b0c5fe7bf82a2ac05e9dfc4493f7aafa9fce8dbe4bb",
+    "strict-validation.json": "b63fa305f628cd1c3a48d66944c065a175a4d2014416c1bad8d8cf730e6b178f"
+  }
+}

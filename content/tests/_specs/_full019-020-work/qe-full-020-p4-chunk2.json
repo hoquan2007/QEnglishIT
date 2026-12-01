@@ -1,0 +1,89 @@
+[
+  {
+    "en": "N: This is Leona Fitch calling from Norwick Office Supplies about your order for fifty presentation folders. The navy folders are temporarily unavailable, although we expect more stock next Thursday. We can send the charcoal version tomorrow at the same price, or hold your entire order until the navy folders arrive. Since your account notes indicate that the folders are for a conference next week, I wanted to check your preference before arranging the shipment. Please return my call before three today so we can meet tomorrow's dispatch deadline.",
+    "vi": "N: Tôi là Leona Fitch gọi từ Norwick Office Supplies về đơn năm mươi bìa hồ sơ thuyết trình. Bìa xanh hải quân tạm hết, dự kiến có thêm thứ Năm tới. Chúng tôi có thể gửi phiên bản xám than ngày mai cùng giá hoặc giữ toàn bộ đơn đến khi bìa xanh đến. Vì ghi chú tài khoản nêu bìa dùng cho hội nghị tuần tới, tôi muốn hỏi lựa chọn trước khi sắp xếp gửi. Vui lòng gọi lại trước ba giờ hôm nay để đáp ứng hạn gửi ngày mai.",
+    "items": [
+      {
+        "stem": [
+          "What prompted the telephone call?",
+          "Điều gì dẫn đến cuộc gọi?"
+        ],
+        "opts": [
+          [
+            "A requested folder color is out of stock.",
+            "Màu bìa yêu cầu hết hàng."
+          ],
+          [
+            "A customer's account payment is overdue.",
+            "Khoản thanh toán khách quá hạn."
+          ],
+          [
+            "A conference was rescheduled.",
+            "Hội nghị đổi lịch."
+          ],
+          [
+            "A shipment contains too many folders.",
+            "Lô hàng có quá nhiều bìa."
+          ]
+        ],
+        "ex": "Bìa xanh hải quân tạm hết.",
+        "tag": "detail",
+        "eng": "The navy folders are temporarily unavailable."
+      },
+      {
+        "stem": [
+          "What alternative does the speaker offer?",
+          "Người nói đưa ra lựa chọn thay thế gì?"
+        ],
+        "opts": [
+          [
+            "Dispatching folders of another color tomorrow",
+            "Gửi bìa màu khác ngày mai"
+          ],
+          [
+            "Providing a discount on the navy folders",
+            "Giảm giá bìa xanh"
+          ],
+          [
+            "Delivering half the requested quantity today",
+            "Giao nửa số lượng hôm nay"
+          ],
+          [
+            "Printing conference materials free of charge",
+            "In tài liệu hội nghị miễn phí"
+          ]
+        ],
+        "ex": "Bìa xám than có thể gửi ngày mai cùng giá.",
+        "tag": "detail",
+        "eng": "Charcoal folders can be sent tomorrow at the same price."
+      },
+      {
+        "stem": [
+          "Why does the speaker want a response by three?",
+          "Tại sao người nói muốn phản hồi trước ba giờ?"
+        ],
+        "opts": [
+          [
+            "To arrange dispatch by the next day's deadline",
+            "Để sắp xếp gửi đúng hạn hôm sau"
+          ],
+          [
+            "To update the conference registration list",
+            "Để cập nhật danh sách đăng ký hội nghị"
+          ],
+          [
+            "To approve the customer's credit account",
+            "Để duyệt tài khoản tín dụng khách"
+          ],
+          [
+            "To change the supplier's stock delivery",
+            "Để đổi lịch giao hàng tồn của nhà cung cấp"
+          ]
+        ],
+        "ex": "Phản hồi trước ba giờ giúp gửi ngày mai.",
+        "tag": "detail",
+        "eng": "A reply by three enables tomorrow's dispatch."
+      }
+    ]
+  }
+]

@@ -1,0 +1,673 @@
+{
+  "slug": "qe-full-033",
+  "exam_type": "toeic_full",
+  "level": "750",
+  "difficulty": 3,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full033-p12.txt",
+        "sha256": "78440c7a2268f67834ce6c3549e27e755e3e2385ccfe1de24fe00bde09661d4f"
+      },
+      {
+        "path": "content/tests/_specs/_full033-p3.txt",
+        "sha256": "f1831b2a5b21824de0feac9b154a9bf55eadfb4c4c313965739c6a0c081f268b"
+      },
+      {
+        "path": "content/tests/_specs/_full033-p4.txt",
+        "sha256": "6d4f7836518429725465f59b7da5059cc0791162c05f6ba1ac08d7c7efc1e111"
+      },
+      {
+        "path": "content/tests/_specs/_full033-p5.txt",
+        "sha256": "9e3a48103c93cea0d463be508f784cb5ba88a4310deaed1a31d49597dce1ee04"
+      },
+      {
+        "path": "content/tests/_specs/_full033-p6.txt",
+        "sha256": "1579d5dd053e1441c403aa5b36528622a53b9423f2c7cb31c5f9a54aa3d6beae"
+      },
+      {
+        "path": "content/tests/_specs/_full033-p7a.txt",
+        "sha256": "81fb19fea3a30f0d93bc92f0ab07cb929ae69bd439682f11938b77f917754d05"
+      },
+      {
+        "path": "content/tests/_specs/_full033-p7b.txt",
+        "sha256": "0136a4bad561fbc2dc76241ab323fe5906e975341b71b7c096406b1b8f7a48de"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 26,
+      "B": 26,
+      "C": 28,
+      "D": 20
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 43,
+      "B": 43,
+      "C": 44,
+      "D": 45
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 2.705,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "museum exhibit installation",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "harbour workboats",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "florist counter",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "outdoor bicycle racks",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "bakery cooling trays",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "public information kiosk",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "print proof",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "invoice timing",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "visitor badge",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "maintenance contract",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "staff survey",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "lunch reservations",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "training access",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "hotel shuttle",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "warranty claim",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "supplier visit",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "fundraising event",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "conference call",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "stocktaking",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "staff parking",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "proposal format",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "product photographs",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "expense receipts",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "office furniture",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "customer follow-up",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "equipment lease",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "museum group tickets",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "software update",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "interview rescheduling",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "courier collection",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "budget meeting",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "community theatre costumes",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "conference meal selection",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "office relocation",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "retail returns",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "library training schedule",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "clinic administrative forms",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "solar panel inspection",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "hotel luggage storage",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "product launch briefing",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "equipment rental counter",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "recruitment reference",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "restaurant menu translation",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "community grant spending",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "municipal recycling collection",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "regional trade fair information",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "employee payroll notice",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "craft workshop voicemail",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "warehouse safety orientation",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "commuter rail update",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "specialty food distributor",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "architecture walking tour",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "internal software training",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "commercial property advertisement",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "investment analysis",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "warehouse dispatch",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "employee retention",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "customer support",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "office renovation",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "product packaging",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "legal documentation",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "conference presentation",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "membership renewal",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "delivery exception",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "data migration",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "procurement policy",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "museum attendance",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "quality assurance",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "hotel reservation",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "equipment purchase",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "library exhibition",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "supply alternatives",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "restaurant menu",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "report distribution",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "visitor scheduling",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "consultant selection",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "staff equipment",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "supplier certification",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "research archive",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "financial review",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "event venue",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "manufacturing process",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "travel expenses",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "service agreement",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "client file transfer email",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "community sports facility notice",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "local manufacturing news article",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "commercial cleaning service letter",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "office bicycle storage notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "photography team chat",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "equipment service request form",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "regional ceramics business article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "small business seminar invitation",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "business hotel promotion",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "catalogue translation service email",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "park maintenance schedule",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "supplier contract update memorandum",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "workshop equipment repair service policy",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "conference equipment hire double",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "technical certificate training double",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "museum community exhibition triple",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "office coffee equipment procurement triple",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "regional delivery partnership triple",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    35,
+    44,
+    59,
+    74,
+    86
+  ],
+  "photo_scenes": [
+    "A worker on a small platform is fastening a framed picture to a gallery wall. Another frame rests upright on the floor.",
+    "Two small boats are moored beside a wooden pier. Coiled rope lies near a bollard, and the water is calm.",
+    "A florist is trimming the stems of flowers at a counter. Several buckets of flowers stand behind her.",
+    "Several bicycles are locked to metal racks outside a brick building. A ramp leads up to a closed door.",
+    "A baker wearing oven gloves is sliding a tray of rolls into a tall wheeled rack. Other trays are already in the rack.",
+    "An outdoor information kiosk stands beneath a canopy. A row of empty benches faces a planted area."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-033-listening.json",
+      "sha256": "458882c5aed8b3a730d12fbfd53305d2031b019dbfa32163c7cb6b67480ed2a3"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-033-reading.json",
+      "sha256": "0e26c90d0f64749815f11433bccc8fd3951a358c4a87b7db4d2bc2a4845eec35"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-033.blind.json",
+  "blind_pack_sha256": "b8ba99b2c3206af48b3d80d5f815d95acdaa8de3f2304e4c8ad5bcc0fd393a78",
+  "revision": "a13f3f0df5dd8a1748498a5f9ec437adb2d5523865dcf7dd3adfbe96eb3cd5de",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 18800,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

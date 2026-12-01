@@ -1,0 +1,40 @@
+{
+  "slug": "qe-ielts-l-013",
+  "revision": "5270ce12a4aec2e439ec9c3577855fe4b34b95558c720f1506fa828555fd6841",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 40,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        10
+      ],
+      "severity": "minor",
+      "finding": "Form-answer variants supported by the transcript: Q2 cargo / cargo model; Q3 10 / 10th / tenth; Q4 9 / nine / 9:00 / 09:00 (a.m. is printed); Q5 15 / fifteen (pound sign printed); Q6 deposit / a deposit; Q10 email / e-mail. Case-insensitive matching is appropriate, including Q1 and Q8. Actual rubric coverage was not inspected."
+    },
+    {
+      "questions": [
+        7,
+        26,
+        28,
+        29,
+        37
+      ],
+      "severity": "minor",
+      "finding": "Consider Q7 waterproof cover / cover (the generic headword identifies the recommended protection, though full phrase is preferable), Q26 practice map / map / a map, Q28 pencil / a pencil, Q29 short interview / interview / an interview, and Q37 airflow / air flow. Each fits the relevant question and word limit; the transcripts support the concepts."
+    }
+  ],
+  "admin_sample": [
+    22,
+    40
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

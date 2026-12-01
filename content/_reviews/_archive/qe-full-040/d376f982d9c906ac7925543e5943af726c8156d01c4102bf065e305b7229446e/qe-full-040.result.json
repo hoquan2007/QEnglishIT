@@ -1,0 +1,62 @@
+{
+  "slug": "qe-full-040",
+  "revision": "d376f982d9c906ac7925543e5943af726c8156d01c4102bf065e305b7229446e",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        18
+      ],
+      "severity": "material",
+      "finding": "C is the direct and most likely intended answer to 'How did the inspection of the new premises go?' However B ('I scheduled it for tomorrow') is a natural corrective reply when the speaker wrongly presupposes that an inspection has already occurred. TOEIC Part 2 allows indirect and presupposition-correcting responses. Replace B with a clearly incompatible but topical response to ensure uniqueness."
+    },
+    {
+      "questions": [
+        154
+      ],
+      "severity": "minor",
+      "finding": "B is clearly best, but the email says staff who have moved into supervisory roles within the past year, which does not necessarily imply promotion. Consider 'Employees who recently moved into supervisory roles' for exact equivalence."
+    },
+    {
+      "questions": [
+        179
+      ],
+      "severity": "minor",
+      "finding": "C is supported as the proposed first-visit arrangement; the email says the security officer can meet the team and issue temporary access cards, and asks to confirm the date. Consider 'What is planned for the first visit?' instead of the categorical 'What will happen'."
+    },
+    {
+      "questions": [
+        39,
+        51,
+        63,
+        78,
+        93,
+        178,
+        184,
+        188,
+        193,
+        198
+      ],
+      "severity": "minor",
+      "finding": "Cross-checked graphic and arithmetic items: Polar; R24; Slot C; Bus 23; G2; $220; $12; $480; $285; $1,750. Each has unique textual support."
+    }
+  ],
+  "admin_sample": [
+    15,
+    21,
+    32,
+    51,
+    85,
+    90,
+    112,
+    135,
+    177,
+    186
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

@@ -1,0 +1,269 @@
+{
+  "p1": {
+    "topic": "Booking a clothing alteration fitting",
+    "voices": {
+      "W": "uk_f",
+      "M": "us_m"
+    },
+    "en": "W: Larch Street Alterations. How can I help?\nM: Hello. I've borrowed a suit for a ceremony next month. The jacket fits, but the trousers are too long and a little loose around the waist. Do I need to make an appointment?\nW: Yes, for two adjustments we'd want you to try the trousers on here. May I take your surname first?\nM: Marlowe. People often miss the last letter, so that's M-A-R-L-O-W-E.\nW: Thank you. I can offer you the sixth of March, although the person who specialises in waist adjustments won't be here that day. Would the eighth suit you?\nM: Yes, the eighth is fine. I normally finish work at five and it takes about half an hour to get across town.\nW: Our last fitting is usually at five, but we're extending our hours that week. There's a slot at five forty-five in the evening.\nM: Perfect. Is the shop still opposite the pharmacy?\nW: That's right. The steps at the front are being repaired, so please use the side entrance on Mill Lane. There's a sign at the corner of the building.\nM: Great. And how much would the alterations cost? I saw a price of eighteen pounds on your website.\nW: That's for shortening only. For shortening and taking in the waist together, the total is thirty-four pounds, including the fitting. If we discover anything else that needs doing, we'll discuss that with you first.\nM: Do I need to bring anything apart from the trousers?\nW: Bring the dress shoes you're planning to wear. The height of the heel affects where we mark the finished length. If the trousers have a spare button sewn inside them, leave it there. We sometimes need to move the fastening when adjusting the waist.\nM: I'll check. How long should I set aside for the appointment itself?\nW: Allow twenty minutes. We normally need four working days afterwards to complete the adjustments, so don't plan to collect them immediately after your fitting.\nM: That's fine. Will I get a phone call when they're ready?\nW: We send a text message as soon as the work has been checked. You can collect them any time during normal opening hours.\nM: And if the ceremony date changes and I need another fitting?\nW: You'll receive an email with the details of your booking. Quote the appointment code in that email when asking us to change your fitting date; that helps us find your booking quickly.\nM: Excellent. I'll look out for it. Thanks very much.",
+    "vi": "W: Cửa hàng sửa quần áo Larch Street xin nghe. Tôi có thể giúp gì cho anh?\nM: Xin chào. Tôi mượn một bộ vest để dự lễ tháng tới. Áo vừa nhưng quần quá dài và hơi rộng eo. Tôi có cần đặt lịch không?\nW: Có, nếu sửa hai chỗ thì chúng tôi muốn anh thử quần tại đây. Trước tiên cho tôi xin họ của anh?\nM: Marlowe. Mọi người thường bỏ sót chữ cuối, đánh vần là M-A-R-L-O-W-E.\nW: Cảm ơn anh. Tôi có lịch ngày 6 tháng 3, nhưng thợ chuyên sửa eo không có mặt hôm đó. Ngày 8 có tiện không?\nM: Vâng, ngày 8 được. Tôi thường tan làm lúc 5 giờ và mất khoảng nửa giờ đi qua thành phố.\nW: Lịch thử cuối thường là 5 giờ, nhưng tuần đó chúng tôi kéo dài giờ làm. Còn lịch lúc 5 giờ 45 chiều.\nM: Tuyệt. Cửa hàng vẫn đối diện hiệu thuốc chứ?\nW: Đúng vậy. Bậc thềm phía trước đang sửa, nên hãy đi lối vào bên hông trên đường Mill Lane. Có biển chỉ dẫn ở góc tòa nhà.\nM: Hay quá. Chi phí sửa là bao nhiêu? Tôi thấy giá 18 bảng trên trang web.\nW: Đó chỉ là giá cắt ngắn. Nếu vừa cắt ngắn vừa thu eo, tổng cộng 34 bảng, gồm cả buổi thử. Nếu phát hiện cần sửa thêm, chúng tôi sẽ trao đổi với anh trước.\nM: Ngoài quần ra tôi cần mang gì không?\nW: Hãy mang đôi giày tây anh định đi. Độ cao của gót ảnh hưởng đến vị trí đánh dấu chiều dài quần. Nếu có cúc dự phòng được khâu bên trong quần, hãy để nguyên. Đôi khi chúng tôi cần dời khóa cài khi sửa eo.\nM: Tôi sẽ kiểm tra. Tôi nên dành bao lâu cho buổi thử?\nW: Hãy dành 20 phút. Sau đó thường cần bốn ngày làm việc để sửa xong, nên đừng định lấy quần ngay sau buổi thử.\nM: Được. Tôi sẽ nhận cuộc gọi khi quần xong chứ?\nW: Chúng tôi gửi tin nhắn văn bản ngay khi đã kiểm tra xong. Anh có thể lấy trong giờ mở cửa thông thường.\nM: Nếu ngày tổ chức lễ thay đổi và tôi cần lịch thử khác thì sao?\nW: Anh sẽ nhận email có thông tin đặt lịch. Hãy cung cấp mã lịch hẹn trong email khi yêu cầu đổi ngày thử, để chúng tôi tìm lịch nhanh.\nM: Tuyệt. Tôi sẽ chú ý email. Cảm ơn nhiều.",
+    "q": [
+      [
+        "Surname of the customer booking the trouser fitting: ______.",
+        "Họ của khách hàng đặt lịch thử quần: ______.",
+        "Marlowe",
+        [],
+        "He spells M-A-R-L-O-W-E.",
+        "Anh đánh vần M-A-R-L-O-W-E."
+      ],
+      [
+        "Date of fitting: ______ March.",
+        "Ngày thử quần: ______ tháng 3.",
+        "8",
+        [
+          "8th",
+          "eight",
+          "eighth"
+        ],
+        "The sixth is unsuitable; they agree on the eighth.",
+        "Ngày 6 không phù hợp; hai bên thống nhất ngày 8."
+      ],
+      [
+        "Fitting time: ______.",
+        "Giờ thử quần: ______.",
+        "5:45",
+        [
+          "5.45",
+          "5:45 pm",
+          "5.45 pm",
+          "5:45 p.m.",
+          "5.45 p.m.",
+          "17:45",
+          "17.45"
+        ],
+        "The available evening slot is 5:45.",
+        "Lịch còn trống là 5 giờ 45 chiều."
+      ],
+      [
+        "Use the ______ on Mill Lane.",
+        "Đi qua ______ trên đường Mill Lane.",
+        "side entrance",
+        [
+          "entrance"
+        ],
+        "The front steps are under repair, so the side entrance is required.",
+        "Bậc thềm trước đang sửa, nên phải đi lối bên hông."
+      ],
+      [
+        "Combined alteration price: £______.",
+        "Giá sửa cả hai chỗ: ______ bảng.",
+        "34",
+        [
+          "thirty-four",
+          "thirty four"
+        ],
+        "The total for both alterations is thirty-four pounds.",
+        "Tổng giá hai chỗ sửa là 34 bảng."
+      ],
+      [
+        "Footwear to bring: ______.",
+        "Giày cần mang: ______.",
+        "dress shoes",
+        [
+          "shoes"
+        ],
+        "Heel height determines the trouser length, so he should bring his dress shoes.",
+        "Độ cao gót quyết định chiều dài quần, nên cần mang giày tây."
+      ],
+      [
+        "If present, leave the ______ sewn inside the trousers.",
+        "Nếu có, để nguyên ______ được khâu bên trong quần.",
+        "spare button",
+        [
+          "button"
+        ],
+        "The shop may use the spare button when adjusting the fastening.",
+        "Cửa hàng có thể dùng cúc dự phòng khi sửa khóa cài."
+      ],
+      [
+        "Allow ______ minutes for the fitting.",
+        "Dành ______ phút để thử quần.",
+        "20",
+        [
+          "twenty"
+        ],
+        "The fitter asks him to allow twenty minutes.",
+        "Thợ yêu cầu dành 20 phút."
+      ],
+      [
+        "The shop will send a ______ when the work is ready.",
+        "Cửa hàng sẽ gửi ______ khi sửa xong.",
+        "text message",
+        [
+          "text",
+          "message"
+        ],
+        "The shop sends a text message after checking the work.",
+        "Cửa hàng gửi tin nhắn văn bản sau khi kiểm tra."
+      ],
+      [
+        "Quote the ______ in the email to change the fitting date.",
+        "Cung cấp ______ trong email để đổi ngày thử.",
+        "appointment code",
+        [
+          "code"
+        ],
+        "The booking is found using the appointment code.",
+        "Cửa hàng tìm lịch bằng mã lịch hẹn."
+      ]
+    ]
+  },
+  "p2": {
+    "topic": "Volunteer induction at a community radio station",
+    "voices": {
+      "N": "uk_m"
+    },
+    "en": "N: Welcome to Dunwick Community Radio. It's good to see so many new volunteers here. Some of you have worked in commercial radio before, and some have never been near a microphone. Everyone attends this induction. We're not trying to test what you already know or offer a formal broadcasting qualification. The aim is for you to understand how this particular station operates, including our arrangements for working safely.\nN: You may remember our previous premises in a room above the bookshop. People sometimes assume that we moved because we needed bigger studios. In fact, the recording room here is almost the same size. The major problem was that the old room could only be reached by a steep staircase; there was no lift. We wanted more people to be able to take part. The move hasn't changed the number of hours we broadcast.\nN: During the day, most of the music has already been selected by the scheduling team. Our evening specialist programmes have more freedom, but you need extra training before taking responsibility for one. Your first practical shift will involve supporting a regular presenter. You'll be able to see how they deal with callers and adjust the timing of a programme. After several supervised shifts, we'll discuss what else you'd like to do.\nN: We used to give every volunteer a printed handbook. Unfortunately, changes to the programme schedule and procedures meant that the handbook was often out of date within a month. We've moved the information online, where it can be updated promptly. You'll receive an email explaining how to access it. If you prefer to make your own notes, you're welcome to do so.\nN: We're particularly interested in ideas for short local features. There's already good coverage of sports results and concerts elsewhere. We'd like you to look at people whose contributions to the town often go unnoticed, perhaps those who maintain public footpaths or deliver meals to people who can't leave home. Think about a story that helps listeners understand what these people do.\nN: Now let me explain where you'll carry out some of your tasks. Before a live show, you'll check the running order and prepare notes in the production office. For practising microphone technique, use the rehearsal booth. It has its own small control desk, and you can make mistakes there without being heard on air. When you have recorded an interview outside the station, take it to the media room to edit the recording. Please don't store borrowed recorders there. If you need to take a portable recorder out of the building, sign it out in the equipment store, where our inventory is kept. Finally, we hold our weekly planning discussions in the meeting room. The reception area is for guests who are waiting to be collected; we don't use it for volunteer training. You'll have a chance to see all these spaces on the tour after today's session.",
+    "vi": "N: Chào mừng đến với Đài Phát thanh Cộng đồng Dunwick. Rất vui vì có nhiều tình nguyện viên mới. Một số bạn từng làm phát thanh thương mại, số khác chưa từng đến gần micro. Tất cả đều tham dự buổi định hướng này. Chúng tôi không kiểm tra kiến thức sẵn có hay cấp chứng chỉ phát thanh chính thức. Mục tiêu là để các bạn hiểu cách đài này vận hành, gồm cả quy trình làm việc an toàn.\nN: Các bạn có thể nhớ địa điểm cũ là căn phòng trên hiệu sách. Đôi khi người ta cho rằng chúng tôi chuyển đi vì cần phòng thu lớn hơn. Thực ra phòng thu ở đây gần như cùng kích thước. Vấn đề lớn là căn phòng cũ chỉ đến được bằng cầu thang dốc và không có thang máy. Chúng tôi muốn nhiều người hơn có thể tham gia. Việc chuyển địa điểm không thay đổi số giờ phát sóng.\nN: Ban ngày, hầu hết nhạc đã được đội lập lịch chọn. Các chương trình chuyên đề buổi tối linh hoạt hơn, nhưng cần đào tạo thêm trước khi phụ trách. Ca thực hành đầu tiên là hỗ trợ người dẫn chương trình thường xuyên. Bạn sẽ xem cách họ xử lý cuộc gọi và điều chỉnh thời lượng chương trình. Sau vài ca có giám sát, chúng tôi sẽ trao đổi về công việc khác bạn muốn làm.\nN: Trước đây chúng tôi phát sổ tay in cho mỗi tình nguyện viên. Tuy nhiên, thay đổi lịch phát sóng và quy trình khiến sổ thường lỗi thời trong vòng một tháng. Chúng tôi chuyển thông tin lên mạng để cập nhật kịp thời. Bạn sẽ nhận email hướng dẫn truy cập. Bạn cũng có thể tự ghi chú nếu thích.\nN: Chúng tôi đặc biệt quan tâm ý tưởng phóng sự địa phương ngắn. Kết quả thể thao và hòa nhạc đã được đưa tin đầy đủ ở nơi khác. Hãy tìm những người có đóng góp cho thị trấn nhưng thường ít được chú ý, chẳng hạn người bảo trì lối đi bộ công cộng hoặc giao bữa ăn cho người không thể ra khỏi nhà. Hãy nghĩ đến câu chuyện giúp thính giả hiểu công việc của họ.\nN: Bây giờ tôi giải thích nơi thực hiện một số nhiệm vụ. Trước chương trình trực tiếp, hãy kiểm tra thứ tự nội dung và chuẩn bị ghi chú ở phòng sản xuất. Để luyện kỹ thuật micro, dùng buồng tập. Nơi đó có bàn điều khiển nhỏ riêng và bạn có thể mắc lỗi mà không bị phát sóng. Khi đã thu phỏng vấn ngoài đài, hãy mang đến phòng đa phương tiện để biên tập. Đừng cất máy ghi âm mượn ở đó. Nếu cần đem máy ghi âm cầm tay ra ngoài, đăng ký mượn ở kho thiết bị, nơi lưu danh sách thiết bị. Cuối cùng, chúng tôi họp lập kế hoạch hằng tuần tại phòng họp. Khu lễ tân dành cho khách chờ được đón; không dùng để đào tạo tình nguyện viên. Bạn sẽ thấy các khu vực này trong chuyến tham quan sau buổi hôm nay.",
+    "matching": [
+      [
+        "Equipment store",
+        "Rehearsal booth",
+        "Reception area",
+        "Production office",
+        "Meeting room",
+        "Media room"
+      ],
+      [
+        "Kho thiết bị",
+        "Buồng tập",
+        "Khu lễ tân",
+        "Phòng sản xuất",
+        "Phòng họp",
+        "Phòng đa phương tiện"
+      ]
+    ],
+    "q": [
+      [
+        "Why must experienced broadcasters attend the induction?",
+        "Vì sao người từng làm phát thanh vẫn phải tham gia định hướng?",
+        [
+          "To learn the station's own procedures",
+          "To obtain a presenting qualification",
+          "To demonstrate their previous experience"
+        ],
+        [
+          "Để hiểu quy trình riêng của đài",
+          "Để nhận chứng chỉ dẫn chương trình",
+          "Để thể hiện kinh nghiệm trước đây"
+        ],
+        "A",
+        "The induction explains how this station operates.",
+        "Buổi định hướng giải thích cách đài này vận hành."
+      ],
+      [
+        "What was the main reason for moving premises?",
+        "Lý do chính chuyển địa điểm là gì?",
+        [
+          "To extend broadcasting hours",
+          "To make participation more accessible",
+          "To provide a larger recording studio"
+        ],
+        [
+          "Để tăng giờ phát sóng",
+          "Để nhiều người có thể tham gia hơn",
+          "Để có phòng thu lớn hơn"
+        ],
+        "B",
+        "The old stairs and lack of a lift restricted access.",
+        "Cầu thang cũ và việc không có thang máy hạn chế khả năng tiếp cận."
+      ],
+      [
+        "What will volunteers do on their first practical shift?",
+        "Tình nguyện viên làm gì trong ca thực hành đầu tiên?",
+        [
+          "Select music for a specialist programme",
+          "Produce an individual local feature",
+          "Assist an established presenter"
+        ],
+        [
+          "Chọn nhạc cho chương trình chuyên đề",
+          "Sản xuất phóng sự riêng",
+          "Hỗ trợ người dẫn chương trình có kinh nghiệm"
+        ],
+        "C",
+        "They will support a regular presenter.",
+        "Họ sẽ hỗ trợ người dẫn chương trình thường xuyên."
+      ],
+      [
+        "Why was the printed handbook discontinued?",
+        "Vì sao đài ngừng phát sổ tay in?",
+        [
+          "It became outdated quickly.",
+          "Volunteers preferred to write their own instructions.",
+          "Fewer volunteers were joining the station."
+        ],
+        [
+          "Nội dung nhanh lỗi thời.",
+          "Tình nguyện viên thích tự viết hướng dẫn.",
+          "Ít tình nguyện viên tham gia đài hơn."
+        ],
+        "A",
+        "Changes made the printed information obsolete within a month.",
+        "Các thay đổi khiến thông tin in lỗi thời trong vòng một tháng."
+      ],
+      [
+        "What kind of local features does the station want?",
+        "Đài muốn phóng sự địa phương thuộc loại nào?",
+        [
+          "Reports on forthcoming concerts",
+          "Summaries of local sporting results",
+          "Stories about people whose work is often overlooked"
+        ],
+        [
+          "Tin về các buổi hòa nhạc sắp tới",
+          "Tóm tắt kết quả thể thao địa phương",
+          "Câu chuyện về người có công việc thường ít được chú ý"
+        ],
+        "C",
+        "The speaker specifically requests stories about less visible contributors.",
+        "Người nói đặc biệt muốn câu chuyện về những người đóng góp ít được chú ý."
+      ],
+      [
+        "Preparing notes for a live show",
+        "Chuẩn bị ghi chú cho chương trình trực tiếp",
+        "D",
+        "Notes are prepared in the production office.",
+        "Ghi chú được chuẩn bị ở phòng sản xuất."
+      ],
+      [
+        "Practising microphone technique",
+        "Luyện kỹ thuật micro",
+        "B",
+        "The rehearsal booth is for microphone practice.",
+        "Buồng tập dùng luyện kỹ thuật micro."
+      ],
+      [
+        "Editing a recorded interview",
+        "Biên tập bản thu phỏng vấn",
+        "F",
+        "Interviews are edited in the media room.",
+        "Phỏng vấn được biên tập ở phòng đa phương tiện."
+      ],
+      [
+        "Signing out portable recording equipment",
+        "Đăng ký mượn thiết bị ghi âm cầm tay",
+        "A",
+        "Recorders are signed out at the equipment store.",
+        "Máy ghi âm được đăng ký mượn tại kho thiết bị."
+      ],
+      [
+        "Holding weekly planning discussions",
+        "Tổ chức họp lập kế hoạch hằng tuần",
+        "E",
+        "Planning discussions take place in the meeting room.",
+        "Họp lập kế hoạch diễn ra tại phòng họp."
+      ]
+    ]
+  }
+}

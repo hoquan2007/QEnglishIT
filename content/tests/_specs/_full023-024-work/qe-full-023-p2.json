@@ -1,0 +1,802 @@
+[
+  {
+    "prompt": [
+      "Which cabinet contains the spare respirators?",
+      "Tủ nào chứa mặt nạ phòng độc dự phòng?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tủ nào chứa mặt nạ phòng độc dự phòng?"
+        ],
+        "opts": [
+          [
+            "The one marked Safety Supplies.",
+            "Tủ có nhãn Vật tư an toàn."
+          ],
+          [
+            "Two respirators per technician.",
+            "Hai mặt nạ mỗi kỹ thuật viên."
+          ],
+          [
+            "We inspected them yesterday.",
+            "Chúng tôi đã kiểm tra hôm qua."
+          ]
+        ],
+        "ex": "Nhãn xác định tủ.",
+        "tag": "question-response",
+        "eng": "The label identifies the cabinet.",
+        "number": 7
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "When will the revised map be available online?",
+      "Khi nào bản đồ sửa đổi có trên mạng?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Khi nào bản đồ sửa đổi có trên mạng?"
+        ],
+        "opts": [
+          [
+            "As soon as the surveyor approves it.",
+            "Ngay khi nhân viên khảo sát duyệt."
+          ],
+          [
+            "The map includes the western trail.",
+            "Bản đồ gồm đường mòn phía tây."
+          ],
+          [
+            "I downloaded the old edition.",
+            "Tôi tải bản cũ."
+          ]
+        ],
+        "ex": "Việc duyệt quyết định thời điểm đăng.",
+        "tag": "question-response",
+        "eng": "Approval determines the release time.",
+        "number": 8
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Could you turn the heating down a little?",
+      "Bạn giảm nhiệt độ một chút được không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Bạn giảm nhiệt độ một chút được không?"
+        ],
+        "opts": [
+          [
+            "Of course, the controls are right here.",
+            "Được, nút điều khiển ngay đây."
+          ],
+          [
+            "The heater was installed in May.",
+            "Máy sưởi được lắp tháng Năm."
+          ],
+          [
+            "The windows have double glazing.",
+            "Cửa sổ có kính hai lớp."
+          ]
+        ],
+        "ex": "Câu trả lời đồng ý chỉnh nhiệt độ.",
+        "tag": "question-response",
+        "eng": "The reply agrees to adjust the heating.",
+        "number": 9
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Who's covering the reception desk while Ana is away?",
+      "Ai trực lễ tân khi Ana vắng mặt?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Ai trực lễ tân khi Ana vắng mặt?"
+        ],
+        "opts": [
+          [
+            "Mateo volunteered for the morning shift.",
+            "Mateo tình nguyện trực ca sáng."
+          ],
+          [
+            "The reception desk faces the stairs.",
+            "Bàn lễ tân đối diện cầu thang."
+          ],
+          [
+            "Ana returns on Thursday.",
+            "Ana trở lại thứ Năm."
+          ]
+        ],
+        "ex": "Mateo là người thay thế.",
+        "tag": "question-response",
+        "eng": "Mateo is the substitute.",
+        "number": 10
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Why haven't the invoices gone out yet?",
+      "Tại sao hóa đơn vẫn chưa được gửi?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tại sao hóa đơn vẫn chưa được gửi?"
+        ],
+        "opts": [
+          [
+            "We're waiting for the new tax figures.",
+            "Chúng tôi đang chờ số thuế mới."
+          ],
+          [
+            "They were sent electronically last month.",
+            "Tháng trước chúng được gửi điện tử."
+          ],
+          [
+            "Most clients pay within ten days.",
+            "Hầu hết khách trả trong mười ngày."
+          ]
+        ],
+        "ex": "Số liệu thiếu giải thích sự chậm trễ.",
+        "tag": "question-response",
+        "eng": "The missing figures explain the delay.",
+        "number": 11
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Is the workshop open to beginners?",
+      "Xưởng thực hành có mở cho người mới không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Xưởng thực hành có mở cho người mới không?"
+        ],
+        "opts": [
+          [
+            "Yes, no experience is required.",
+            "Có, không yêu cầu kinh nghiệm."
+          ],
+          [
+            "We finished the advanced course last week.",
+            "Chúng tôi hoàn thành khóa nâng cao tuần trước."
+          ],
+          [
+            "The workshop is beside the station.",
+            "Xưởng cạnh nhà ga."
+          ]
+        ],
+        "ex": "Không cần kinh nghiệm để tham gia.",
+        "tag": "question-response",
+        "eng": "No experience is required for admission.",
+        "number": 12
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "How often are the emergency lights tested?",
+      "Đèn khẩn cấp được thử bao lâu một lần?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Đèn khẩn cấp được thử bao lâu một lần?"
+        ],
+        "opts": [
+          [
+            "On the first Monday of every month.",
+            "Vào thứ Hai đầu mỗi tháng."
+          ],
+          [
+            "It takes about twenty minutes.",
+            "Mất khoảng hai mươi phút."
+          ],
+          [
+            "The lights are above the exit.",
+            "Đèn phía trên lối ra."
+          ]
+        ],
+        "ex": "Lịch hàng tháng trả lời tần suất.",
+        "tag": "question-response",
+        "eng": "A monthly schedule answers frequency.",
+        "number": 13
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "I'd like to change my delivery address.",
+      "Tôi muốn đổi địa chỉ giao hàng."
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tôi muốn đổi địa chỉ giao hàng."
+        ],
+        "opts": [
+          [
+            "I'll update it before the order ships.",
+            "Tôi sẽ cập nhật trước khi gửi đơn."
+          ],
+          [
+            "The parcel weighs three kilograms.",
+            "Gói hàng nặng ba kilôgam."
+          ],
+          [
+            "We offer overnight shipping.",
+            "Chúng tôi giao qua đêm."
+          ]
+        ],
+        "ex": "Cập nhật địa chỉ đáp ứng yêu cầu.",
+        "tag": "question-response",
+        "eng": "Updating the address addresses the request.",
+        "number": 14
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Do we need to book a table for lunch?",
+      "Ta có cần đặt bàn ăn trưa không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Ta có cần đặt bàn ăn trưa không?"
+        ],
+        "opts": [
+          [
+            "It's usually crowded on Fridays, so yes.",
+            "Thứ Sáu thường đông, vậy nên có."
+          ],
+          [
+            "Lunch is served until two.",
+            "Bữa trưa phục vụ đến hai giờ."
+          ],
+          [
+            "The menu changes every week.",
+            "Thực đơn đổi hàng tuần."
+          ]
+        ],
+        "ex": "Đông khách là lý do đặt bàn.",
+        "tag": "question-response",
+        "eng": "Crowding is a reason to reserve.",
+        "number": 15
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "How many copies of the contract should I print?",
+      "Tôi nên in bao nhiêu bản hợp đồng?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tôi nên in bao nhiêu bản hợp đồng?"
+        ],
+        "opts": [
+          [
+            "One for each of the three partners.",
+            "Một bản cho mỗi người trong ba đối tác."
+          ],
+          [
+            "The contract expires in December.",
+            "Hợp đồng hết hạn tháng Mười Hai."
+          ],
+          [
+            "Use the printer near the stairs.",
+            "Dùng máy in gần cầu thang."
+          ]
+        ],
+        "ex": "Cần ba bản.",
+        "tag": "question-response",
+        "eng": "Three copies are requested.",
+        "number": 16
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Didn't the plumber fix that leak yesterday?",
+      "Thợ ống nước đã sửa chỗ rò hôm qua rồi phải không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Thợ ống nước đã sửa chỗ rò hôm qua rồi phải không?"
+        ],
+        "opts": [
+          [
+            "He stopped the leak, but the pipe needs replacing.",
+            "Anh ấy đã chặn rò nhưng ống cần thay."
+          ],
+          [
+            "The plumber charges by the hour.",
+            "Thợ tính phí theo giờ."
+          ],
+          [
+            "The sink is made of steel.",
+            "Bồn rửa làm bằng thép."
+          ]
+        ],
+        "ex": "Câu trả lời làm rõ tình trạng sửa.",
+        "tag": "question-response",
+        "eng": "The reply clarifies the repair status.",
+        "number": 17
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Where should the exhibitors unload their equipment?",
+      "Người triển lãm nên dỡ thiết bị ở đâu?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Người triển lãm nên dỡ thiết bị ở đâu?"
+        ],
+        "opts": [
+          [
+            "At the loading area behind Hall B.",
+            "Tại khu dỡ hàng sau hội trường B."
+          ],
+          [
+            "The equipment weighs very little.",
+            "Thiết bị khá nhẹ."
+          ],
+          [
+            "The hall opens at seven thirty.",
+            "Hội trường mở lúc bảy rưỡi."
+          ]
+        ],
+        "ex": "Khu dỡ hàng là vị trí cần tìm.",
+        "tag": "question-response",
+        "eng": "The loading area is the location requested.",
+        "number": 18
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Would you rather revise the catalogue or prepare the order forms?",
+      "Bạn muốn sửa danh mục hay chuẩn bị mẫu đơn hàng?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Bạn muốn sửa danh mục hay chuẩn bị mẫu đơn hàng?"
+        ],
+        "opts": [
+          [
+            "I've already started the catalogue.",
+            "Tôi đã bắt đầu sửa danh mục rồi."
+          ],
+          [
+            "The order forms are in the folder.",
+            "Mẫu đơn nằm trong thư mục."
+          ],
+          [
+            "Both are due on Friday.",
+            "Cả hai hạn thứ Sáu."
+          ]
+        ],
+        "ex": "Câu trả lời ngụ ý chọn danh mục.",
+        "tag": "question-response",
+        "eng": "The reply implies a preference for the catalogue.",
+        "number": 19
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "What should I do with these damaged labels?",
+      "Tôi nên làm gì với các nhãn hư này?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tôi nên làm gì với các nhãn hư này?"
+        ],
+        "opts": [
+          [
+            "Put them in the recycling bin by the press.",
+            "Bỏ chúng vào thùng tái chế cạnh máy in."
+          ],
+          [
+            "We ordered extra labels last week.",
+            "Tuần trước chúng tôi đặt thêm nhãn."
+          ],
+          [
+            "They're made of paper.",
+            "Chúng làm bằng giấy."
+          ]
+        ],
+        "ex": "Câu trả lời hướng dẫn xử lý.",
+        "tag": "question-response",
+        "eng": "It provides a disposal instruction.",
+        "number": 20
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Has the membership fee increased this year?",
+      "Phí hội viên có tăng năm nay không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Phí hội viên có tăng năm nay không?"
+        ],
+        "opts": [
+          [
+            "It's still thirty dollars a month.",
+            "Vẫn là ba mươi đô mỗi tháng."
+          ],
+          [
+            "Our membership has grown considerably.",
+            "Số hội viên tăng đáng kể."
+          ],
+          [
+            "The fee is collected by direct debit.",
+            "Phí được thu qua trích nợ."
+          ]
+        ],
+        "ex": "Số tiền không đổi trả lời câu hỏi.",
+        "tag": "question-response",
+        "eng": "The unchanged amount answers the question.",
+        "number": 21
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Can you show me how to reset the scale?",
+      "Bạn chỉ tôi cách đặt lại cân được không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Bạn chỉ tôi cách đặt lại cân được không?"
+        ],
+        "opts": [
+          [
+            "Press and hold the zero button.",
+            "Nhấn giữ nút zero."
+          ],
+          [
+            "It can weigh up to five kilograms.",
+            "Nó cân tối đa năm kilôgam."
+          ],
+          [
+            "The scale is under warranty.",
+            "Cân còn bảo hành."
+          ]
+        ],
+        "ex": "Câu trả lời đưa ra thao tác.",
+        "tag": "question-response",
+        "eng": "The reply gives a specific instruction.",
+        "number": 22
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Why is the side entrance locked?",
+      "Tại sao lối vào bên hông khóa?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Tại sao lối vào bên hông khóa?"
+        ],
+        "opts": [
+          [
+            "The floor just inside is being resurfaced.",
+            "Sàn ngay bên trong đang được làm lại."
+          ],
+          [
+            "You need your card to enter normally.",
+            "Thông thường cần thẻ để vào."
+          ],
+          [
+            "The main entrance faces the park.",
+            "Lối chính đối diện công viên."
+          ]
+        ],
+        "ex": "Việc sửa sàn giải thích đóng cửa.",
+        "tag": "question-response",
+        "eng": "Floor work explains the closure.",
+        "number": 23
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Shall we move the rehearsal to the larger studio?",
+      "Ta chuyển buổi tập sang phòng lớn hơn nhé?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Ta chuyển buổi tập sang phòng lớn hơn nhé?"
+        ],
+        "opts": [
+          [
+            "Only if the dance class has finished.",
+            "Chỉ khi lớp múa đã kết thúc."
+          ],
+          [
+            "The rehearsal lasted ninety minutes.",
+            "Buổi tập kéo dài chín mươi phút."
+          ],
+          [
+            "The larger studio has mirrors.",
+            "Phòng lớn có gương."
+          ]
+        ],
+        "ex": "Điều kiện trả lời khả năng chuyển.",
+        "tag": "question-response",
+        "eng": "The condition addresses whether moving is feasible.",
+        "number": 24
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "How did the client hear about our service?",
+      "Khách biết dịch vụ của ta bằng cách nào?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Khách biết dịch vụ của ta bằng cách nào?"
+        ],
+        "opts": [
+          [
+            "A colleague recommended us to her.",
+            "Đồng nghiệp giới thiệu chúng tôi cho cô ấy."
+          ],
+          [
+            "She called our office on Tuesday.",
+            "Cô ấy gọi văn phòng thứ Ba."
+          ],
+          [
+            "Our service costs less this month.",
+            "Dịch vụ giảm giá tháng này."
+          ]
+        ],
+        "ex": "Lời giới thiệu là nguồn thông tin.",
+        "tag": "question-response",
+        "eng": "A recommendation is the source of awareness.",
+        "number": 25
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Have you seen the key to the display case?",
+      "Bạn có thấy chìa khóa tủ trưng bày không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Bạn có thấy chìa khóa tủ trưng bày không?"
+        ],
+        "opts": [
+          [
+            "Try the drawer beneath the cash register.",
+            "Thử ngăn kéo dưới máy tính tiền."
+          ],
+          [
+            "The case is made of glass.",
+            "Tủ làm bằng kính."
+          ],
+          [
+            "We keep the display closed at night.",
+            "Chúng tôi đóng tủ vào ban đêm."
+          ]
+        ],
+        "ex": "Vị trí gợi ý giúp tìm chìa khóa.",
+        "tag": "question-response",
+        "eng": "The suggested location helps find the key.",
+        "number": 26
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Who approved the final colour scheme?",
+      "Ai duyệt phối màu cuối cùng?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Ai duyệt phối màu cuối cùng?"
+        ],
+        "opts": [
+          [
+            "The design director signed off on it.",
+            "Giám đốc thiết kế đã duyệt."
+          ],
+          [
+            "We used three shades of blue.",
+            "Chúng tôi dùng ba sắc xanh."
+          ],
+          [
+            "The final draft is on my tablet.",
+            "Bản cuối ở máy tính bảng tôi."
+          ]
+        ],
+        "ex": "Giám đốc là người phê duyệt.",
+        "tag": "question-response",
+        "eng": "The director is the approver.",
+        "number": 27
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "How far is the conference centre from the hotel?",
+      "Trung tâm hội nghị cách khách sạn bao xa?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Trung tâm hội nghị cách khách sạn bao xa?"
+        ],
+        "opts": [
+          [
+            "About a ten-minute walk along the canal.",
+            "Khoảng mười phút đi bộ dọc kênh."
+          ],
+          [
+            "The conference begins at noon.",
+            "Hội nghị bắt đầu lúc trưa."
+          ],
+          [
+            "The hotel has a shuttle bus.",
+            "Khách sạn có xe đưa đón."
+          ]
+        ],
+        "ex": "Thời gian đi bộ thể hiện khoảng cách.",
+        "tag": "question-response",
+        "eng": "Walking time indicates distance.",
+        "number": 28
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "The projector seems to be overheating.",
+      "Máy chiếu có vẻ quá nóng."
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Máy chiếu có vẻ quá nóng."
+        ],
+        "opts": [
+          [
+            "Let's switch it off until it cools.",
+            "Tắt nó cho đến khi nguội nhé."
+          ],
+          [
+            "The screen is in the storage room.",
+            "Màn chiếu ở kho."
+          ],
+          [
+            "We bought the projector last year.",
+            "Chúng tôi mua máy chiếu năm ngoái."
+          ]
+        ],
+        "ex": "Tắt máy xử lý việc quá nóng.",
+        "tag": "question-response",
+        "eng": "Switching off addresses overheating.",
+        "number": 29
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Would it be possible to collect the repaired watch today?",
+      "Hôm nay có thể lấy đồng hồ đã sửa không?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Hôm nay có thể lấy đồng hồ đã sửa không?"
+        ],
+        "opts": [
+          [
+            "The technician still needs to test it overnight.",
+            "Kỹ thuật viên vẫn cần thử qua đêm."
+          ],
+          [
+            "The repair shop closes at six.",
+            "Tiệm sửa đóng lúc sáu."
+          ],
+          [
+            "It has a leather strap.",
+            "Nó có dây da."
+          ]
+        ],
+        "ex": "Thử qua đêm khiến hôm nay chưa lấy được.",
+        "tag": "question-response",
+        "eng": "Overnight testing prevents collection today.",
+        "number": 30
+      }
+    ]
+  },
+  {
+    "prompt": [
+      "Which edition of the manual should the trainees use?",
+      "Học viên nên dùng bản hướng dẫn nào?"
+    ],
+    "items": [
+      {
+        "stem": [
+          "",
+          "Học viên nên dùng bản hướng dẫn nào?"
+        ],
+        "opts": [
+          [
+            "The one with the green cover, dated March.",
+            "Bản bìa xanh lá, đề tháng Ba."
+          ],
+          [
+            "There are twelve trainees in the group.",
+            "Nhóm có mười hai học viên."
+          ],
+          [
+            "We keep manuals in the training room.",
+            "Chúng tôi để sách ở phòng học."
+          ]
+        ],
+        "ex": "Bìa và ngày xác định phiên bản.",
+        "tag": "question-response",
+        "eng": "The cover and date identify the edition.",
+        "number": 31
+      }
+    ]
+  }
+]

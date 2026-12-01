@@ -1,0 +1,459 @@
+{
+  "batch": "Core055",
+  "date": "2026-11-26",
+  "status": "author_revised_pending_independent_review",
+  "input_rereview": "content/_reports/core055-editorial-rereview.json",
+  "input_rereview_sha256": "06a153e5472ce826e053c8bf749c5401ef9285faf6c9f77076360a80ee89fe90",
+  "original_artifact_hashes": {
+    "scripts/vocab/curated/core-055.json": "c083e91f821c9eea23c7c3d600122acd00a9f647962868ab7455ee8a4f01aa5e",
+    "content/vocab/words/words-core-055.json": "d7d9af0eae975622a39f80ad691c2d3a624d8077eb3d1a062a6a38387f5481f9",
+    "scripts/vocab/core-055-evidence.json": "343cafc6262b4dd80ad08ac81f97a80b13b759acd2d158fb06681e68d9ea3903"
+  },
+  "revised_artifact_hashes": {
+    "scripts/vocab/curated/core-055.json": "dd70ced0fa18d054e636156262aae8fdd2eaf24bb7782ba9a3f54553e0cfa5b4",
+    "content/vocab/words/words-core-055.json": "1300e8862291cdc67fbaf0c5807478c8783b5c1c0c3437152d2d72434fc2874f",
+    "scripts/vocab/core-055-evidence.json": "afecd2a72a5438c9ff8c969171e004d3890141d1f1f8bb4200405e34ba87e8d7"
+  },
+  "coverage": {
+    "words": 150,
+    "learner_rows_changed": 6,
+    "original_examples_authored": 8,
+    "findings_addressed": 16,
+    "additional_ipa_proposals": 9,
+    "actual_ipa_changes": 0,
+    "cefr_rank_estimates": 150
+  },
+  "learner_changes": [
+    {
+      "lemma": "frantic",
+      "fields": {
+        "meaning_vi": {
+          "before": "cuống cuồng, hoảng hốt (IPA UK theo nguồn, biến thể nguyên âm chưa xác minh)",
+          "after": "cuống cuồng, hoảng hốt"
+        }
+      }
+    },
+    {
+      "lemma": "propeller",
+      "fields": {
+        "meaning_vi": {
+          "before": "cánh quạt đẩy",
+          "after": "chân vịt (tàu thuyền); cánh quạt đẩy (máy bay)"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "The mechanic inspected the boat's propeller.",
+              "vi": "Thợ máy kiểm tra chân vịt của thuyền."
+            },
+            {
+              "en": "Seaweed became tangled around the propeller.",
+              "vi": "Rong biển quấn quanh chân vịt."
+            }
+          ],
+          "after": [
+            {
+              "en": "The crew cleared a rope from the boat’s propeller.",
+              "vi": "Thủy thủ đoàn gỡ một sợi dây khỏi chân vịt của thuyền."
+            },
+            {
+              "en": "The pilot checked the propeller before starting the engine.",
+              "vi": "Phi công kiểm tra cánh quạt trước khi khởi động động cơ."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "lemma": "potion",
+      "fields": {
+        "meaning_vi": {
+          "before": "thuốc dạng lỏng, nước phép",
+          "after": "thuốc nước, độc dược dạng lỏng; nước phép"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "In the tale, the witch prepares a mysterious potion.",
+              "vi": "Trong truyện, phù thủy pha một loại nước phép bí ẩn."
+            },
+            {
+              "en": "On stage, the actor poured a prop potion into a glass vial.",
+              "vi": "Trên sân khấu, diễn viên rót nước phép giả dùng làm đạo cụ vào lọ thủy tinh."
+            }
+          ],
+          "after": [
+            {
+              "en": "The healer prepared a potion for the wounded traveler in the novel.",
+              "vi": "Trong tiểu thuyết, người chữa bệnh pha một loại thuốc nước cho khách lữ hành bị thương."
+            },
+            {
+              "en": "In the game, a potion makes the hero invisible for ten seconds.",
+              "vi": "Trong trò chơi, một loại nước phép khiến nhân vật chính tàng hình trong mười giây."
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "A liquid believed to have medicinal or magical effects.",
+          "after": "A liquid mixture intended to heal, poison, or produce a magical effect."
+        }
+      }
+    },
+    {
+      "lemma": "chunky",
+      "fields": {
+        "examples": {
+          "before": [
+            {
+              "en": "She wore a chunky silver bracelet.",
+              "vi": "Cô ấy đeo vòng tay bạc bản to."
+            },
+            {
+              "en": "We served chunky vegetable soup.",
+              "vi": "Chúng tôi phục vụ súp rau củ cắt miếng to."
+            }
+          ],
+          "after": [
+            {
+              "en": "A chunky wooden frame surrounded the photograph.",
+              "vi": "Một chiếc khung gỗ bản dày bao quanh bức ảnh."
+            },
+            {
+              "en": "She spooned chunky tomato sauce over the pasta.",
+              "vi": "Cô ấy múc xốt cà chua còn nhiều miếng lớn lên mì Ý."
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "Thick or bulky, or containing large pieces.",
+          "after": "Thick and bulky, or containing noticeable pieces of solid material."
+        }
+      }
+    },
+    {
+      "lemma": "boar",
+      "fields": {
+        "collocations": {
+          "before": [
+            {
+              "en": "wild boar",
+              "vi": "lợn rừng"
+            }
+          ],
+          "after": [
+            {
+              "en": "wild boar",
+              "vi": "lợn rừng"
+            },
+            {
+              "en": "breeding boar",
+              "vi": "lợn đực giống"
+            }
+          ]
+        },
+        "meaning_vi": {
+          "before": "lợn rừng",
+          "after": "lợn rừng; lợn đực, nhất là lợn rừng đực"
+        },
+        "examples": {
+          "before": [
+            {
+              "en": "A boar crossed the forest trail at dusk.",
+              "vi": "Một con lợn rừng băng qua đường mòn lúc chạng vạng."
+            },
+            {
+              "en": "The ranger spotted a boar near the stream.",
+              "vi": "Kiểm lâm phát hiện một con lợn rừng gần suối."
+            }
+          ],
+          "after": [
+            {
+              "en": "A boar emerged from the bushes near the forest path.",
+              "vi": "Một con lợn rừng chui ra khỏi bụi cây gần đường mòn."
+            },
+            {
+              "en": "The farmer kept the breeding boar in a separate pen.",
+              "vi": "Người nông dân nhốt lợn đực giống trong một chuồng riêng."
+            }
+          ]
+        },
+        "definition_en": {
+          "before": "A wild pig, especially an adult male.",
+          "after": "A wild pig, or a male pig, especially an adult."
+        }
+      }
+    },
+    {
+      "lemma": "gastric",
+      "fields": {
+        "meaning_vi": {
+          "before": "thuộc dạ dày (IPA UK theo nguồn, biến thể nguyên âm chưa xác minh)",
+          "after": "thuộc dạ dày"
+        }
+      }
+    }
+  ],
+  "sense_receipts": {
+    "potion": {
+      "source": "English Wiktionary contributors",
+      "revision_id": 95633007,
+      "url": "https://en.wiktionary.org/w/index.php?title=potion&oldid=95633007",
+      "section": "English / Noun",
+      "license": "Creative Commons Attribution-ShareAlike; additional terms may apply",
+      "retrieved_date": "2026-11-26",
+      "retrieval": "Permanent revision opened and excerpt inspected via web; only the excerpt is preserved here, no local full HTML or page SHA-256.",
+      "excerpt": "A small portion or dose of a liquid which is medicinal, poisonous, or magical.",
+      "excerpt_sha256": "efd2cc7dc5cac712e93fdb8e1de649c9508a7cf366658b16944f6a2eb1d05dba"
+    },
+    "chunky": {
+      "source": "English Wiktionary contributors",
+      "revision_id": 90814412,
+      "url": "https://en.wiktionary.org/w/index.php?title=chunky&oldid=90814412",
+      "section": "English / Etymology 1 / Adjective",
+      "license": "Creative Commons Attribution-ShareAlike; additional terms may apply",
+      "retrieved_date": "2026-11-26",
+      "retrieval": "Permanent revision opened and excerpt inspected via web; only the excerpt is preserved here, no local full HTML or page SHA-256.",
+      "excerpt": "Having chunks.",
+      "excerpt_sha256": "753a679c2a7186ab2bbb68bf68d959583142e2d7b9cd435ccd9d466fabd350e2"
+    }
+  },
+  "finding_dispositions": [
+    {
+      "lemma": "frantic",
+      "fields": [
+        "ipa_uk",
+        "meaning_vi",
+        "ipa_provenance.uk"
+      ],
+      "original_assessment": "C055-005 UK /ɑː/ is raw-attested but /æ/ in Kaikki is untagged. Warning pollutes meaning_vi.",
+      "disposition": "meaning_fixed_ipa_proposed_pending_overlay",
+      "proposal": "/ˈfræn.tɪk/"
+    },
+    {
+      "lemma": "gastric",
+      "fields": [
+        "ipa_uk",
+        "meaning_vi",
+        "ipa_provenance.uk"
+      ],
+      "original_assessment": "C055-025 UK /ɑː/ is raw-attested but archived /æ/ is US-tagged only. Warning pollutes meaning_vi.",
+      "disposition": "meaning_fixed_ipa_proposed_pending_overlay",
+      "proposal": "/ˈɡæs.trɪk/"
+    },
+    {
+      "lemma": "potion",
+      "fields": [
+        "sense_evidence",
+        "definition_en"
+      ],
+      "original_assessment": "C055-015 learner alignment improved, but the magical sense receipt reports revision 95633007 without archived page bytes or hash. Original gloss supports medicinal or poisonous liquid.",
+      "disposition": "direct_permanent_revision_text_verified_local_full_page_not_archived",
+      "proposal": null
+    },
+    {
+      "lemma": "chunky",
+      "fields": [
+        "sense_evidence",
+        "definition_en"
+      ],
+      "original_assessment": "C055-018 learner alignment improved; primary gloss covers thick/big but does not explicitly support food containing chunks.",
+      "disposition": "direct_permanent_revision_text_verified_local_full_page_not_archived",
+      "proposal": null
+    },
+    {
+      "lemma": "oatmeal",
+      "fields": [
+        "ipa_uk"
+      ],
+      "original_assessment": "Current /iə/ differs from explicitly UK-tagged /ˈəʊtmiːl/.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/ˈəʊtmiːl/"
+    },
+    {
+      "lemma": "lipid",
+      "fields": [
+        "ipa_us",
+        "ipa"
+      ],
+      "original_assessment": "US /aɪ/ and second-vowel /ə/ differ from untagged /ˈlɪpɪd/ and UK display; untagged source cannot certify US.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/ˈlɪp.ɪd/"
+    },
+    {
+      "lemma": "turquoise",
+      "fields": [
+        "ipa_uk"
+      ],
+      "original_assessment": "Current /s/ differs from UK-tagged /z/; possible variant.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/ˈtɜː.kwɔɪz/"
+    },
+    {
+      "lemma": "saline",
+      "fields": [
+        "ipa_us",
+        "ipa"
+      ],
+      "original_assessment": "US vowel/stress differs from US-tagged /ˈseɪliːn/; sense-dependent variant possible.",
+      "disposition": "current_variant_corroborated_preference_unverified",
+      "proposal": null
+    },
+    {
+      "lemma": "pristine",
+      "fields": [
+        "ipa_uk"
+      ],
+      "original_assessment": "Current final stress differs from untagged initial stress; variants plausible.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/ˈprɪs.tiːn/"
+    },
+    {
+      "lemma": "mirage",
+      "fields": [
+        "ipa_uk"
+      ],
+      "original_assessment": "Current initial stress differs from archived untagged final-stress sounds.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/mɪˈrɑːʒ/"
+    },
+    {
+      "lemma": "epitome",
+      "fields": [
+        "ipa_uk"
+      ],
+      "original_assessment": "UK vowel and final secondary stress differ from tagged UK/US form.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/ɪˈpɪt.ə.mi/"
+    },
+    {
+      "lemma": "perpendicular",
+      "fields": [
+        "ipa_uk"
+      ],
+      "original_assessment": "UK unstressed vowels and notation differ from tagged UK sound.",
+      "disposition": "ipa_proposed_pending_overlay",
+      "proposal": "/ˌpɜː.pənˈdɪk.jə.lə/"
+    },
+    {
+      "lemma": "propeller",
+      "fields": [
+        "meaning_vi"
+      ],
+      "original_assessment": "C055-010 example alignment fixed; marine sense is less explicit in Vietnamese meaning.",
+      "disposition": "learner_fields_corrected",
+      "proposal": null
+    },
+    {
+      "lemma": "boar",
+      "fields": [
+        "meaning_vi"
+      ],
+      "original_assessment": "Selected definition specifies especially adult male; lợn rừng omits male.",
+      "disposition": "learner_fields_corrected",
+      "proposal": null
+    },
+    {
+      "lemma": "*",
+      "fields": [
+        "ipa_provenance.uk",
+        "compiler"
+      ],
+      "original_assessment": "Three UK overlays are not consumed by the standard compiler, according to current revision evidence.",
+      "disposition": "existing_overlays_reproduced_new_proposals_pending",
+      "proposal": null
+    },
+    {
+      "lemma": "*",
+      "fields": [
+        "cefr",
+        "cefr_basis"
+      ],
+      "original_assessment": "All 150 C1 labels are rank estimates, register editorial.",
+      "disposition": "cefr_estimate_limitation_retained",
+      "proposal": null
+    }
+  ],
+  "baseline_compiler_check": {
+    "authored_words_with_dual_ipa": 150,
+    "words_with_two_bilingual_examples": 150,
+    "human_reviewed_words": 0,
+    "words_with_audio_us": 0,
+    "words_with_audio_uk": 0,
+    "headwords_missing_ipa_us": 117,
+    "headwords_missing_ipa_uk": 326,
+    "output": "D:\\QEnglishIT\\content\\vocab\\words\\words-core-055.json"
+  },
+  "compiler_result": {
+    "authored_words_with_dual_ipa": 150,
+    "words_with_two_bilingual_examples": 150,
+    "human_reviewed_words": 0,
+    "words_with_audio_us": 0,
+    "words_with_audio_uk": 0,
+    "headwords_missing_ipa_us": 117,
+    "headwords_missing_ipa_uk": 326,
+    "output": "D:\\QEnglishIT\\content\\vocab\\words\\words-core-055.json"
+  },
+  "revised_compiler_check": {
+    "authored_words_with_dual_ipa": 150,
+    "words_with_two_bilingual_examples": 150,
+    "human_reviewed_words": 0,
+    "words_with_audio_us": 0,
+    "words_with_audio_uk": 0,
+    "headwords_missing_ipa_us": 117,
+    "headwords_missing_ipa_uk": 326,
+    "output": "D:\\QEnglishIT\\content\\vocab\\words\\words-core-055.json"
+  },
+  "strict_validation": {
+    "command": [
+      "node",
+      "scripts/validate/validate-content.mjs",
+      "--strict",
+      "--json",
+      "--no-report",
+      "content/vocab/words/words-core-055.json"
+    ],
+    "exit_code": 0,
+    "result": {
+      "errors": [],
+      "warnings": [
+        {
+          "code": "db_skipped",
+          "file": "D:\\QEnglishIT\\content",
+          "path": "$",
+          "message": "Database duplicate checks not requested; only local duplicates checked"
+        }
+      ],
+      "counts": {
+        "files": 1,
+        "tests": 0,
+        "questions": 0,
+        "exercise_questions": 0,
+        "reading_questions": 0,
+        "words": 150,
+        "lemmas": 150
+      }
+    }
+  },
+  "protected_file_hashes_unchanged": {
+    "content/_reports/core055-editorial-rereview.json": "06a153e5472ce826e053c8bf749c5401ef9285faf6c9f77076360a80ee89fe90",
+    "scripts/vocab/compile-curated.py": "3a3c6e2d44f32645d5f185256003e46b67a8e47f2dab05236836f67a6f5e8581",
+    "content/sources/sources.json": "75873f8d5abfebddae5dc3f16b45c3ee53cf0ae5fb357f7f2915113dda483154",
+    "content/_manifest.json": "84410c198367367ab30ad73d82bef3431e0ef195ff7f46ead3280f18339cdbba",
+    "scripts/vocab/core-055-source-manifest.json": "509c1e2e078470704edf8c06fb4d0e42cfd28656f4fe1fca366ca3dd0d70b3b7",
+    "scripts/vocab/ipa/kaikki-simple/core055-uk-editorial.json": "c815c36c949832ddd88e2c6bf735a71d13f5d77122b402e88e3f3739c5ac1e4d",
+    "scripts/vocab/ipa/ipa-dict-us/core055-supplement.json": "38d46ca876c20d7e0d522211cf8cad548fc7eae07926371a181d540ce2416cec",
+    "scripts/vocab/ipa/ipa-dict-uk/core055-supplement.json": "29bebaff44f1bed96046259bd5b97b7a1358dec3406b256acb1172096321be64",
+    "scripts/vocab/curated/core-056.json": "fd779bc59eea559f83f530cbd87b661e3762a285d27dad746051f4c15d5c84fb",
+    "content/vocab/words/words-core-056.json": "a41b3104b5c5f606b2237c5b1ec3f49dd83465bedb2ccfbcd9c38e580dc39eda",
+    "scripts/vocab/core-056-evidence.json": "23ef3f3ec06f7f41202b3fa1e2a05f6e99d27284480087e419edd3003e3c5daf",
+    "content/_reports/core055-editorial-resolution.json": "a003979ddcdd77d555078b3047f8dd5573071a6ee985adeb62977286bc92eece"
+  },
+  "proposed_ipa_evidence": "content/_reports/core055-proposed-ipa-evidence-v2.json",
+  "limitations": [
+    "Permanent Wiktionary revisions were opened and verified directly; only excerpt text and its hash are recorded locally, not the complete raw HTML.",
+    "Nine IPA proposals await authorized compiler/overlay support; the existing compiled pronunciations and raw receipts remain unchanged.",
+    "Saline US variant is attested by local CMU; sense-specific preference remains unverified.",
+    "CEFR C1 remains a rank estimate for all 150 words; independent editorial sign-off is pending.",
+    "Strict validation skipped database duplicate checks. No DB operations."
+  ]
+}

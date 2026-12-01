@@ -1,0 +1,78 @@
+{
+  "slug": "qe-mini-reading-023",
+  "revision": "c76b9db2fabc9716ce8a18911de123b8e678f7f7794646ad434984aef5b7d54d",
+  "exam_type": "toeic_mini",
+  "source": "original",
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 14,
+    "3": 15,
+    "4": 15,
+    "5": 24,
+    "6": 12,
+    "7": 14
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 13,
+      "B": 13,
+      "C": 12,
+      "D": 12
+    },
+    "reading": {
+      "A": 12,
+      "B": 12,
+      "C": 13,
+      "D": 13
+    },
+    "total": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    }
+  },
+  "maximum_answer_run": 3,
+  "photo_scenes": 6,
+  "graphic_linked_questions": 2,
+  "graphic_linked_groups": [
+    24,
+    45
+  ],
+  "planned_accents": {
+    "en-US": 36,
+    "en-GB": 24,
+    "en-AU": 20,
+    "en-CA": 20
+  },
+  "content_path": "content/tests/toeic_mini/qe-mini-reading-023.json",
+  "spec": "content/tests/_specs/qe-mini-reading-023.json",
+  "blind_pack": "content/_reviews/qe-mini-reading-023.blind.json",
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Bilingual transcripts, photo scene prompts and graphic data; rendered media pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 25780,
+    "other_files_scanned": 629,
+    "collisions": 0,
+    "scope": "Active local content JSON excluding underscore and raw paths; question objects with options, question_text and correct_answer"
+  },
+  "sha256": {
+    "content/tests/toeic_mini/qe-mini-reading-023.json": "f90ea87a1320dfb1e7bc43d255e0013a614f3baa860249535b7927105dd532cb",
+    "content/tests/_specs/qe-mini-reading-023.json": "82fae54fc0834ac44d1dd7769c890b3e97d495c7a0307ae906c591c4f4639ae4",
+    "content/_reviews/qe-mini-reading-023.blind.json": "958035ee65c7241ead19511f6a4710d567b8d5211cedab2f343d4df0581775f8",
+    "content/tests/_specs/_mini023-listening.txt": "adf9b7fc99403283f8234bcb1b4c3921e631e2754e8ca0dbda0ac1811d79c465",
+    "content/tests/_specs/_mini023-reading.txt": "ed738fb0c74773a0b69bfeb14ecd1cedfd8ea99cfb6a6cdfc883bb0fa1be6216"
+  }
+}

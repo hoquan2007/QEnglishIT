@@ -1,0 +1,89 @@
+[
+  {
+    "en": "M: The clinic's appointment reminders still show the old telephone number.\nW: I thought the software company changed that last week.\nM: They updated the number on the booking page, but the automated messages use a separate template.\nW: I'll edit the template before tomorrow's reminders are sent. Could you make a test booking afterward?",
+    "vi": "M: Tin nhắn nhắc hẹn của phòng khám vẫn hiển thị số điện thoại cũ.\nW: Tôi tưởng công ty phần mềm đã đổi số tuần trước.\nM: Họ cập nhật số trên trang đặt lịch, nhưng tin nhắn tự động dùng mẫu riêng.\nW: Tôi sẽ sửa mẫu trước khi tin nhắc ngày mai được gửi. Sau đó anh có thể đặt lịch thử không?",
+    "items": [
+      {
+        "stem": [
+          "Where does outdated information appear?",
+          "Thông tin cũ xuất hiện ở đâu?"
+        ],
+        "opts": [
+          [
+            "In automated appointment messages",
+            "Trong tin nhắn nhắc hẹn tự động"
+          ],
+          [
+            "On the clinic's booking page",
+            "Trên trang đặt lịch của phòng khám"
+          ],
+          [
+            "On a sign outside the clinic",
+            "Trên biển ngoài phòng khám"
+          ],
+          [
+            "In a software company's invoice",
+            "Trong hóa đơn công ty phần mềm"
+          ]
+        ],
+        "ex": "Tin nhắc tự động vẫn có số cũ.",
+        "tag": "detail",
+        "eng": "The automated reminders still show the old number."
+      },
+      {
+        "stem": [
+          "Why does the woman need to edit a template?",
+          "Vì sao người phụ nữ cần sửa mẫu?"
+        ],
+        "opts": [
+          [
+            "The reminders use a separate source of information.",
+            "Tin nhắc dùng nguồn thông tin riêng."
+          ],
+          [
+            "The booking page is being redesigned.",
+            "Trang đặt lịch đang được thiết kế lại."
+          ],
+          [
+            "The clinic is changing appointment lengths.",
+            "Phòng khám đang đổi thời lượng lịch hẹn."
+          ],
+          [
+            "The software company has cancelled its service.",
+            "Công ty phần mềm đã hủy dịch vụ."
+          ]
+        ],
+        "ex": "Tin nhắn dùng mẫu riêng với trang đặt lịch.",
+        "tag": "inference",
+        "eng": "The messages use a separate template from the booking page."
+      },
+      {
+        "stem": [
+          "What does the woman ask the man to do afterward?",
+          "Sau đó cô yêu cầu anh làm gì?"
+        ],
+        "opts": [
+          [
+            "Create a trial appointment",
+            "Tạo lịch hẹn thử"
+          ],
+          [
+            "Telephone every patient",
+            "Gọi điện mọi bệnh nhân"
+          ],
+          [
+            "Contact the software company",
+            "Liên hệ công ty phần mềm"
+          ],
+          [
+            "Print a list of appointment times",
+            "In danh sách giờ hẹn"
+          ]
+        ],
+        "ex": "Cô yêu cầu anh đặt lịch thử.",
+        "tag": "detail",
+        "eng": "She asks him to make a test booking."
+      }
+    ]
+  }
+]

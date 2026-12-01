@@ -1,0 +1,127 @@
+{
+  "slug": "qe-ielts-l-009",
+  "revision": "78da7409927632b1718099afb4eabbbb565e1fe6693d9e735f4ae3c922aacd80",
+  "blind_sha256": "70fa72296cbfe932d2391242b5eafc74d566888484c384f93ca6d02a8e318ed6",
+  "notes": [
+    {
+      "question": 2,
+      "severity": "variant",
+      "answer": "16",
+      "finding": "The revised exact pack still supplies August in the stem. 16th, sixteenth, 16th of and sixteenth of are also grammatical; the full date duplicates the supplied month."
+    },
+    {
+      "question": 3,
+      "severity": "variant",
+      "answer": "10:30",
+      "finding": "The demonstration is half past ten in the morning; numeric time formats with dot/colon and optional AM, and 'half past 10', convey the correct appointment within the limit."
+    },
+    {
+      "question": 27,
+      "severity": "variant",
+      "answer": "recording",
+      "finding": "'a recording' is supported within two words."
+    },
+    {
+      "question": 28,
+      "severity": "variant",
+      "answer": "answer booklet",
+      "finding": "'booklet' also identifies the stated answer location."
+    },
+    {
+      "question": 29,
+      "severity": "variant",
+      "answer": "random code",
+      "finding": "'code' or 'a code' identifies the same participant identifier, though less specifically."
+    },
+    {
+      "question": 31,
+      "severity": "variant",
+      "answer": "water vapour",
+      "finding": "US spelling 'water vapor' should be supported; 'vapour' or 'vapor' conveys the stated form."
+    }
+  ],
+  "proposed_accepted_variants": {
+    "2": [
+      "16th",
+      "sixteenth",
+      "16th of",
+      "sixteenth of"
+    ],
+    "3": [
+      "10.30",
+      "10:30 am",
+      "10.30 am",
+      "10:30 a.m.",
+      "10.30 a.m.",
+      "10:30am",
+      "10.30am",
+      "half past 10"
+    ],
+    "5": [
+      "sixty"
+    ],
+    "6": [
+      "forty-two"
+    ],
+    "27": [
+      "a recording"
+    ],
+    "28": [
+      "booklet"
+    ],
+    "29": [
+      "code",
+      "a code"
+    ],
+    "31": [
+      "water vapor",
+      "vapour",
+      "vapor"
+    ]
+  },
+  "verdict": "PASS — independently re-solved all 40 from exact blind pack; no material ambiguity. Proposed variants require separate rubric comparison.",
+  "answers": {
+    "1": "Fenwick",
+    "2": "16",
+    "3": "10:30",
+    "4": "front box",
+    "5": "60",
+    "6": "42",
+    "7": "Birch",
+    "8": "passport",
+    "9": "straps",
+    "10": "handlebar",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "C",
+    "17": "E",
+    "18": "F",
+    "19": "D",
+    "20": "A",
+    "21": "A",
+    "22": "B",
+    "23": "C",
+    "24": "A",
+    "25": "B",
+    "26": "test sheet",
+    "27": "recording",
+    "28": "answer booklet",
+    "29": "random code",
+    "30": "feedback form",
+    "31": "water vapour",
+    "32": "salts",
+    "33": "sacrificial layer",
+    "34": "protected joint",
+    "35": "grain size",
+    "36": "suction",
+    "37": "layers",
+    "38": "carbon dioxide",
+    "39": "damp hessian",
+    "40": "maintenance log"
+  },
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Blind pack only; author keys and accepted-answer rubric were not accessed. Actual audio was not available."
+}

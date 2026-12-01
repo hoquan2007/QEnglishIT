@@ -1,0 +1,143 @@
+[
+  {
+    "en": "MILLSTONE FARM SHOP | Wholesale orders\nOrders received before noon on Monday will be delivered on Thursday. Our minimum order is $100 before delivery charges. Boxes of apples cost $24 each, boxes of pears $28 each, and jars of apple jam $5 each. Orders totalling at least $150 before delivery qualify for free delivery; otherwise, a $12 charge applies. Please contact us by Tuesday morning to make any changes.\n\nFrom: Omar Ruiz, Head Chef, Parkview Café\nTo: Millstone Farm Shop\nSent: Monday, 10:20 A.M.\nPlease send three boxes of apples, two boxes of pears and six jars of apple jam this Thursday. We are introducing a fruit dessert menu on Friday. Can the driver deliver before 11 A.M.? Our kitchen entrance is on Grove Street.\n\nMILLSTONE FARM SHOP | Order confirmation\nOrder: Parkview Café\n3 boxes of apples; 2 boxes of pears; 6 jars of apple jam\nDelivery: Thursday, 10:30 A.M.\nDriver note: Use Grove Street entrance.\nPlease check all items when they arrive and report any damage within 24 hours.",
+    "vi": "MILLSTONE FARM SHOP | Đơn bán buôn\nĐơn nhận trước trưa thứ Hai giao thứ Năm. Đơn tối thiểu 100 đô la trước phí giao. Thùng táo 24 đô mỗi thùng, thùng lê 28 đô mỗi thùng và lọ mứt táo 5 đô mỗi lọ. Đơn đạt ít nhất 150 đô trước phí giao được giao miễn phí; nếu không tính phí 12 đô. Hãy liên hệ trước sáng thứ Ba để thay đổi.\n\nTừ: Omar Ruiz, Bếp trưởng, Parkview Café\nĐến: Millstone Farm Shop\nGửi: Thứ Hai, 10:20 sáng\nHãy gửi ba thùng táo, hai thùng lê và sáu lọ mứt táo thứ Năm này. Chúng tôi giới thiệu thực đơn tráng miệng trái cây thứ Sáu. Tài xế giao trước 11 giờ sáng được không? Lối bếp ở đường Grove.\n\nMILLSTONE FARM SHOP | Xác nhận đơn\nĐơn: Parkview Café\n3 thùng táo; 2 thùng lê; 6 lọ mứt táo\nGiao: Thứ Năm, 10:30 sáng\nGhi chú tài xế: Dùng lối đường Grove.\nHãy kiểm tra mọi món khi đến và báo hư hại trong 24 giờ.",
+    "items": [
+      {
+        "stem": [
+          "When does Millstone normally deliver orders received by Monday noon?",
+          "Millstone thường giao đơn nhận trước trưa thứ Hai khi nào?"
+        ],
+        "opts": [
+          [
+            "Thursday",
+            "Thứ Năm"
+          ],
+          [
+            "Monday afternoon",
+            "Chiều thứ Hai"
+          ],
+          [
+            "Tuesday morning",
+            "Sáng thứ Ba"
+          ],
+          [
+            "Friday",
+            "Thứ Sáu"
+          ]
+        ],
+        "ex": "Điều khoản bán buôn quy định giao thứ Năm.",
+        "tag": "detail",
+        "eng": "The wholesale terms specify Thursday delivery."
+      },
+      {
+        "stem": [
+          "Why does Mr. Ruiz need the fruit products?",
+          "Vì sao ông Ruiz cần sản phẩm trái cây?"
+        ],
+        "opts": [
+          [
+            "A new dessert menu will be introduced.",
+            "Thực đơn tráng miệng mới sẽ được giới thiệu."
+          ],
+          [
+            "The café is preparing a cooking class.",
+            "Quán chuẩn bị lớp nấu ăn."
+          ],
+          [
+            "He is replacing damaged stock from a delivery.",
+            "Ông thay hàng hỏng từ giao hàng."
+          ],
+          [
+            "He is supplying a farm shop with preserves.",
+            "Ông cung cấp mứt cho cửa hàng nông trại."
+          ]
+        ],
+        "ex": "Email nhắc thực đơn tráng miệng trái cây mới từ thứ Sáu.",
+        "tag": "detail",
+        "eng": "The e-mail mentions a new fruit dessert menu beginning Friday."
+      },
+      {
+        "stem": [
+          "How much will Parkview Café pay, including delivery?",
+          "Parkview Café sẽ trả bao nhiêu gồm giao hàng?"
+        ],
+        "opts": [
+          [
+            "$158",
+            "158 đô la"
+          ],
+          [
+            "$170",
+            "170 đô la"
+          ],
+          [
+            "$128",
+            "128 đô la"
+          ],
+          [
+            "$146",
+            "146 đô la"
+          ]
+        ],
+        "ex": "Táo 72 đô, lê 56 đô và mứt 30 đô, tổng 158 đô đủ điều kiện giao miễn phí.",
+        "tag": "cross-text",
+        "eng": "The apples cost $72, pears $56 and jam $30, totalling $158 and qualifying for free delivery."
+      },
+      {
+        "stem": [
+          "What is indicated about the scheduled delivery?",
+          "Thông tin nào về lịch giao?"
+        ],
+        "opts": [
+          [
+            "It meets the requested time limit.",
+            "Nó đáp ứng giới hạn giờ yêu cầu."
+          ],
+          [
+            "It requires the chef to collect the order.",
+            "Nó yêu cầu bếp trưởng đến nhận."
+          ],
+          [
+            "It will take place one day earlier than requested.",
+            "Nó diễn ra sớm hơn một ngày."
+          ],
+          [
+            "It will use the café's main customer entrance.",
+            "Nó dùng lối khách chính của quán."
+          ]
+        ],
+        "ex": "Giờ xác nhận 10:30 trước hạn 11 giờ yêu cầu.",
+        "tag": "cross-text",
+        "eng": "The confirmed time of 10:30 is before the requested 11 A.M. deadline."
+      },
+      {
+        "stem": [
+          "What should café staff do on Thursday?",
+          "Nhân viên quán nên làm gì thứ Năm?"
+        ],
+        "opts": [
+          [
+            "Inspect the delivery when it arrives.",
+            "Kiểm tra hàng khi đến."
+          ],
+          [
+            "Pay a delivery fee to the driver.",
+            "Trả phí giao cho tài xế."
+          ],
+          [
+            "Submit their order changes by noon.",
+            "Nộp thay đổi đơn trước trưa."
+          ],
+          [
+            "Return the empty fruit boxes immediately.",
+            "Trả thùng trái cây rỗng ngay."
+          ]
+        ],
+        "ex": "Xác nhận yêu cầu khách kiểm tra hàng khi đến.",
+        "tag": "detail",
+        "eng": "The confirmation asks customers to check items on arrival."
+      }
+    ]
+  }
+]

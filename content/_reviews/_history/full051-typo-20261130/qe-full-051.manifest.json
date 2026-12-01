@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-051",
+  "exam_type": "toeic_full",
+  "level": "600",
+  "difficulty": 2,
+  "cefr": "B1",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full051-p12.txt",
+        "sha256": "2c6298b4382d5bfa6117fe85cc16e8cbbfee6aa115e5d0e8741767f35d8e33ef"
+      },
+      {
+        "path": "content/tests/_specs/_full051-p3.txt",
+        "sha256": "05fefc66f1192d54f57bb6ef22ce86a89de32f9fe0683b68c8dede451715e98f"
+      },
+      {
+        "path": "content/tests/_specs/_full051-p4.txt",
+        "sha256": "aec4cfd45737f4cccd7a79b38d0de6872122dd4c25f94075bca93e29ffc400a5"
+      },
+      {
+        "path": "content/tests/_specs/_full051-p5.txt",
+        "sha256": "6fb6903f6c5228da8455d30dbaedbd2c3525dd55f6ae4b7a1c6d8e1a880e7119"
+      },
+      {
+        "path": "content/tests/_specs/_full051-p6.txt",
+        "sha256": "b5948f0b9b33330dda8d2236268bd8253a68849bbf30c1558139dc5cbc973a60"
+      },
+      {
+        "path": "content/tests/_specs/_full051-p7a.txt",
+        "sha256": "f96e8e440f300ada75ed75e81db682f46a30eeef66c5a03998e7ca202a4cb16c"
+      },
+      {
+        "path": "content/tests/_specs/_full051-p7b.txt",
+        "sha256": "e940efa49beb45fe30d830fffdfcce13fd93fc595e30358875612dd495aa6d80"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 1.955,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "florist van loading",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "tram stop board",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "pharmacy shelf stocking",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "mail sorting room",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "front desk badge",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "sidewalk leaf sweeping",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "signed delivery forms",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "community hall hours",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "copier repair",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "monthly bus pass",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "new uniforms pickup",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "front door closed",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "stamp counter",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "lunch errand",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "train to client",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "break room drinks",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "grocery closing time",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "city library route",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "forgotten umbrella",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "road repair length",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "invoice printing",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "staff meeting time",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "lost and found",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "sales report status",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "jacket card payment",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "reader card renewal route",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "airport pickup",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "parking ticket search",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "boxes after delivery",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "bakery sunday hours",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "morning train delay",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "desk plant watering",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "tram pass renewal",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "prescription pickup",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "swimming lesson booking",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "sandwich order collection",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "community garden plots",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "paint colour mismatch",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "bus route detour",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "printer paper jam",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "recycling centre drop-off",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "street sale permit",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "late flower delivery",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "bike brake repair",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "dental appointment reminder",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "bus route change",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "hardware store weekend sale",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "community centre welcome tour",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "radio traffic update",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "train delay announcement",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "department store directory",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "email system maintenance",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "library book sale",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "warehouse orientation",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "notice about new recycling bins",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "notice about a bus timetable",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "article about a new bakery",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "email about software training",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "Ferncliffe holiday hours notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "break room refrigerator memo",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "parcel chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "Tolland bike-share article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "Quillon dry cleaning letter",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "Rowan hardware sale ad",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "Merrow ferry notice",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "staff parking permit email",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "Eastgate recycling information",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "Halvorsen office move memo",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "pool lessons timetable and parent email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "bus route notice and rider email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "furniture store product page order and complaint",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "meeting room policy request and reply",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "craft fair advert application and organizer email",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    41,
+    59,
+    80,
+    89
+  ],
+  "photo_scenes": [
+    "A woman is loading buckets of flowers into the back of a delivery van. The van is parked beside a sidewalk.",
+    "Two people are standing at a tram stop, reading a timetable on a board. A tram can be seen coming down the track in the distance.",
+    "A pharmacist in a white coat is placing small boxes on a shelf behind a counter. A cash register stands at one end of the counter.",
+    "A postal worker is putting letters into wooden slots on a wall. A mail cart stands beside him, filled with envelopes.",
+    "A receptionist is handing a visitor badge to a man at a front desk. A potted plant stands next to the desk.",
+    "A worker in an orange vest is sweeping leaves along a sidewalk with a broom. A shop window can be seen behind him."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-051-listening.json",
+      "sha256": "7e6f9af4fd8387acac9a972cef5212ba38102fc104345b2da05f714282d20c94"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-051-reading.json",
+      "sha256": "f1291783a91401d8d68b7a49cc2a28e4db6f855bdb8fd606d5cfded8f8bfedcd"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-051.blind.json",
+  "blind_pack_sha256": "1a407916c4ffcf3510cc591a9ab63ccfd899994cf388599d740247c69e57cb58",
+  "revision": "625484a2dac431eb5cbb8f46e62a2891b435d45f5a27fac9424bbeec4008f4bb",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 25605,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

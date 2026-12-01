@@ -1,0 +1,170 @@
+[
+  {
+    "en": "BARKLEY EQUIPMENT — SERVICE REQUEST\nClient: Alder Print Studio\nEquipment: Paper guillotine, serial PG-4882\nIssue reported: Blade stops before completing a cut.\nPreferred visit: Tuesday or Wednesday, after 2 P.M.\nAccess: Use loading door on the east side.\nContact: Reuben Ellis, production supervisor\nAdditional information: The machine is needed for a large order due on Thursday. Please call before arriving because the loading area is locked when no deliveries are scheduled.",
+    "vi": "BARKLEY EQUIPMENT — YÊU CẦU DỊCH VỤ\nKhách: Xưởng in Alder\nThiết bị: Máy xén giấy, số PG-4882\nLỗi: Lưỡi dừng trước khi cắt xong.\nLịch mong muốn: Thứ Ba hoặc Tư sau 14 giờ.\nLối vào: Cửa bốc hàng phía đông.\nLiên hệ: Reuben Ellis, giám sát sản xuất\nThông tin thêm: Cần máy cho đơn lớn đến hạn thứ Năm. Gọi trước khi đến vì khu bốc hàng khóa khi không có lịch giao.",
+    "items": [
+      {
+        "stem": [
+          "What is the form used to request?",
+          "Biểu mẫu dùng yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "An equipment repair visit",
+            "Chuyến đến sửa thiết bị"
+          ],
+          [
+            "A replacement paper order",
+            "Đơn giấy thay thế"
+          ],
+          [
+            "A delivery appointment",
+            "Lịch giao hàng"
+          ],
+          [
+            "A printing quotation",
+            "Báo giá in"
+          ]
+        ],
+        "ex": "Biểu mẫu báo lỗi máy xén và yêu cầu lịch kỹ thuật.",
+        "tag": "purpose"
+      },
+      {
+        "stem": [
+          "Why is timing important to the client?",
+          "Vì sao thời gian quan trọng với khách?"
+        ],
+        "opts": [
+          [
+            "A large order has an upcoming deadline.",
+            "Đơn lớn sắp đến hạn."
+          ],
+          [
+            "The supervisor will be on vacation.",
+            "Giám sát sắp nghỉ phép."
+          ],
+          [
+            "The equipment warranty expires on Wednesday.",
+            "Bảo hành hết hạn thứ Tư."
+          ],
+          [
+            "The studio is moving on Thursday.",
+            "Xưởng chuyển đi thứ Năm."
+          ]
+        ],
+        "ex": "Máy cần cho đơn đến hạn thứ Năm.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What should the technician do before arriving?",
+          "Kỹ thuật viên nên làm gì trước khi đến?"
+        ],
+        "opts": [
+          [
+            "Telephone the client",
+            "Gọi điện cho khách"
+          ],
+          [
+            "Reserve a parking space online",
+            "Đặt chỗ đỗ xe trực tuyến"
+          ],
+          [
+            "Order a new blade",
+            "Đặt lưỡi mới"
+          ],
+          [
+            "Bring a replacement machine",
+            "Mang máy thay thế"
+          ]
+        ],
+        "ex": "Cần gọi vì khu bốc hàng có thể khóa.",
+        "tag": "detail"
+      }
+    ]
+  },
+  {
+    "en": "From: Jana Patel\nTo: Members of the finance team\nSubject: Travel expenses\nLast month, several claims were returned because the dates on the receipts did not match the dates entered on the forms. Starting next week, please attach a copy of the travel itinerary whenever you claim expenses for an overnight trip. [1] Claims for local journeys do not require an itinerary. [2] However, a receipt is still required for any public transport fare exceeding $10. [3] If a receipt is missing, ask the finance desk for a lost-receipt declaration form. [4]",
+    "vi": "Từ: Jana Patel\nĐến: Nhóm tài chính\nChủ đề: Chi phí đi lại\nTháng trước, vài yêu cầu bị trả vì ngày trên biên lai không khớp ngày ghi trên mẫu. Từ tuần tới, đính kèm bản sao lịch trình khi yêu cầu hoàn chi phí chuyến qua đêm. [1] Chuyến đi địa phương không cần lịch trình. [2] Tuy nhiên, vẫn cần biên lai cho vé giao thông công cộng trên 10 đô. [3] Nếu mất biên lai, xin mẫu khai mất biên lai từ quầy tài chính. [4]",
+    "items": [
+      {
+        "stem": [
+          "Why were some claims returned last month?",
+          "Vì sao vài yêu cầu bị trả tháng trước?"
+        ],
+        "opts": [
+          [
+            "Dates on documents did not agree.",
+            "Ngày trên giấy tờ không khớp."
+          ],
+          [
+            "The claims exceeded the travel budget.",
+            "Yêu cầu vượt ngân sách đi lại."
+          ],
+          [
+            "Receipts were submitted after the deadline.",
+            "Biên lai nộp trễ."
+          ],
+          [
+            "Employees used unapproved transportation.",
+            "Nhân viên dùng phương tiện không được duyệt."
+          ]
+        ],
+        "ex": "Ngày trên biên lai và biểu mẫu không khớp.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What must accompany a claim for an overnight trip?",
+          "Yêu cầu cho chuyến qua đêm phải kèm gì?"
+        ],
+        "opts": [
+          [
+            "A travel itinerary",
+            "Lịch trình đi lại"
+          ],
+          [
+            "A hotel reservation form",
+            "Mẫu đặt khách sạn"
+          ],
+          [
+            "A manager’s written permission",
+            "Phê duyệt bằng văn bản"
+          ],
+          [
+            "A lost-receipt declaration",
+            "Mẫu khai mất biên lai"
+          ]
+        ],
+        "ex": "Cần đính kèm bản sao lịch trình.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Where does the following sentence best belong? “The itinerary will help us check the travel dates against your claim.”",
+          "Câu sau phù hợp ở đâu? “Lịch trình giúp chúng tôi đối chiếu ngày đi với yêu cầu.”"
+        ],
+        "opts": [
+          [
+            "[1]",
+            "[1]"
+          ],
+          [
+            "[2]",
+            "[2]"
+          ],
+          [
+            "[3]",
+            "[3]"
+          ],
+          [
+            "[4]",
+            "[4]"
+          ]
+        ],
+        "ex": "Vị trí [1] ngay sau yêu cầu lịch trình giải thích tác dụng đối chiếu ngày.",
+        "tag": "sentence-insertion"
+      }
+    ]
+  }
+]

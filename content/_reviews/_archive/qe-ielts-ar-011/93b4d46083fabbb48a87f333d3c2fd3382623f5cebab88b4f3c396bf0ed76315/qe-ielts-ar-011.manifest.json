@@ -1,0 +1,78 @@
+{
+  "slug": "qe-ielts-ar-011",
+  "revision": "93b4d46083fabbb48a87f333d3c2fd3382623f5cebab88b4f3c396bf0ed76315",
+  "previous_revision": "dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855",
+  "total_questions": 40,
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      676,
+      688,
+      832
+    ],
+    "total": 2196
+  },
+  "independent_review": "pending",
+  "database_seeded": false,
+  "publication": "draft",
+  "review_archive": [
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind.f3e66ba12b536948279d94c30b9a0322216f6e864bbfdc160dd2e526cfd25513.json",
+      "sha256": "4373647729856d5ba4b5da9ee20ecd8fa6de0ca235aa5f45ba881aa2e258584d"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind-answers.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind-answers.f3e66ba12b536948279d94c30b9a0322216f6e864bbfdc160dd2e526cfd25513.json",
+      "sha256": "8ca9f0be202ac8898b43ae89c26a7622add57832f8e4655c1a98700c563f4941"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.result.json",
+      "path": "content/_reviews/qe-ielts-ar-011.result.f3e66ba12b536948279d94c30b9a0322216f6e864bbfdc160dd2e526cfd25513.json",
+      "sha256": "13405d057e57e058245a9e2fb67b31be28df98ca1e832469762e26057eaac0a4"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind.dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855.json",
+      "sha256": "e5b4359058714e80f3b2022e6febcd48fe9a99f3cd862278d5fff18701d30332"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.blind-answers.json",
+      "path": "content/_reviews/qe-ielts-ar-011.blind-answers.dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855.json",
+      "sha256": "b62d63f1929452ceaa2664a35adb871be0660a3a24455196ee348bc794848668"
+    },
+    {
+      "original": "content/_reviews/qe-ielts-ar-011.result.json",
+      "path": "content/_reviews/qe-ielts-ar-011.result.dfd0edf60c1c574732cb13bbc52af3d54bd804cac49a9596d67ec7703923e855.json",
+      "sha256": "1fe7b7efa93d89c0ee5101b2b238d34a761e27ce0c416c49a435da719cedb69a"
+    }
+  ],
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "sha256": {
+    "content/tests/ielts/qe-ielts-ar-011.json": "1e75ed8888e8be5ade31a213aee92a038ba264b13dea728d787d8d6e31a5d2d6",
+    "content/tests/_specs/qe-ielts-ar-011.json": "39aa4c2b4ce96121b147a1f341cec7265947fecec834f6785ee6ab8993369750",
+    "content/_reviews/qe-ielts-ar-011.blind.json": "a53cbbd4220e8b4c08914baa8ea5380b9592fbdb56dbf1f44aab573f84098f57",
+    "content/tests/_specs/_ielts-ar011-p1.txt": "e243e094b885c781b38b51f7e7f44d48cb3abfdfcdf989632b1525708f52b0d0",
+    "content/tests/_specs/_ielts-ar011-p2.txt": "d0ea87d35b2e36d9ddffd00a0153fb80f6f5b31c6b2ca3278d6dec220614f993",
+    "content/tests/_specs/_ielts-ar011-p3.txt": "aefdb0b8c8b6b4e650706da7be40be82d8be776f3f4393ec2b5d4da14afe8566"
+  }
+}

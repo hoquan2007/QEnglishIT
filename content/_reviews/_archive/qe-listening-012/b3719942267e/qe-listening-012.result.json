@@ -1,0 +1,30 @@
+{
+  "slug": "qe-listening-012",
+  "revision": "b3719942267e51688561870ef85e3cbc55160f4b4516d31b677b564a35c1b118",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 100,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": [
+    {
+      "questions": [
+        30
+      ],
+      "severity": "minor",
+      "finding": "A explicitly explains the mismatch with the approved colour. Revised B (the showroom requested a larger sample last month) could be construed as an indirect reason for returning it; specify a different item in B to remove this residual inference.",
+      "alternatives": [
+        "B"
+      ]
+    }
+  ],
+  "admin_sample": [
+    1,
+    6,
+    12,
+    78,
+    85
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

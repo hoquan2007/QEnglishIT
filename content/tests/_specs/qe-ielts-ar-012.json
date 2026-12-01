@@ -1,0 +1,219 @@
+{
+  "slug": "qe-ielts-ar-012",
+  "exam_type": "ielts_academic_reading",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "difficulty": 4,
+  "source": "original",
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or keys used.",
+    "scenario_status": "Passages 1 and 2 describe fictional projects; passage 3 is an original argument using hypothetical examples.",
+    "source_key": "original",
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_ielts-ar012-p1.txt",
+        "sha256": "76bd3979f925826afda736826efe91263f58da7c7b78c7a09ad042d45b7cdebb"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar012-p2.txt",
+        "sha256": "9ca2b03c1d14e74a8775aa5f424a4717229926c62e10eacae654222e6e2eb86d"
+      },
+      {
+        "path": "content/tests/_specs/_ielts-ar012-p3.txt",
+        "sha256": "13c7ff53bab4004aa528145a8434afa5b9d59ff22cea6b46bf8401732182a535"
+      }
+    ]
+  },
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      679,
+      791,
+      877
+    ],
+    "total": 2347
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "A repairable wayfinding system",
+      "blocks": [
+        {
+          "type": "tfng",
+          "first": 1,
+          "last": 7
+        },
+        {
+          "type": "gap_fill",
+          "first": 8,
+          "last": 13,
+          "max_words": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Preserving a collection of historic paper models",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 14,
+          "last": 18
+        },
+        {
+          "type": "short_answer",
+          "first": 19,
+          "last": 22,
+          "max_words": 2
+        },
+        {
+          "type": "mcq",
+          "first": 23,
+          "last": 26
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "Designing for informed disagreement",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 27,
+          "last": 30
+        },
+        {
+          "type": "ynng",
+          "first": 31,
+          "last": 36
+        },
+        {
+          "type": "mcq",
+          "first": 37,
+          "last": 40
+        }
+      ]
+    }
+  ],
+  "answer_bank": {
+    "1": "T",
+    "2": "F",
+    "3": "NG",
+    "4": "F",
+    "5": "T",
+    "6": "NG",
+    "7": "F",
+    "8": "locking pin",
+    "9": "staircase",
+    "10": "raised map",
+    "11": "engraved code",
+    "12": "blank strips",
+    "13": "winter",
+    "14": "E",
+    "15": "B",
+    "16": "F",
+    "17": "A",
+    "18": "C",
+    "19": "measuring scale",
+    "20": "tape",
+    "21": "rotation schedule",
+    "22": "glossary",
+    "23": "C",
+    "24": "A",
+    "25": "D",
+    "26": "B",
+    "27": "D",
+    "28": "B",
+    "29": "F",
+    "30": "C",
+    "31": "N",
+    "32": "Y",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "B",
+    "38": "D",
+    "39": "A",
+    "40": "C"
+  },
+  "answer_distribution": {
+    "tfng": {
+      "T": 2,
+      "F": 3,
+      "NG": 2
+    },
+    "gap_fill": {
+      "locking pin": 1,
+      "staircase": 1,
+      "raised map": 1,
+      "engraved code": 1,
+      "blank strips": 1,
+      "winter": 1
+    },
+    "matching": {
+      "E": 1,
+      "B": 2,
+      "F": 2,
+      "A": 1,
+      "C": 2,
+      "D": 1
+    },
+    "short_answer": {
+      "measuring scale": 1,
+      "tape": 1,
+      "rotation schedule": 1,
+      "glossary": 1
+    },
+    "mcq": {
+      "C": 2,
+      "A": 2,
+      "D": 2,
+      "B": 2
+    },
+    "ynng": {
+      "N": 2,
+      "Y": 2,
+      "NG": 2
+    }
+  },
+  "local_duplicate_audit": {
+    "questions_scanned": 22455,
+    "passages_scanned": 1630,
+    "paragraphs_scanned": 8967,
+    "unique_fingerprints": 40,
+    "collisions": [],
+    "method": "Exact normalized passage/paragraph text and question fingerprints across discovered local content; not semantic similarity."
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "database_seeded": false,
+  "published": false,
+  "revision": "9fb14d03d6c8e10771b96f1b10f9dea99492876aa58552561f42d4d0d2539d7c",
+  "hashes": {
+    "content_sha256": "467bf09c278735e5ad09aae5160250226e10d9a96a2b45b35cb0b6c2ffa37d17",
+    "blind_sha256": "0991866194ee63d50a124d25c058d62026f7b80f1c86e628eea99dfbddd600f5"
+  }
+}

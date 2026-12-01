@@ -1,0 +1,76 @@
+{
+  "slug": "qe-ielts-l-012",
+  "revision": "fdd55f0b3cc4093ce3552bf8ea5f723c603e3356481df6bb39ca1a44988e895c",
+  "blind_sha256": "5d109390fe19d20c259336273aa14d276448014c00116522828dd78dc0014284",
+  "answers": {
+    "1": "Fenwick",
+    "2": "adult",
+    "3": "19th",
+    "4": "7",
+    "5": "13",
+    "6": "notebook",
+    "7": "warm jacket",
+    "8": "Quarry",
+    "9": "ramp",
+    "10": "email",
+    "11": "B",
+    "12": "C",
+    "13": "A",
+    "14": "B",
+    "15": "C",
+    "16": "E",
+    "17": "F",
+    "18": "D",
+    "19": "B",
+    "20": "C",
+    "21": "A",
+    "22": "C",
+    "23": "B",
+    "24": "A",
+    "25": "C",
+    "26": "education officer",
+    "27": "accessibility consultant",
+    "28": "travel voucher",
+    "29": "brief interview",
+    "30": "table",
+    "31": "clip",
+    "32": "height",
+    "33": "shape",
+    "34": "centre",
+    "35": "setting",
+    "36": "lightweight ribbon",
+    "37": "horizontal",
+    "38": "incomplete",
+    "39": "median",
+    "40": "photograph"
+  },
+  "notes": [
+    {
+      "questions": [
+        3,
+        4,
+        5
+      ],
+      "severity": "minor",
+      "finding": "Equivalent date/time/number forms within the stated limit should be accepted: Q3 19, 19th, nineteenth; Q4 7, 7:00, seven (p.m. already printed); Q5 13, thirteen (currency already printed). Case-insensitive scoring for text answers."
+    },
+    {
+      "questions": [
+        6,
+        7,
+        10,
+        28,
+        29,
+        30,
+        34,
+        35,
+        36
+      ],
+      "severity": "minor",
+      "finding": "Rubric variants to check: Q6 notebook/a notebook; Q7 warm jacket/jacket (less specific but directly supported); Q10 email/e-mail; Q28 travel voucher/voucher (transport purpose supplied by question); Q29 brief interview/interview/an interview; Q30 table/a table; Q34 centre/center; Q35 setting/speed (both explicitly used in context); Q36 lightweight ribbon/ribbon. Do not accept forms duplicating words already printed or exceeding word limits. No competing answer meanings found."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Solved all 40 from blind transcripts and questions only; actual audio, author key and accepted-variant rubric not inspected. Listed variants are recommendations for rubric verification."
+}

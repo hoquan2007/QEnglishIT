@@ -1,0 +1,2288 @@
+{
+  "date": "2026-11-24T20:10:56.244Z",
+  "baseline_file": "content/_reports/legacy-headword-uk-live-baseline.json",
+  "baseline_sha256": "8b9ef0f42565d0edecfcd0cfe6625848c75d6f17880001ad8bb169e01f4ac4eb",
+  "candidate_file": "content/_reports/legacy-headword-uk-candidates.json",
+  "candidate_sha256": "d3dea2cd8816224e7a3741ced13015ed10569c14dc3d435ff07024574dd80d45",
+  "total": 100,
+  "method_counts": {
+    "licensed_ipa_dict_editorial_normalization": 41,
+    "licensed_wiktionary_en": 13,
+    "llm_fallback": 46
+  },
+  "excluded_candidate_ids": [
+    "0b75dd7a-51a5-4791-a6f2-c5f8f4f55bff",
+    "827212cb-fee6-469d-bbbf-be8af8e824e8",
+    "ae55dd39-83b5-4859-a844-903b5b8240ea"
+  ],
+  "notes": "Proposal only. All rows reviewed=false. Local raw cache SHA checked; UK ipa-dict is GPL-3.0 eSpeak-derived, not MIT or a manually reviewed dictionary. Keep license and corresponding source. No US-to-UK conversion. Local direct Wiktionary request failed DNS; selected English Wiktionary entries checked via public web separately. Optional phonetic notation expanded only where noted; do not import without review.",
+  "rows": [
+    {
+      "id": "064776fe-cbba-4b8c-8409-500cbe5b96cb",
+      "word": "sprawl",
+      "pos": "n",
+      "lemma": "sprawl",
+      "meaning_vi": "sự lan rộng đô thị",
+      "definition_en": "uncontrolled spread of a city into the countryside",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/sprɔːl/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/spɹˈɔːl/",
+          "word": "sprawl",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Single syllable; omit redundant stress and use broad /r/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "0744332d-376d-4460-917f-38c8467e4481",
+      "word": "address",
+      "pos": "n",
+      "lemma": "address",
+      "meaning_vi": "địa chỉ",
+      "definition_en": "the details of where someone lives or works",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əˈdɹɛs/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/address#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/əˈdɹɛs/, (rare) /ˈædɹɛs/",
+          "accent_label": "Received Pronunciation; noun",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "UK noun normally second-syllable stress; rare initial-stress variant recorded.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "0a66d654-2f8f-4354-87e3-c52819589318",
+      "word": "apprenticeship",
+      "pos": "n",
+      "lemma": "apprenticeship",
+      "meaning_vi": "thời gian học nghề",
+      "definition_en": "a period of training on the job",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əˈprentɪsʃɪp/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɐpɹˈɛntɪsʃˌɪp/",
+          "word": "apprenticeship",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Main stress on pren; unstressed initial vowel and optional secondary stress normalized.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "0cab9bdb-5064-4262-94f7-24d406d94b03",
+      "word": "zoning",
+      "pos": "n",
+      "lemma": "zoning",
+      "meaning_vi": "quy hoạch phân khu",
+      "definition_en": "rules about how land may be used",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈzəʊnɪŋ/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/zˈəʊnɪŋ/",
+          "word": "zoning",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Derived noun retains zone stress and GOAT diphthong.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "0ea87818-2bdc-497d-a26f-f39aed2d7218",
+      "word": "metropolitan",
+      "pos": "adj",
+      "lemma": "metropolitan",
+      "meaning_vi": "thuộc đô thị lớn",
+      "definition_en": "relating to a large city",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌmetrəˈpɒlɪtən/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/mˌɛtɹəpˈɒlɪtən/",
+          "word": "metropolitan",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on pol; LOT vowel.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "0fd5dd63-56e0-49d8-a426-5a78eb48d0c8",
+      "word": "rote",
+      "pos": "n",
+      "lemma": "rote",
+      "meaning_vi": "học vẹt",
+      "definition_en": "learning by repetition without understanding",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/rəʊt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɹˈəʊt/",
+          "word": "rote",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "One syllable; GOAT vowel.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "11401222-6aca-4354-86cb-64a418fff378",
+      "word": "reoffend",
+      "pos": "v",
+      "lemma": "reoffend",
+      "meaning_vi": "tái phạm",
+      "definition_en": "to commit another crime after punishment",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌriːəˈfend/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Re- meaning again has /riː/; primary stress remains on fend.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "17c8bf83-bf6d-4d4a-bceb-640d76f3cef7",
+      "word": "outsourcing",
+      "pos": "n",
+      "lemma": "outsourcing",
+      "meaning_vi": "thuê ngoài",
+      "definition_en": "paying another firm abroad to do work",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈaʊtˌsɔː.sɪŋ/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/aʊtsˈɔːsɪŋ/",
+          "word": "outsourcing",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        },
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/outsourcing#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈaʊtˌsɔː.sɪŋ/",
+          "accent_label": "Received Pronunciation",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "RP compound first stress; dictionary cache has conflicting main stress.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "17ecc19b-a0db-42cf-8c53-b2b67e9a8cc1",
+      "word": "user-friendly",
+      "pos": "adj",
+      "lemma": "user-friendly",
+      "meaning_vi": "dễ sử dụng",
+      "definition_en": "easy for people to use",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌjuːzəˈfrendli/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Compound adjective; nonrhotic user and main stress on friendly.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "1a71d584-55e5-42a4-99b5-063e7f8b516e",
+      "word": "elaborate",
+      "pos": "adj",
+      "lemma": "elaborate",
+      "meaning_vi": "công phu, phức tạp",
+      "definition_en": "containing many details",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɪˈlæb.ə.ɹət/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "kaikki-simple",
+          "source_url": "https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl.gz",
+          "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+          "source_page": "https://simple.wiktionary.org/wiki/elaborate",
+          "license": "CC BY-SA and GFDL per local source registry",
+          "attribution": "Simple English Wiktionary contributors; Wiktextract/Kaikki",
+          "raw_evidence": [
+            {
+              "pos": "adj",
+              "sounds": [
+                {
+                  "ipa": "ɪˈlab(ə)rət",
+                  "tags": [
+                    "UK"
+                  ]
+                }
+              ]
+            }
+          ],
+          "role": "supporting"
+        },
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/elaborate#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ɪˈlæb.(ə.)ɹət/",
+          "accent_label": "Adjective; English pronunciation section",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Adjective ends in reduced /ət/, unlike verb /eɪt/; select full optional schwa.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "229e3617-aedc-4115-a552-245c933cd31c",
+      "word": "implement",
+      "pos": "v",
+      "lemma": "implement",
+      "meaning_vi": "triển khai",
+      "definition_en": "to put a plan into action",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈɪmpləmɛnt/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/implement#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈɪmpləmɛnt/",
+          "accent_label": "Verb; Southern England audio label (audio not listened)",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Verb has full final DRESS vowel; noun reduces final syllable.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "24403d7b-5634-4dde-b518-6a28aafcbc9b",
+      "word": "easement",
+      "pos": "n",
+      "lemma": "easement",
+      "meaning_vi": "quyền sử dụng đường đi",
+      "definition_en": "a legal right to use another person's land",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈiːzmənt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ˈiːzmənt/",
+          "word": "easement",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Ease has voiced /z/ and long FLEECE.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "244b8c02-d61c-438f-bc48-6214cc94467b",
+      "word": "pension",
+      "pos": "n",
+      "lemma": "pension",
+      "meaning_vi": "lương hưu",
+      "definition_en": "regular money paid after retirement",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈpenʃən/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "First-syllable stress, /ʃ/ before reduced ending.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "253f88de-63bb-43b6-af8c-13d9b3a29668",
+      "word": "underlying",
+      "pos": "adj",
+      "lemma": "underlying",
+      "meaning_vi": "cơ bản, tiềm ẩn",
+      "definition_en": "forming the real basis of something",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌʌndəˈlaɪɪŋ/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ˌʌndəlˈaɪɪŋ/",
+          "word": "underlying",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on lie; nonrhotic under.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "27b44254-7bd1-456a-b530-7385fc73aa01",
+      "word": "overcrowded",
+      "pos": "adj",
+      "lemma": "overcrowded",
+      "meaning_vi": "quá đông",
+      "definition_en": "containing too many people",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌəʊvəˈkraʊdɪd/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ˌəʊvəkɹˈaʊdɪd/",
+          "word": "overcrowded",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Stress on crowded, GOAT in prefix and MOUTH in root.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "280e75d0-e7e2-4000-9350-3aed11ea47e4",
+      "word": "keynote",
+      "pos": "n",
+      "lemma": "keynote",
+      "meaning_vi": "bài phát biểu chính",
+      "definition_en": "the main speech at a conference",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈkiːnəʊt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/kˈiːnəʊt/",
+          "word": "keynote",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Compound noun initial stress.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "28cc71ce-d6c4-4edb-8282-e8e39a2e9242",
+      "word": "onboard",
+      "pos": "v",
+      "lemma": "onboard",
+      "meaning_vi": "hướng dẫn nhân viên mới",
+      "definition_en": "to help new staff join a company",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌɒnˈbɔːd/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Verb for integrating staff; second-element stress, nonrhotic board; compound stress can vary.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "2a8adc1f-06c2-425c-970c-8421a6f4ec0d",
+      "word": "upgrade",
+      "pos": "v",
+      "lemma": "upgrade",
+      "meaning_vi": "nâng cấp",
+      "definition_en": "to improve to a higher standard",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əpˈɡɹeɪd/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/upgrade#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/əpˈɡɹeɪd/, /ˈʌp.ɡɹeɪd/",
+          "accent_label": "Verb; Southern England audio label (audio not listened)",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Verb second-syllable stress; source also lists initial-stress variant.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "2c3e0fc4-dcac-4c42-b664-7e62f5de6351",
+      "word": "certified",
+      "pos": "adj",
+      "lemma": "certified",
+      "meaning_vi": "được chứng nhận",
+      "definition_en": "officially approved",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈsɜːtɪfaɪd/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/sˈɜːtɪfˌaɪd/",
+          "word": "certified",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "NURSE vowel and final /aɪd/; optional secondary stress omitted.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "2c5ac350-a9c9-4048-9380-ff61284bf851",
+      "word": "invite",
+      "pos": "v",
+      "lemma": "invite",
+      "meaning_vi": "mời",
+      "definition_en": "to ask someone to come",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɪnˈvaɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Verb second stress; noun invitation sense can have initial stress.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "2fa0dbfb-178f-4292-bcd4-f34a77d5e6ab",
+      "word": "headhunter",
+      "pos": "n",
+      "lemma": "headhunter",
+      "meaning_vi": "chuyên gia săn đầu người",
+      "definition_en": "a person who finds talent for companies",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈhedhʌntə/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/hˈɛdhʌntɐ/",
+          "word": "headhunter",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "First-element stress; final unstressed vowel normalized.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "33153ceb-8fa4-44db-909b-fc6cf3a61171",
+      "word": "supplies",
+      "pos": "n",
+      "lemma": "supplies",
+      "meaning_vi": "vật tư",
+      "definition_en": "items needed for work",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/səˈplaɪz/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/səplˈaɪz/",
+          "word": "supplies",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Plural of supply, ends voiced /z/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "35d18afc-e8dc-44e9-ab0c-b84b75af294e",
+      "word": "prefabricated",
+      "pos": "adj",
+      "lemma": "prefabricated",
+      "meaning_vi": "đúc sẵn, tiền chế",
+      "definition_en": "made in sections in a factory for later assembly",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌpriːˈfæbrɪkeɪtɪd/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/pɹɪfˈæbɹɪkˌeɪtɪd/",
+          "word": "prefabricated",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        }
+      ],
+      "rationale": "Prefix pre- commonly /priː/; primary stress on fab; cache has short prefix /prɪ/ and no initial secondary stress, needs confirmation.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "3bbe30a0-3c2d-412c-9789-92571a9c5ac5",
+      "word": "sublease",
+      "pos": "v",
+      "lemma": "sublease",
+      "meaning_vi": "cho thuê lại",
+      "definition_en": "to rent property you already rent",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌsʌbˈliːs/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/sˈʌbliːs/",
+          "word": "sublease",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        }
+      ],
+      "rationale": "Verb often second-element stress; cache gives initial stress without POS and cannot disambiguate; variation possible.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "3c401771-58b5-4fc4-9d49-8986c0af90d8",
+      "word": "depleted",
+      "pos": "adj",
+      "lemma": "depleted",
+      "meaning_vi": "cạn kiệt",
+      "definition_en": "used up so little remains",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/dɪˈpliːtɪd/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/dɪplˈiːtɪd/",
+          "word": "depleted",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Stress on plete; final /ɪd/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "4558b53f-de0e-4e47-900b-1d3f3becc030",
+      "word": "vested",
+      "pos": "adj",
+      "lemma": "vested",
+      "meaning_vi": "được quyền hưởng đầy đủ",
+      "definition_en": "having full right to benefits",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈvestɪd/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/vˈɛstɪd/",
+          "word": "vested",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "First stress and /ɪd/ ending.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "4dd5e930-b567-482d-8e1c-7649d1c5c132",
+      "word": "defect",
+      "pos": "n",
+      "lemma": "defect",
+      "meaning_vi": "lỗi; khuyết điểm",
+      "definition_en": "a fault in something",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈdiːfekt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/defect#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈdiːfɛkt/",
+          "accent_label": "English noun; UK accent not specified",
+          "access_date": "2026-11-25",
+          "role": "supporting"
+        }
+      ],
+      "rationale": "Fault noun has first stress and FLEECE; verb differs. Wiktionary noun IPA is supporting but not UK-labelled.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "52901d84-dac5-40a5-a51c-0a7ba8e1ba89",
+      "word": "résumé",
+      "pos": "n",
+      "lemma": "résumé",
+      "meaning_vi": "sơ yếu lý lịch",
+      "definition_en": "a summary of your work history",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɹɪˈzjuː.meɪ/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/r%C3%A9sum%C3%A9#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈɹɛz.(j)ʊˌmeɪ/, /ɹɪˈzjuː.meɪ/",
+          "accent_label": "UK; CV noun",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "CV noun; choose explicitly UK variant with medial stress and /j/; source lists alternative.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "547e11d6-1a65-49b9-946a-ad34af76adef",
+      "word": "cybercrime",
+      "pos": "n",
+      "lemma": "cybercrime",
+      "meaning_vi": "tội phạm mạng",
+      "definition_en": "crime committed using computers or the internet",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈsaɪbəkraɪm/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Compound noun initial stress, nonrhotic cyber.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "59094522-c137-49f3-a3b3-3339b707eea3",
+      "word": "overhead",
+      "pos": "n",
+      "lemma": "overhead",
+      "meaning_vi": "chi phí chung",
+      "definition_en": "regular costs like rent and power",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈəʊvəhed/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Costs noun typically initial stress; adjective/adverb may have final stress.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "59971526-ae1d-4903-a952-76197ff8bef6",
+      "word": "backorder",
+      "pos": "n",
+      "lemma": "backorder",
+      "meaning_vi": "đơn hàng chờ",
+      "definition_en": "an order that cannot be filled yet",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈbækɔːdə/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Order awaiting stock; noun initial stress, nonrhotic order.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "5be45a58-9a28-45a6-82e4-b73686be61e3",
+      "word": "utilities",
+      "pos": "n",
+      "lemma": "utilities",
+      "meaning_vi": "tiện ích (điện, nước)",
+      "definition_en": "services like water and electricity",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/juːˈtɪlɪtiz/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/juːtˈɪlɪtiz/",
+          "word": "utilities",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Plural with voiced /z/; stress on til.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "6091ab94-2431-499b-8d28-a28b2b21faa4",
+      "word": "replenish",
+      "pos": "v",
+      "lemma": "replenish",
+      "meaning_vi": "bổ sung",
+      "definition_en": "to fill up again",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/rɪˈplenɪʃ/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɹɪplˈɛnɪʃ/",
+          "word": "replenish",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on plen.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "61d2f7a7-cedb-499e-9fdf-98e9ed7a496e",
+      "word": "globalisation",
+      "pos": "n",
+      "lemma": "globalisation",
+      "meaning_vi": "toàn cầu hóa",
+      "definition_en": "the growing connection of world economies and cultures",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌɡləʊbəlaɪˈzeɪʃən/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɡlˌəʊbəlaɪzˈeɪʃən/",
+          "word": "globalisation",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Stress on zation, secondary on global; GOAT.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "635bab47-9115-423d-8b50-7c1ad9200ff4",
+      "word": "increase",
+      "pos": "v",
+      "lemma": "increase",
+      "meaning_vi": "tăng",
+      "definition_en": "to become larger in amount",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɪnˈkriːs/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/increase#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ɪnˈkɹiːs/",
+          "accent_label": "English verb; UK accent not specified",
+          "access_date": "2026-11-25",
+          "role": "supporting"
+        }
+      ],
+      "rationale": "Verb final stress; noun initial stress. Wiktionary POS IPA supports but lacks UK tag.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "67684702-2a7e-4e21-a110-3f5ba0d3038a",
+      "word": "estimate",
+      "pos": "n",
+      "lemma": "estimate",
+      "meaning_vi": "ước tính",
+      "definition_en": "a rough calculation",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈɛs.tɪ.mət/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/estimate#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈɛs.tɪ.mət/",
+          "accent_label": "UK; noun",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "UK noun reduced final vowel, unlike verb.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "6c693514-f6ae-40ea-9e0e-695eec29629d",
+      "word": "gratuity",
+      "pos": "n",
+      "lemma": "gratuity",
+      "meaning_vi": "tiền thưởng thêm (tip)",
+      "definition_en": "money given to thank someone for service",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɡrəˈtjuːəti/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɡɹætjˈuːɪti/",
+          "word": "gratuity",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        }
+      ],
+      "rationale": "Common broad UK with yod and reduced initial vowel; cache gives /ɡɹætjˈuːɪti/, conflicting unstressed vowels; variant requires checking.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "6e92186b-3505-4821-8370-3586fb093deb",
+      "word": "bylaws",
+      "pos": "n",
+      "lemma": "bylaws",
+      "meaning_vi": "điều lệ",
+      "definition_en": "rules a company makes for itself",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈbaɪlɔːz/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/bˈaɪlɔːz/",
+          "word": "bylaws",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Compound plural with /z/ and THOUGHT.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "70d2ea5f-a919-490e-9301-faa79591a151",
+      "word": "review",
+      "pos": "n",
+      "lemma": "review",
+      "meaning_vi": "bài đánh giá",
+      "definition_en": "an opinion about a product or place",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/rɪˈvjuː/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Review noun retains final stress and /j/ unlike many noun-verb pairs.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "73a91b2d-a0bd-433a-86f3-9222ebe7f5c0",
+      "word": "full-time",
+      "pos": "adj",
+      "lemma": "full-time",
+      "meaning_vi": "toàn thời gian",
+      "definition_en": "working the normal number of hours",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌfʊlˈtaɪm/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Attributive compound commonly final stress; stress can shift in connected speech.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "74c63e09-da2f-462e-832e-2df505b98657",
+      "word": "resign",
+      "pos": "v",
+      "lemma": "resign",
+      "meaning_vi": "từ chức",
+      "definition_en": "to leave a job officially",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/rɪˈzaɪn/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Quit employment, voiced /z/ and no /ɡ/; distinct from re-sign.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "787a09f9-612e-4c6a-8029-90182159dc17",
+      "word": "layover",
+      "pos": "n",
+      "lemma": "layover",
+      "meaning_vi": "thời gian quá cảnh",
+      "definition_en": "a short stop between two flights",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈleɪəʊvə/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/lˈeɪəʊvɐ/",
+          "word": "layover",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Compound noun first stress and nonrhotic over.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "791be6da-abd9-4c2c-a98f-407eb9cf9211",
+      "word": "obligate",
+      "pos": "v",
+      "lemma": "obligate",
+      "meaning_vi": "bắt buộc",
+      "definition_en": "to force someone by law or duty to do something",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈɒblɪɡeɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Verb with full /eɪt/; less common British word than oblige.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "7c0ce106-6867-40ea-826b-1d028ce6e2dd",
+      "word": "subtotal",
+      "pos": "n",
+      "lemma": "subtotal",
+      "meaning_vi": "tổng phụ",
+      "definition_en": "the total before adding extra costs",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈsʌbtəʊtəl/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/sˈʌbtəʊtəl/",
+          "word": "subtotal",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Initial stress compound; GOAT in total.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "7eeb55d2-912a-495a-888f-246eff8096c9",
+      "word": "reject",
+      "pos": "v",
+      "lemma": "reject",
+      "meaning_vi": "loại bỏ",
+      "definition_en": "to refuse to accept",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɹɪˈd͡ʒɛkt/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/reject#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ɹɪˈd͡ʒɛkt/",
+          "accent_label": "Received Pronunciation; verb",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "RP verb second stress; noun has first stress.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "8111c6a1-ae37-4f6f-93f5-fd9a5dbd5b4d",
+      "word": "appetizer",
+      "pos": "n",
+      "lemma": "appetizer",
+      "meaning_vi": "món khai vị",
+      "definition_en": "a small dish eaten before the main meal",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈæpɪtaɪzə/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Initial stress, final nonrhotic -er; British spelling often appetiser.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "8138537a-c123-44a2-81cf-d6ee72710448",
+      "word": "remittance",
+      "pos": "n",
+      "lemma": "remittance",
+      "meaning_vi": "khoản chuyển tiền",
+      "definition_en": "a sum of money sent as payment",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/rɪˈmɪtəns/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɹɪmˈɪtəns/",
+          "word": "remittance",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Stress on mit; reduced final syllable.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "87266755-1e49-4ba5-aee4-81e9648febff",
+      "word": "present",
+      "pos": "v",
+      "lemma": "present",
+      "meaning_vi": "trình bày",
+      "definition_en": "to show or explain something to a group",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/pɹɪˈzɛnt/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/present#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/pɹɪˈzɛnt/",
+          "accent_label": "Received Pronunciation; verb",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "RP verb second stress; noun/adjective first stress.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "88814bf8-677c-4aac-ad1b-801f83135dc9",
+      "word": "perpetuate",
+      "pos": "v",
+      "lemma": "perpetuate",
+      "meaning_vi": "duy trì, làm kéo dài",
+      "definition_en": "to make something continue for a long time",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/pəˈpetʃueɪt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/pəpˈɛtʃuːˌeɪt/",
+          "word": "perpetuate",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on pet, final /eɪt/; normalize secondary stress and unstressed /uː/ to /u/; variant vowel length.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "8890c165-a84b-46bd-a5e0-dc1e98d7d5ec",
+      "word": "marginalize",
+      "pos": "v",
+      "lemma": "marginalize",
+      "meaning_vi": "gạt ra bên lề",
+      "definition_en": "to treat a group as unimportant",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈmɑːdʒɪnəlaɪz/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Nonrhotic START; initial stress; final /aɪz/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "90d797c2-9773-4502-84d9-55c16a0b2361",
+      "word": "protectionism",
+      "pos": "n",
+      "lemma": "protectionism",
+      "meaning_vi": "chủ nghĩa bảo hộ",
+      "definition_en": "protecting local industry from foreign goods",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/prəˈtekʃənɪzəm/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/pɹətˈɛkʃənˌɪzəm/",
+          "word": "protectionism",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Stress on tec; optional secondary stress on suffix omitted.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "91f5b234-52ed-4ba5-bb15-f40ca69a6f32",
+      "word": "cordially",
+      "pos": "adv",
+      "lemma": "cordially",
+      "meaning_vi": "trân trọng",
+      "definition_en": "in a warm and friendly way",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈkɔːdiəli/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/kˈɔːdɪəli/",
+          "word": "cordially",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Nonrhotic THOUGHT; /diə/ variant, also possible coalesced /dʒ/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "92b25bb5-d618-4f08-a375-24b084fc5b7d",
+      "word": "voicemail",
+      "pos": "n",
+      "lemma": "voicemail",
+      "meaning_vi": "hộp thư thoại",
+      "definition_en": "a recorded phone message",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈvɔɪsmeɪl/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Compound noun first stress; CHOICE and FACE.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "97fc2ec7-b60b-4031-b965-387356008a03",
+      "word": "house",
+      "pos": "n",
+      "lemma": "house",
+      "meaning_vi": "ngôi nhà",
+      "definition_en": "a building where people live",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/haʊs/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Building noun ends voiceless /s/, unlike verb /z/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "9927d35f-d58d-4d25-8d99-a19702f6600e",
+      "word": "premises",
+      "pos": "n",
+      "lemma": "premises",
+      "meaning_vi": "khuôn viên; mặt bằng",
+      "definition_en": "the land and buildings of a business",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈpremɪsɪz/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/pɹˈɛmɪsɪz/",
+          "word": "premises",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Property noun plural ending /ɪz/; initial stress.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "992add7d-7a36-4f58-8ef4-95565493028b",
+      "word": "upgrade",
+      "pos": "n",
+      "lemma": "upgrade",
+      "meaning_vi": "bản nâng cấp",
+      "definition_en": "a newer, better version",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈʌp.ɡɹeɪd/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/upgrade#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈʌp.ɡɹeɪd/",
+          "accent_label": "Noun; Southern England audio label (audio not listened)",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Noun first stress; verb alternative differs.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "994ea40b-c33a-4844-9572-187fb8a35afe",
+      "word": "mandate",
+      "pos": "n",
+      "lemma": "mandate",
+      "meaning_vi": "ủy quyền, yêu cầu bắt buộc",
+      "definition_en": "an official order or authority to act",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈmændeɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Noun retains full /eɪt/ and initial stress.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "99f3ac4f-cbe6-485e-84ce-2b77d78e2a70",
+      "word": "lead",
+      "pos": "v",
+      "lemma": "lead",
+      "meaning_vi": "dẫn dắt",
+      "definition_en": "to be in charge of a group",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/liːd/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Direct or guide sense uses FLEECE; metal noun uses /led/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "9aa2bd77-e326-402d-aae7-b0c9fd8f887a",
+      "word": "part-time",
+      "pos": "adj",
+      "lemma": "part-time",
+      "meaning_vi": "bán thời gian",
+      "definition_en": "working fewer hours than normal",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌpɑːtˈtaɪm/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Nonrhotic START; adjectival compound stress may shift.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "a039d33c-9d32-43b2-a308-622f4379acb5",
+      "word": "wellbeing",
+      "pos": "n",
+      "lemma": "wellbeing",
+      "meaning_vi": "sự khỏe mạnh, hạnh phúc",
+      "definition_en": "the state of being comfortable and healthy",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌwelˈbiːɪŋ/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Main stress on being; spelling also well-being.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "a1169627-ac6b-4d73-ad3f-de544eb6f2c4",
+      "word": "boarding",
+      "pos": "n",
+      "lemma": "boarding",
+      "meaning_vi": "việc lên tàu xe",
+      "definition_en": "getting on a plane, train or ship",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈbɔːdɪŋ/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/bˈɔːdɪŋ/",
+          "word": "boarding",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Nonrhotic board, derived noun initial stress.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "a5371c75-634b-4210-a1e3-32faedc880b2",
+      "word": "job",
+      "pos": "n",
+      "lemma": "job",
+      "meaning_vi": "công việc",
+      "definition_en": "work that you do regularly to earn money",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/dʒɒb/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "British LOT vowel, voiced final /b/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "a766ec3c-8741-4b8f-973e-dd154c957c3d",
+      "word": "telecommute",
+      "pos": "v",
+      "lemma": "telecommute",
+      "meaning_vi": "làm việc từ xa",
+      "definition_en": "to work from home using the internet",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌtelɪkəˈmjuːt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Main stress on commute, yod before /uː/; unstressed tele vowel variant.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "a8198788-65ef-4dc6-9e84-0a98a2c49a2a",
+      "word": "afforestation",
+      "pos": "n",
+      "lemma": "afforestation",
+      "meaning_vi": "việc trồng rừng",
+      "definition_en": "planting trees where there was no forest",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əˌfɒrɪˈsteɪʃən/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɐfˌɒɹɪstˈeɪʃən/",
+          "word": "afforestation",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on station-like syllable, secondary on forest; initial ɐ normalized.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "a9c787a5-7bd8-491d-a052-e87d7849b521",
+      "word": "biometric",
+      "pos": "adj",
+      "lemma": "biometric",
+      "meaning_vi": "sinh trắc học",
+      "definition_en": "using body features such as fingerprints",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌbaɪəʊˈmetrɪk/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/bˌaɪəʊmˈɛtɹɪk/",
+          "word": "biometric",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on met, bio has GOAT.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "ac10087a-27a4-4cea-b08e-21f9b06762fe",
+      "word": "regeneration",
+      "pos": "n",
+      "lemma": "regeneration",
+      "meaning_vi": "sự tái thiết",
+      "definition_en": "improving an area that has become run-down",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/rɪˌdʒenəˈreɪʃən/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɹiːdʒˌɛnəɹˈeɪʃən/",
+          "word": "regeneration",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        }
+      ],
+      "rationale": "Re- unstressed commonly /rɪ/; cache has /riː/ variant, verify preferred form.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "ac2c4475-92b5-4d7c-b57b-89bbfe2cfde4",
+      "word": "throughput",
+      "pos": "n",
+      "lemma": "throughput",
+      "meaning_vi": "năng suất xử lý",
+      "definition_en": "the amount of material processed in a time",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈθruːpʊt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/θɹˈuːpʊt/",
+          "word": "throughput",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "First stress, FLEECE and FOOT.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "b0c9fcc0-e2fc-4131-8fa9-ba1709a2d348",
+      "word": "handling",
+      "pos": "n",
+      "lemma": "handling",
+      "meaning_vi": "phí xử lý; việc xử lý",
+      "definition_en": "the process of moving or packing goods",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈhændlɪŋ/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/hˈændlɪŋ/",
+          "word": "handling",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Gerund noun retains handle stress; no extra schwa before -ing.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "b10dd638-8d45-47f9-a6a5-90f689e31d32",
+      "word": "specialty",
+      "pos": "n",
+      "lemma": "specialty",
+      "meaning_vi": "món đặc sản",
+      "definition_en": "a dish a place is famous for",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈspeʃəlti/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Exact spelling specialty, not longer speciality; British usage often prefers speciality.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "b1e938df-2c16-435d-9be5-bf38bf62f500",
+      "word": "itemize",
+      "pos": "v",
+      "lemma": "itemize",
+      "meaning_vi": "liệt kê chi tiết",
+      "definition_en": "to list each part separately",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈaɪtəmaɪz/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Initial stress and /aɪz/ suffix.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "b30b0e75-fec4-477f-9cc9-252a9ebe3f96",
+      "word": "cybersecurity",
+      "pos": "n",
+      "lemma": "cybersecurity",
+      "meaning_vi": "an ninh mạng",
+      "definition_en": "protection of computer systems from attack",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌsaɪbəsɪˈkjʊərəti/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Main stress on security; nonrhotic cyber; CURE vowel variation possible.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "b3c2b6ed-d50a-4c6b-90a6-1b3d84cbd72a",
+      "word": "affect",
+      "pos": "v",
+      "lemma": "affect",
+      "meaning_vi": "ảnh hưởng",
+      "definition_en": "to have an influence on something",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əˈfekt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Influence verb with final stress; psychology noun may have initial stress.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "b42299c5-320c-4f22-bbca-91b3946c0d4d",
+      "word": "apply",
+      "pos": "v",
+      "lemma": "apply",
+      "meaning_vi": "nộp đơn",
+      "definition_en": "to ask formally for a job",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əˈplaɪ/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Final stress; initial schwa.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "b7ccf006-3738-4efd-9ba8-210df85624f0",
+      "word": "minutes",
+      "pos": "n",
+      "lemma": "minutes",
+      "meaning_vi": "biên bản họp",
+      "definition_en": "an official record of a meeting",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈmɪnɪts/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/mˈɪnɪts/",
+          "word": "minutes",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Meeting record plural, not adjective minute /maɪˈnjuːt/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "bbc87f8d-d893-49a7-bb78-f4cbc74e728e",
+      "word": "delegate",
+      "pos": "v",
+      "lemma": "delegate",
+      "meaning_vi": "ủy quyền, giao phó",
+      "definition_en": "to give part of your work to someone else",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈdɛlɪˌɡeɪt/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/delegate#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈdɛlɪˌɡeɪt/",
+          "accent_label": "Received Pronunciation; verb",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "RP verb final full FACE, noun reduced.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "c911a714-1224-44ce-bdb1-4306ed8a7466",
+      "word": "lens",
+      "pos": "n",
+      "lemma": "lens",
+      "meaning_vi": "ống kính",
+      "definition_en": "a curved piece of glass in a camera",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/lenz/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Single syllable voiced final /z/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "cd762bb1-d186-4a7a-ad0d-02162e7ed200",
+      "word": "burnout",
+      "pos": "n",
+      "lemma": "burnout",
+      "meaning_vi": "kiệt sức vì công việc",
+      "definition_en": "extreme tiredness from too much work",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈbɜːnaʊt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/bˈɜːnaʊt/",
+          "word": "burnout",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Compound noun initial stress and nonrhotic NURSE.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "d0448575-c5ba-401b-bf50-ce3572fa2f0d",
+      "word": "exploit",
+      "pos": "v",
+      "lemma": "exploit",
+      "meaning_vi": "bóc lột, khai thác",
+      "definition_en": "to use someone or something unfairly for profit",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɪkˈsplɔɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Verb final stress; achievement noun initial stress.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "d04b6461-e393-4bd0-8b9d-11ec5f240ba8",
+      "word": "refund",
+      "pos": "n",
+      "lemma": "refund",
+      "meaning_vi": "tiền hoàn lại",
+      "definition_en": "money paid back to you",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈriːfʌnd/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/refund#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈɹiːfʌnd/",
+          "accent_label": "English noun; UK accent not specified",
+          "access_date": "2026-11-25",
+          "role": "supporting"
+        }
+      ],
+      "rationale": "Repayment noun initial stress; verb final stress. Wiktionary unlabelled POS IPA corroborates.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "d3e5cb27-2834-4b61-be7f-8985c2e90fae",
+      "word": "legitimate",
+      "pos": "adj",
+      "lemma": "legitimate",
+      "meaning_vi": "hợp pháp, chính đáng",
+      "definition_en": "reasonable and allowed by law",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/lɪˈdʒɪtɪmət/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Adjective reduced final syllable, verb full /eɪt/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "d4dcc390-08d2-4e84-a3d0-7053d2d8cc44",
+      "word": "shortlist",
+      "pos": "v",
+      "lemma": "shortlist",
+      "meaning_vi": "đưa vào danh sách rút gọn",
+      "definition_en": "to choose the best candidates for a final choice",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈʃɔːtlɪst/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ʃˈɔːtlɪst/",
+          "word": "shortlist",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Verb often retains compound initial stress; nonrhotic short.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "d694701e-cce9-4b13-96ad-bc9ad93c8f25",
+      "word": "urbanisation",
+      "pos": "n",
+      "lemma": "urbanisation",
+      "meaning_vi": "quá trình đô thị hóa",
+      "definition_en": "the growth of towns and cities",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌɜːbənaɪˈzeɪʃən/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ˌɜːbɐnaɪzˈeɪʃən/",
+          "word": "urbanisation",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Nonrhotic NURSE; stress on zation; ɐ normalized.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "d76a84a2-1d12-4128-8f04-d599c889377a",
+      "word": "interdependent",
+      "pos": "adj",
+      "lemma": "interdependent",
+      "meaning_vi": "phụ thuộc lẫn nhau",
+      "definition_en": "relying on each other",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌɪntədɪˈpendənt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ˌɪntədɪpˈɛndənt/",
+          "word": "interdependent",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Primary stress on pen; nonrhotic inter.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "d775d636-722a-4bf2-974d-09fc488f12a4",
+      "word": "amortize",
+      "pos": "v",
+      "lemma": "amortize",
+      "meaning_vi": "trả dần (nợ)",
+      "definition_en": "to pay off a debt gradually in fixed payments",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/əˈmɔːtaɪz/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/amortize#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/əˈmɔːtaɪz/",
+          "accent_label": "Received Pronunciation; verb",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "RP finance verb, second stress and nonrhotic THOUGHT.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "d7de8149-3e8a-442e-95f3-2b3fcfbb50b2",
+      "word": "furnished",
+      "pos": "adj",
+      "lemma": "furnished",
+      "meaning_vi": "có sẵn nội thất",
+      "definition_en": "supplied with furniture",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈfɜːnɪʃt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/fˈɜːnɪʃt/",
+          "word": "furnished",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "NURSE, final /ʃt/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "da128f46-7e3a-412b-9dba-7c4358f975ca",
+      "word": "discount",
+      "pos": "n",
+      "lemma": "discount",
+      "meaning_vi": "giảm giá",
+      "definition_en": "a reduction in price",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈdɪskaʊnt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/discount#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/ˈdɪskaʊnt/",
+          "accent_label": "English noun/adjective; UK accent not specified",
+          "access_date": "2026-11-25",
+          "role": "supporting"
+        }
+      ],
+      "rationale": "Price reduction noun initial stress; Wiktionary unlabelled POS IPA corroborates.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "e0bbc3a2-afb4-46a3-813d-6d164d287dfd",
+      "word": "requisition",
+      "pos": "n",
+      "lemma": "requisition",
+      "meaning_vi": "phiếu yêu cầu",
+      "definition_en": "an official request for supplies",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌrekwɪˈzɪʃən/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɹˌɛkwɪsˈɪʃən/",
+          "word": "requisition",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        }
+      ],
+      "rationale": "Main stress on zi; voiced /z/ typical; cache has /s/ so not adopted without confirmation.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "e2346be3-8e94-482c-b793-54a554b73c5d",
+      "word": "stipulate",
+      "pos": "v",
+      "lemma": "stipulate",
+      "meaning_vi": "quy định rõ",
+      "definition_en": "to state a condition clearly",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈstɪpjʊleɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Initial stress and full final /eɪt/; medial /jʊ/ or /jə/ possible.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "e3687f9b-1fe6-4e81-a74b-197e74bdec2f",
+      "word": "troubleshoot",
+      "pos": "v",
+      "lemma": "troubleshoot",
+      "meaning_vi": "khắc phục sự cố",
+      "definition_en": "to find and fix a problem in a system",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈtrʌbəlʃuːt/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/tɹˈʌbəlʃˌuːt/",
+          "word": "troubleshoot",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Compound initial stress; optional secondary omitted.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "e44a755b-d0f7-4449-a1c7-7d77e8557767",
+      "word": "preferred",
+      "pos": "adj",
+      "lemma": "preferred",
+      "meaning_vi": "được ưu tiên",
+      "definition_en": "liked or chosen above others",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/prɪˈfɜːd/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/pɹɪfˈɜːd/",
+          "word": "preferred",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Stress on fer; nonrhotic NURSE.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "e66664de-c2f5-43a9-a666-4f518ef76c50",
+      "word": "diaspora",
+      "pos": "n",
+      "lemma": "diaspora",
+      "meaning_vi": "cộng đồng người di cư",
+      "definition_en": "people living away from their original homeland",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/daɪˈæspərə/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/daɪˈæspəɹɐ/",
+          "word": "diaspora",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Second stress; final ɐ normalized; broad variant with schwa.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "eae9951a-2b08-438b-a4a4-c9a601a94f83",
+      "word": "directions",
+      "pos": "n",
+      "lemma": "directions",
+      "meaning_vi": "chỉ dẫn đường",
+      "definition_en": "information on how to get somewhere",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/daɪˈrekʃənz/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/daɪɹˈɛkʃənz/",
+          "word": "directions",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Cache supports /daɪ/ variant; /dɪ/ also common; plural /z/.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "ed286728-df60-4940-b44f-78bdcf540f6e",
+      "word": "overnight",
+      "pos": "adj",
+      "lemma": "overnight",
+      "meaning_vi": "qua đêm; giao hôm sau",
+      "definition_en": "happening during or by the next day",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌəʊvəˈnaɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Adjective final stress (can shift attributively); nonrhotic over.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "ee19cb28-6f40-4b30-b78a-624bb30bad2d",
+      "word": "update",
+      "pos": "v",
+      "lemma": "update",
+      "meaning_vi": "cập nhật",
+      "definition_en": "to make something more modern",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌʌpˈdeɪt/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Verb final stress; noun first stress.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "f0d4fe3c-4c7d-4171-ab7c-54fc52c9f5ea",
+      "word": "deliberate",
+      "pos": "adj",
+      "lemma": "deliberate",
+      "meaning_vi": "có chủ ý, cân nhắc kỹ",
+      "definition_en": "done carefully and on purpose",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/dɪˈlɪb.ə.ɹət/",
+      "method": "licensed_wiktionary_en",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "wiktionary-en",
+          "source_url": "https://en.wiktionary.org/wiki/deliberate#English",
+          "license": "CC BY-SA 4.0; Wiktionary contributors; https://en.wiktionary.org/wiki/Wiktionary:Copyrights",
+          "raw_evidence": "/dɪˈlɪb.(ə.)ɹət/",
+          "accent_label": "Received Pronunciation; adjective",
+          "access_date": "2026-11-25",
+          "role": "primary"
+        }
+      ],
+      "rationale": "RP adjective final schwa; full optional medial syllable chosen.",
+      "uncertainty": "Text evidence only; no audio audition; selected one POS-compatible UK or Southern England-supported variant."
+    },
+    {
+      "id": "f3eed644-1357-447a-b957-e9334839154b",
+      "word": "supply",
+      "pos": "n",
+      "lemma": "supply",
+      "meaning_vi": "vật tư, nguồn cung",
+      "definition_en": "an amount of something that is available for use",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/səˈplaɪ/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Noun retains final stress; same as verb.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "f90692dc-b673-4608-af0c-1b90c2c89e43",
+      "word": "certificate",
+      "pos": "n",
+      "lemma": "certificate",
+      "meaning_vi": "chứng chỉ",
+      "definition_en": "an official paper showing you passed a course",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/səˈtɪfɪkət/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Document noun reduced final vowel; verb can have /eɪt/.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "f9b04258-4397-4184-b648-76a0eaaa8044",
+      "word": "exhibitor",
+      "pos": "n",
+      "lemma": "exhibitor",
+      "meaning_vi": "nhà trưng bày",
+      "definition_en": "a person or firm showing products at a fair",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ɪɡˈzɪbɪtə/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/ɛɡzˈɪbɪtɐ/",
+          "word": "exhibitor",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "alternative_or_conflicting"
+        }
+      ],
+      "rationale": "Common initial KIT vowel; cache has /ɛ/ initial; variant requires confirmation.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    },
+    {
+      "id": "faf20ef6-ec42-4da9-83ef-0479f164474e",
+      "word": "surcharge",
+      "pos": "n",
+      "lemma": "surcharge",
+      "meaning_vi": "phụ phí",
+      "definition_en": "an extra amount added to a price",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˈsɜːtʃɑːdʒ/",
+      "method": "licensed_ipa_dict_editorial_normalization",
+      "reviewed": false,
+      "evidence": [
+        {
+          "source": "ipa-dict-uk",
+          "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+          "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+          "license": "GPL-3.0 (ipacards-derived data)",
+          "attribution": "dohliam; Leonardo Boiko / ipacards contributors.",
+          "raw_evidence": "/sˈɜːtʃɑːdʒ/",
+          "word": "surcharge",
+          "accent_label": "en_UK, eSpeak-derived; no POS tag",
+          "role": "primary"
+        }
+      ],
+      "rationale": "Fee noun first stress, nonrhotic NURSE and START.",
+      "uncertainty": "Automated UK source lacks POS; broad IPA and stress placement editorially normalized, requires human pronunciation review."
+    },
+    {
+      "id": "fbe7f8e3-5a82-4179-adfb-71a023ac5953",
+      "word": "cutting-edge",
+      "pos": "adj",
+      "lemma": "cutting-edge",
+      "meaning_vi": "tiên tiến",
+      "definition_en": "very modern and advanced",
+      "baseline_ipa_uk": null,
+      "ipa_uk": "/ˌkʌtɪŋˈedʒ/",
+      "method": "llm_fallback",
+      "reviewed": false,
+      "evidence": [],
+      "rationale": "Compound adjective usually final stress; stress can shift in connected speech.",
+      "uncertainty": "Unverified LLM-proposed broad UK pronunciation; no adequate UK/POS-specific primary evidence. Verify independently before marking reviewed."
+    }
+  ]
+}

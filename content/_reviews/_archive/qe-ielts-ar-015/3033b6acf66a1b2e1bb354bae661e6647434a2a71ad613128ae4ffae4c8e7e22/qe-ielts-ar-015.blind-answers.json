@@ -1,0 +1,76 @@
+{
+  "slug": "qe-ielts-ar-015",
+  "revision": "3033b6acf66a1b2e1bb354bae661e6647434a2a71ad613128ae4ffae4c8e7e22",
+  "blind_sha256": "6656244742e89bc460924805a6ff3d8ea8827bd6dabd7153f4b9b4cd3af1a098",
+  "answers": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "NG",
+    "6": "T",
+    "7": "F",
+    "8": "spring",
+    "9": "measuring guide",
+    "10": "materials",
+    "11": "instruction card",
+    "12": "one month",
+    "13": "technicians",
+    "14": "D",
+    "15": "C",
+    "16": "F",
+    "17": "A",
+    "18": "E",
+    "19": "removable tape",
+    "20": "reference measurement",
+    "21": "predictable expressions",
+    "22": "diary",
+    "23": "B",
+    "24": "D",
+    "25": "A",
+    "26": "C",
+    "27": "B",
+    "28": "E",
+    "29": "C",
+    "30": "F",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "Y",
+    "35": "N",
+    "36": "NG",
+    "37": "C",
+    "38": "A",
+    "39": "D",
+    "40": "B"
+  },
+  "notes": [
+    {
+      "questions": [
+        5
+      ],
+      "severity": "minor",
+      "finding": "Confirmed NOT GIVEN. Paragraph D says customers were free to leave and return later; it does not report the proportion who stayed. The revised wording has a determinate answer."
+    },
+    {
+      "questions": [
+        9,
+        11,
+        19,
+        22
+      ],
+      "severity": "minor",
+      "finding": "Consider exact-passage variants within the word limit: Q9 measuring guide / guide (the stem supplies the measuring function), Q11 instruction card / card (the stem supplies the details), Q19 removable tape / tape, Q22 diary / a diary / short diary. Paragraphs 1C, 1E, 2C and 2F support these respectively. Rubric coverage was not inspected."
+    },
+    {
+      "questions": [
+        12
+      ],
+      "severity": "minor",
+      "finding": "One month is the exact passage wording; 1 month is equivalent if the rubric normalizes numerals."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Text-only review of the exact blind pack. No author source, answer key, rubric or grading was consulted."
+}

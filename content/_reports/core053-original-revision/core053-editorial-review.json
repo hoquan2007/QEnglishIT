@@ -1,0 +1,3938 @@
+{
+  "batch": "core-053",
+  "review_type": "independent vocabulary editorial QA",
+  "reviewedAt": "2026-11-25T01:15:34.795285+00:00",
+  "status": "revision_required",
+  "humanReviewed": false,
+  "curatedSha256": "9ac217f306d433a198680f9ccc83b5283d52199062fd96edcbea6a576628833d",
+  "sha256": "7f6e263fb58a0b6035bb44f23a28f67b816ef3438cef4b93dba7d75c0ea7902a",
+  "compiledSha256": "7f6e263fb58a0b6035bb44f23a28f67b816ef3438cef4b93dba7d75c0ea7902a",
+  "evidenceSha256": "4c81de70b72f8fb4a6de12c63c30fa8b6b9636cd054bcf637e289ea19ade438c",
+  "inputs": {
+    "scripts/vocab/curated/core-053.json": "9ac217f306d433a198680f9ccc83b5283d52199062fd96edcbea6a576628833d",
+    "content/vocab/words/words-core-053.json": "7f6e263fb58a0b6035bb44f23a28f67b816ef3438cef4b93dba7d75c0ea7902a",
+    "scripts/vocab/core-053-evidence.json": "4c81de70b72f8fb4a6de12c63c30fa8b6b9636cd054bcf637e289ea19ade438c"
+  },
+  "scope": "All 150 entries reviewed individually for English definition, Vietnamese meaning, POS, both IPA values, two bilingual examples, bilingual collocation, source evidence, level and duplicate risk. Model editorial review; no data correction performed.",
+  "counts": {
+    "wordsReviewed": 150,
+    "englishExamplesReviewed": 300,
+    "vietnameseExamplesReviewed": 300,
+    "collocationsReviewed": 150,
+    "ipaReceiptsChecked": 300,
+    "findingCount": 61,
+    "findingsBySeverity": {
+      "P1": 10,
+      "P2": 23,
+      "P3": 28
+    },
+    "findingsByField": {
+      "ipa": 6,
+      "sense_evidence": 7,
+      "meaning_vi": 5,
+      "definition_en": 4,
+      "meaning_vi/examples": 1,
+      "meaning_vi/register": 2,
+      "meaning_vi/examples/collocations": 1,
+      "definition_en/collocations": 2,
+      "examples/meaning_vi": 1,
+      "register/examples/collocations": 1,
+      "register": 2,
+      "examples/collocations": 3,
+      "examples": 11,
+      "collocations": 7,
+      "examples/register": 1,
+      "cefr": 2,
+      "cefr_evidence": 5
+    },
+    "affectedLemmas": 57,
+    "noSpecificFindingLemmas": 93,
+    "localLemmaOverlap": 0,
+    "candidateLemmaOverlap": 0,
+    "savedLiveSnapshotLemmaOverlap": 0,
+    "normalizedPriorEnglishExampleOverlap": 0,
+    "uniqueEnglishExamples": 300,
+    "uniqueVietnameseExamples": 300
+  },
+  "technical_verification": {
+    "compilerReproduction": "byte-identical on independent in-memory compile",
+    "posCatalogMatches": 150,
+    "curatedCompiledEvidenceAlignment": 150,
+    "receiptHashLinksVerified": 6,
+    "rawIpaReceiptsVerified": 300,
+    "selectedSourceBatchesVerified": 38,
+    "ipaByDialectAndSource": {
+      "us:ipa-dict-us": 145,
+      "uk:ipa-dict-uk": 115,
+      "us:kaikki-simple": 5,
+      "uk:kaikki-simple": 35
+    },
+    "nonRhoticOptionalRNormalizationsVerified": 6,
+    "dictionarySenseRows": 106,
+    "rawDictionaryLineReceiptsVerified": 108,
+    "cefrjPosOnlyRows": 44,
+    "levelCounts": {
+      "A2": 5,
+      "B1": 17,
+      "B2": 67,
+      "C1": 61
+    },
+    "levelBasisCounts": {
+      "rank-estimate": 71,
+      "cefrj-1.6": 79
+    },
+    "posCounts": {
+      "v": 12,
+      "n": 94,
+      "interj": 2,
+      "prep": 3,
+      "adj": 24,
+      "adv": 15
+    },
+    "priorContentFilesScanned": 80,
+    "priorCandidateFilesScanned": 59,
+    "savedLiveSnapshotRows": 10828,
+    "savedLiveSnapshotDistinctKeys": 10804,
+    "exactCefrSelectedPosMismatches": 5
+  },
+  "severity_definition": {
+    "P1": "Correct or verify before accepting this exact revision.",
+    "P2": "Substantive pedagogical/sense/register improvement or evidence gap; resolve during revision.",
+    "P3": "Minor naturalness or optional refinement; not independently a release blocker."
+  },
+  "batch_notes": [
+    {
+      "field": "sense_evidence",
+      "note": "44 entries have CEFR-J POS-only evidence, which establishes lexical/POS membership but not the exact meaning taught. 106 dictionary-sense entries have receipt integrity checks; raw glosses can still fail to support selected senses. The individual findings identify observed gaps. Acquire selected-sense evidence when available."
+    },
+    {
+      "field": "cefr",
+      "note": "71 rank-estimates are explicitly estimates, not independently validated sense-level CEFR assignments. Potential homograph/proper-name frequency inflation deserves attention for hart, khan, bobby, java, lynch, kris, phi, nu, psi, kappa, rue, bong, rad, inter, prof, discord and midland; no unsupported replacement labels assigned. CEFR-J entries such as superlative A2 and piety/feverishly B1 may represent pedagogical list choices. Five specific other-POS CEFR assignments are separately flagged."
+    },
+    {
+      "field": "ipa",
+      "note": "Source integrity is verified for all 300 receipts. UK ipa-dict has a systematic onset-internal stress-mark convention; this is a display convention, not a basis to fabricate corrected forms. Stress variants require confirmation before replacement; cornet UK /kˈɔːnɪt/ may be legitimate. Bow noun, alternate verb, corps singular, inter verb, converse verb and implant/overthrow/advert/discord noun stress were checked as acceptable. The receipt checks do not independently establish pronunciation quality."
+    },
+    {
+      "field": "frequency",
+      "note": "The batch contains specialised, literary and informal terms. List memberships include 145 wordfreq, 79 CEFR-J, 1 BSL, 1 TSL; no NGSL coverage claimed. Rank does not establish selected-sense frequency."
+    },
+    {
+      "field": "limitations",
+      "note": "Duplicate checks use the local content/candidate files and saved live snapshot; no current remote query. The local source catalog and raw receipt hashes establish provenance, not an independent legal opinion on source licensing. Model review, human review pending. No edits to vocabulary, source evidence, seed, database or commits."
+    }
+  ],
+  "findings": [
+    {
+      "id": "C053-001",
+      "lemma": "misconduct",
+      "pos": "n",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "Noun has US /mɪˈskɑndəkt/ and UK /mɪsˈkɒndʌkt/, both with verb-like stress. Local Kaikki noun record explicitly gives the same UK variant, so source integrity does not settle suitability.",
+      "recommended_action": "Obtain a licensed noun-specific first-syllable-stress variant in each dialect, or document reliable noun-specific confirmation of the current variants.",
+      "current_ipa": {
+        "us": "/mɪˈskɑndəkt/",
+        "uk": "/mɪsˈkɒndʌkt/"
+      },
+      "source_receipts": {
+        "us": {
+          "source": "ipa-dict-us",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-06501-07000.json",
+          "batch_sha256": "84bdeb7e22118ad64093e1b7d2f746d80ba767be874883409dc235674f6542ff",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "misconduct",
+            "source_line_number": 74287,
+            "source_line_sha256": "b1cdd414323896c1164b0bcbc9d7ec2a7ce8f05b29c9c9eaad09c371481b3eaa",
+            "raw_transcription": "/mɪˈskɑndəkt/"
+          }
+        },
+        "uk": {
+          "source": "kaikki-simple",
+          "batch_file": "scripts/vocab/ipa/kaikki-simple/uk-00001-00230.json",
+          "batch_sha256": "c4e9a188e3d8d0b7a00f909bd45ad7c96244cf08a01fe345f03c9090f65b1843",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+            "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+            "source_url": "https://kaikki.org/dictionary/downloads/simple/simple-extract.jsonl.gz",
+            "dictionary_page": "https://simple.wiktionary.org/wiki/misconduct",
+            "source_line_number": 51155,
+            "source_line_sha256": "dc8169e9b0a321bcec8bb4545a6ca83ea86ad4265bf13f59b6f9ecaf39749dfc",
+            "raw_sound": {
+              "ipa": "/mɪsˈkɒndʌkt/",
+              "tags": [
+                "UK"
+              ]
+            },
+            "dictionary_pos": "noun"
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-002",
+      "lemma": "kilo",
+      "pos": "n",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "US /ˈkɪˌɫoʊ/ uses KIT vowel. Local Kaikki noun record supplies explicitly US-tagged /ˈkiloʊ/ and UK-tagged /ˈkiːləʊ/.",
+      "recommended_action": "Use the verified local US Kaikki variant with a pinned raw line receipt, subject to the existing licensing policy.",
+      "current_ipa": {
+        "us": "/ˈkɪˌɫoʊ/",
+        "uk": "/kˈiːləʊ/"
+      },
+      "source_receipts": {
+        "us": {
+          "source": "ipa-dict-us",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-09501-10000.json",
+          "batch_sha256": "83a372df555531c9d8d171c5f79405efb1e688e62bea61736506dc0bd1f48e1f",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "kilo",
+            "source_line_number": 60235,
+            "source_line_sha256": "a66d2ac89e87170e6b7e47e01e00d413e65b1ddfc7b6b5ff8c5992e8822e3bb4",
+            "raw_transcription": "/ˈkɪˌɫoʊ/"
+          }
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09001-09500.json",
+          "batch_sha256": "a3d63cbc92205ae4c26636328b942f0b47553642c3a123cb95e3d6a8bb032ce1",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "kilo",
+            "source_line_number": 31407,
+            "source_line_sha256": "5400a7044c01266f7601ced2430b354e5ca4d3aea2a46bcd5cf1f29aaf5e045f",
+            "raw_transcription": "/kˈiːləʊ/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-003",
+      "lemma": "feverishly",
+      "pos": "adv",
+      "severity": "P1",
+      "field": "ipa",
+      "finding": "US /ˈfɛvɝˌɪʃɫi/ has a questionable first vowel for feverishly. UK /fˈiːvəɹɪʃli/ is consistent with fever. No alternate sound in the inspected Simple dictionary extract.",
+      "recommended_action": "Find a licensed US variant for this headword with FLEECE vowel and document its source; do not manufacture an IPA transcription.",
+      "current_ipa": {
+        "us": "/ˈfɛvɝˌɪʃɫi/",
+        "uk": "/fˈiːvəɹɪʃli/"
+      },
+      "source_receipts": {
+        "us": {
+          "source": "ipa-dict-us",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+          "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "feverishly",
+            "source_line_number": 39074,
+            "source_line_sha256": "49b184de0691b16d6dcbc8e7b96d74d1919dc94093e3027616631c548665ff11",
+            "raw_transcription": "/ˈfɛvɝˌɪʃɫi/"
+          }
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+          "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "feverishly",
+            "source_line_number": 21194,
+            "source_line_sha256": "5a819db896ca8b189ccb6b413c650d63a73d5a294be6c6f0d5d06b136204ac9d",
+            "raw_transcription": "/fˈiːvəɹɪʃli/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-004",
+      "lemma": "gymnastic",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "ipa",
+      "finding": "UK /dʒɪmnˈɑːstɪk/ has a broad vowel differing from US /dʒɪmˈnæstɪk/. A regional variant is possible; no corroborating Simple dictionary sound was found.",
+      "recommended_action": "Verify a contemporary UK learner-dictionary variant and prefer a documented mainstream pronunciation if available.",
+      "current_ipa": {
+        "us": "/dʒɪmˈnæstɪk/",
+        "uk": "/dʒɪmnˈɑːstɪk/"
+      },
+      "source_receipts": {
+        "us": {
+          "source": "ipa-dict-us",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+          "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "gymnastic",
+            "source_line_number": 47839,
+            "source_line_sha256": "d5c05a6336694121dda3c9cf3fb700528ed3333c153741c1955fb5bb10015df5",
+            "raw_transcription": "/dʒɪmˈnæstɪk/"
+          }
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+          "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "gymnastic",
+            "source_line_number": 25645,
+            "source_line_sha256": "5e1eb8efb35234434ec2093193579797d404f10c86d28a2101d069edf35a2bf7",
+            "raw_transcription": "/dʒɪmnˈɑːstɪk/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-005",
+      "lemma": "diphtheria",
+      "pos": "n",
+      "severity": "P2",
+      "field": "ipa",
+      "finding": "US /dɪfˈθɪɹiɑ/ has an atypical full final vowel; UK /dɪfθˈiəɹɪɐ/. No alternate Simple dictionary sound found.",
+      "recommended_action": "Verify source-supported dialect variants, particularly US final vowel; keep current receipt until a replacement is verified.",
+      "current_ipa": {
+        "us": "/dɪfˈθɪɹiɑ/",
+        "uk": "/dɪfθˈiəɹɪɐ/"
+      },
+      "source_receipts": {
+        "us": {
+          "source": "ipa-dict-us",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-10001-10372.json",
+          "batch_sha256": "fa9f839c117a33ccc4c015bab6bec6c817decef69954a831865408116aa9c1eb",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "diphtheria",
+            "source_line_number": 30330,
+            "source_line_sha256": "d4375c2c8a463dc4a13101d63afaa2b432557732e981d17471bf13b3fd91ae0c",
+            "raw_transcription": "/dɪfˈθɪɹiɑ/"
+          }
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-09501-09898.json",
+          "batch_sha256": "88acef18880bbc09787a96a4af321609f62d67a708a32758c832ca87cd653c50",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "diphtheria",
+            "source_line_number": 15963,
+            "source_line_sha256": "d9f5bda67c34c77ef7cd2b7b9341e327bad54a8e5fdd78e2b0f0b71b1236eab1",
+            "raw_transcription": "/dɪfθˈiəɹɪɐ/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-006",
+      "lemma": "whiskey",
+      "pos": "n",
+      "severity": "P3",
+      "field": "ipa",
+      "finding": "US /ˈhwɪski/ is an attested wine-whine distinction variant. The pinned ipa-dict raw entry also contains /ˈwɪski/.",
+      "recommended_action": "Prefer /ˈwɪski/ as mainstream learner display or retain both documented variants.",
+      "current_ipa": {
+        "us": "/ˈhwɪski/",
+        "uk": "/wˈɪski/"
+      },
+      "source_receipts": {
+        "us": {
+          "source": "ipa-dict-us",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-us/us-05501-06000.json",
+          "batch_sha256": "a0b596b60e47a43534557e8d1006cc176bc738fcdeafcad7b855c020022ff260",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-us.txt",
+            "source_sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_US.txt",
+            "source_spelling": "whiskey",
+            "source_line_number": 122346,
+            "source_line_sha256": "834f63cb8aa24e13691d75a3fa6e6b127abcf7c8348a23178a5048bc394ca42e",
+            "raw_transcription": "/ˈhwɪski/, /ˈwɪski/"
+          }
+        },
+        "uk": {
+          "source": "ipa-dict-uk",
+          "batch_file": "scripts/vocab/ipa/ipa-dict-uk/uk-05501-06000.json",
+          "batch_sha256": "e57a834f151ef9b36463a71f19c55c750d2b804a911e6664bccaaeb529b5e9fd",
+          "raw_receipt": {
+            "source_file": "scripts/vocab/.cache/ipa-dict-uk.txt",
+            "source_sha256": "221394caef0cf723b4f2df81a98ac33191293257b88aed5b1fb89466d3a0dc77",
+            "source_url": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/972cd67dd5f96bc5660e28070cde26e3928abcd7/data/en_UK.txt",
+            "source_spelling": "whiskey",
+            "source_line_number": 63873,
+            "source_line_sha256": "1ba14be6ee3d5ba1e0abd74f58610488235def78a3e306d80510de0fec8b30ab",
+            "raw_transcription": "/wˈɪski/"
+          }
+        }
+      }
+    },
+    {
+      "id": "C053-007",
+      "lemma": "smack",
+      "pos": "v",
+      "severity": "P1",
+      "field": "sense_evidence",
+      "finding": "Selected verb definition and examples are natural, but the raw gloss is nominal: An act of slapping someone hard.",
+      "recommended_action": "Find a genuine verb gloss supporting strike/impact, including the intransitive use, and update the receipt.",
+      "source_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/smack",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "An act of slapping someone hard."
+        ],
+        "sense_gloss_sha256": [
+          "ecb3707840dc2866eb789b795a22a500e73939c68eccdccdc24265b649e32d2c"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 20054,
+            "line_sha256": "f3edc8f7da480e95ae999d1abc39b926853e702562afdde4bff4808d7d390bbf",
+            "pos": "verb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-008",
+      "lemma": "bombard",
+      "pos": "v",
+      "severity": "P1",
+      "field": "sense_evidence",
+      "finding": "Both examples and definition teach figurative inundation with questions/messages; raw gloss only describes literal attack.",
+      "recommended_action": "Obtain direct figurative verb-sense evidence.",
+      "source_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/bombard",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "If you bombard a place, you continuously attack it with bombs or other projectiles."
+        ],
+        "sense_gloss_sha256": [
+          "c2926022a04c7b8c2c5b3f617380e5640598ecafc0c4d0e034c3cd02cd81540e"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 41377,
+            "line_sha256": "181b243b8ac38cf6073dc4e36f02d89a4e9d2083757774d5cdea77fd60b6d664",
+            "pos": "verb"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-009",
+      "lemma": "godly",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Devout/pious is taught; raw glosses refer to being like God or gloriously good.",
+      "recommended_action": "Add an explicit devout/pious adjective source.",
+      "source_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/godly",
+        "non_form_sense_count": 2,
+        "raw_glosses": [
+          "Godly describes something or someone who is like God.",
+          "Something is godly when it is gloriously good."
+        ],
+        "sense_gloss_sha256": [
+          "fd95a2ee60dae6d2b715048c9dc4a7117f4e4490e549127cd40d1f972ee4d622",
+          "07a761b9dd205f82f1b72391df57b3280a5b77d8ed94127ec3d89b2189007a09"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 23391,
+            "line_sha256": "ce1121d579d30c2d141d8694460c986b56041a8133464ca13065235d393c59af",
+            "pos": "adj"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-010",
+      "lemma": "java",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Generic informal American coffee is taught; source gloss only describes coffee imported from Java.",
+      "recommended_action": "Document the informal generic coffee sense.",
+      "source_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/java",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "Java is a type coffee imported from the Indonesian island of Java."
+        ],
+        "sense_gloss_sha256": [
+          "95b2a3030e0738a50c1a0620a0264630aa9dda6499412b2b7efb69304ad3542e"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 48368,
+            "line_sha256": "6f0b2af7bff36deaa33aec7d3e46cad42b2fa0738f0ad16761777dc41245f9ce",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-011",
+      "lemma": "mover",
+      "pos": "n",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Removal worker/company sense is more specific than the raw gloss someone or something that moves.",
+      "recommended_action": "Add direct household-moving service sense evidence.",
+      "source_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/mover",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "A mover is someone or something that moves."
+        ],
+        "sense_gloss_sha256": [
+          "d5ff35fcd4853fb05aa99af3ec1408bac5f021f0e725bf7b1e510e8e0eb310ba"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 17579,
+            "line_sha256": "b4a2824c4aea13ccb582e5aed39a5e3a037e4de2e13cddc4ef724472d4c1995f",
+            "pos": "noun"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-012",
+      "lemma": "thirdly",
+      "pos": "adv",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Discourse marker introducing the third point is taught; raw gloss describes being in third place.",
+      "recommended_action": "Document the discourse-marker sense.",
+      "source_evidence": {
+        "source": "kaikki-simple",
+        "source_file": "scripts/vocab/.cache/kaikki-simple.jsonl.gz",
+        "source_sha256": "79afd871e342db3b87c3f2044ed21efa312e4c4ee006814b57c4cf4536ef70a1",
+        "license": "CC-BY-SA and GFDL (versions not stated on Kaikki license page)",
+        "dictionary_page": "https://simple.wiktionary.org/wiki/thirdly",
+        "non_form_sense_count": 1,
+        "raw_glosses": [
+          "If you are somewhere thirdly, you are in the third place."
+        ],
+        "sense_gloss_sha256": [
+          "1f09d6f4525c82e084c8f1d39704edabc73f404fc88a0b439060deaea5bd1f0d"
+        ],
+        "raw_dictionary_records": [
+          {
+            "line_number": 41568,
+            "line_sha256": "6cc754228dd427dc34441fc083503159ff32eef6e0786cd80e1901076463f71e",
+            "pos": "adv"
+          }
+        ]
+      }
+    },
+    {
+      "id": "C053-013",
+      "lemma": "freak",
+      "pos": "v",
+      "severity": "P2",
+      "field": "sense_evidence",
+      "finding": "Definition says usually with out, and both examples and collocation teach freak out; receipt is CEFR-J POS-only.",
+      "recommended_action": "Explicitly identify the phrasal-verb sense and attach direct sense evidence.",
+      "source_evidence": {
+        "catalog_file": "content/vocab/headwords.json",
+        "catalog_sha256": "e50f48adcfcc01cb1c1c09ee935370658ed09857308de1abb52f1c013d58bd0f",
+        "pos_candidates": [
+          "v"
+        ],
+        "source": "cefrj-1.6",
+        "source_file": "scripts/vocab/.cache/cefrj-1.6.zip",
+        "source_sha256": "c837d2c00ab8954ed8db48e79afd8ef37099570295fec36950dbf9322303a37a",
+        "license": "TUFS Tono Laboratory terms: free research/educational/commercial use with citation",
+        "source_url": "https://www.cefr-j.org/download.html",
+        "raw_rows": [
+          [
+            "freak",
+            "verb",
+            "B2"
+          ]
+        ],
+        "scope": "Headword and POS only; definition authored independently."
+      }
+    },
+    {
+      "id": "C053-014",
+      "lemma": "piercing",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "Vietnamese includes jewellery itself, but the English definition and both examples teach the hole only. Both senses exist in the dictionary receipt.",
+      "recommended_action": "Remove khuyên trang sức from this single-sense entry or explicitly teach both senses with aligned examples."
+    },
+    {
+      "id": "C053-015",
+      "lemma": "ware",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "English extends to manufactured objects generally; Vietnamese, raw gloss and examples only teach pottery.",
+      "recommended_action": "Narrow this entry to pottery of a particular type, or expand all fields and evidence consistently."
+    },
+    {
+      "id": "C053-016",
+      "lemma": "psychotic",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Definition describes a person experiencing psychosis, while both examples and collocation describe symptoms/episodes related to psychosis.",
+      "recommended_action": "Include experiencing or relating to psychosis; align the Vietnamese gloss to both uses."
+    },
+    {
+      "id": "C053-017",
+      "lemma": "autistic",
+      "pos": "adj",
+      "severity": "P2",
+      "field": "meaning_vi/examples",
+      "finding": "Có đặc điểm tự kỷ is broader than having autism; khả năng tiếp cận cảm giác is an unnatural rendering of sensory accessibility.",
+      "recommended_action": "Use thuộc phổ tự kỷ; render the second example as khả năng tiếp cận phù hợp với nhu cầu cảm giác của khách."
+    },
+    {
+      "id": "C053-018",
+      "lemma": "housewife",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/register",
+      "finding": "Vietnamese gloss and examples omit the married qualification explicitly present in the English definition. The term has a traditional gendered usage.",
+      "recommended_action": "Use người phụ nữ đã kết hôn làm nội trợ and align translations; consider a traditional-use note."
+    },
+    {
+      "id": "C053-019",
+      "lemma": "armful",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi/examples/collocations",
+      "finding": "Một ôm and một ôm hoa/chăn/sách sound unnatural in Vietnamese.",
+      "recommended_action": "Use lượng đồ có thể ôm bằng tay; e.g. một bó hoa ôm đầy tay, một chồng chăn/sách ôm đầy tay."
+    },
+    {
+      "id": "C053-020",
+      "lemma": "adverbial",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en/collocations",
+      "finding": "A word or phrase excludes clauses functioning as adverbials. Example/collocation of time/place are usable but less direct for learners.",
+      "recommended_action": "Include word, phrase or clause; prefer time adverbial and place adverbial."
+    },
+    {
+      "id": "C053-021",
+      "lemma": "midland",
+      "pos": "n",
+      "severity": "P2",
+      "field": "examples/meaning_vi",
+      "finding": "In the midland and crossed the midland are stilted singular uses; vùng trung du implies a specific landform.",
+      "recommended_action": "Use midland region in both examples or a natural plural if the entry supports it; translate vùng nội địa trung tâm."
+    },
+    {
+      "id": "C053-022",
+      "lemma": "rue",
+      "pos": "n",
+      "severity": "P2",
+      "field": "register/examples/collocations",
+      "finding": "Noun sense is rare/literary. With rue and quiet rue of an old mistake are awkward general-learning examples.",
+      "recommended_action": "Mark rare/literary and use more idiomatic literary contexts, or select a verified contemporary verb sense."
+    },
+    {
+      "id": "C053-023",
+      "lemma": "lynch",
+      "pos": "v",
+      "severity": "P2",
+      "field": "meaning_vi/register",
+      "finding": "Hành hình can imply formal execution, while the act is unlawful mob killing; historical register alone is overly narrow.",
+      "recommended_action": "Use giết người trái pháp luật bởi đám đông and align both examples; retain historical contexts as examples rather than a usage restriction."
+    },
+    {
+      "id": "C053-024",
+      "lemma": "kris",
+      "pos": "n",
+      "severity": "P3",
+      "field": "register",
+      "finding": "Historical register alone may imply an obsolete object, despite continued cultural use.",
+      "recommended_action": "Use cultural/technical register if available, or neutral with cultural context."
+    },
+    {
+      "id": "C053-025",
+      "lemma": "cocaine",
+      "pos": "n",
+      "severity": "P3",
+      "field": "register",
+      "finding": "Medical register alone is too narrow for general/legal contexts.",
+      "recommended_action": "Use neutral or the most appropriate supported label; keep medical contexts where relevant."
+    },
+    {
+      "id": "C053-026",
+      "lemma": "gore",
+      "pos": "n",
+      "severity": "P2",
+      "field": "definition_en/collocations",
+      "finding": "Examples teach graphic violence in media, while English defines physical blood. Raw gloss supports both dried blood and depicted violence. Cảnh máu me rõ nét is awkward.",
+      "recommended_action": "Include depiction of graphic bloodshed/violence, and translate graphic gore as cảnh máu me ghê rợn."
+    },
+    {
+      "id": "C053-027",
+      "lemma": "recess",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "Gloss is school-break-oriented, while examples also cover a meeting adjournment.",
+      "recommended_action": "Add thời gian tạm nghỉ (cuộc họp/phiên họp)."
+    },
+    {
+      "id": "C053-028",
+      "lemma": "thickly",
+      "pos": "adv",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Definition restricts density to a layer, while example 2 describes dense tree growth.",
+      "recommended_action": "Include densely/closely packed as well as in a thick layer."
+    },
+    {
+      "id": "C053-029",
+      "lemma": "fantastically",
+      "pos": "adv",
+      "severity": "P2",
+      "field": "definition_en",
+      "finding": "Degree-only definition does not cover performed fantastically (manner).",
+      "recommended_action": "Include extremely well as an additional aligned sense."
+    },
+    {
+      "id": "C053-030",
+      "lemma": "bulimia",
+      "pos": "n",
+      "severity": "P2",
+      "field": "meaning_vi",
+      "finding": "Chứng ăn vô độ tâm thần may be confused with binge-eating disorder; English definition correctly includes compensatory behaviour.",
+      "recommended_action": "Use a clinically precise gloss such as chứng cuồng ăn (bulimia nervosa), explicitly retaining compensatory behaviour in the explanation."
+    },
+    {
+      "id": "C053-031",
+      "lemma": "brother-in-law",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Visit a brother-in-law sounds less natural than a possessive construction; relation gloss can be clarified for spouse's brother versus sibling's husband.",
+      "recommended_action": "Use visit one's brother-in-law and clearly distinguish anh/em rể and anh/em trai của vợ/chồng."
+    },
+    {
+      "id": "C053-032",
+      "lemma": "sister-in-law",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Visit a sister-in-law sounds less natural than a possessive construction; ensure the two main family relationships are transparent.",
+      "recommended_action": "Use visit one's sister-in-law and make chị/em dâu and chị/em gái của vợ/chồng clear."
+    },
+    {
+      "id": "C053-033",
+      "lemma": "collocation",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Strong tea is a common English collocation uses an unmarked mentioned phrase; Vietnamese lacks a gloss for strong tea.",
+      "recommended_action": "Quote 'strong tea' and explain trà đậm."
+    },
+    {
+      "id": "C053-034",
+      "lemma": "moth",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Vietnamese wording bướm đêm bay ban đêm is redundant.",
+      "recommended_action": "Use loài ngài hoạt động ban đêm."
+    },
+    {
+      "id": "C053-035",
+      "lemma": "selfie",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Chụp ảnh tự chụp is redundant.",
+      "recommended_action": "Use chụp ảnh selfie or tự chụp ảnh."
+    },
+    {
+      "id": "C053-036",
+      "lemma": "roach",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Gián xâm nhập nhiều is awkward for roach infestation.",
+      "recommended_action": "Use tình trạng gián hoành hành or nhà bị gián xâm nhiễm."
+    },
+    {
+      "id": "C053-037",
+      "lemma": "torpedo",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Sau kính is unnatural in the museum display context.",
+      "recommended_action": "Use trong tủ kính."
+    },
+    {
+      "id": "C053-038",
+      "lemma": "doc",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Nhận lịch khám is unclear for the availability/appointment context.",
+      "recommended_action": "Use có lịch khám or nhận bệnh nhân, as appropriate to the English sentence."
+    },
+    {
+      "id": "C053-039",
+      "lemma": "heroin",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Phục hồi sau nghiện sounds compressed.",
+      "recommended_action": "Use đang hồi phục sau thời gian nghiện heroin."
+    },
+    {
+      "id": "C053-040",
+      "lemma": "lockdown",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Khuôn viên trường hạn chế đi lại makes a place the actor.",
+      "recommended_action": "Use Nhà trường áp dụng biện pháp hạn chế ra vào khuôn viên."
+    },
+    {
+      "id": "C053-041",
+      "lemma": "inbox",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Hộp thư điện tử đến is unnatural.",
+      "recommended_action": "Use hộp thư đến của email."
+    },
+    {
+      "id": "C053-042",
+      "lemma": "converse",
+      "pos": "v",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Các sinh viên trao đổi trò chuyện is ambiguous in Vietnamese.",
+      "recommended_action": "Use Các sinh viên tham gia chương trình trao đổi trò chuyện..."
+    },
+    {
+      "id": "C053-043",
+      "lemma": "anchorman",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Nam người dẫn... is unnatural word order.",
+      "recommended_action": "Use nam phát thanh viên or nam MC dẫn bản tin."
+    },
+    {
+      "id": "C053-044",
+      "lemma": "unmistakably",
+      "pos": "adv",
+      "severity": "P3",
+      "field": "examples/collocations",
+      "finding": "Unmistakably familiar and unmistakably clear are weak pedagogical combinations; rõ ràng quen thuộc is stilted.",
+      "recommended_action": "Use a more natural recognizable melody example and a collocation such as unmistakably modern."
+    },
+    {
+      "id": "C053-045",
+      "lemma": "articulated",
+      "pos": "adj",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Articulated joint is less instructive than a standard mechanical collocation.",
+      "recommended_action": "Use articulated bus or articulated arm if consistent with the definition."
+    },
+    {
+      "id": "C053-046",
+      "lemma": "unto",
+      "pos": "prep",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Inscription example lacks quotation marks around the cited words.",
+      "recommended_action": "Mark the quoted inscription explicitly."
+    },
+    {
+      "id": "C053-047",
+      "lemma": "monsieur",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples/register",
+      "finding": "French direct address requires clear quotation punctuation and borrowing context.",
+      "recommended_action": "Quote the French utterance, identify French form of address and translate ông/ngài."
+    },
+    {
+      "id": "C053-048",
+      "lemma": "gaiety",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Colorful banners rendered cờ may be imprecise.",
+      "recommended_action": "Use băng rôn if the scene depicts banners rather than flags."
+    },
+    {
+      "id": "C053-049",
+      "lemma": "whack",
+      "pos": "v",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Vồ cao su is less familiar than búa cao su in the rubber-mallet context.",
+      "recommended_action": "Use búa cao su."
+    },
+    {
+      "id": "C053-050",
+      "lemma": "overwork",
+      "pos": "v",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Tự làm việc quá sức is unnecessarily literal for overwork yourself.",
+      "recommended_action": "Use làm việc quá sức."
+    },
+    {
+      "id": "C053-051",
+      "lemma": "harrow",
+      "pos": "n",
+      "severity": "P3",
+      "field": "meaning_vi",
+      "finding": "Bừa đất may be read as an action rather than a noun.",
+      "recommended_action": "Use cái bừa (nông cụ)."
+    },
+    {
+      "id": "C053-052",
+      "lemma": "ecologically",
+      "pos": "adv",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Có trách nhiệm với môi trường sinh thái is cumbersome.",
+      "recommended_action": "Use có trách nhiệm với hệ sinh thái or thân thiện với hệ sinh thái where meaning permits."
+    },
+    {
+      "id": "C053-053",
+      "lemma": "lingerie",
+      "pos": "n",
+      "severity": "P3",
+      "field": "examples",
+      "finding": "Mỏng nhẹ may not convey delicate garments requiring gentle care.",
+      "recommended_action": "Use đồ lót mỏng manh cần được giặt/chăm sóc nhẹ nhàng, consistent with context."
+    },
+    {
+      "id": "C053-054",
+      "lemma": "bamboo",
+      "pos": "n",
+      "severity": "P3",
+      "field": "collocations",
+      "finding": "Măng tre non is slightly redundant.",
+      "recommended_action": "Use măng tre."
+    },
+    {
+      "id": "C053-055",
+      "lemma": "twitter",
+      "pos": "v",
+      "severity": "P2",
+      "field": "cefr",
+      "finding": "A2 rank-estimate is likely influenced by the platform name rather than the selected bird-call verb. No sense-specific level is verified.",
+      "recommended_action": "Re-evaluate selected verb frequency/level against an appropriate corpus or learner list; avoid assigning an unsupported replacement level.",
+      "current_cefr": {
+        "level": "A2",
+        "basis": "rank-estimate",
+        "rank": 1598
+      },
+      "source_evidence": {
+        "level": "A2",
+        "basis": "rank-estimate",
+        "frequency_rank": 1598,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    },
+    {
+      "id": "C053-056",
+      "lemma": "ma",
+      "pos": "n",
+      "severity": "P3",
+      "field": "cefr",
+      "finding": "Informal mother address has a rank-based B1 estimate; frequency and pedagogical level may diverge.",
+      "recommended_action": "Confirm a sense-specific learner level or retain explicit estimate caveat.",
+      "current_cefr": {
+        "level": "B1",
+        "basis": "rank-estimate",
+        "rank": 2368
+      },
+      "source_evidence": {
+        "level": "B1",
+        "basis": "rank-estimate",
+        "frequency_rank": 2368,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    },
+    {
+      "id": "C053-057",
+      "lemma": "overthrow",
+      "pos": "n",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B2 cefrj-1.6 label for n; the only exact lower-case CEFR-J row is v B2. No exact selected-POS row.",
+      "recommended_action": "Reclassify the basis as a transparent estimate or obtain a verified n level. Do not cite the other POS as direct evidence.",
+      "current_cefr": {
+        "level": "B2",
+        "basis": "cefrj-1.6",
+        "rank": 12865
+      },
+      "source_evidence": {
+        "level": "B2",
+        "basis": "cefrj-1.6",
+        "frequency_rank": 12865,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    },
+    {
+      "id": "C053-058",
+      "lemma": "converse",
+      "pos": "v",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B2 cefrj-1.6 label for v; the only exact lower-case CEFR-J row is n B2. No exact selected-POS row.",
+      "recommended_action": "Reclassify the basis as a transparent estimate or obtain a verified v level. Do not cite the other POS as direct evidence.",
+      "current_cefr": {
+        "level": "B2",
+        "basis": "cefrj-1.6",
+        "rank": 15433
+      },
+      "source_evidence": {
+        "level": "B2",
+        "basis": "cefrj-1.6",
+        "frequency_rank": 15433,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    },
+    {
+      "id": "C053-059",
+      "lemma": "overwork",
+      "pos": "v",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B1 cefrj-1.6 label for v; the only exact lower-case CEFR-J row is n B1. No exact selected-POS row.",
+      "recommended_action": "Reclassify the basis as a transparent estimate or obtain a verified v level. Do not cite the other POS as direct evidence.",
+      "current_cefr": {
+        "level": "B1",
+        "basis": "cefrj-1.6",
+        "rank": 46286
+      },
+      "source_evidence": {
+        "level": "B1",
+        "basis": "cefrj-1.6",
+        "frequency_rank": 46286,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    },
+    {
+      "id": "C053-060",
+      "lemma": "adverbial",
+      "pos": "n",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B1 cefrj-1.6 label for n; the only exact lower-case CEFR-J row is adj B1. No exact selected-POS row.",
+      "recommended_action": "Reclassify the basis as a transparent estimate or obtain a verified n level. Do not cite the other POS as direct evidence.",
+      "current_cefr": {
+        "level": "B1",
+        "basis": "cefrj-1.6",
+        "rank": 81391
+      },
+      "source_evidence": {
+        "level": "B1",
+        "basis": "cefrj-1.6",
+        "frequency_rank": 81391,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    },
+    {
+      "id": "C053-061",
+      "lemma": "bombard",
+      "pos": "v",
+      "severity": "P1",
+      "field": "cefr_evidence",
+      "finding": "Compiled B2 cefrj-1.6 label for v; the only exact lower-case CEFR-J row is n B2. No exact selected-POS row.",
+      "recommended_action": "Reclassify the basis as a transparent estimate or obtain a verified v level. Do not cite the other POS as direct evidence.",
+      "current_cefr": {
+        "level": "B2",
+        "basis": "cefrj-1.6",
+        "rank": 39882
+      },
+      "source_evidence": {
+        "level": "B2",
+        "basis": "cefrj-1.6",
+        "frequency_rank": 39882,
+        "raw_cefrj_pos_rows": [],
+        "scope": "Headword-level source or frequency estimate; specific sense difficulty has not been independently rated."
+      }
+    }
+  ],
+  "entry_review": [
+    {
+      "lemma": "twitter",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-055"
+      ]
+    },
+    {
+      "lemma": "ma",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-056"
+      ]
+    },
+    {
+      "lemma": "doc",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-038"
+      ]
+    },
+    {
+      "lemma": "hart",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "khan",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "bobby",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "hmm",
+      "pos": "interj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "freak",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-013"
+      ]
+    },
+    {
+      "lemma": "java",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-010"
+      ]
+    },
+    {
+      "lemma": "cocaine",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-025"
+      ]
+    },
+    {
+      "lemma": "heroin",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-039"
+      ]
+    },
+    {
+      "lemma": "lynch",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-023"
+      ]
+    },
+    {
+      "lemma": "unto",
+      "pos": "prep",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-046"
+      ]
+    },
+    {
+      "lemma": "holocaust",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "gore",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-026"
+      ]
+    },
+    {
+      "lemma": "kris",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-024"
+      ]
+    },
+    {
+      "lemma": "expo",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "smack",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-007"
+      ]
+    },
+    {
+      "lemma": "atop",
+      "pos": "prep",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "gee",
+      "pos": "interj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "bourbon",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "sans",
+      "pos": "prep",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "rue",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-022"
+      ]
+    },
+    {
+      "lemma": "schizophrenia",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "messiah",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "nu",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "phi",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "lingerie",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-053"
+      ]
+    },
+    {
+      "lemma": "fore",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "bong",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "gunshot",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "ecstasy",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "thug",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "virginity",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "kappa",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "opium",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "genital",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "nipple",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "psi",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "roach",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-036"
+      ]
+    },
+    {
+      "lemma": "torpedo",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-037"
+      ]
+    },
+    {
+      "lemma": "autistic",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-017"
+      ]
+    },
+    {
+      "lemma": "psychotic",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-016"
+      ]
+    },
+    {
+      "lemma": "bow",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "corps",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "prayer",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "inter",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "prof",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "alternate",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "aerial",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "irony",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "selfie",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-035"
+      ]
+    },
+    {
+      "lemma": "misconduct",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-001"
+      ]
+    },
+    {
+      "lemma": "bamboo",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-054"
+      ]
+    },
+    {
+      "lemma": "overthrow",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-057"
+      ]
+    },
+    {
+      "lemma": "mare",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "ware",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-015"
+      ]
+    },
+    {
+      "lemma": "recess",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-027"
+      ]
+    },
+    {
+      "lemma": "lockdown",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-040"
+      ]
+    },
+    {
+      "lemma": "inbox",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-041"
+      ]
+    },
+    {
+      "lemma": "moth",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-034"
+      ]
+    },
+    {
+      "lemma": "rad",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "malware",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "converse",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-042",
+        "C053-058"
+      ]
+    },
+    {
+      "lemma": "implant",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "advert",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "brat",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "discord",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "housewife",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-018"
+      ]
+    },
+    {
+      "lemma": "ornament",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "recollect",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "overwork",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-050",
+        "C053-059"
+      ]
+    },
+    {
+      "lemma": "gaiety",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-048"
+      ]
+    },
+    {
+      "lemma": "semicolon",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "earache",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "adverbial",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-020",
+        "C053-060"
+      ]
+    },
+    {
+      "lemma": "collocation",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-033"
+      ]
+    },
+    {
+      "lemma": "armful",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-019"
+      ]
+    },
+    {
+      "lemma": "brother-in-law",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-031"
+      ]
+    },
+    {
+      "lemma": "mother-in-law",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "sister-in-law",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-032"
+      ]
+    },
+    {
+      "lemma": "old-fashioned",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "well-known",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "measured",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "withdrawn",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "refined",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "calculating",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "piercing",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-014"
+      ]
+    },
+    {
+      "lemma": "impending",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "abiding",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "petrified",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "daunting",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "saturated",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "articulated",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-045"
+      ]
+    },
+    {
+      "lemma": "whack",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-049"
+      ]
+    },
+    {
+      "lemma": "midland",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-021"
+      ]
+    },
+    {
+      "lemma": "voodoo",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "monsieur",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-047"
+      ]
+    },
+    {
+      "lemma": "nudity",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "sinner",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "semen",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "polio",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "godly",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-009"
+      ]
+    },
+    {
+      "lemma": "maestro",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "eastward",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "northward",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "mover",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-011"
+      ]
+    },
+    {
+      "lemma": "someplace",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "kilo",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-002"
+      ]
+    },
+    {
+      "lemma": "frigate",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "piety",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "harrow",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-051"
+      ]
+    },
+    {
+      "lemma": "southward",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "thirdly",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-012"
+      ]
+    },
+    {
+      "lemma": "strangle",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "showbiz",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "fantastically",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-029"
+      ]
+    },
+    {
+      "lemma": "uncomfortably",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "faraway",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "lowland",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "graphically",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "schoolteacher",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "scrooge",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "ungodly",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "cannonball",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "cornet",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "ecologically",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-052"
+      ]
+    },
+    {
+      "lemma": "hurriedly",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "superlative",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "splatter",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "bombard",
+      "pos": "v",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-008",
+        "C053-061"
+      ]
+    },
+    {
+      "lemma": "bulimia",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-030"
+      ]
+    },
+    {
+      "lemma": "homeward",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "skyward",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "granddad",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "oversize",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "diphtheria",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-005"
+      ]
+    },
+    {
+      "lemma": "anchorman",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-043"
+      ]
+    },
+    {
+      "lemma": "thickly",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-028"
+      ]
+    },
+    {
+      "lemma": "unmistakably",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-044"
+      ]
+    },
+    {
+      "lemma": "drapery",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "gymnastic",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-004"
+      ]
+    },
+    {
+      "lemma": "uncharacteristic",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "neurosis",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "feverishly",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-003"
+      ]
+    },
+    {
+      "lemma": "paratrooper",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "antiaircraft",
+      "pos": "adj",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "skylark",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    },
+    {
+      "lemma": "whiskey",
+      "pos": "n",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "findings",
+      "finding_ids": [
+        "C053-006"
+      ]
+    },
+    {
+      "lemma": "respectably",
+      "pos": "adv",
+      "reviewed_fields": [
+        "meaning_vi",
+        "definition_en",
+        "pos",
+        "ipa_us",
+        "ipa_uk",
+        "examples_en_vi",
+        "collocations_en_vi",
+        "source_evidence",
+        "cefr",
+        "duplicate_check"
+      ],
+      "status": "no_specific_finding",
+      "finding_ids": []
+    }
+  ]
+}

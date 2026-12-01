@@ -1,0 +1,289 @@
+{
+  "review_type": "independent_bilingual_editorial_qa",
+  "test_file": "content/tests/ielts/qe-ielts-ar-006.json",
+  "test_sha256": "7D8609A0E2EC91386AF632FFA57ACDC88C43AFCC7ECAAD2203265BBD621984DC",
+  "review_scope": {
+    "question_count": 40,
+    "reviewed_fields": [
+      "question_text",
+      "translation",
+      "explanation"
+    ],
+    "alignment_reference": "The corresponding English and Vietnamese passage texts"
+  },
+  "scope_integrity_note": "The initial raw-file retrieval output included some correct_answer fields. Those values were excluded from the editorial assessment, but strict isolation from answer fields was not maintained during retrieval.",
+  "overall_verdict": "revise_before_approval",
+  "overall_summary": "The 40 items are generally understandable and their Vietnamese versions preserve the main propositions. Fourteen items need medium-priority correction for semantic precision, English ambiguity, or explanation-to-passage alignment. Nineteen have minor fluency or terminology improvements. No missing Vietnamese diacritics were found. The set broadly fits B2-C1 language demands, but its passages are substantially shorter than a typical full IELTS Academic Reading paper.",
+  "severity_counts": {
+    "medium": 14,
+    "low": 19,
+    "none": 7
+  },
+  "answer_leakage_assessment": {
+    "question_and_translation_fields": "No clear answer is directly supplied by the question stems or their Vietnamese translations. The completion prompts retain their blanks.",
+    "explanation_fields": "Explanations state the supporting passage evidence and, for gap-fill items 8-13 and short-answer items 19-22, explicitly name the expected response. This is appropriate only when explanations are revealed after submission. Keep every explanation hidden while its question is unanswered.",
+    "recommendation": "Enforce post-submission visibility for explanation fields."
+  },
+  "cefr_and_ielts_fit": {
+    "passage_word_counts_approximate": {
+      "part_1": 569,
+      "part_2": 564,
+      "part_3": 640,
+      "total": 1773
+    },
+    "language_level": "Part 1 is broadly B2. Part 2 is B2 to low C1 due to technical vocabulary and denser explanation. Part 3 is C1-leaning because of abstract argumentation and academic vocabulary. Question stems are mostly B2 to B2+, with several C1 concepts in Part 3.",
+    "task_type_fit": "The set uses recognisable IELTS Academic Reading formats, including TRUE/FALSE/NOT GIVEN, note or sentence completion, matching headings, short answer, YES/NO/NOT GIVEN, and multiple choice.",
+    "format_caveat": "The three passages total approximately 1,773 words, around 560-640 words each. This is short for a full 60-minute, 40-question IELTS Academic Reading paper and reduces the sustained reading load and time pressure. The language level is broadly suitable, while the full-test length is not yet representative.",
+    "recommendation": "If this is intended as a full-length IELTS simulation, expand the passages and maintain enough evidence density to support all 40 questions. If it is a compact practice set, label its shortened reading load clearly."
+  },
+  "question_findings": [
+    {
+      "question": 1,
+      "severity": "low",
+      "finding": "The Vietnamese phrase 'theo thứ tự đơn đến' is compressed and unnatural. The explanation is faithful to paragraph A.",
+      "recommendation": "Use 'Lịch giao trước đây tuân theo thứ tự các yêu cầu được gửi đến.'"
+    },
+    {
+      "question": 2,
+      "severity": "low",
+      "finding": "'Thu số đo nhiệt độ ô quan sát' is an awkward collocation, although the morning-versus-afternoon contrast is preserved.",
+      "recommendation": "Use 'Nhân viên chỉ ghi nhận nhiệt độ tại ô quan sát vào buổi chiều.'"
+    },
+    {
+      "question": 3,
+      "severity": "none",
+      "finding": "The translation preserves the single-manufacturer claim. Both explanation languages correctly state that paragraph B does not identify a manufacturer.",
+      "recommendation": "No change required."
+    },
+    {
+      "question": 4,
+      "severity": "low",
+      "finding": "'Chứa nước dư phía dưới' is understandable but unnatural and underspecified compared with excess water remaining in lower soil.",
+      "recommendation": "Use 'Người làm vườn nhận ra rằng lớp đất trông có vẻ khô vẫn có thể còn lượng nước dư thừa ở bên dưới.'"
+    },
+    {
+      "question": 5,
+      "severity": "low",
+      "finding": "'Vẫn có thể vào khung giao đầu' is not idiomatic Vietnamese. The conditional meaning is retained.",
+      "recommendation": "Use 'Không đạt bài kiểm tra thoát nước vẫn có thể được xếp vào đợt giao hàng đầu tiên.'"
+    },
+    {
+      "question": 6,
+      "severity": "low",
+      "finding": "'Các lần đổi dự kiến' is vague for proposed transfers of trees between destinations. The explanation otherwise matches paragraph E.",
+      "recommendation": "Use 'Vườn ươm kiểm tra các phương án điều chuyển cây dự kiến theo yêu cầu trồng của từng cây.'"
+    },
+    {
+      "question": 7,
+      "severity": "low",
+      "finding": "The Vietnamese is understandable, but the generic singular 'Xe' is less precise for plural 'vehicles'. The explanation correctly notes that fuel data are absent.",
+      "recommendation": "Use 'Các phương tiện tiêu thụ ít nhiên liệu hơn trong mùa xuân đầu tiên áp dụng hệ thống sửa đổi.'"
+    },
+    {
+      "question": 8,
+      "severity": "low",
+      "finding": "'Rễ phía trên' is a literal and slightly awkward rendering of 'upper roots'. The explanation names the instrument sought by the blank, so it must remain post-submission only.",
+      "recommendation": "Use 'Một ______ được đặt ở độ sâu tương ứng với phần rễ phía trên.' Keep the explanation hidden until submission.",
+      "answer_leakage": "Conditional. The explanation explicitly names the target instrument."
+    },
+    {
+      "question": 9,
+      "severity": "medium",
+      "finding": "The English stem asks about 'water levels', which implies measurement. Paragraph C only says staff checked whether water was present at the bottom of the pit. The Vietnamese 'mực nước' repeats the unsupported measurement implication. The explanation also names the pit sought by the blank.",
+      "recommendation": "Change the English stem to 'The presence of water at the bottom of an ______ was checked after rainfall.' Translate as 'Sau mưa, người ta kiểm tra xem đáy một ______ có nước hay không.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly identifies the location term sought by the blank."
+    },
+    {
+      "question": 10,
+      "severity": "low",
+      "finding": "'Thẻ chống nước để tại chỗ' is understandable but sounds abrupt. The explanation directly names the object sought by the blank.",
+      "recommendation": "Use 'Các quan sát về khả năng thoát nước được ghi vào một ______ được giữ lại tại địa điểm trồng.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the target object."
+    },
+    {
+      "question": 11,
+      "severity": "low",
+      "finding": "The translation is understandable, but 'ưu tiên trong mỗi khung' is less natural than referring to the order of priority within each delivery window. The explanation names the missing concept.",
+      "recommendation": "Use 'Thứ tự ưu tiên trong mỗi đợt giao hàng dựa trên ______ ban đầu.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation states the information required to complete the blank."
+    },
+    {
+      "question": 12,
+      "severity": "low",
+      "finding": "'Vẫn ở trên' is less precise than the passage's statement that the specification remained attached to the trunk. The explanation gives the location required by the blank.",
+      "recommendation": "Use 'Quy cách trồng ban đầu của cây vẫn được gắn trên ______.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the location sought by the blank."
+    },
+    {
+      "question": 13,
+      "severity": "low",
+      "finding": "'Đợt ... muộn bất thường' is slightly awkward for a late frost event. The explanation names the missing weather condition.",
+      "recommendation": "Use 'Cần thêm một mùa để đánh giá hiệu quả trong trường hợp sương giá xuất hiện muộn bất thường.' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the condition sought by the blank."
+    },
+    {
+      "question": 14,
+      "severity": "none",
+      "finding": "The heading instruction is translated naturally. The explanation accurately identifies the distinction between traffic effects and bridge condition in paragraph A.",
+      "recommendation": "No change required."
+    },
+    {
+      "question": 15,
+      "severity": "low",
+      "finding": "The Vietnamese explanation 'phân nhóm giao thông' is vague. Paragraph B specifically describes classifying vehicles into size categories and excluding unusually fast or slow crossings.",
+      "recommendation": "Use 'Đoạn B mô tả việc phân loại xe theo kích thước và loại bỏ các lượt xe có tốc độ bất thường.'"
+    },
+    {
+      "question": 16,
+      "severity": "medium",
+      "finding": "The English explanation says 'sensor orientation', but paragraph C says the photograph recorded the orientation of the clamp. The Vietnamese explanation repeats the same object mismatch with 'hướng cảm biến'.",
+      "recommendation": "Revise the explanation pair to 'C discusses secure sensor mounting and recording the clamp's orientation.' / 'Đoạn C bàn về cách cố định cảm biến và ghi lại hướng lắp của kẹp.'"
+    },
+    {
+      "question": 17,
+      "severity": "none",
+      "finding": "The translation and bilingual explanation accurately describe the temperature-specific reference ranges in paragraph D.",
+      "recommendation": "No change required."
+    },
+    {
+      "question": 18,
+      "severity": "medium",
+      "finding": "'Dữ liệu không có' does not accurately express periods when sensors were unavailable because of maintenance. 'Khảo sát không thành công' is also vague for investigations that found no apparent defect.",
+      "recommendation": "Use 'Đoạn F lưu cả hồ sơ những lần kiểm tra không phát hiện khuyết tật lẫn những khoảng thời gian cảm biến ngừng hoạt động.'"
+    },
+    {
+      "question": 19,
+      "severity": "medium",
+      "finding": "The English phrase 'instead of a registration' is ambiguous and incomplete. The Vietnamese correctly interprets it as a vehicle registration plate, but the English and Vietnamese prompts should state the same thing explicitly. The explanation names the identifier sought by the short-answer item.",
+      "recommendation": "Use 'What identifier linked each vibration recording to a crossing instead of a vehicle registration number?' Translate as 'Mã nhận diện nào liên kết mỗi bản ghi dao động với một lượt xe qua cầu thay cho biển số xe?' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the identifier sought by the item."
+    },
+    {
+      "question": 20,
+      "severity": "none",
+      "finding": "The Vietnamese short-answer prompt is natural and faithful. The explanation correctly reflects the replacement described in paragraph C.",
+      "recommendation": "No change required. Keep the explanation post-submission only."
+    },
+    {
+      "question": 21,
+      "severity": "none",
+      "finding": "The prompt and translation accurately ask for the item sent to direct the inspection crew. The explanation matches paragraph E.",
+      "recommendation": "No change required. Keep the explanation post-submission only."
+    },
+    {
+      "question": 22,
+      "severity": "low",
+      "finding": "'Bộ phận bị lỏng nào' is grammatical but less natural than asking which component was loose. The explanation names the expected response.",
+      "recommendation": "Use 'Đội kiểm tra phát hiện bộ phận nào bị lỏng gần mối nối?' Keep the explanation post-submission only.",
+      "answer_leakage": "Conditional. The explanation explicitly names the component sought by the item."
+    },
+    {
+      "question": 23,
+      "severity": "medium",
+      "finding": "The translated option phrase 'tạo biến thiên' is unnatural and omits the key idea that speed changes the recorded signals within a vehicle-size category. The explanation is aligned with paragraph B.",
+      "recommendation": "Revise the relevant option translation to 'Tốc độ bất thường có thể khiến tín hiệu khác biệt ngay cả trong cùng một nhóm xe.'"
+    },
+    {
+      "question": 24,
+      "severity": "medium",
+      "finding": "The translated option 'khi dải nhiệt độ cũ trở lại' is awkward. 'Sự dịch tần số' in the explanation is also unnatural terminology for a frequency shift.",
+      "recommendation": "Use 'Độ lệch tần số thường biến mất khi nhiệt độ trở lại khoảng trước đó.' In the explanation, use 'độ lệch tần số' consistently."
+    },
+    {
+      "question": 25,
+      "severity": "low",
+      "finding": "'Chứng minh điều gì' is stronger than the passage's more cautious account of what the trial demonstrated. The remaining translation and explanation are aligned.",
+      "recommendation": "Use 'Lần thử liên quan đến mối nối cho thấy điều gì?'"
+    },
+    {
+      "question": 26,
+      "severity": "medium",
+      "finding": "The option translation 'số đo không có với số đo bình thường' is awkward and imprecise. The explanation's 'khoảng trống' should identify these as gaps in the data timeline, which must not be mistaken for normal structural behaviour.",
+      "recommendation": "Use 'Để tránh nhầm những khoảng thời gian không có dữ liệu với thời gian kết cấu hoạt động bình thường.' In the explanation, use 'không được xem các khoảng trống dữ liệu là thời gian kết cấu hoạt động bình thường.'"
+    },
+    {
+      "question": 27,
+      "severity": "low",
+      "finding": "The shared heading list contains the awkward phrase 'Tính diễn giải của thời điểm lịch sử được chọn'. The explanation's 'chọn ngày' is less precise because paragraph A discusses selecting a particular year.",
+      "recommendation": "Revise heading G to 'Việc lựa chọn một mốc thời gian lịch sử mang tính diễn giải.' Use 'việc chọn một năm cụ thể' in the explanation. Apply the shared heading correction to questions 27-30."
+    },
+    {
+      "question": 28,
+      "severity": "medium",
+      "finding": "The explanation phrase 'quan hệ về nước đã đổi' is unnatural and imprecise for altered water relationships. The shared heading 'dấu vết lịch sử' is less suitable than 'tư liệu lịch sử' in this academic context.",
+      "recommendation": "Use 'Đoạn B cho thấy các đường ranh giới trùng khớp có thể che giấu sự thay đổi trong các mối quan hệ thủy văn.' Consider revising heading B to 'Giá trị và giới hạn của tư liệu lịch sử.'"
+    },
+    {
+      "question": 29,
+      "severity": "low",
+      "finding": "'Mục tiêu theo quá trình' is an unnatural rendering of process-oriented aims. The English explanation is aligned with paragraph D.",
+      "recommendation": "Use 'Đoạn D mô tả các mục tiêu tập trung vào quá trình và cách đánh giá chúng theo thời gian.'"
+    },
+    {
+      "question": 30,
+      "severity": "medium",
+      "finding": "'Mục đích sử dụng tương lai cạnh tranh' is an unnatural phrase and obscures that different future uses may conflict over the same space.",
+      "recommendation": "Use 'Đoạn E giải thích các mục đích sử dụng cảnh quan trong tương lai có thể xung đột với nhau và vì sao cần thảo luận.'"
+    },
+    {
+      "question": 31,
+      "severity": "medium",
+      "finding": "'Các quá trình cảnh quan cũ' is not idiomatic Vietnamese and does not clearly express processes that formerly produced or shaped the landscape.",
+      "recommendation": "Use 'Tác giả cho rằng chỉ tái tạo diện mạo cảnh quan cũng đủ để bảo đảm khôi phục những quá trình từng định hình cảnh quan.'"
+    },
+    {
+      "question": 32,
+      "severity": "medium",
+      "finding": "'Xác định kết nối sinh cảnh cũ' is compressed and unnatural. The intended meaning is locating routes or links between habitats that were formerly connected.",
+      "recommendation": "Use 'Tác giả cho rằng tư liệu lịch sử có thể hữu ích trong việc xác định các tuyến kết nối giữa những sinh cảnh từng liên thông.'"
+    },
+    {
+      "question": 33,
+      "severity": "none",
+      "finding": "The translation accurately preserves the comparison between aerial photographs and historical maps. The explanation correctly says their relative reliability is not discussed.",
+      "recommendation": "No change required."
+    },
+    {
+      "question": 34,
+      "severity": "low",
+      "finding": "The meaning is accurate, but 'ủng hộ xác định' is less grammatical than 'ủng hộ việc xác định'.",
+      "recommendation": "Use 'Tác giả ủng hộ việc xác định cách đánh giá các quá trình phục hồi theo thời gian.'"
+    },
+    {
+      "question": 35,
+      "severity": "medium",
+      "finding": "The English compound 'costly-to-reverse arrangements' is cumbersome. The Vietnamese 'tốn kém nếu đảo ngược' is a literal, unnatural rendering and leaves the timing relationship difficult to parse.",
+      "recommendation": "Use 'The writer favours public discussion only after arrangements that would be costly to reverse have been adopted.' Translate as 'Tác giả ủng hộ việc chỉ tổ chức thảo luận công khai sau khi đã áp dụng một phương án mà việc đảo ngược sẽ tốn kém.'"
+    },
+    {
+      "question": 36,
+      "severity": "none",
+      "finding": "The translation and explanation accurately preserve the unsupported five-year evaluation-period claim and its absence from paragraph F.",
+      "recommendation": "No change required."
+    },
+    {
+      "question": 37,
+      "severity": "medium",
+      "finding": "'Banks' and 'bờ' are ambiguous without the low earth-bank context in paragraph B. The stem 'xây lại bờ' is too generic. The translated option about the water supply is also less precise than the passage's water supply to the rebuilt banks.",
+      "recommendation": "Clarify the English stem as 'rebuilding the low earth banks' and translate it as 'xây dựng lại các bờ đất thấp'. Render the water-supply option as 'Lượng nước cấp cho các bờ có thể vẫn bị con kênh làm thay đổi.'"
+    },
+    {
+      "question": 38,
+      "severity": "low",
+      "finding": "'Sinh cảnh kết nối' is an awkward noun phrase. The rest of the translation and explanation preserve the warning in paragraph C.",
+      "recommendation": "Use 'Tham khảo hồ sơ lịch sử về những sinh cảnh từng được kết nối.'"
+    },
+    {
+      "question": 39,
+      "severity": "medium",
+      "finding": "'Khoảnh tiếp theo' is unclear, and option A's 'chứng cứ một quá trình liên tục' is grammatically incomplete. The explanation also uses the awkward phrase 'chứng cứ phát triển sinh thái liên tục'.",
+      "recommendation": "Use 'Vì sao đoạn D phân biệt một khoảnh cây đã được trồng với sự hình thành các khoảnh mới tiếp theo?' Revise option A to 'Để phân biệt công việc ban đầu với bằng chứng cho thấy quá trình sinh thái đang tiếp diễn.'"
+    },
+    {
+      "question": 40,
+      "severity": "low",
+      "finding": "'Cho phép biến đổi' is vague because it does not identify what is allowed to vary. The explanation otherwise captures the writer's position.",
+      "recommendation": "Use 'Dùng tư liệu lịch sử để định hướng các mục tiêu có thể đo lường và vẫn linh hoạt trước những thay đổi.'"
+    }
+  ]
+}

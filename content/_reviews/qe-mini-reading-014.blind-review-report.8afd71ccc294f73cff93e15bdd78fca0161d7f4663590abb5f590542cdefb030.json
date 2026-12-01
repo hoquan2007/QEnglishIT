@@ -1,0 +1,72 @@
+{
+  "slug": "qe-mini-reading-014",
+  "revision": "8afd71ccc294f73cff93e15bdd78fca0161d7f4663590abb5f590542cdefb030",
+  "blind_sha256": "03649fb760bff3b87debb9fbae14085fcf4b40f8b2283d5f7839139a6a5983e4",
+  "review_method": "Independent solution of the exact blind pack only; no author answers or grading.",
+  "counts": {
+    "total": 100,
+    "answered": 100,
+    "listening": 50,
+    "reading": 50,
+    "parts": {
+      "1": 6,
+      "2": 14,
+      "3": 15,
+      "4": 15,
+      "5": 24,
+      "6": 12,
+      "7": 14
+    }
+  },
+  "answer_distribution": {
+    "A": 25,
+    "B": 25,
+    "C": 26,
+    "D": 24
+  },
+  "verdict": "revision_needed",
+  "material_ambiguities": [
+    {
+      "number": 67,
+      "severity": "material",
+      "answer": "C",
+      "alternative": "D",
+      "finding": "Until is the likely intended prerequisite, but although also yields a grammatically and pragmatically coherent statement: the warehouse cannot release the order despite having received payment confirmation. The stem does not exclude a separate release blocker.",
+      "recommendation": "Replace although with an incompatible option such as during (which cannot introduce the finite clause), or establish the payment-only release condition explicitly. Retain C."
+    }
+  ],
+  "notes": [
+    {
+      "number": 24,
+      "severity": "minor",
+      "finding": "The dialogue specifies before eleven; early in the morning is less precise and may be interpreted as a much earlier interval. B is uniquely supported.",
+      "recommendation": "Use The shop will be unattended before eleven."
+    },
+    {
+      "number": 33,
+      "severity": "minor",
+      "finding": "The dialogue establishes a reservation amendment but does not establish a phone call. C is unique.",
+      "recommendation": "Ask Why is the woman speaking to the man?"
+    },
+    {
+      "number": 100,
+      "severity": "minor",
+      "finding": "[2] is strongest because the replacement file is introduced immediately before it. [3] could also provide a plausible explanation for using the same layout, but is less cohesive.",
+      "recommendation": "If stricter uniqueness is desired, make the inserted sentence explicitly refer back to the immediately preceding attachment."
+    },
+    {
+      "scope": "difficulty",
+      "severity": "minor",
+      "finding": "Much of listening and reading relies on direct repetition, obvious grammatical category contrasts or remote distractors. Q25 names the van in the transcript and Q46 repeats the chart row; both are valid but low-demand graphic items. Q93/Q95 require modest comparison/arithmetic, and Q100 tests cohesion. The four Part 7 passages are single texts.",
+      "recommendation": "For higher-score practice, selectively use plausible topic-adjacent distractors and more inference or cross-text integration; no difficulty target or mini blueprint was independently inspected."
+    },
+    {
+      "scope": "media",
+      "severity": "limitation",
+      "finding": "Part 1 was assessed from image descriptions and Parts 1–4 from transcripts/text graphics. Actual audio, photos, timing and accent fidelity remain unverified."
+    }
+  ],
+  "database_writes": 0,
+  "answer_agreement": "not graded",
+  "reviewed_questions": 100
+}

@@ -1,0 +1,180 @@
+[
+  {
+    "en": "M: The tenant on the fourth floor has requested an extra access card for a visiting consultant.\nW: They can apply for a temporary card, but the consultant must return it by the end of each working day.\nM: She'll be here for six weeks. Would the reception team have to issue a card every morning?\nW: Yes. For longer projects, the tenant can instead request a six-week contractor pass by submitting identification in advance.",
+    "vi": "M: Khách thuê tầng bốn yêu cầu thêm thẻ ra vào cho cố vấn đến làm việc.\nW: Họ có thể xin thẻ tạm, nhưng cố vấn phải trả cuối mỗi ngày làm việc.\nM: Cô ấy sẽ ở đây sáu tuần. Đội lễ tân phải cấp thẻ mỗi sáng sao?\nW: Đúng. Với dự án dài hơn, khách thuê có thể xin thẻ nhà thầu sáu tuần bằng cách nộp giấy tờ tùy thân trước.",
+    "items": [
+      {
+        "stem": [
+          "What is the tenant requesting?",
+          "Khách thuê yêu cầu gì?"
+        ],
+        "opts": [
+          [
+            "An additional means of entering the building",
+            "Thêm phương tiện ra vào tòa nhà"
+          ],
+          [
+            "Permission to rent another floor",
+            "Quyền thuê thêm tầng"
+          ],
+          [
+            "An extension of an existing lease",
+            "Gia hạn hợp đồng thuê hiện tại"
+          ],
+          [
+            "A new reception desk",
+            "Bàn lễ tân mới"
+          ]
+        ],
+        "ex": "Khách thuê yêu cầu thêm thẻ ra vào.",
+        "tag": "detail",
+        "eng": "The tenant asks for an extra access card."
+      },
+      {
+        "stem": [
+          "Why does the man question the temporary-card procedure?",
+          "Vì sao người đàn ông thắc mắc về quy trình thẻ tạm?"
+        ],
+        "opts": [
+          [
+            "The visitor will need access repeatedly over several weeks.",
+            "Khách cần ra vào nhiều lần trong vài tuần."
+          ],
+          [
+            "The reception desk closes before the visitor arrives.",
+            "Quầy lễ tân đóng trước khi khách đến."
+          ],
+          [
+            "The tenant has lost its permanent card.",
+            "Khách thuê mất thẻ vĩnh viễn."
+          ],
+          [
+            "The consultant will visit multiple buildings.",
+            "Cố vấn sẽ đến nhiều tòa nhà."
+          ]
+        ],
+        "ex": "Việc cấp thẻ hằng ngày suốt sáu tuần sẽ bất tiện.",
+        "tag": "inference",
+        "eng": "Six weeks of daily card issuance would be inconvenient."
+      },
+      {
+        "stem": [
+          "What does the woman suggest submitting?",
+          "Người phụ nữ đề xuất nộp gì?"
+        ],
+        "opts": [
+          [
+            "Identification documents",
+            "Giấy tờ tùy thân"
+          ],
+          [
+            "A copy of the lease",
+            "Bản sao hợp đồng thuê"
+          ],
+          [
+            "A weekly visitor log",
+            "Sổ khách theo tuần"
+          ],
+          [
+            "The temporary access card",
+            "Thẻ ra vào tạm"
+          ]
+        ],
+        "ex": "Thẻ nhà thầu yêu cầu giấy tờ tùy thân trước.",
+        "tag": "detail",
+        "eng": "A contractor pass requires advance identification."
+      }
+    ]
+  },
+  {
+    "en": "W: We need to select a collection slot for the exhibit cases being sent to the regional museum. Could you look at the transport schedule?\nM: The cases need a vehicle with a lift, and they won't be packed until after ten on Thursday.\nW: I see. Please book the earliest suitable vehicle. We should avoid the late-afternoon departure because the museum closes its service gate at four.\nM: I'll confirm the reservation now.",
+    "vi": "W: Ta cần chọn giờ lấy tủ trưng bày gửi đến bảo tàng khu vực. Anh xem lịch vận chuyển được không?\nM: Tủ cần xe có bàn nâng, và chỉ đóng gói xong sau mười giờ thứ Năm.\nW: Tôi hiểu. Hãy đặt xe phù hợp sớm nhất. Nên tránh chuyến muộn buổi chiều vì cổng dịch vụ bảo tàng đóng lúc bốn giờ.\nM: Tôi sẽ xác nhận đặt chỗ ngay.",
+    "items": [
+      {
+        "stem": [
+          "What is being transported?",
+          "Thứ gì được vận chuyển?"
+        ],
+        "opts": [
+          [
+            "Display cases",
+            "Tủ trưng bày"
+          ],
+          [
+            "Museum admission equipment",
+            "Thiết bị bán vé bảo tàng"
+          ],
+          [
+            "Vehicle replacement parts",
+            "Linh kiện xe thay thế"
+          ],
+          [
+            "Packing supplies",
+            "Vật tư đóng gói"
+          ]
+        ],
+        "ex": "Hội thoại liên quan tủ trưng bày cho bảo tàng.",
+        "tag": "detail",
+        "eng": "The conversation concerns exhibit cases for a museum."
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which vehicle should the man book?",
+          "Nhìn bảng. Người đàn ông nên đặt xe nào?"
+        ],
+        "opts": [
+          [
+            "Vehicle C",
+            "Xe C"
+          ],
+          [
+            "Vehicle A",
+            "Xe A"
+          ],
+          [
+            "Vehicle B",
+            "Xe B"
+          ],
+          [
+            "Vehicle D",
+            "Xe D"
+          ]
+        ],
+        "ex": "C là xe có bàn nâng sớm nhất khởi hành sau mười giờ.",
+        "tag": "graphic",
+        "eng": "C is the earliest lift-equipped vehicle departing after ten."
+      },
+      {
+        "stem": [
+          "Look at the graphic. What prevents the speakers from selecting Vehicle A?",
+          "Nhìn bảng. Điều gì khiến họ không chọn xe A?"
+        ],
+        "opts": [
+          [
+            "The cases will not be ready in time.",
+            "Tủ sẽ không sẵn sàng kịp."
+          ],
+          [
+            "The vehicle has no lifting equipment.",
+            "Xe không có thiết bị nâng."
+          ],
+          [
+            "Its departure is too late in the day.",
+            "Xe khởi hành quá muộn."
+          ],
+          [
+            "The vehicle is already reserved.",
+            "Xe đã được đặt."
+          ]
+        ],
+        "ex": "A khởi hành lúc chín, trước khi đóng gói xong.",
+        "tag": "graphic",
+        "eng": "A departs at nine, before packing is complete."
+      }
+    ],
+    "graphic": [
+      "| Vehicle | Departure | Lift fitted |\n|---|---|---|\n| A | 9:00 A.M. | Yes |\n| B | 11:00 A.M. | No |\n| C | 12:30 P.M. | Yes |\n| D | 3:45 P.M. | Yes |",
+      "| Xe | Giờ khởi hành | Có bàn nâng |\n|---|---|---|\n| A | 9:00 | Có |\n| B | 11:00 | Không |\n| C | 12:30 | Có |\n| D | 15:45 | Có |"
+    ]
+  }
+]

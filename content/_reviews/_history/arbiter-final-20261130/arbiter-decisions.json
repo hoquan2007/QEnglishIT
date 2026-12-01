@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-30",
+  "note": "Arbiter adjudication of every independent_answer_review that is still 'fail' on the current revision. Result files were NOT edited; status stays 'fail' (answer agreement only). No test content was changed: in each case exactly one option is defensible and it is the author's key.",
+  "decisions": [
+    {"slug":"qe-full-049","q":131,"author":"C","reviewer":"A","verdict":"author_right","why":"'state the scope of work precisely enough that...' - adverb modifies the verb 'state'; 'precise enough' would need a linking verb. Note: result revision belongs to the assembled 200-question pack; reading file is content/tests/toeic_full/qe-full-049-reading.json."},
+    {"slug":"qe-grammar-450-002","q":13,"author":"D","reviewer":"B","verdict":"author_right","why":"Stem already contains 'an unusual story'; 'What a' would produce 'What a an'. Only 'What' fits."},
+    {"slug":"qe-grammar-450-002","q":39,"author":"D","reviewer":"B","verdict":"author_right","why":"Stem already contains 'a wonderful surprise'; 'What an' would duplicate the article. Only 'What' fits."},
+    {"slug":"qe-grammar-450-002","q":40,"author":"D","reviewer":"A","verdict":"author_right","why":"12:15 is 'a quarter past twelve'; 'a quarter to twelve' is 11:45."},
+    {"slug":"qe-grammar-a2-012","q":34,"author":"C","reviewer":"A","verdict":"author_right","why":"'underground' starts with the vowel sound /ʌ/, so 'an'."},
+    {"slug":"qe-grammar-b1-011","q":19,"author":"D","reviewer":"B","verdict":"author_right","why":"Pronoun object of a separable phrasal verb goes between verb and particle: 'pick them up'. 'pick it up' does not agree with 'two umbrellas'."},
+    {"slug":"qe-grammar-b1-011","q":34,"author":"B","reviewer":"C","verdict":"author_right","why":"'brought the chairs ourselves' (emphatic reflexive). 'ours' cannot follow 'the chairs' here."},
+    {"slug":"qe-grammar-b1-015","q":28,"author":"C","reviewer":"A","verdict":"author_right","why":"'university' begins with /j/, a consonant sound, so 'a'."},
+    {"slug":"qe-grammar-c1-013","q":25,"author":"D","reviewer":"A","verdict":"author_right","why":"'fifty years ... passed' needs the active perfect 'have passed'; 'has been passed' is passive, wrong in sense and in agreement."},
+    {"slug":"qe-mini-reading-028","q":85,"author":"D","reviewer":"A","verdict":"author_right","why":"'must be ______ by a second person' requires the past participle 'verified'; bare 'verify' is ungrammatical after 'be'."},
+    {"slug":"qe-p5-013","q":19,"author":"A","reviewer":"D","verdict":"author_right","why":"Two tour times, both clash with all-day meetings: 'neither suits us'. 'either suits us' contradicts the reason clause."},
+    {"slug":"qe-p5-013","q":28,"author":"D","reviewer":"A","verdict":"author_right","why":"Prior sentence says an immediate payment is required; 'waive' contradicts it, 'charge the fare difference' fits."},
+    {"slug":"qe-p5-013","q":31,"author":"C","reviewer":"D","verdict":"author_right","why":"'apply a deposit against an invoice' is the standard collocation; 'attend' cannot take 'deposit'."},
+    {"slug":"qe-p5-016","q":16,"author":"D","reviewer":"A","verdict":"author_right","why":"'when the application crashed' (simple past interrupting) requires past continuous 'was reviewing'; 'will review' is the wrong tense."},
+    {"slug":"qe-p5-017","q":23,"author":"D","reviewer":"A","verdict":"author_right","why":"'several mentors' are people: 'one of whom'. 'one of which' is for things; 'one of them' would be a comma splice."},
+    {"slug":"qe-thpt-014.v3","verdict":"superseded","why":"Current revision 0aa0d8b0 of qe-thpt-014 passes (qe-thpt-014.result.json)."},
+    {"slug":"qe-thpt-016.v1","verdict":"superseded","why":"Current revision 072cacd3 of qe-thpt-016 passes (qe-thpt-016.result.json)."},
+    {"slug":"qe-vocab-c1-001.v2","verdict":"superseded","why":"Current revision 60fe755f of qe-vocab-c1-001 passes (qe-vocab-c1-001.result.json)."}
+  ]
+}

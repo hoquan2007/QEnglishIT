@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-050",
+  "exam_type": "toeic_full",
+  "level": "750",
+  "difficulty": 3,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full050-p12.txt",
+        "sha256": "b34851e6d7f1f525f080e21a1fc37712a65866b561c8432b42181fda62d882b1"
+      },
+      {
+        "path": "content/tests/_specs/_full050-p3.txt",
+        "sha256": "732006d0d563f7abe46443bf8c564235491dc00549b1b54dc45fd5eaa8326a0c"
+      },
+      {
+        "path": "content/tests/_specs/_full050-p4.txt",
+        "sha256": "6075b7bf0e2193a04ba20557d3a37b2ea2f4742ebdf3e7454fb5c30a8fbfffc5"
+      },
+      {
+        "path": "content/tests/_specs/_full050-p5.txt",
+        "sha256": "cb760ace4dc0d63cd77000e4186d881619bb83114036266199a4585c5bd4a9d9"
+      },
+      {
+        "path": "content/tests/_specs/_full050-p6.txt",
+        "sha256": "39b364f312dda3221991f24c9e997049705d298a13375aad191f7b034154b02c"
+      },
+      {
+        "path": "content/tests/_specs/_full050-p7a.txt",
+        "sha256": "7aa953938b7deee17503735ce2cfa8724a7bb62ab7c3ade2bd9f4e37e64eaa93"
+      },
+      {
+        "path": "content/tests/_specs/_full050-p7b.txt",
+        "sha256": "87a07fe75c758a3c8104d0dab3f6d0d07b3d60c2eb86b7f1be1244036b877a55"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.01,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "gift wrapping counter",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "sidewalk newsstand",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "portrait studio",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "bookshop aisle",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "sheet-fed press room",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "fitting room",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "poster placement",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "catalog deadline",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "bakery feature",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "ad copy review",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "sponsor meeting",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "magazine order",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "scanner fault",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "banner removal",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "live or recorded segment",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "returns cover",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "anniversary cover",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "packaging survey",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "store hours",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "launch delay",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "window display",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "sales figures",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "leaflet imagery",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "free shipping",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "radio spots budget",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "loyalty training",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "lost receipt",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "press conference",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "author proof sign-off",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "flyer placement",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "freelance copyeditor",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "podcast guest slot",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "gift voucher validity",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "flyer colour proof",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "audiobook narrator budget",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "mall kiosk power",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "snack aisle labels",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "magazine cover photo",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "loyalty app launch",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "storefront banner install",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "subscriber list cleanup",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "publisher returns policy",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "trade fair samples",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "radio advertising quote",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "bookshop anniversary sale",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "magazine proof page count",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "rewards program relaunch",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "overnight shelf reset",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "publishing podcast sponsor",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "pressroom servicing",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "billboard campaign locations",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "product photo studio tour",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "evening schedule change",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "returns desk training",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "email about newsletter redesign",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "notice about checkout installation",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "article on a news app launch",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "advertisement for manuscript editing",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "reader card notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "magazine feature edit email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "stockroom shelving chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "newspaper print schedule article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "print shop spring offers",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "style guide memo",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "audio room rental page",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "gift card apology letter",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "radio advertising packages",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "customer survey memo",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "magazine plans and subscriber email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "editor vacancy and application email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "stationery price list, order and reply",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "reading festival programme and author emails",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "tea campaign memo, budget cut and rate card",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    35,
+    56,
+    80,
+    89
+  ],
+  "photo_scenes": [
+    "A clerk is tying a ribbon around a wrapped box at a counter. Rolls of decorative paper are stacked on a shelf behind her.",
+    "Several magazines are displayed on rotating racks outside a small kiosk. Nobody is standing near the kiosk, and a bicycle leans against its side.",
+    "A photographer is looking through a camera mounted on a tripod. It is aimed at a model seated in front of a white backdrop, and two lamps stand on either side.",
+    "Two shoppers are standing at a tall bookshelf. One of them is pulling a book from the shelf while the other holds a basket.",
+    "A worker wearing ear protection is feeding sheets of paper into a large printing machine. Stacks of printed pages are piled on a pallet beside it.",
+    "Several jackets hang from a metal rack next to a fitting room curtain. A woman is holding one of the jackets up in front of a mirror."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-050-listening.json",
+      "sha256": "d2fcdd1024a66fd81d09af899ce8c3ac00b5790223c985f3c2170f922371d379"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-050-reading.json",
+      "sha256": "9c7c78f0159b97d6319bedc6c28eed9abe932a36dc1c1ec93492029cd2a64b34"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-050.blind.json",
+  "blind_pack_sha256": "d58c45bf2b0d06083fcc05f32ab0f4e0d762d046f9947ebeaf13c389429b8167",
+  "revision": "eeb1305cade4f9a69a4e21559b9fdeae22d4fa41342e28b63c7b1e1f188133b6",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 26005,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

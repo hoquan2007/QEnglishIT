@@ -1,0 +1,62 @@
+{
+  "batch": "core-054",
+  "validation": "strict content validation",
+  "created_date": "2026-11-25",
+  "command": [
+    "node",
+    "scripts/validate/validate-content.mjs",
+    "--strict",
+    "--json",
+    "--no-report",
+    "content/vocab/words/words-core-054.json"
+  ],
+  "exit_code": 0,
+  "passed": true,
+  "curated_sha256": "8af9c4b1b2809be2681fbdfacd170569892b7aa6dac49e59d48c345abccaffdc",
+  "compiled_sha256": "66353a6975ba47d50b0e0058f81053bf9683abe69220fa3c98a18d09ed83be2b",
+  "evidence_sha256": "bfea3a3d304c1f703dd5a725d5f2a6781041854d6e2458b9398645cd07b15cdc",
+  "result": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 0,
+      "questions": 0,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 150,
+      "lemmas": 150
+    }
+  },
+  "stderr": "",
+  "compiler_check": {
+    "command": [
+      "python",
+      "scripts/vocab/compile-curated.py",
+      "--curated",
+      "scripts/vocab/curated/core-054.json",
+      "--output",
+      "content/vocab/words/words-core-054.json",
+      "--check"
+    ],
+    "exit_code": 0,
+    "passed": true,
+    "result": {
+      "authored_words_with_dual_ipa": 150,
+      "words_with_two_bilingual_examples": 150,
+      "human_reviewed_words": 0,
+      "words_with_audio_us": 0,
+      "words_with_audio_uk": 0,
+      "headwords_missing_ipa_us": 117,
+      "headwords_missing_ipa_uk": 326
+    }
+  },
+  "verification_scope": "Actual revised Core054 compiled file; local strict validation only. Database duplicate checks were not requested."
+}

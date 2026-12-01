@@ -1,0 +1,169 @@
+{
+  "slug": "qe-sw-001",
+  "revision": "844fac7d73fd1a5ad34f1d32e66b432d158c589abc68b77533327e0bcfdce440",
+  "review_type": "independent_productive_review",
+  "verdict": "pass_with_minor_revisions",
+  "findings": [
+    "All 19 tasks answerable from the blind text or image description, with fictional role-play assumptions for W6 and conditional details for W7.",
+    "Rubric fields are present in speaking_timing.tasks[].rubric and writing_timing.tasks[].rubric. Only field names were inspected; rubric contents excluded and unused. Remove rubric fields from future independent blind packs.",
+    "No answer-key or sample-response fields were observed in the inspected schema.",
+    "Speaking timing matches the expected practice structure: 11 tasks, shared information preview 45 seconds and Q10 repeated. Writing shared picture allocation 1+2+1+2+2=8 minutes; two 10-minute emails and 30-minute essay total 58 minutes of task time. Shared picture timing should remain pooled in full simulation.",
+    "Estimated CEFR levels are editorial estimates, not validated score mappings. Images, actual audio, pronunciation performance, timing enforcement and UI presentation are not independently verified. Image descriptions are sufficient for text-level feasibility checks.",
+    "W6 needs supplied availability/accessibility details or explicit authorization to invent plausible role-play facts. W7 should accept a conditional replacement arrangement."
+  ],
+  "tasks": [
+    {
+      "slug": "qe-sw-001-s01",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear notice with conventional dates, time and instructions; complete passage.",
+      "timing_check": "45 seconds is feasible for this short passage.",
+      "independent_response_or_check": "Read verbatim; pause at sentence boundaries and emphasize “four thirty,” “combined ticket,” and “no additional charge.” Check pronunciation of Rivermark, exhibition, purchased, receipt and information."
+    },
+    {
+      "slug": "qe-sw-001-s02",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Coherent office announcement; no missing context.",
+      "timing_check": "45 seconds is feasible at normal intelligible pace.",
+      "independent_response_or_check": "Read verbatim; group the clauses around the noon deadline and following morning. Check catalogue, facilities, directly, progress and storeroom."
+    },
+    {
+      "slug": "qe-sw-001-s03",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Description supports clear foreground action, observer, objects and background; actual image unverified.",
+      "timing_check": "30 seconds allows a concise 45–60-word description.",
+      "independent_response_or_check": "In a bicycle workshop, a mechanic wearing a navy apron is adjusting the rear wheel of a bicycle on a stand. A customer in a green jacket is watching and holding a helmet. Another bicycle is against the wall, and tools are neatly arranged near a well-lit workbench."
+    },
+    {
+      "slug": "qe-sw-001-s04",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Two distinguishable actions, clear spatial relations and objects; actual image unverified.",
+      "timing_check": "30 seconds allows the main details.",
+      "independent_response_or_check": "Two workers are standing at an outdoor collection counter beneath a striped awning. One is handing a paper parcel to a customer, while the other is checking a clipboard. There are three sealed boxes on a shelf behind them, and a delivery van is parked beside the building."
+    },
+    {
+      "slug": "qe-sw-001-s05",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Direct frequency question; a negative or hypothetical response is equally legitimate.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I usually visit a local market once a week, on Saturday morning. Occasionally, I go again during the week."
+    },
+    {
+      "slug": "qe-sw-001-s06",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear continuation of the market survey.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "I usually buy fresh vegetables, fruit and eggs there. I sometimes buy bread from a local stall as well."
+    },
+    {
+      "slug": "qe-sw-001-s07",
+      "level_estimate": "B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "One improvement plus reason; no external knowledge required.",
+      "timing_check": "30 seconds sufficient.",
+      "independent_response_or_check": "I would visit more often if the market stayed open later. I finish work in the afternoon, so I often miss the current opening hours. An evening market would let me shop on weekdays and avoid the crowded weekend stalls."
+    },
+    {
+      "slug": "qe-sw-001-s08",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Complete shared table; registration is distinct from the first session.",
+      "timing_check": "45-second shared preview and 15-second response are appropriate.",
+      "independent_response_or_check": "The first session, Welcome and orientation, begins at nine in the morning in the Oak room."
+    },
+    {
+      "slug": "qe-sw-001-s09",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Fee statement expressly covers all sessions; correction is unambiguous.",
+      "timing_check": "15 seconds sufficient.",
+      "independent_response_or_check": "No, that's not correct. The feedback clinic is included in the registration fee, so you do not need to pay extra."
+    },
+    {
+      "slug": "qe-sw-001-s10",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Two afternoon sessions with names, both time ranges and rooms; table consistent with S8/S9.",
+      "timing_check": "30 seconds sufficient; repeated question and 45-second shared preview specified.",
+      "independent_response_or_check": "After lunch, Meeting facilitation runs from twelve thirty to one twenty in the Pine room. The Feedback clinic follows from one thirty to two ten in the Oak room."
+    },
+    {
+      "slug": "qe-sw-001-s11",
+      "level_estimate": "B1–B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Balanced opinion topic; specific reasons and examples possible without specialist knowledge.",
+      "timing_check": "45-second planning and 60-second response allow about 100–125 words.",
+      "independent_response_or_check": "I agree that employers should provide regular learning time during the workday. First, employees can develop skills that make their everyday work more efficient. For example, a short spreadsheet course could help an administrative assistant prepare reports much faster. Second, offering training during working hours makes it accessible to staff who have family commitments in the evening. It also shows that the company values their development. Of course, managers need to schedule training so that customer service continues normally. A company could allow different teams to take one hour each week at different times. In my view, the long-term benefits of more capable and motivated employees justify the time invested."
+    },
+    {
+      "slug": "qe-sw-001-w01",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Both keywords directly supported by image description.",
+      "timing_check": "One minute reasonable practice allocation within shared eight minutes.",
+      "independent_response_or_check": "A florist is arranging yellow flowers in a glass vase."
+    },
+    {
+      "slug": "qe-sw-001-w02",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Position under clock supported; both keywords natural.",
+      "timing_check": "Two minutes reasonable within shared eight minutes.",
+      "independent_response_or_check": "Two passengers are standing under a large clock and looking at the departure board."
+    },
+    {
+      "slug": "qe-sw-001-w03",
+      "level_estimate": "A2–B1",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Parallel actions allow natural while-clause.",
+      "timing_check": "One minute feasible within shared allocation.",
+      "independent_response_or_check": "A baker places a tray of bread on a shelf while a coworker wipes the counter."
+    },
+    {
+      "slug": "qe-sw-001-w04",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Spatial phrase and inflected plural plant supported.",
+      "timing_check": "Two minutes feasible within shared allocation.",
+      "independent_response_or_check": "A metal watering can is next to a row of tomato plants."
+    },
+    {
+      "slug": "qe-sw-001-w05",
+      "level_estimate": "A2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear action and object relationship.",
+      "timing_check": "Two minutes feasible within shared allocation.",
+      "independent_response_or_check": "A woman is connecting a cable to a projector on the conference table."
+    },
+    {
+      "slug": "qe-sw-001-w06",
+      "level_estimate": "B1–B2",
+      "verdict": "revise_minor",
+      "prompt_and_stimulus": "Directions are clear, but no afternoon availability or accessibility detail is supplied. A fictional role-play assumption is necessary; explicitly allow reasonable invented details or provide those facts.",
+      "timing_check": "Ten minutes ample for a brief reply.",
+      "independent_response_or_check": "Dear Marta,\nThank you for letting us know. We can move your group of eight interns to 2 p.m. on Friday. The demonstration area has step-free access from the visitor entrance, so your colleague who uses a wheelchair will be able to join the tour. Please confirm whether 2 p.m. works for your group, and I will update the booking and send you a revised confirmation.\nBest regards,\nVisitor Services Coordinator"
+    },
+    {
+      "slug": "qe-sw-001-w07",
+      "level_estimate": "B1–B2",
+      "verdict": "pass_with_note",
+      "prompt_and_stimulus": "Three clear requirements. Replacement stock and shipping policy are unspecified; a conditional arrangement is preferable, and fictional details should be accepted.",
+      "timing_check": "Ten minutes appropriate.",
+      "independent_response_or_check": "Dear Denis,\nI'm sorry that two of the six lamps arrived with cracked shades. To help us arrange replacements for order EF-482, please send photographs of both damaged shades and a copy of the delivery receipt. We will check stock as soon as we receive these details. If replacement shades are available, we can arrange express dispatch and aim to have them delivered before Tuesday. I will confirm the delivery estimate before we ship them. If that timing is unavailable, we will contact you promptly to discuss another solution.\nKind regards,\nCustomer Support"
+    },
+    {
+      "slug": "qe-sw-001-w08",
+      "level_estimate": "B2",
+      "verdict": "pass",
+      "prompt_and_stimulus": "Clear two-sided essay question, accessible examples and nonabsolute 300-word guidance.",
+      "timing_check": "Thirty minutes appropriate for planning, writing and editing a 300-word essay.",
+      "independent_response_or_check": "I believe a flexible dress code is better for most workplaces because it allows employees to work comfortably while maintaining a professional appearance. Although formal clothing may be useful in some situations, a single strict rule is rarely appropriate for every employee or every task.\n\nFirst, flexible clothing can improve comfort and productivity. Employees often perform very different duties within the same organization. For example, a software developer who spends most of the day at a computer may work more comfortably in casual clothes than in a suit. A technician who visits a warehouse may need practical clothing and sturdy shoes. Giving both employees the freedom to choose suitable clothes allows them to concentrate on their responsibilities instead of worrying about an unnecessary clothing requirement.\n\nSecond, a flexible policy can reduce costs for employees. A formal wardrobe can be expensive, particularly for someone who has just started a new job. If employees can wear clean, appropriate clothing that they already own, they can spend their money on other needs. This can also make a company more attractive to applicants who appreciate a practical and inclusive working environment.\n\nNevertheless, businesses still need clear standards. For example, employees attending an important meeting with a client may be expected to dress more formally, and staff working around machinery must follow all safety requirements. A flexible dress code should therefore give employees guidance about professional appearance, customer expectations and safety. Managers should explain these expectations clearly so that everyone can make reasonable choices.\n\nIn conclusion, allowing employees to choose their clothing is generally a better approach than requiring formal dress every day. It supports comfort, reduces personal expenses and recognizes differences between jobs. Companies can preserve a professional image by setting sensible boundaries and requiring formal clothing when the situation demands it. Such a policy gives workers responsibility for their choices while ensuring that the needs of the business remain the priority.",
+      "response_word_count": 318
+    }
+  ]
+}

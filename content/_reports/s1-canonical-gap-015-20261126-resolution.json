@@ -1,0 +1,84 @@
+{
+  "batch": "s1-gap-015",
+  "date": "2026-11-26",
+  "status": "strict_local_dry_run_pass",
+  "counts": {
+    "added": 3,
+    "cefrj_exact_pos_level": 3,
+    "levels": {
+      "B1": 1,
+      "B2": 2
+    },
+    "bilingual_examples": 6,
+    "ipa_us": 3,
+    "ipa_uk": 3,
+    "human_reviewed": 0,
+    "expanded_words_after": 10685,
+    "expanded_lemmas_after": 10685
+  },
+  "entries": [
+    {
+      "lemma": "ness",
+      "pos": "n",
+      "cefr": "B1",
+      "usage": "Archaic coastal geography term; chiefly in place names"
+    },
+    {
+      "lemma": "habitant",
+      "pos": "n",
+      "cefr": "B2",
+      "usage": "Rare or archaic resident sense; distinct from historical French Canadian sense"
+    },
+    {
+      "lemma": "tropic",
+      "pos": "adj",
+      "cefr": "B2",
+      "usage": "Less common alternative to tropical; adjective confirmed by Collins for both dialects"
+    }
+  ],
+  "artifacts": {
+    "compiled": {
+      "path": "content/vocab/words/words-s1-gap-015.json",
+      "sha256": "c1e7c2a1ccd7e27cd668382b8d4c1746a702c1ea2b4fe63210c37284770baf7e"
+    },
+    "curated": {
+      "path": "scripts/vocab/curated/s1-gap-015.json",
+      "sha256": "2016517238f6a046bce32d6b9c85a3d0c45d2013d69ab86e810e4bfe4772a811"
+    },
+    "compiler": {
+      "path": "scripts/vocab/s1-gap-015-compile.py",
+      "sha256": "d38a0a38b01cf8e13dcb8f72094707edc0fc54ff79ea4f8dc35176a3778cb70f"
+    },
+    "evidence": {
+      "path": "scripts/vocab/s1-gap-015-evidence.json",
+      "sha256": "761a607c07c100fc008d8282443faaee807ed4136e9307439d43181fce5e7383"
+    },
+    "dry_run": {
+      "path": "content/_reports/seed-2026-11-26T07-06-27.163Z-15312.json",
+      "sha256": "747bc5af45826bed2d87d4cc285cb61fdb0c94be0ed7c4313e19a66e0dca7bc9"
+    }
+  },
+  "qa": {
+    "compiler_check": "PASS byte-for-byte",
+    "strict_full_vocab": "PASS: 80 files, 10685 words/lemmas, 0 errors, 1 db_skipped warning",
+    "strict_dry_run": "PASS: 3/3, zero missing IPA or sources, 1 db_skipped warning",
+    "pipeline_tests": "15/15",
+    "validator_tests": "25/25",
+    "examples": "6 unique original English examples, zero exact matches in other expanded shards",
+    "disjointness": "Normalized absence against legacy, expanded shards including Gap014, and cached DB headword snapshot. No live checks.",
+    "database_writes": 0
+  },
+  "limitations": [
+    "CEFR-J attests headword/POS/level, not individual sense. These rare words should retain usage cautions; no claim of independent sense-level CEFR.",
+    "Audio absent for all 3 words, both dialects. Human review pending.",
+    "Against the prior reported canonical compiled deficit baseline of 357 (A2 59, B1 97, B2 201), these additions contribute B1 +1 and B2 +2; a full fresh allocation audit and live readback have not been performed.",
+    "Remaining A1/A2 candidates include inflections and variants; unresolved B1/B2 include POS mismatches or missing exact dialect IPA. Oxford glocal direct retrieval and Cambridge habitant definition direct retrieval returned HTTP 403; Collins habitant was opened successfully. No unsupported pronunciations or levels assigned."
+  ],
+  "remaining": {
+    "A1": "is was are has were had did am does doing having pm o'clock tee-shirt",
+    "A2": "been done",
+    "B1": "hearted eco furthest aborigine first-floor",
+    "B2": "ow nano repaint anticancer referent recommendable glocal prehuman wornout unusualness antipollution cyberaddict cyberpet cyberschool netsurfer well-organized",
+    "notes": "See Gap014 remaining-candidates report for screening; exact new source evidence admitted only for ness, habitant, tropic."
+  }
+}

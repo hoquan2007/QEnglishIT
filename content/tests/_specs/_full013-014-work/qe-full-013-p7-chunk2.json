@@ -1,0 +1,176 @@
+[
+  {
+    "en": "CHAT — Monday\n9:12 Tessa: The presentation slides are ready. I’ve saved them in the shared folder.\n9:14 Omar: Thanks. The meeting room computer doesn’t have the font we used.\n9:15 Tessa: I can export a PDF version. Will that work?\n9:16 Omar: Yes. Please send it to me by noon, and I’ll test it on the projector before lunch.\n9:17 Tessa: I’ll do that now.",
+    "vi": "TIN NHẮN — Thứ Hai\n9:12 Tessa: Slide thuyết trình đã xong. Tôi đã lưu trong thư mục chung.\n9:14 Omar: Cảm ơn. Máy tính phòng họp không có phông chữ ta đã dùng.\n9:15 Tessa: Tôi có thể xuất bản PDF. Có được không?\n9:16 Omar: Được. Gửi tôi trước trưa nhé, tôi sẽ thử trên máy chiếu trước bữa trưa.\n9:17 Tessa: Tôi sẽ làm ngay.",
+    "items": [
+      {
+        "stem": [
+          "What problem has Omar identified?",
+          "Omar phát hiện vấn đề gì?"
+        ],
+        "opts": [
+          [
+            "A font is missing from a computer.",
+            "Máy tính thiếu phông chữ."
+          ],
+          [
+            "The slides have incorrect figures.",
+            "Slide có số liệu sai."
+          ],
+          [
+            "A projector is broken.",
+            "Máy chiếu bị hỏng."
+          ],
+          [
+            "A folder cannot be opened.",
+            "Không mở được thư mục."
+          ]
+        ],
+        "ex": "Omar nói máy phòng họp thiếu phông chữ.",
+        "tag": "detail",
+        "eng": "Omar says the meeting room computer lacks the font."
+      },
+      {
+        "stem": [
+          "What does Tessa offer to do?",
+          "Tessa đề nghị làm gì?"
+        ],
+        "opts": [
+          [
+            "Convert a file to another format",
+            "Chuyển tệp sang định dạng khác"
+          ],
+          [
+            "Install a projector",
+            "Lắp máy chiếu"
+          ],
+          [
+            "Rewrite the presentation",
+            "Viết lại bài thuyết trình"
+          ],
+          [
+            "Reserve a meeting room",
+            "Đặt phòng họp"
+          ]
+        ],
+        "ex": "Cô đề xuất xuất bản PDF.",
+        "tag": "detail",
+        "eng": "She suggests exporting a PDF version."
+      },
+      {
+        "stem": [
+          "At 9:17, what does Tessa mean by “I’ll do that now”?",
+          "Lúc 9:17, Tessa có ý gì khi nói “Tôi sẽ làm ngay”?"
+        ],
+        "opts": [
+          [
+            "She will prepare and send the PDF.",
+            "Cô sẽ chuẩn bị và gửi PDF."
+          ],
+          [
+            "She will test the projector.",
+            "Cô sẽ thử máy chiếu."
+          ],
+          [
+            "She will contact the computer supplier.",
+            "Cô sẽ liên hệ nhà cung cấp máy tính."
+          ],
+          [
+            "She will attend the meeting immediately.",
+            "Cô sẽ dự họp ngay."
+          ]
+        ],
+        "ex": "That chỉ việc gửi Omar bản PDF anh yêu cầu.",
+        "tag": "inference",
+        "eng": "That refers to sending Omar the PDF he requested."
+      }
+    ]
+  },
+  {
+    "en": "ADVERT — Rookwood Tool Hire\nPlanning a weekend home improvement project? Rent our electric sanders and drills by the day or weekend. All rentals include a basic set of accessories and a short instruction leaflet. Customers must show photo identification when collecting equipment. Book a weekend rental by Thursday and collect it on Friday afternoon at no extra charge. Our team is happy to explain how to use unfamiliar tools.",
+    "vi": "QUẢNG CÁO — Rookwood Tool Hire\nĐang lên kế hoạch cải thiện nhà cuối tuần? Hãy thuê máy chà nhám và máy khoan điện theo ngày hoặc cuối tuần. Mọi gói thuê bao gồm một bộ phụ kiện cơ bản và tờ hướng dẫn ngắn. Khách phải xuất trình giấy tờ có ảnh khi nhận thiết bị. Đặt gói cuối tuần trước hoặc vào thứ Năm và nhận chiều thứ Sáu không mất phí thêm. Nhân viên sẵn lòng giải thích cách dùng dụng cụ chưa quen.",
+    "items": [
+      {
+        "stem": [
+          "What service is advertised?",
+          "Dịch vụ nào được quảng cáo?"
+        ],
+        "opts": [
+          [
+            "Equipment rental",
+            "Cho thuê thiết bị"
+          ],
+          [
+            "Furniture restoration",
+            "Phục hồi đồ nội thất"
+          ],
+          [
+            "Home cleaning",
+            "Dọn nhà"
+          ],
+          [
+            "Delivery of building supplies",
+            "Giao vật liệu xây dựng"
+          ]
+        ],
+        "ex": "Công ty cho thuê dụng cụ điện.",
+        "tag": "purpose",
+        "eng": "The company hires out electric tools."
+      },
+      {
+        "stem": [
+          "What must customers present when collecting equipment?",
+          "Khách phải xuất trình gì khi nhận thiết bị?"
+        ],
+        "opts": [
+          [
+            "Identification with a photograph",
+            "Giấy tờ có ảnh"
+          ],
+          [
+            "A completed instruction leaflet",
+            "Tờ hướng dẫn đã điền"
+          ],
+          [
+            "A receipt from a hardware store",
+            "Biên lai cửa hàng kim khí"
+          ],
+          [
+            "A list of accessories",
+            "Danh sách phụ kiện"
+          ]
+        ],
+        "ex": "Giấy tờ có ảnh là bắt buộc khi nhận.",
+        "tag": "detail",
+        "eng": "Photo identification is required at collection."
+      },
+      {
+        "stem": [
+          "What benefit is available to customers who book by Thursday?",
+          "Khách đặt trước hoặc vào thứ Năm có lợi ích gì?"
+        ],
+        "opts": [
+          [
+            "They can collect tools early without paying more.",
+            "Có thể nhận dụng cụ sớm mà không trả thêm."
+          ],
+          [
+            "They receive a free electric drill.",
+            "Được nhận máy khoan điện miễn phí."
+          ],
+          [
+            "They can keep tools for a full week.",
+            "Có thể giữ dụng cụ cả tuần."
+          ],
+          [
+            "They receive a free home inspection.",
+            "Được kiểm tra nhà miễn phí."
+          ]
+        ],
+        "ex": "Khách thuê cuối tuần được nhận chiều thứ Sáu miễn phí thêm.",
+        "tag": "detail",
+        "eng": "Weekend renters can collect on Friday afternoon at no extra charge."
+      }
+    ]
+  }
+]

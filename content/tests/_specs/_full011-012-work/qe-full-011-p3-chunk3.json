@@ -1,0 +1,174 @@
+[
+  {
+    "en": "M: My briefcase is forty centimetres wide. I need a locker until eight tonight.\nW: Here is the locker chart. E3 has a broken latch and is unavailable.\nM: I will take the suitable one. Where do I pay?\nW: At the information desk.",
+    "vi": "M: Cặp tôi rộng 40 cm. Tôi cần tủ tới tám giờ tối.\nW: Đây là bảng tủ. E3 hỏng chốt, không dùng được.\nM: Tôi lấy tủ phù hợp. Trả tiền ở đâu?\nW: Tại quầy thông tin.",
+    "items": [
+      {
+        "stem": [
+          "What does the man want to store?",
+          "Anh muốn gửi gì?"
+        ],
+        "opts": [
+          [
+            "A briefcase",
+            "Chiếc cặp"
+          ],
+          [
+            "A helmet",
+            "Mũ bảo hiểm"
+          ],
+          [
+            "A tripod",
+            "Chân máy"
+          ],
+          [
+            "A musical instrument",
+            "Nhạc cụ"
+          ]
+        ],
+        "ex": "Anh cần tủ cho cặp.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Look at the graphic. Which locker should he select?",
+          "Xem bảng. Anh nên chọn tủ nào?"
+        ],
+        "opts": [
+          [
+            "E4",
+            "E4"
+          ],
+          [
+            "E2",
+            "E2"
+          ],
+          [
+            "E3",
+            "E3"
+          ],
+          [
+            "W1",
+            "W1"
+          ]
+        ],
+        "ex": "E4 đủ rộng và mở đến 21:00; E2 hẹp, E3 hỏng, W1 đóng sớm.",
+        "tag": "graphic"
+      },
+      {
+        "stem": [
+          "Look at the graphic. What fee will he pay?",
+          "Xem bảng. Anh trả phí bao nhiêu?"
+        ],
+        "opts": [
+          [
+            "$6",
+            "6 đô"
+          ],
+          [
+            "$4",
+            "4 đô"
+          ],
+          [
+            "$5",
+            "5 đô"
+          ],
+          [
+            "$8",
+            "8 đô"
+          ]
+        ],
+        "ex": "Phí E4 là 6 đô.",
+        "tag": "graphic"
+      }
+    ],
+    "graphic": [
+      "| Locker | Width | Accessible until | Fee |\n| --- | --- | --- | --- |\n| E2 | 35 cm | 21:00 | $4 |\n| E3 | 45 cm | 21:00 | $5 |\n| E4 | 45 cm | 21:00 | $6 |\n| W1 | 60 cm | 18:00 | $8 |",
+      "| Tủ | Rộng | Mở đến | Phí |\n| --- | --- | --- | --- |\n| E2 | 35 cm | 21:00 | $4 |\n| E3 | 45 cm | 21:00 | $5 |\n| E4 | 45 cm | 21:00 | $6 |\n| W1 | 60 cm | 18:00 | $8 |"
+    ]
+  },
+  {
+    "en": "W: The craft fair organiser wants samples of our cups by Friday.\nM: The glazing kiln is booked until Wednesday.\nW: Borrow the teaching room kiln on Monday. It holds six cups.\nM: That is plenty. We need four samples.",
+    "vi": "W: Ban tổ chức hội chợ muốn mẫu cốc trước thứ Sáu.\nM: Lò nung men kín lịch tới thứ Tư.\nW: Mượn lò phòng học thứ Hai đi. Nó chứa sáu cốc.\nM: Đủ rồi. Ta cần bốn mẫu.",
+    "items": [
+      {
+        "stem": [
+          "What are the speakers preparing?",
+          "Họ chuẩn bị gì?"
+        ],
+        "opts": [
+          [
+            "Samples for a fair",
+            "Mẫu cho hội chợ"
+          ],
+          [
+            "Materials for a class",
+            "Vật liệu cho lớp"
+          ],
+          [
+            "A kiln repair",
+            "Sửa lò"
+          ],
+          [
+            "A shop opening",
+            "Khai trương cửa hàng"
+          ]
+        ],
+        "ex": "Hội chợ yêu cầu mẫu cốc.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "What is the man concerned about?",
+          "Anh lo điều gì?"
+        ],
+        "opts": [
+          [
+            "Equipment availability",
+            "Thiết bị có sẵn hay không"
+          ],
+          [
+            "Glaze quality",
+            "Chất lượng men"
+          ],
+          [
+            "Sample cost",
+            "Giá mẫu"
+          ],
+          [
+            "Fair location",
+            "Địa điểm hội chợ"
+          ]
+        ],
+        "ex": "Lò nung kín lịch.",
+        "tag": "detail"
+      },
+      {
+        "stem": [
+          "Why is the smaller kiln suitable?",
+          "Vì sao lò nhỏ phù hợp?"
+        ],
+        "opts": [
+          [
+            "It holds all the required samples.",
+            "Nó chứa đủ mẫu."
+          ],
+          [
+            "It uses less power.",
+            "Nó dùng ít điện."
+          ],
+          [
+            "It creates a special finish.",
+            "Nó tạo lớp phủ đặc biệt."
+          ],
+          [
+            "It can be transported to the fair.",
+            "Nó chuyển được tới hội chợ."
+          ]
+        ],
+        "ex": "Chứa sáu cốc trong khi cần bốn.",
+        "tag": "inference"
+      }
+    ]
+  }
+]

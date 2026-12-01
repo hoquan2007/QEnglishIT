@@ -1,0 +1,73 @@
+{
+  "batch": "s1-gap-014",
+  "date": "2026-11-26",
+  "status": "strict_local_dry_run_pass",
+  "scope": "Confirmed subset; remaining A1–B2 candidates tracked separately",
+  "counts": {
+    "added": 6,
+    "unique_lemmas": 6,
+    "bilingual_examples": 12,
+    "ipa_us": 6,
+    "ipa_uk": 6,
+    "supplemental_octanove_c1_exact_pos": 6,
+    "cefrj_1_6_canonical_added": 0,
+    "rank_estimate_compiled": 6,
+    "human_reviewed": 0,
+    "expanded_total_after": 10682
+  },
+  "lemmas": [
+    "explanatory",
+    "speculative",
+    "substantially",
+    "dismal",
+    "sauna",
+    "renown"
+  ],
+  "artifacts": {
+    "compiled": {
+      "path": "content/vocab/words/words-s1-gap-014.json",
+      "sha256": "ab542e23e222c4d0dff5467300dc2bb0db8c1418532eb8cb4cc173f844df13ce"
+    },
+    "curated": {
+      "path": "scripts/vocab/curated/s1-gap-014.json",
+      "sha256": "6f135e9dd167fd0b317297ae16ef3ae2c10a870ed70859dd364777cd5e0f84b4"
+    },
+    "compiler": {
+      "path": "scripts/vocab/s1-gap-014-compile.py",
+      "sha256": "10081442c3159aacd8f74f286bb882888da8a1628da0a721c23977d8b27ef10d"
+    },
+    "evidence": {
+      "path": "scripts/vocab/s1-gap-014-evidence.json",
+      "sha256": "cdfaaf5c5ec7c3a97b0d2ca79d2f27b1ca2c49926a073cad68e3c05f71e61290"
+    },
+    "source": {
+      "path": "scripts/vocab/sources/s1-gap-014-octanove-c1c2-1.0.csv",
+      "bytes": 46462,
+      "rows": 2136,
+      "sha256": "18c33a407f2f89f7b8de9671c6d45fe3ea0bce45e7d2d7dcaab48d73e0f7b380",
+      "git_blob": "3a0505e98c9a6ef92be32466e43de4b7f14683d0",
+      "license": "CC BY-SA 4.0",
+      "url": "https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/octanove-vocabulary-profile-c1c2-1.0.csv"
+    },
+    "dry_run": {
+      "path": "content/_reports/seed-2026-11-26T07-00-41.807Z-24440.json",
+      "sha256": "b41265cf66742ad599f897974910aeecdbc81ef68efeb0689b17c458086242a3"
+    }
+  },
+  "qa": {
+    "compiler_check": "PASS byte-for-byte",
+    "strict_full_vocab": "PASS: 79 files, 10682 words and lemmas, 0 errors, 1 db_skipped warning",
+    "strict_dry_run": "PASS: 6 words, 0 errors, 1 db_skipped warning, 0 missing IPA, 0 fewer than two examples, 0 missing sources",
+    "pipeline_tests": "15/15 PASS",
+    "validator_tests": "25/25 PASS",
+    "disjointness": "Normalized comparison against existing legacy/expanded files and cached 2026-11-26 DB headword snapshot; current live DB not queried",
+    "database_writes": 0
+  },
+  "limitations": [
+    "C1 source is Octanove supplemental exact headword/POS evidence, not CEFR-J 1.6 or independent sense-level attestation. Compiled CEFR basis remains rank-estimate and no canonical A1–B2 deficit is claimed resolved.",
+    "IPA: 11 indexed Cambridge dialect observations and one existing checksum-verified manifest transcription (substantially US); no inferred dialect IPA. Human review pending for all six.",
+    "Audio missing for both dialects for all six. Live DB collision and media checks omitted by local-only instruction.",
+    "Compiler check uses the named cached DB snapshot; a subsequent snapshot that includes these newly seeded lemmas will require a separate pre-seed snapshot to repeat the absence check."
+  ],
+  "remaining_report": "content/_reports/s1-gap-014-remaining-candidates-20261126.json"
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "en": "M: Could you show me where the river cruise leaves from? I have a ticket for the eleven o’clock departure.\nW: Today the boat is using Pier 3 because the usual pier is being painted. Follow the path past the ticket office.\nM: Is there somewhere to buy coffee on the way?\nW: There’s a café beside Pier 3. Boarding starts at ten forty-five.",
+    "vi": "Nam: Cô chỉ tôi nơi tàu du ngoạn sông khởi hành được không? Tôi có vé chuyến mười một giờ.\nNữ: Hôm nay tàu dùng bến 3 vì bến thường đang được sơn. Đi theo đường qua phòng vé.\nNam: Trên đường có nơi mua cà phê không?\nNữ: Có quán cạnh bến 3. Lên tàu bắt đầu lúc mười giờ bốn mươi lăm.",
+    "items": [
+      {
+        "stem": [
+          "Why has the departure location changed?",
+          "Vì sao địa điểm khởi hành thay đổi?"
+        ],
+        "opts": [
+          [
+            "Painting work is underway.",
+            "Đang có công việc sơn."
+          ],
+          [
+            "The river level is too low.",
+            "Mực nước sông quá thấp."
+          ],
+          [
+            "The boat is larger than usual.",
+            "Tàu lớn hơn bình thường."
+          ],
+          [
+            "A ticket office is closed.",
+            "Phòng vé đóng cửa."
+          ]
+        ],
+        "ex": "Bến thường đang được sơn.",
+        "tag": "detail",
+        "eng": "The regular pier is being painted."
+      },
+      {
+        "stem": [
+          "Where can the man get a drink?",
+          "Người đàn ông có thể mua đồ uống ở đâu?"
+        ],
+        "opts": [
+          [
+            "Near Pier 3",
+            "Gần bến 3"
+          ],
+          [
+            "On the cruise boat",
+            "Trên tàu du ngoạn"
+          ],
+          [
+            "Inside the ticket office",
+            "Trong phòng vé"
+          ],
+          [
+            "At the usual departure pier",
+            "Tại bến khởi hành thường lệ"
+          ]
+        ],
+        "ex": "Quán cà phê nằm cạnh bến 3.",
+        "tag": "detail",
+        "eng": "A café is beside Pier 3."
+      },
+      {
+        "stem": [
+          "How long before departure does boarding begin?",
+          "Việc lên tàu bắt đầu trước giờ khởi hành bao lâu?"
+        ],
+        "opts": [
+          [
+            "Fifteen minutes",
+            "Mười lăm phút"
+          ],
+          [
+            "Ten minutes",
+            "Mười phút"
+          ],
+          [
+            "Thirty minutes",
+            "Ba mươi phút"
+          ],
+          [
+            "Forty-five minutes",
+            "Bốn mươi lăm phút"
+          ]
+        ],
+        "ex": "Lên tàu 10:45 trước 11:00 mười lăm phút.",
+        "tag": "inference",
+        "eng": "Boarding at 10:45 is fifteen minutes before 11:00."
+      }
+    ]
+  },
+  {
+    "en": "W: I’m calling about the house on Fell Street. Is the owner accepting offers yet?\nM: Yes, the viewing yesterday attracted several buyers. The owner wants all offers in writing by Friday evening.\nW: I need to talk to my bank first. Would you email me the property details?\nM: Of course. I’ll include the recent inspection report too.",
+    "vi": "Nữ: Tôi gọi về căn nhà phố Fell. Chủ nhà đã nhận đề nghị mua chưa?\nNam: Rồi, buổi xem hôm qua thu hút vài người mua. Chủ nhà muốn mọi đề nghị bằng văn bản trước tối thứ Sáu.\nNữ: Tôi cần nói với ngân hàng trước. Anh gửi email chi tiết nhà được không?\nNam: Được. Tôi sẽ gửi kèm báo cáo kiểm tra gần đây.",
+    "items": [
+      {
+        "stem": [
+          "What is the woman considering?",
+          "Người phụ nữ đang cân nhắc gì?"
+        ],
+        "opts": [
+          [
+            "Purchasing a house",
+            "Mua nhà"
+          ],
+          [
+            "Opening a bank branch",
+            "Mở chi nhánh ngân hàng"
+          ],
+          [
+            "Renting an inspection tool",
+            "Thuê dụng cụ kiểm tra"
+          ],
+          [
+            "Selling office furniture",
+            "Bán nội thất văn phòng"
+          ]
+        ],
+        "ex": "Cô hỏi về việc đưa đề nghị mua nhà.",
+        "tag": "inference",
+        "eng": "She asks about making an offer for a house."
+      },
+      {
+        "stem": [
+          "What requirement does the man mention?",
+          "Người đàn ông nêu yêu cầu nào?"
+        ],
+        "opts": [
+          [
+            "Offers must be submitted in writing.",
+            "Đề nghị phải nộp bằng văn bản."
+          ],
+          [
+            "Buyers must attend another viewing.",
+            "Người mua phải dự buổi xem khác."
+          ],
+          [
+            "Payment is due on Friday.",
+            "Phải thanh toán thứ Sáu."
+          ],
+          [
+            "A bank letter must be attached.",
+            "Phải đính kèm thư ngân hàng."
+          ]
+        ],
+        "ex": "Chủ nhà yêu cầu đề nghị bằng văn bản trước tối thứ Sáu.",
+        "tag": "detail",
+        "eng": "The owner requests written offers by Friday evening."
+      },
+      {
+        "stem": [
+          "What will the man send in addition to the property details?",
+          "Người đàn ông sẽ gửi thêm gì ngoài chi tiết nhà?"
+        ],
+        "opts": [
+          [
+            "An inspection report",
+            "Báo cáo kiểm tra"
+          ],
+          [
+            "A purchase agreement",
+            "Hợp đồng mua"
+          ],
+          [
+            "A bank application",
+            "Đơn ngân hàng"
+          ],
+          [
+            "An invitation to a viewing",
+            "Lời mời xem nhà"
+          ]
+        ],
+        "ex": "Anh đề nghị gửi kèm báo cáo kiểm tra gần đây.",
+        "tag": "detail",
+        "eng": "He offers to include the recent inspection report."
+      }
+    ]
+  }
+]

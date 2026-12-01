@@ -1,0 +1,140 @@
+{
+  "slug": "qe-ielts-ar-014",
+  "revision": "8f2204fc2cd8fedb4b0185c3f22e382f131d693ce38d1b6eaa7a6f3b3710ebb9",
+  "blind_sha256": "d338ad8cf0d62218e3d9f3573bb4160a2f8e9901ab739383a39739f778c894e1",
+  "answers": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "T",
+    "5": "F",
+    "6": "NG",
+    "7": "F",
+    "8": "donation form",
+    "9": "temperature",
+    "10": "photographs",
+    "11": "cleaning cloth",
+    "12": "inspection interval",
+    "13": "future acquisitions",
+    "14": "G",
+    "15": "C",
+    "16": "F",
+    "17": "D",
+    "18": "A",
+    "19": "small holder",
+    "20": "calibrated pipette",
+    "21": "side camera",
+    "22": "airflow sensor",
+    "23": "B",
+    "24": "D",
+    "25": "A",
+    "26": "C",
+    "27": "B",
+    "28": "F",
+    "29": "D",
+    "30": "C",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "N",
+    "35": "Y",
+    "36": "NG",
+    "37": "D",
+    "38": "A",
+    "39": "C",
+    "40": "B"
+  },
+  "evidence": {
+    "1": "1A: any resident with a library card",
+    "2": "1B: nearly new guitar could need expensive work",
+    "3": "1B: former employer unspecified",
+    "4": "1D: appointments even for existing players",
+    "5": "1E: extension only if nobody else had reserved it",
+    "6": "1E: calendar supplier unspecified",
+    "7": "1G: all three outcomes valuable",
+    "8": "1B: owners describe known problems on form",
+    "9": "1C: temperature changed as doors opened",
+    "10": "1C: displayed beside lending desk",
+    "11": "1D: provided to suit surface",
+    "12": "1F: allowed between loans",
+    "13": "1G: unmet requests guide acquisitions",
+    "14": "2B: uniform sheets with different patterns",
+    "15": "2C: pipette equalises initial volume",
+    "16": "2D: side camera complements overhead view",
+    "17": "2E: measured air speed and alternated positions",
+    "18": "2F: collect runoff separately from evaporation",
+    "19": "2B: holder with adjustable inclination",
+    "20": "2C: equal droplet volume",
+    "21": "2D: second viewing direction",
+    "22": "2E: measured differences across chamber",
+    "23": "2B: larger ridges improve visibility",
+    "24": "2C: omitted impact of falling raindrops",
+    "25": "2F: separate runoff from evaporation",
+    "26": "2G: models identify field questions",
+    "27": "3B: glass cracked when fitted into machine",
+    "28": "3F: classification by mechanism",
+    "29": "3D: earlier delivery avoids complaint and investigation",
+    "30": "3C: archive includes rejected explanations",
+    "31": "3A: sequence prevents an unrecognised danger",
+    "32": "3C: retention does not establish reliability",
+    "33": "3D-E: no pay policy stated",
+    "34": "3E: one success does not establish universal success",
+    "35": "3G: concise instructions linked to history",
+    "36": "3F-G: no software preference",
+    "37": "3B: latent damage mechanism explains inspection",
+    "38": "3E: descriptions reveal comparable conditions",
+    "39": "3F: technical knowledge needed for classification",
+    "40": "3G: routine instructions connected to exceptions"
+  },
+  "proposed_variants": {
+    "8": [
+      "form"
+    ],
+    "11": [
+      "cloth"
+    ],
+    "12": [
+      "interval"
+    ],
+    "13": [
+      "acquisitions"
+    ],
+    "19": [
+      "holder"
+    ],
+    "20": [
+      "pipette"
+    ],
+    "21": [
+      "camera"
+    ],
+    "22": [
+      "sensor"
+    ]
+  },
+  "notes": [],
+  "resolved_findings": [
+    {
+      "questions": [
+        5
+      ],
+      "finding": "The revised only if condition directly contradicts the statement; F is uniquely supported."
+    },
+    {
+      "questions": [
+        8,
+        11,
+        12,
+        13,
+        19,
+        20,
+        21,
+        22
+      ],
+      "finding": "All eight shorter variants remain supported by the current passage and prompts; prior rubric acceptance was confirmed by the user."
+    }
+  ],
+  "verdict": "PASS",
+  "reviewer": "Independent blind reviewer",
+  "limitations": "Current blind passages and prompts only; author key and accepted-answer rubric were not accessed."
+}

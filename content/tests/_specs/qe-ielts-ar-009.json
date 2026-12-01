@@ -1,0 +1,223 @@
+{
+  "slug": "qe-ielts-ar-009",
+  "exam_type": "ielts_academic_reading",
+  "duration_minutes": 60,
+  "total_questions": 40,
+  "difficulty": 4,
+  "source": "original",
+  "publication": "draft",
+  "provenance": {
+    "authorship": "Original AI-assisted educational writing for QEnglishIT; no external passages, questions, translations or keys used.",
+    "scenario_status": "Passages 1 and 2 describe fictional projects. Passage 3 is an original argument illustrated by a hypothetical design team.",
+    "source_key": "original",
+    "source_registry": "content/sources/sources.json#original"
+  },
+  "word_count": {
+    "method": "English body words; excluding headings and paragraph labels",
+    "per_passage": [
+      776,
+      835,
+      879
+    ],
+    "total": 2490
+  },
+  "passages": [
+    {
+      "part": 1,
+      "title": "A market that cools itself",
+      "blocks": [
+        {
+          "type": "tfng",
+          "first": 1,
+          "last": 7
+        },
+        {
+          "type": "gap_fill",
+          "first": 8,
+          "last": 13,
+          "max_words": 2
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "title": "Measuring light along a walking route",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 14,
+          "last": 18
+        },
+        {
+          "type": "short_answer",
+          "first": 19,
+          "last": 22,
+          "max_words": 2
+        },
+        {
+          "type": "mcq",
+          "first": 23,
+          "last": 26
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "title": "The case for an unfinished prototype",
+      "blocks": [
+        {
+          "type": "matching",
+          "first": 27,
+          "last": 30
+        },
+        {
+          "type": "ynng",
+          "first": 31,
+          "last": 36
+        },
+        {
+          "type": "mcq",
+          "first": 37,
+          "last": 40
+        }
+      ]
+    }
+  ],
+  "answer_bank": {
+    "1": "F",
+    "2": "T",
+    "3": "NG",
+    "4": "F",
+    "5": "T",
+    "6": "NG",
+    "7": "T",
+    "8": "vehicles",
+    "9": "canopy",
+    "10": "gutters",
+    "11": "delivery schedule",
+    "12": "perforated screens",
+    "13": "questionnaire",
+    "14": "C",
+    "15": "E",
+    "16": "A",
+    "17": "G",
+    "18": "D",
+    "19": "trolley",
+    "20": "measuring wheel",
+    "21": "reference lamp",
+    "22": "rain",
+    "23": "A",
+    "24": "C",
+    "25": "D",
+    "26": "B",
+    "27": "F",
+    "28": "E",
+    "29": "B",
+    "30": "G",
+    "31": "Y",
+    "32": "N",
+    "33": "NG",
+    "34": "N",
+    "35": "NG",
+    "36": "Y",
+    "37": "D",
+    "38": "B",
+    "39": "A",
+    "40": "C"
+  },
+  "answer_distribution": {
+    "tfng": {
+      "F": 2,
+      "T": 3,
+      "NG": 2
+    },
+    "gap_fill": {
+      "vehicles": 1,
+      "canopy": 1,
+      "gutters": 1,
+      "delivery schedule": 1,
+      "perforated screens": 1,
+      "questionnaire": 1
+    },
+    "matching": {
+      "C": 1,
+      "E": 2,
+      "A": 1,
+      "G": 2,
+      "D": 1,
+      "F": 1,
+      "B": 1
+    },
+    "short_answer": {
+      "trolley": 1,
+      "measuring wheel": 1,
+      "reference lamp": 1,
+      "rain": 1
+    },
+    "mcq": {
+      "A": 2,
+      "C": 2,
+      "D": 2,
+      "B": 2
+    },
+    "ynng": {
+      "Y": 2,
+      "N": 2,
+      "NG": 2
+    }
+  },
+  "local_uniqueness": {
+    "question_objects_scanned": 18895,
+    "passages_scanned": 1798,
+    "unique_fingerprints": 40,
+    "unique_normalized_prompts": 40,
+    "jaccard_5gram_threshold": 0.7,
+    "highest_similarity_by_passage": [
+      {
+        "part": 1,
+        "score": 0.002185792349726776,
+        "file": "content\\tests\\toeic_full\\qe-full-026-reading.json"
+      },
+      {
+        "part": 2,
+        "score": 0.001388888888888889,
+        "file": "content\\tests\\ielts\\qe-ielts-ar-007.json"
+      },
+      {
+        "part": 3,
+        "score": 0.0010427528675703858,
+        "file": "content\\tests\\toeic_full\\qe-full-017-reading.json"
+      }
+    ],
+    "collisions": []
+  },
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 1,
+      "tests": 1,
+      "questions": 40,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "revision": "2cfdce9443b0d743fb01e03e265f16fefb9d4004389d86c609846feec35cb670",
+  "hashes": {
+    "content_sha256": "c96a81e05f0b6b58de12b6082ed1115c9c8583fc4a30f8c2d788a6386de74b5e",
+    "blind_sha256": "9a681b47965731b12ebbf7fc4004c3dfe6daab7d17d585b333a6d9baa93a7880"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "database_seeded": false,
+  "published": false
+}

@@ -1,0 +1,66 @@
+{
+  "slug": "qe-listening-015",
+  "revision": "981e9237762a39b3b965c7fde0ad6233773843e4a24ee4d68d8ff24cf5228ac5",
+  "exam_type": "toeic_listening",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_listening015-p1-p2.txt",
+        "sha256": "a9b516363cf84d8b95d4a4dc827ff3b972117e61e14239f08cb27fbda0df74a4"
+      },
+      {
+        "path": "content/tests/_specs/_listening015-p3.txt",
+        "sha256": "fc3cab7d30b5a7decb441e43e249e905b64001bccf96dbe32f0c9d7ddb6d3dc1"
+      },
+      {
+        "path": "content/tests/_specs/_listening015-p4.txt",
+        "sha256": "cb95f56a7ef6eb9ce0ccc80c79e602a14e9db636919d40db5d4c3fe60d4a495c"
+      }
+    ]
+  },
+  "total_questions": 100,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30
+  },
+  "group_count": 54,
+  "photo_scenes": 6,
+  "graphic_groups": 4,
+  "planned_accents": {
+    "en-AU": 20,
+    "en-GB": 25,
+    "en-CA": 20,
+    "en-US": 35
+  },
+  "content_path": "content/tests/toeic_listening/qe-listening-015.json",
+  "spec": "content/tests/_specs/qe-listening-015.json",
+  "blind_pack": "content/_reviews/qe-listening-015.blind.json",
+  "hashes": {
+    "content_sha256": "83b88fd1e06e7d6172ff247388520c7bd6e905067fe281b656fbe3bf92563ad3",
+    "blind_sha256": "acd5f261db7fea5a7ea08cbdf20f2bb13cfa7acc6a50d35f86511ec6ae833639",
+    "spec_sha256": "1aa25d282cd96bb0512e4b0643badde63e6d46fd9971c3393f03e9b2e6b0b455"
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": "Text transcripts, photo prompts and graphic tables; rendered audio and photographs pending",
+  "published": false,
+  "database_seeded": false,
+  "validation": {
+    "strict": true,
+    "errors": 0,
+    "warnings": [
+      "db_skipped"
+    ]
+  },
+  "local_fingerprints": {
+    "unique_target_questions": 100,
+    "other_question_objects_scanned": 23455,
+    "other_transcripts_scanned": 4075,
+    "collisions": 0
+  }
+}

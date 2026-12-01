@@ -1,0 +1,350 @@
+{
+  "status": "remediated_with_residual_allocation_gaps",
+  "date": "2026-11-26",
+  "scope": "S1 local headword, CEFR/list allocation and pronunciation manifests; no database access or seed",
+  "headwords": 10567,
+  "unique_lemmas": 10567,
+  "pos_missing": 0,
+  "cefr_evidence": {
+    "cefrj": 6664,
+    "rank_estimated": 3895,
+    "unknown": [
+      "annualize",
+      "by-law",
+      "dissatisfy",
+      "e-book",
+      "housekeep",
+      "ma'am",
+      "repairperson",
+      "unauthorize"
+    ]
+  },
+  "actual_cefr": {
+    "A1": 1050,
+    "A2": 1239,
+    "B2": 2795,
+    "B1": 2202,
+    "C1": 3273,
+    "null": 8
+  },
+  "curriculum_allocation": {
+    "method": "Allocate 800 C1 headwords with NAWL/BSL membership, preferring dual membership, then descending frequency rank and lemma. Curriculum bucket only; membership does not establish C2 or specialist sense.",
+    "eligible_C1": 942,
+    "allocation": {
+      "A1": 1050,
+      "A2": 1239,
+      "B2": 2795,
+      "B1": 2202,
+      "C1": 2473,
+      "null": 8,
+      "specialty": 800
+    },
+    "target": {
+      "A1": 900,
+      "A2": 1300,
+      "B1": 2300,
+      "B2": 3000,
+      "C1": 2200,
+      "specialty": 800
+    },
+    "difference": {
+      "A1": 150,
+      "A2": -61,
+      "B1": -98,
+      "B2": -205,
+      "C1": 273,
+      "specialty": 0
+    }
+  },
+  "specialty_evidence": {
+    "selected": 800,
+    "cefrj": 0,
+    "rank_estimated": 800,
+    "dual_NAWL_BSL": 149,
+    "BSL_only": 454,
+    "NAWL_only": 197,
+    "limitation": "List membership is attested; specialist senses and C2 proficiency are not established."
+  },
+  "official_membership": {
+    "ngsl-1.2": {
+      "active": 2809,
+      "source_canonical": 2809,
+      "absent": []
+    },
+    "nawl-1.2": {
+      "active": 955,
+      "source_canonical": 958,
+      "absent": [
+        "multi",
+        "neo",
+        "non"
+      ]
+    },
+    "tsl-1.2": {
+      "active": 1245,
+      "source_canonical": 1245,
+      "absent": []
+    },
+    "bsl-1.20": {
+      "active": 1737,
+      "source_canonical": 1741,
+      "absent": [
+        "capita",
+        "multi",
+        "neo",
+        "non"
+      ]
+    }
+  },
+  "restored": [
+    {
+      "lemma": "black",
+      "pos_candidates": [
+        "adj",
+        "n",
+        "v"
+      ],
+      "rank": 330,
+      "cefr": "A1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "gay",
+      "pos_candidates": [
+        "adj"
+      ],
+      "rank": 1352,
+      "cefr": "B1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "piece",
+      "pos_candidates": [
+        "n",
+        "v"
+      ],
+      "rank": 986,
+      "cefr": "A1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "rail",
+      "pos_candidates": [
+        "n"
+      ],
+      "rank": 3597,
+      "cefr": "B1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "seed",
+      "pos_candidates": [
+        "n",
+        "v"
+      ],
+      "rank": 3864,
+      "cefr": "A2",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "slope",
+      "pos_candidates": [
+        "n",
+        "v"
+      ],
+      "rank": 8386,
+      "cefr": "B1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "trap",
+      "pos_candidates": [
+        "n",
+        "v"
+      ],
+      "rank": 4149,
+      "cefr": "A2",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "vegetable",
+      "pos_candidates": [
+        "n"
+      ],
+      "rank": 7902,
+      "cefr": "A1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "ngsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "bang",
+      "pos_candidates": [
+        "n",
+        "v"
+      ],
+      "rank": 4158,
+      "cefr": "B1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "semi",
+      "pos_candidates": [
+        "n"
+      ],
+      "rank": 2980,
+      "cefr": "B1",
+      "lists": [
+        "bsl-1.20",
+        "kaikki-simple",
+        "nawl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    },
+    {
+      "lemma": "trash",
+      "pos_candidates": [
+        "n",
+        "v"
+      ],
+      "rank": 3552,
+      "cefr": "B1",
+      "lists": [
+        "cefrj-1.6",
+        "kaikki-simple",
+        "tsl-1.2",
+        "wordfreq"
+      ],
+      "source": "wordfreq"
+    }
+  ],
+  "archived": [
+    {
+      "lemma": "non",
+      "future_form": "non-",
+      "reason": "Standalone teaching sense is unresolved; intended bound form or phrase cannot be represented faithfully in current headword/POS schema."
+    },
+    {
+      "lemma": "multi",
+      "future_form": "multi-",
+      "reason": "Standalone teaching sense is unresolved; intended bound form or phrase cannot be represented faithfully in current headword/POS schema."
+    },
+    {
+      "lemma": "neo",
+      "future_form": "neo-",
+      "reason": "Standalone teaching sense is unresolved; intended bound form or phrase cannot be represented faithfully in current headword/POS schema."
+    },
+    {
+      "lemma": "capita",
+      "future_form": "per capita",
+      "reason": "Standalone teaching sense is unresolved; intended bound form or phrase cannot be represented faithfully in current headword/POS schema."
+    }
+  ],
+  "dino": {
+    "us": "Wiktionary exact GA dinosaur clipping, pinned revision 94552966",
+    "uk": "Existing sense-scoped reviewed=false estimate retained; UK source has conflicting vowel, needs independent sense-specific evidence"
+  },
+  "ipa": {
+    "source_attested": {
+      "us": 10474,
+      "ipa-dict-us:us": 10437,
+      "kaikki-simple:us": 12,
+      "wiktionary-en:us": 25,
+      "uk": 10321,
+      "ipa-dict-uk:uk": 9963,
+      "kaikki-simple:uk": 233,
+      "wiktionary-en:uk": 125
+    },
+    "source_attested_both": 10271,
+    "estimated": {
+      "us": 93,
+      "uk": 246
+    },
+    "combined_both": 10567,
+    "remaining_combined": {
+      "us": [],
+      "uk": []
+    },
+    "source_attested_means": "Source record present, not human reviewed; UK ipa-dict includes automated eSpeak-derived records."
+  },
+  "decisions_and_limitations": [
+    "Retain exact source list membership for four archived forms without counting them as standalone lemmas. Future prefix/phrase curriculum required.",
+    "Restore ordinary non-offensive senses of 11 previously overfiltered terms; gay adjective scoped to neutral orientation and cheerful senses, black to color-related senses. Evidence is not yet a compiled learner entry.",
+    "All 800 specialty allocations are rank-estimated C1; no synthetic C2 labels. A2/B1/B2 deficits remain. Eight unranked, unattested CEFR values remain unknown.",
+    "Raw source batches and prior POS evidence preserved. Base build/enrich scripts do not automatically replay historical manual overlays; use compiler and tests to verify current revision."
+  ],
+  "verification": {
+    "pipeline": "14/14 PASS",
+    "default_compile_check": "PASS 39 entries",
+    "estimated_opt_in_compile_check": "PASS 39 entries",
+    "core055": "PASS 150 entries",
+    "core056": "PASS",
+    "core057": "PASS",
+    "strict_vocab": "0 errors, 1 db_skipped warning, 64 files, 10127 words/lemmas",
+    "db_writes": 0
+  },
+  "sha256": {
+    "content/vocab/headwords.json": "92158941176c7e07947c3ec86f5bf73f305ae34d3448386bab3c201ef49b1963",
+    "scripts/vocab/coverage-wordlist.json": "3d38f3cc396486fa6109e4cb24656c1486d68201df00bf2d0ad8f9c002aab9ed",
+    "scripts/vocab/coverage-ipa.json": "7ad6400f04e3ba9086f288fb0cfa16a35841275fe7d8fee1d43faae6d10521e7",
+    "scripts/vocab/s1-allocation-evidence-20261126.json": "437f5954e9b7dd520933a0b0b3a64513329d7ba90f55e62fae13fdb1c11d7b3d",
+    "scripts/vocab/ipa/ipa-dict-us/s1-allocation-20261126-us.json": "3267556f8fcbf0f170ded8d4a9482b28b170176c52e3a804886a811451a1eb33",
+    "scripts/vocab/ipa/ipa-dict-uk/s1-allocation-20261126-uk.json": "fd1ec0529d8a9a90ac63392b1270f78cd86f1e52bfe34a37bb8b9e02aa486bd1",
+    "scripts/vocab/ipa/wiktionary-en/s1-allocation-20261126-us-dino.json": "c6db90d72e48a427bd7127865b69fcd88b00c58fc5781d8a3f274126397989ac",
+    "scripts/vocab/compile-curated.py": "807df49fed963c758e28af43b2b77931731a1ec11d21f8ba9300b88dd86dc3e9",
+    "scripts/vocab/test_pipeline.py": "f695e728de434e0c757c34945f05e4ae3fbc0adf10cd8fc97882b90ad4d07d9f"
+  }
+}
