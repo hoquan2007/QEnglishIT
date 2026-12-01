@@ -1,12 +1,14 @@
+import { cache } from "react";
 import { supabasePublic } from "./supabase/public";
 import { supabaseServer } from "./supabase/server";
 import type { Attempt, QuestionGroup, Test } from "./types";
 
-export async function getTests(): Promise<Test[]> {
+/** Memoized per request: the /de-thi layout and page both need the list. */
+export const getTests = cache(async (): Promise<Test[]> => {
   const sb = supabasePublic();
-  const { data } = await sb.from("tests").select("*").eq("is_published", true).order("collection", { ascending: false }).order("sort_order");
+  const { data } = await sb.from("tests").select("*").eq("is_published", true).order("collection", { ascending: false }).order("sort_order").order("slug");
   return (data ?? []) as Test[];
-}
+});
 
 export async function getTestBySlug(slug: string): Promise<Test | null> {
   const sb = supabasePublic();

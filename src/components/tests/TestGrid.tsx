@@ -107,9 +107,9 @@ export function TestGrid({ tests, fixedParts }: { tests: Test[]; fixedParts?: nu
               return (
                 <div key={t.id} className="reveal card lift p-4">
                   <div className="flex items-center gap-2">
-                    <span className="grid h-7 w-7 place-items-center rounded-full bg-ui-brand-fill text-xs font-bold text-white">{i + 1}</span>
-                    <h3 className="font-bold">{t.title}</h3>
-                    <span className="ml-auto inline-flex items-center gap-1 rounded-full bg-ui-orange-tint px-2 py-0.5 text-[11px] font-semibold text-ui-orange-text">
+                    <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full bg-ui-brand-fill text-xs font-bold text-white">{i + 1}</span>
+                    <h3 className="min-w-0 font-bold">{t.title}</h3>
+                    <span className="ml-auto inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-full bg-ui-orange-tint px-2 py-0.5 text-[11px] font-semibold text-ui-orange-text">
                       <Flame className="h-3 w-3" />{formatNumber(t.attempts_count)} lượt làm
                     </span>
                   </div>
