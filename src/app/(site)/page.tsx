@@ -24,11 +24,23 @@ const STEPS = [
   { n: "03", title: "Theo dõi tiến độ mỗi ngày", desc: "Hệ thống ghi nhận streak, XP và chỉ ra điểm mạnh/yếu để bạn tập trung đúng chỗ." },
 ];
 
-export default async function HomePage() {
+/**
+ * The stats RPC can hit the anon statement timeout while Vercel builds many pages at once.
+ * Retry, and if it still fails return null so the counters are hidden instead of cached as "0+".
+ */
+async function loadSiteStats(): Promise<Record<string, number> | null> {
   const supabase = supabasePublic();
-  const { data } = await supabase.rpc("get_site_stats");
-  const s = (data ?? {}) as Record<string, number>;
-  const stats = [
+  for (let attempt = 0; attempt < 3; attempt++) {
+    const { data, error } = await supabase.rpc("get_site_stats");
+    if (!error && data && typeof data === "object") return data as Record<string, number>;
+    await new Promise((r) => setTimeout(r, 500 * (attempt + 1)));
+  }
+  return null;
+}
+
+export default async function HomePage() {
+  const s = await loadSiteStats();
+  const stats = !s ? [] : [
     { v: s.learners ?? 0, label: "Học viên đang học" },
     { v: s.listening_questions ?? 0, label: "Câu luyện nghe" },
     { v: s.grammar_questions ?? 0, label: "Câu hỏi ngữ pháp" },
@@ -37,7 +49,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <section className="hero-bg">
+      <section className="hero-bg overflow-x-clip">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 py-16 md:py-24 lg:grid-cols-[1.1fr_1fr]">
           <div>
             <span className="enter chip !border-ui-brand-line !bg-ui-brand-tint !text-ui-brand-strong">
@@ -63,14 +75,14 @@ export default async function HomePage() {
           </div>
           <HeroVisual />
         </div>
-        <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 pb-16 md:grid-cols-4">
+        {stats.length > 0 && <div className="mx-auto grid max-w-7xl grid-cols-2 gap-4 px-4 pb-16 md:grid-cols-4">
           {stats.map((st, i) => (
             <div key={st.label} style={{ "--d": i + 3 } as React.CSSProperties} className="enter card lift p-5 text-center">
               <div className="text-3xl font-extrabold text-ui-brand-text"><CountUp to={st.v} suffix="+" /></div>
               <div className="mt-1 text-sm text-ui-muted">{st.label}</div>
             </div>
           ))}
-        </div>
+        </div>}
       </section>
 
       <section className="mx-auto max-w-7xl px-4 py-20">

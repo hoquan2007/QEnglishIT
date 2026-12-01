@@ -8,7 +8,7 @@ export const EXAM_LABELS: Record<ExamType, string> = {
   grammar_test: "Kiểm tra ngữ pháp", vocab_test: "Kiểm tra từ vựng",
 };
 
-export const EXAM_LINKS = ["thpt", "vstep", "ielts_academic_reading", "ielts_listening", "cefr_placement"] as const;
+export const EXAM_LINKS = ["toeic_sw", "thpt", "vstep", "ielts_academic_reading", "ielts_listening", "cefr_placement", "grammar_test", "vocab_test"] as const;
 
 export function examType(test: Pick<Test, "exam_type">): ExamType {
   return test.exam_type ?? "toeic_full";

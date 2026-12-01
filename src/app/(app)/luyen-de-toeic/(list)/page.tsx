@@ -18,7 +18,7 @@ export default async function Page() {
         title={<>Luyện đề TOEIC <span className="text-ui-brand-bright">miễn phí</span></>}
         desc={`${tests.length} đề luyện tập với hai chế độ Thi thử và Luyện tập. Xem đáp án và giải thích chi tiết từng câu.`}
       />
-      <ExamNavigation />
+      <ExamNavigation tests={tests} />
       <TestGrid tests={tests} />
     </>
   );
