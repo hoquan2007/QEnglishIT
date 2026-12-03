@@ -1,6 +1,22 @@
 # Tiến độ clone — QEnglishIT
 
-Cập nhật: 03/12/2026 (soạn xong Full053–062, TOEIC Full đạt 62/62)
+Cập nhật: 03/12/2026 (seed nháp Full053–062 lên production; TOEIC Full 62/62 trên DB)
+
+## Seed nháp Full053–062 lên production, ngày 03/12/2026
+
+PR #5 đã merge vào `main` (dc296e2) và Vercel deploy production thành công. `/luyen-de-toeic` và `/de-thi/toeic_full` hoạt động, console không có lỗi.
+
+Quy trình seed:
+- Chạy dry-run strict từng đề, 0 lỗi.
+- Chạy `npm run seed -- tests --only qe-full-NNN --strict` cho 053…062.
+- Integrity cho 0 fingerprint trùng.
+
+Kết quả kiểm tra trên Supabase:
+- Cả 10 đề đều có `is_published=false` và 200 câu mỗi đề; level và difficulty khớp spec.
+- `toeic_full` có **62 đề**, trong đó 2 đề đã xuất bản. Toàn DB có 371 đề và 28.205 câu.
+- `sync-reviews --only qe-full-053…062` ghi 10 review độc lập, đều pass 200/200. `content_qa` 20/20, phần lấy mẫu admin vẫn pending.
+
+Việc còn lại trước khi xuất bản: audio, ảnh Part 1, admin duyệt mẫu và bật `is_published`.
 
 ## Soạn Full053–062, ngày 03/12/2026 (nháp cục bộ, chưa seed)
 
