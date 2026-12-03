@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-059",
+  "exam_type": "toeic_full",
+  "level": "800",
+  "difficulty": 4,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full059-p12.txt",
+        "sha256": "f153c157d26a7302e6e577b4d9dc738cdbf7980f84384f6eae59410a0c111194"
+      },
+      {
+        "path": "content/tests/_specs/_full059-p3.txt",
+        "sha256": "219013f9484a23cb264f6d8e73116da2d85406d1784172f8dc72edc951a8890b"
+      },
+      {
+        "path": "content/tests/_specs/_full059-p4.txt",
+        "sha256": "9750906d888216ed2bc42bdcc38a37ee515d4b21676bd6662ced5b8b22bcf44d"
+      },
+      {
+        "path": "content/tests/_specs/_full059-p5.txt",
+        "sha256": "f8b0badd55cf7ebf5f7037dda0dc70a1a7b236b4a73984f9fea884ac3d9cb318"
+      },
+      {
+        "path": "content/tests/_specs/_full059-p6.txt",
+        "sha256": "c2f9df7caa37bc2484192c01428b1cf7211e9fc50ceeae502fbfcfaf68d45779"
+      },
+      {
+        "path": "content/tests/_specs/_full059-p7a.txt",
+        "sha256": "bd1760cc4a6bf763a88c8f16e9c29638a194a48ed41309dc49d7eaa3ff60c5ec"
+      },
+      {
+        "path": "content/tests/_specs/_full059-p7b.txt",
+        "sha256": "79b5a50c3e42b4f1301254f708d24256a464a8d207fca9875fd15d9ba308bff0"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.825,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "baggage tug apron",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "container gantry crane",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "door fitting line",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "cockpit checklist",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "tram stop shelter",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "tyre fitting bay",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "hangar pallet unloading",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "flight roster approval",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "cargo vessel tide",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "line stoppage hinges",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "engine parts courier",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "electric van registration",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "ferry or sleeper train",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "customs original invoice",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "return leg fuel",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "freight train yard",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "airport driver booking",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "Rotterdam carrier quote",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "briefing room projector",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "brake sensor track test",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "annual aircraft inspection",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "night dispatch cover",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "container underpass height",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "boarding pass reprint",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "cargo seal inspection",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "hybrid engine benefit",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "axle shipment mode",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "car carrier arrival",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "stadium truck reroute",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "tracking number delay",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "vehicle order quarter",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "tyre sensor recall",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "cabin crew roster swap",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "container berth allocation",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "dealership fast chargers",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "runway resurfacing noise",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "paint shop robotics",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "bonded warehouse pallet",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "simulator training slots",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "gearbox supplier shortlist",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "ferry hull survey scheduling",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "cabin seat fabric samples",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "hybrid wagon test drive",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "cruise terminal coach parking",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "ferry berth change",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "hangar tool audit",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "electric van charging depot",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "hatchback brake light recall",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "tanker berthing briefing",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "cabin crew uniform fitting",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "axle supply voicemail",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "tram depot open day",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "lithium battery air cargo",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "driving simulator session",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "memo about aircraft de-icing",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "notice about a delayed cargo vessel",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "notice to assembly plant contractors",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "press release about a flight academy",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "wharf operator licensing notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "hangar tour email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "tanker berth chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "brake pad recall article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "container terminal job advertisement",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "van lease summary",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "marine paint order email",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "customs broker letter",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "airline schedule change notice",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "assembly plant retooling feature",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "ocean freight rates and booking enquiry",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "turboprop inspection intervals and planning email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "certified car advertisement and trade-in exchange",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "delayed baggage policy and claim exchange",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "gearbox casing shortage and production decision",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    38,
+    56,
+    77,
+    86
+  ],
+  "photo_scenes": [
+    "A ground crew member is driving a small tractor that pulls a line of baggage carts across an airport apron. A parked aircraft with its cargo door open stands in the background.",
+    "A gantry crane is lowering a shipping container onto a tall stack at a port. Rows of brightly colored containers stretch toward the water.",
+    "Two workers stand on either side of a car body on an assembly line and fit a door to its frame. Other partly built cars wait further down the line.",
+    "A pilot seated in a cockpit is reading from a checklist while reaching for a switch on the overhead panel. A runway is visible through the windshield.",
+    "Several commuters wait beneath a glass shelter at a tram stop while a tram approaches along the tracks. One man is checking a timetable on the shelter wall.",
+    "A technician is tightening the nuts on a wheel while the vehicle is raised on a lift in a service bay. A rack of spare tires stands against the back wall."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-059-listening.json",
+      "sha256": "b765706f435c6f3a2196cab84ecbc931b881c35743b014d98ec2e7dcf21ef001"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-059-reading.json",
+      "sha256": "af419a262a7bdefd19289bcc20506907c85dfa76c7113e3397c643e99b7c0404"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-059.blind.json",
+  "blind_pack_sha256": "f887981416373a850153176861e1075ab5f9c96efeda45c8ef545bc2da1a4a2f",
+  "revision": "30486e8c341067e78b95de2b16dca40fd4bd5a20734ba993f7e404e0ea613009",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 27205,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

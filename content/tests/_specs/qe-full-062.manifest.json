@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-062",
+  "exam_type": "toeic_full",
+  "level": "900",
+  "difficulty": 5,
+  "cefr": "C1",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full062-p12.txt",
+        "sha256": "a7977bdfaa937a98a0abdacf712c708cb209848512a927a95d46394d402bc25c"
+      },
+      {
+        "path": "content/tests/_specs/_full062-p3.txt",
+        "sha256": "9d7927bbe26963e7bc1c4fe6cb283942970911d8a6b1a4fb4eac9dcfd2678517"
+      },
+      {
+        "path": "content/tests/_specs/_full062-p4.txt",
+        "sha256": "7e41711db6aafe7d7077c5f8c8fd9119598f4c0d3a4688de340fbc9443a49f74"
+      },
+      {
+        "path": "content/tests/_specs/_full062-p5.txt",
+        "sha256": "45e7ab149bb49bcd8b6ad64247d7573086af54a3ad0503f227c729fd2bc36cae"
+      },
+      {
+        "path": "content/tests/_specs/_full062-p6.txt",
+        "sha256": "360f0d1e06803463257a51687c63efe0ce2adb94263e67913611b4f46f6f4086"
+      },
+      {
+        "path": "content/tests/_specs/_full062-p7a.txt",
+        "sha256": "ef2a1b91b81f8d3a0b88c8e82340a4197506a5331dc452c4ed10877c840a00f8"
+      },
+      {
+        "path": "content/tests/_specs/_full062-p7b.txt",
+        "sha256": "db0db4cdb0c6b36ddba6125b9ef7ea29e61ae31709272a68ee06e2665496b33d"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 4.66,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "server aisle cabling",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "solar array walkthrough",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "container terminal",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "badge entry",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "turbine blade inspection",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "signing table",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "retention schedule",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "due diligence",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "sustainability reporting",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "supplier disclosure",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "encryption keys",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "system migration",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "acquisition term sheet draft",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "consent banner",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "carbon disclosure",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "vendor audit",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "cookie policy",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "scope three",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "deal announcement",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "breach notification",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "investor scorecard",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "anonymized analytics",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "billing integration",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "impact assessment",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "supplier verification",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "deal confidentiality",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "agreement template",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "regulator guidance",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "report length",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "bid withdrawal",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "CRM replacement",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "ledger retirement",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "access request backlog",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "hosting vendor shortlist",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "change-of-control clauses",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "emissions baseline",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "export format lock-in",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "breach notification timing",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "assurance site selection",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "post-acquisition messaging",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "chatbot impact assessment",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "edge inference rollout",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "carbon claim wording",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "inherited customer records",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "consent banner split release",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "assurance on scope emissions",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "breach filing clocks",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "post-acquisition town hall",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "training-data clause clinic",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "order platform retirement",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "site emissions evidence call",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "first disclosure under the new standard",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "survey data exception request",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "navigation software takeover news",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "memo on revised processing addendum",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "article on double materiality",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "letter to shareholders on the Tessmer purchase",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "notice on the Ledger app privacy statement",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "retention schedule memo",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "freight sustainability statement delay",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "acquisition integration chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "cross-border transfer assessment news",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "platform consolidation letter",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "supplier emissions data notice",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "analytics consultancy takeover profile",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "consent platform advertisement",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "generative tool usage memo",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "climate disclosure management article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "acquisition integration notice and staff query",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "incident reporting guidance and security email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "emissions report extract and analyst exchange",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "platform vendor scoring memo and budget correction",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "governance forum program and ticket upgrade",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    38,
+    53,
+    77,
+    89
+  ],
+  "photo_scenes": [
+    "A technician kneels in a narrow server aisle, pushing a cable into a lower port on an open equipment rack. A laptop rests on a small cart beside him.",
+    "Two inspectors in hard hats walk between long rows of solar panels, and one of them is holding a tablet. The panels are tilted in the same direction.",
+    "Shipping containers of several colors are stacked in tiers beside a quay, and a gantry crane stands over them. No people are visible in the yard.",
+    "A woman holds an access card against a reader mounted beside a glass door. She is carrying a laptop bag over one shoulder.",
+    "A worker in a safety harness hangs from ropes beside a wind turbine blade, examining its surface. Below, the turbine tower rises from a grassy field.",
+    "Two executives sit at a long table and sign documents while several colleagues stand behind them. A pen and a stack of folders lie in the center of the table."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-062-listening.json",
+      "sha256": "c44384a17fd6b5eb1320f2b488da11be2201854348e9a1cd6ece41bc10ca9be3"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-062-reading.json",
+      "sha256": "43379f3bf33f4452d65a90cb3bc479dee32554df3afc48415efea5b54e827e2b"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-062.blind.json",
+  "blind_pack_sha256": "edddb1829c2872ec44697d7bab6ebb464bc3acf5591cfcd841e3b11903a38f84",
+  "revision": "a43bcecd95f2233be088ab669ce93835113542386b890dac3916e125b8a3bba7",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 27605,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

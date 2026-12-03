@@ -1,6 +1,45 @@
 # Tiến độ clone — QEnglishIT
 
-Cập nhật: 01/12/2026 (seed 10 bộ SW nháp lên production)
+Cập nhật: 03/12/2026 (soạn xong Full053–062, TOEIC Full đạt 62/62)
+
+## Soạn Full053–062, ngày 03/12/2026 (nháp cục bộ, chưa seed)
+
+Đợt này soạn **10 đề Full (2.000 câu)** và hoàn tất chỉ tiêu **TOEIC Full 62/62**, gồm 2 đề legacy. Phân bổ difficulty đạt đúng plan: mức 2 có 20/20, mức 3 có 25/25, mức 4–5 có 15/15.
+
+| Đề | Mục tiêu | Mean | Review mù |
+|---|---|---|---|
+| Full053 | 600 | 1,97 | 200/200 pass |
+| Full054 | 550 | 1,91 | 200/200 pass |
+| Full055 | 700 | 2,97 | 200/200 pass |
+| Full056 | 750 | 3,12 | 200/200 pass |
+| Full057 | 650 | 2,77 | 200/200 pass |
+| Full058 | 850 | 3,88 | 200/200 pass |
+| Full059 | 800 | 3,83 | 200/200 pass |
+| Full060 | 900 (C1) | 4,70 | vòng 1 lệch Q135, Q173; sửa rồi vòng 2 pass 200/200 |
+| Full061 | 850 | 3,91 | 200/200 pass |
+| Full062 | 900 (C1) | 4,66 | 200/200 pass |
+
+Mỗi đề do 4 agent Sonnet viết spec, build bằng `_full053…062-build.mjs`, validate strict 0 lỗi và không trùng fingerprint.
+
+Sự cố khi build:
+- Full053 thiếu 2 câu Part 2 nên đã bổ sung.
+- Full061 Q134 và Q138 trùng option set với Full048 và Reading015 nên đã đổi distractor.
+- Full062 có một lời giải P5 thiếu tiếng Việt nên đã bổ sung.
+
+Full060 Q135 có bản tiếng Việt lệch với bản tiếng Anh (nhóm vận hành so với ngân hàng). Đã viết lại để chỉ "which" đúng. Log ở `content/_reviews/_history/full060-round1-20261203/`.
+
+Câu nên để admin xem dù đã pass:
+- Full054: Q82, coupon có ngày hết hạn nhưng audio không nêu ngày hiện tại.
+- Full053: Q120.
+- Full059: Q119, logic "Although" hơi lạ.
+- Full060: Q169, tuyến báo cáo khi nêu tên cả CFO và chủ tịch ủy ban kiểm toán.
+- Full061: Q13, "The wall faces north".
+
+Hướng dẫn soạn đề bổ sung hai quy tắc:
+- Câu chèn phải neo được từ cả hai phía của vị trí nhãn.
+- Solver phải in chữ cái kèm nội dung đáp án để tránh ghi nhầm chữ cái.
+
+`content:test` 88/88, `content:validate` 0 lỗi. `sync-reviews --dry-run` cho **349 pass, 10 fail**; các đề fail đều đã có ghi chú trọng tài ở các mục bên dưới. Audio, ảnh Part 1, admin duyệt và seed vẫn pending.
 
 ## Seed 10 bộ TOEIC SW nháp lên production, ngày 01/12/2026
 
