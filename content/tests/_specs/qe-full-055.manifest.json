@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-055",
+  "exam_type": "toeic_full",
+  "level": "700",
+  "difficulty": 3,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full055-p12.txt",
+        "sha256": "39a7f6af88ea459a93db2903fadb38c79aaa35c4173862e321fec9d21768f786"
+      },
+      {
+        "path": "content/tests/_specs/_full055-p3.txt",
+        "sha256": "87d6398ba224f8897b87d22d38a10661e0c602b8b0a20b4bebfa5f4e6522e024"
+      },
+      {
+        "path": "content/tests/_specs/_full055-p4.txt",
+        "sha256": "b4365611ba64382f6f97747039cd6f7c478b06436ba68f1ea4252c96a4b57a36"
+      },
+      {
+        "path": "content/tests/_specs/_full055-p5.txt",
+        "sha256": "0cb7949fa1661523f7973e0bb418c5bad72d1928d5c26c7115bb9bf20b8638a5"
+      },
+      {
+        "path": "content/tests/_specs/_full055-p6.txt",
+        "sha256": "0a94bdf168cadb059ae707861765c2e2e5225a662618c89b064f6d9630c1262a"
+      },
+      {
+        "path": "content/tests/_specs/_full055-p7a.txt",
+        "sha256": "4f7b7add23d9b24c17fe49a931bdd0dc71ba988ffd0369e97026b98d49e4d818"
+      },
+      {
+        "path": "content/tests/_specs/_full055-p7b.txt",
+        "sha256": "f7a3f113627d1dcafbbffcf03036d85684e4021389c9f2c37d5d3d995956ad75"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 2.97,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "greenhouse seedlings",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "roadside produce stand",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "trail maintenance",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "canoe rental",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "vineyard harvest",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "picnic shelter",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "crate pickup",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "compost area",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "orchard season",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "trail closure",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "campground capacity",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "dairy tour",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "beekeeping",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "petting farm",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "pump fault",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "greenhouse design",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "boat hire",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "market payments",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "lake views",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "seedling schedule",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "organic certification",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "pavilion booking",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "produce delivery",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "herb garden",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "nature walk signs",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "cider tasting",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "bridge repair",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "grain prices",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "zip line",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "trail maps",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "jam labelling",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "oyster lease renewal",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "maple syrup production",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "strawberry picking weekend",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "wetland boardwalk repair",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "canoe rental for a group",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "shiitake spawn delivery",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "soil testing services",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "poultry feed delivery",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "zipline safety audit",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "trout hatchery oxygen alarm",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "bird-watching tour bookings",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "guided hiking permit",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "wheat moisture and drying",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "cider orchard tour",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "greenhouse humidity alert",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "campground loop reservation",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "dairy cooperative vote",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "trail closure for school groups",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "kayak rental briefing",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "soil testing service",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "beekeeping evening",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "packing house illness policy",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "river clean-up briefing",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "vegetable box delivery delay",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "notice about a car park closure",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "article about hedgerow planting",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "memo on adventure park winter hours",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "pick-your-own strawberry notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "river trip cancellation email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "cold truck delay chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "hill terrace revival article",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "forest canopy walkway article",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "watermill open day notice",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "lakeshore campground confirmation",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "bike park seasonal hiring advertisement",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "honey label change memo",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "cider orchard water reuse article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "farm park school visit packages and booking email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "creek restoration volunteer days and registration email",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "egg wholesale list and order emails",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "lakeside boat rental, wind advisory and group email",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "farm resilience fund guidelines and grant letters",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    44,
+    50,
+    77,
+    83
+  ],
+  "photo_scenes": [
+    "A worker wearing gloves is placing small plant pots onto a long table inside a greenhouse. Trays are lined up along both sides of the aisle.",
+    "Crates of tomatoes and squash are displayed on a wooden table beneath a canopy at a roadside stand. A handwritten price sign leans against one crate, and no customers are in sight.",
+    "A park ranger is kneeling beside a wooden signpost on a forest path and tightening a bolt with a wrench. A backpack rests on the ground behind her.",
+    "Several canoes are lined up upside down on a rack beside a lake. Paddles lean against a small rental hut whose shutter is closed.",
+    "Two workers are carrying full baskets of grapes between rows of vines. At the end of the row, a tractor with a trailer is parked.",
+    "A family is seated at a picnic table under an open-sided wooden shelter and is unpacking food from a cooler. A trash bin stands at the edge of the lawn nearby."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-055-listening.json",
+      "sha256": "46b27155e56627d1d205c3b61d19c49083c9b9c8fb334be6051f6d227d044a5e"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-055-reading.json",
+      "sha256": "ca3dc487449300cfc2d0ab779c38095d679cb5c15aceaaa6602db1a3d4d9493b"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-055.blind.json",
+  "blind_pack_sha256": "ce19947010414c61be8702f9690bfc0a17966ba49b096283a04512950303ab93",
+  "revision": "4d9d23e9c6d230c5070ae833c62c3841c0de475bed7c270a84aa1a8ae8c6bcab",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 26605,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

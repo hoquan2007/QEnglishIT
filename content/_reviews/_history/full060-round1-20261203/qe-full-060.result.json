@@ -1,0 +1,35 @@
+{
+  "slug": "qe-full-060",
+  "revision": "ef9762c0eb128a6c7672dc5f5e88c9edca7299de736738b15520ef7387f1a0d1",
+  "check_name": "independent_answer_review",
+  "status": "fail",
+  "total": 200,
+  "missing": [],
+  "disagreements": [
+    {
+      "number": 135,
+      "reviewer_answer": "B",
+      "author_answer": "D"
+    },
+    {
+      "number": 173,
+      "reviewer_answer": "D",
+      "author_answer": "B"
+    }
+  ],
+  "reviewer_notes": "169: report naming both CFO and Audit Chair - chair is conflicted so SID (C) chosen, but the CFO rule could make A defensible. 177: 1150/4=287.5, fractions not allotted -> 287.",
+  "admin_sample": [
+    12,
+    29,
+    57,
+    99,
+    107,
+    144,
+    146,
+    149,
+    175,
+    180
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

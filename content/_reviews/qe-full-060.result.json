@@ -1,0 +1,24 @@
+{
+  "slug": "qe-full-060",
+  "revision": "09606964f139ba42914560430709a8ebaab1c21ce88172ac6543a2fb26842444",
+  "check_name": "independent_answer_review",
+  "status": "pass",
+  "total": 200,
+  "missing": [],
+  "disagreements": [],
+  "reviewer_notes": "169: report names both the CFO (-> audit chair) and the audit chair (-> Senior Independent Director); chose C since the chair cannot receive a report about self, but A is arguable. 2: 'draped over chairs' vs 'hang from backs' - A is closest but loosely worded. 36: only LC-4417 satisfies amount tolerance, shipment date and expiry. 186: Transaction Value taken as 238 + net debt (35-13=22) = 260.",
+  "admin_sample": [
+    1,
+    19,
+    23,
+    52,
+    62,
+    84,
+    96,
+    121,
+    153,
+    169
+  ],
+  "admin_review": "pending",
+  "publication_ready": false
+}

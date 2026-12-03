@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-054",
+  "exam_type": "toeic_full",
+  "level": "550",
+  "difficulty": 2,
+  "cefr": "B1",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full054-p12.txt",
+        "sha256": "ed4943ef58096bf1599e30861786f0d21a46a9d4713b0e72a9f12adbe1e1422f"
+      },
+      {
+        "path": "content/tests/_specs/_full054-p3.txt",
+        "sha256": "0df073885fe39787934625e77f7cba79df74800a3c8a51845476d3e6621980ce"
+      },
+      {
+        "path": "content/tests/_specs/_full054-p4.txt",
+        "sha256": "64bc21c42bada4dbb96424f24698701dae6b36d9b61a835ccd3cc122d950cb8c"
+      },
+      {
+        "path": "content/tests/_specs/_full054-p5.txt",
+        "sha256": "92e3dce5b173e55be7e27ee6f14d00ef16ac5dc7c9608a080593b59035ed22e7"
+      },
+      {
+        "path": "content/tests/_specs/_full054-p6.txt",
+        "sha256": "4f82abb058dfe4bd83163fc0483c4ad13e8b9117ce5887761e5dae5138149e56"
+      },
+      {
+        "path": "content/tests/_specs/_full054-p7a.txt",
+        "sha256": "c96dfcd37a0d9fd727654d92f4dde38da0ab9f2a9dfeeaad19f4d382a0911cff"
+      },
+      {
+        "path": "content/tests/_specs/_full054-p7b.txt",
+        "sha256": "9ed2c875685094be5ae8d6ee43a51d72f94f9b0356d821bf63fb33db581af577"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 1.91,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "pastry counter",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "sidewalk cafe table",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "grocery checkout lane",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "flower stall",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "hall notice board",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "office copier",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "store carts",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "cafe hours",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "front desk duty",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "soup price",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "window seat offer",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "carrying boxes",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "bookstore closure",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "payment method",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "market bus",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "thursday lunch order",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "price tags",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "print request",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "clean-up start",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "cooking class numbers",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "sunday market",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "dessert suggestion",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "supply pickup",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "payment timing",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "jacket shop",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "late delivery",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "new manager",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "old Monday hours",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "grocery delivery",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "taking minutes",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "new menus",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "lemon cake pickup",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "bookshop gift card",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "market stall rental",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "jammed office printer",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "dinner booking change",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "garden clean-up day",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "office coffee machine",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "coffee stamp card",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "missing blue umbrella",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "office supply restock",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "street food festival delay",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "training day lunch",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "client room reservation",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "farmers market parking",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "cafe loyalty card",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "dinner booking message",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "home store coupons",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "office printer",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "bakery pickup",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "community center greeting",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "neighbourhood fair buses",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "grill menu change",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "online order delay",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "laundry room closure notice",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "cafe breakfast notice",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "letter about a jacket order",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "memo about room booking",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "market stall opening notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "bookshop gift card terms",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "cafe oat milk chat",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "riverside clean-up flyer",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "dumpling pickup confirmation",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "swimming pool timetable",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "printer toner email",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "garden sale coupon ad",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "visitor badge memo",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "food festival record crowd",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "hall rental rates and booking email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "lunch specials and customer review",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "kitchen sale ad, complaint and reply",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "meeting room booking and request",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "garden plot information and replies",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    38,
+    50,
+    80,
+    92
+  ],
+  "photo_scenes": [
+    "A server in a striped apron is placing pastries into a glass display case. A tray of bread rolls sits on the counter beside her.",
+    "Two people are sitting at a small round table outside a café. There is a cup in front of each of them, and an umbrella is open above the table.",
+    "A cashier is scanning a carton of eggs at a checkout counter. A shopper stands in front of her, placing bags into a shopping cart.",
+    "Buckets of flowers stand in a row on the sidewalk in front of a small stall. A vendor is wrapping a bouquet in paper.",
+    "A man is pinning a poster to a notice board in a community hall. Several folding chairs are stacked against the wall behind him.",
+    "A woman is placing a stack of papers into a copy machine in an office. A second stack of paper sits on a desk nearby."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-054-listening.json",
+      "sha256": "67060e39e39daf2cfc2c26b16be06f335123c62a8e41be23a4db9dc55c8ba538"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-054-reading.json",
+      "sha256": "2fda3a51af342bb8d6f0f91f5c005a50927a48b017803342ffc43af461eceafb"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-054.blind.json",
+  "blind_pack_sha256": "de9051aff11783329afa9b0fbbc1df56f99b04ec2515149e63b6bbfe9246b6e0",
+  "revision": "e6c0806ec2d0b18a0fbcb75e2bafb06ae24e8ce81a0f51f8d0197d5d89779162",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 26205,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}

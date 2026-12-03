@@ -1,0 +1,672 @@
+{
+  "slug": "qe-full-056",
+  "exam_type": "toeic_full",
+  "level": "750",
+  "difficulty": 3,
+  "cefr": "B2",
+  "source": "original",
+  "originality": {
+    "external_sources_used": false,
+    "source_registry": "content/sources/sources.json#original",
+    "authoring_inputs": [
+      {
+        "path": "content/tests/_specs/_full056-p12.txt",
+        "sha256": "30b98501c3855cad814e57ed665296f67842ef81f752078f018248eb375e646a"
+      },
+      {
+        "path": "content/tests/_specs/_full056-p3.txt",
+        "sha256": "0b13e8ac146b339b7605b8af1c9f1800d58798f5fa4f4f674d7d557b8da59a35"
+      },
+      {
+        "path": "content/tests/_specs/_full056-p4.txt",
+        "sha256": "d517a293d335d669ae1ea39ca19cd7fc2fc2d069ab8a10df73021bc86de2a120"
+      },
+      {
+        "path": "content/tests/_specs/_full056-p5.txt",
+        "sha256": "482973baab1ae66fc089fbd159751d64407f9c8d3ca83b383ba31e33afeb8cbe"
+      },
+      {
+        "path": "content/tests/_specs/_full056-p6.txt",
+        "sha256": "388b7ac95270b147ad01b0fb67aa9a62a7a34e93c10a4cfd2b23c07c3d179f74"
+      },
+      {
+        "path": "content/tests/_specs/_full056-p7a.txt",
+        "sha256": "9b3d187bd4c3dd291e63dfc46824fb7dff9f75174560d5e1e1209bbfb86d87e5"
+      },
+      {
+        "path": "content/tests/_specs/_full056-p7b.txt",
+        "sha256": "51b43a25785ff3097eb0b9e88302eeaa4c68e2f4ec7968fc34cb5298d7e254d6"
+      }
+    ]
+  },
+  "total_questions": 200,
+  "part_counts": {
+    "1": 6,
+    "2": 25,
+    "3": 39,
+    "4": 30,
+    "5": 30,
+    "6": 16,
+    "7": 54
+  },
+  "part_5_grammar": {
+    "word-form": 8,
+    "tense-verb": 5,
+    "preposition": 4,
+    "conjunction": 4,
+    "pronoun": 2,
+    "relative-clause": 2,
+    "vocabulary": 5
+  },
+  "answer_distribution": {
+    "listening": {
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 19
+    },
+    "reading": {
+      "A": 25,
+      "B": 25,
+      "C": 25,
+      "D": 25
+    },
+    "three_option": {
+      "A": 8,
+      "B": 8,
+      "C": 9
+    },
+    "four_option": {
+      "A": 44,
+      "B": 44,
+      "C": 43,
+      "D": 44
+    }
+  },
+  "maximum_answer_run": 3,
+  "difficulty_mean": 3.115,
+  "group_topics": [
+    {
+      "part": 1,
+      "topic": "panel interview room",
+      "first_question": 1
+    },
+    {
+      "part": 1,
+      "topic": "welcome lanyard handover",
+      "first_question": 2
+    },
+    {
+      "part": 1,
+      "topic": "seated workshop audience",
+      "first_question": 3
+    },
+    {
+      "part": 1,
+      "topic": "personnel drawer retrieval",
+      "first_question": 4
+    },
+    {
+      "part": 1,
+      "topic": "coffee counter pause",
+      "first_question": 5
+    },
+    {
+      "part": 1,
+      "topic": "fire extinguisher drill",
+      "first_question": 6
+    },
+    {
+      "part": 2,
+      "topic": "start date query",
+      "first_question": 7
+    },
+    {
+      "part": 2,
+      "topic": "exit interview owner",
+      "first_question": 8
+    },
+    {
+      "part": 2,
+      "topic": "job posting approval",
+      "first_question": 9
+    },
+    {
+      "part": 2,
+      "topic": "seminar rescheduling reason",
+      "first_question": 10
+    },
+    {
+      "part": 2,
+      "topic": "resume preview offer",
+      "first_question": 11
+    },
+    {
+      "part": 2,
+      "topic": "applicant count",
+      "first_question": 12
+    },
+    {
+      "part": 2,
+      "topic": "review deadline tag",
+      "first_question": 13
+    },
+    {
+      "part": 2,
+      "topic": "laptop pickup place",
+      "first_question": 14
+    },
+    {
+      "part": 2,
+      "topic": "trainer shortage concern",
+      "first_question": 15
+    },
+    {
+      "part": 2,
+      "topic": "committee replacement",
+      "first_question": 16
+    },
+    {
+      "part": 2,
+      "topic": "policy announcement channel",
+      "first_question": 17
+    },
+    {
+      "part": 2,
+      "topic": "onboarding end time",
+      "first_question": 18
+    },
+    {
+      "part": 2,
+      "topic": "training day off",
+      "first_question": 19
+    },
+    {
+      "part": 2,
+      "topic": "recruiter department",
+      "first_question": 20
+    },
+    {
+      "part": 2,
+      "topic": "pay cutoff dispute",
+      "first_question": 21
+    },
+    {
+      "part": 2,
+      "topic": "remote work proposal",
+      "first_question": 22
+    },
+    {
+      "part": 2,
+      "topic": "probation length",
+      "first_question": 23
+    },
+    {
+      "part": 2,
+      "topic": "handbook updater",
+      "first_question": 24
+    },
+    {
+      "part": 2,
+      "topic": "second interview availability",
+      "first_question": 25
+    },
+    {
+      "part": 2,
+      "topic": "vacation request process",
+      "first_question": 26
+    },
+    {
+      "part": 2,
+      "topic": "workshop attendance sheet",
+      "first_question": 27
+    },
+    {
+      "part": 2,
+      "topic": "sales refresher course",
+      "first_question": 28
+    },
+    {
+      "part": 2,
+      "topic": "evaluation form deadline",
+      "first_question": 29
+    },
+    {
+      "part": 2,
+      "topic": "cafeteria uniforms",
+      "first_question": 30
+    },
+    {
+      "part": 2,
+      "topic": "candidate meeting format",
+      "first_question": 31
+    },
+    {
+      "part": 3,
+      "topic": "graduate scheme shortlist",
+      "first_question": 32
+    },
+    {
+      "part": 3,
+      "topic": "relocation allowance",
+      "first_question": 35
+    },
+    {
+      "part": 3,
+      "topic": "assessment centre logistics",
+      "first_question": 38
+    },
+    {
+      "part": 3,
+      "topic": "flexible hours trial",
+      "first_question": 41
+    },
+    {
+      "part": 3,
+      "topic": "training room booking",
+      "first_question": 44
+    },
+    {
+      "part": 3,
+      "topic": "reference check delay",
+      "first_question": 47
+    },
+    {
+      "part": 3,
+      "topic": "parental leave handover",
+      "first_question": 50
+    },
+    {
+      "part": 3,
+      "topic": "induction session timetable",
+      "first_question": 53
+    },
+    {
+      "part": 3,
+      "topic": "appraisal reminders",
+      "first_question": 56
+    },
+    {
+      "part": 3,
+      "topic": "remote work eligibility",
+      "first_question": 59
+    },
+    {
+      "part": 3,
+      "topic": "exit interview scheduling",
+      "first_question": 62
+    },
+    {
+      "part": 3,
+      "topic": "mentoring scheme pairing",
+      "first_question": 65
+    },
+    {
+      "part": 3,
+      "topic": "agency timesheet mismatch",
+      "first_question": 68
+    },
+    {
+      "part": 4,
+      "topic": "relocation package briefing",
+      "first_question": 71
+    },
+    {
+      "part": 4,
+      "topic": "apprenticeship open evening",
+      "first_question": 74
+    },
+    {
+      "part": 4,
+      "topic": "exit survey findings",
+      "first_question": 77
+    },
+    {
+      "part": 4,
+      "topic": "temporary warehouse induction",
+      "first_question": 80
+    },
+    {
+      "part": 4,
+      "topic": "referral bonus announcement",
+      "first_question": 83
+    },
+    {
+      "part": 4,
+      "topic": "flexible hours trial",
+      "first_question": 86
+    },
+    {
+      "part": 4,
+      "topic": "careers fair booth briefing",
+      "first_question": 89
+    },
+    {
+      "part": 4,
+      "topic": "annual review message",
+      "first_question": 92
+    },
+    {
+      "part": 4,
+      "topic": "data privacy course",
+      "first_question": 95
+    },
+    {
+      "part": 4,
+      "topic": "interview panel briefing",
+      "first_question": 98
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 101
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 102
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 103
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 104
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 105
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 106
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 107
+    },
+    {
+      "part": 5,
+      "topic": "word forms",
+      "first_question": 108
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 109
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 110
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 111
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 112
+    },
+    {
+      "part": 5,
+      "topic": "verb forms",
+      "first_question": 113
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 114
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 115
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 116
+    },
+    {
+      "part": 5,
+      "topic": "prepositions",
+      "first_question": 117
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 118
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 119
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 120
+    },
+    {
+      "part": 5,
+      "topic": "linking words",
+      "first_question": 121
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 122
+    },
+    {
+      "part": 5,
+      "topic": "pronouns",
+      "first_question": 123
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 124
+    },
+    {
+      "part": 5,
+      "topic": "relative clauses",
+      "first_question": 125
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 126
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 127
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 128
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 129
+    },
+    {
+      "part": 5,
+      "topic": "word choice",
+      "first_question": 130
+    },
+    {
+      "part": 6,
+      "topic": "memo about probation reviews",
+      "first_question": 131
+    },
+    {
+      "part": 6,
+      "topic": "advertisement for a team leader",
+      "first_question": 135
+    },
+    {
+      "part": 6,
+      "topic": "email to new starters",
+      "first_question": 139
+    },
+    {
+      "part": 6,
+      "topic": "notice about tuition assistance",
+      "first_question": 143
+    },
+    {
+      "part": 7,
+      "topic": "deputy planner vacancy notice",
+      "first_question": 147
+    },
+    {
+      "part": 7,
+      "topic": "new hire first day email",
+      "first_question": 149
+    },
+    {
+      "part": 7,
+      "topic": "missed training makeup memo",
+      "first_question": 151
+    },
+    {
+      "part": 7,
+      "topic": "shortlist confirmation chat",
+      "first_question": 154
+    },
+    {
+      "part": 7,
+      "topic": "feedback workshop flyer",
+      "first_question": 157
+    },
+    {
+      "part": 7,
+      "topic": "reference request email",
+      "first_question": 160
+    },
+    {
+      "part": 7,
+      "topic": "hybrid working guidelines",
+      "first_question": 163
+    },
+    {
+      "part": 7,
+      "topic": "job offer letter",
+      "first_question": 166
+    },
+    {
+      "part": 7,
+      "topic": "tandem mentoring announcement",
+      "first_question": 169
+    },
+    {
+      "part": 7,
+      "topic": "salary history hiring article",
+      "first_question": 172
+    },
+    {
+      "part": 7,
+      "topic": "training specialist ad and applicant email",
+      "first_question": 176
+    },
+    {
+      "part": 7,
+      "topic": "learning allowance policy and approval request",
+      "first_question": 181
+    },
+    {
+      "part": 7,
+      "topic": "safety training week notice and team emails",
+      "first_question": 186
+    },
+    {
+      "part": 7,
+      "topic": "employee referral policy forms and reply",
+      "first_question": 191
+    },
+    {
+      "part": 7,
+      "topic": "staffing agency terms and bookkeeper search",
+      "first_question": 196
+    }
+  ],
+  "graphic_linked_groups": [
+    44,
+    53,
+    77,
+    86
+  ],
+  "photo_scenes": [
+    "Two people sit across a table in a small meeting room. One of them is reading a résumé while the other writes on a notepad. A pitcher of water and two glasses stand in the middle of the table.",
+    "A staff member behind a reception desk is handing a lanyard with an ID badge to a smiling new employee. A stack of folders sits on the edge of the desk.",
+    "Several employees are seated at long tables, watching an instructor demonstrate a diagram on a whiteboard. A binder lies open in front of each person.",
+    "A clerk stands at an open filing cabinet, pulling a folder from the second drawer. A computer monitor is switched on at a desk nearby.",
+    "Two coworkers stand at a counter in a break room. One is pouring coffee into a mug while the other holds a sandwich. A bulletin board is mounted on the wall behind them.",
+    "Workers in hard hats and reflective vests are gathered around an instructor who is holding up a fire extinguisher. A few of them are taking notes."
+  ],
+  "planned_accents": {
+    "us": 35,
+    "uk": 25,
+    "au": 20,
+    "ca": 20,
+    "status": "production target; unrecorded"
+  },
+  "shards": [
+    {
+      "path": "content/tests/toeic_full/qe-full-056-listening.json",
+      "sha256": "5ad10d8cd4b5d2edd78eba6b24cf9688ac2b6fd5f3b2140fca7965f4806d5478"
+    },
+    {
+      "path": "content/tests/toeic_full/qe-full-056-reading.json",
+      "sha256": "f6c1a1c4853ea57c75e52a48cfe66f63cdc86d374276844821afbe87055d2255"
+    }
+  ],
+  "blind_pack": "content/_reviews/qe-full-056.blind.json",
+  "blind_pack_sha256": "8fd595c699e7058eacce2bf8c8d9b4b5b0af015d8713ac535823cedf7dd65de6",
+  "revision": "41245799d7cb64bf47786ac206e24a534c4afeb5ee41110786f2dc097bdd8933",
+  "validation": {
+    "errors": [],
+    "warnings": [
+      {
+        "code": "db_skipped",
+        "file": "D:\\QEnglishIT\\content",
+        "path": "$",
+        "message": "Database duplicate checks not requested; only local duplicates checked"
+      }
+    ],
+    "counts": {
+      "files": 2,
+      "tests": 1,
+      "questions": 200,
+      "exercise_questions": 0,
+      "reading_questions": 0,
+      "words": 0,
+      "lemmas": 0
+    }
+  },
+  "local_fingerprints": {
+    "scanned": 26805,
+    "collisions": []
+  },
+  "independent_review": "pending",
+  "admin_sample_review": "pending",
+  "media": {
+    "audio": "pending",
+    "images": "pending",
+    "graphics": "text tables included"
+  },
+  "published": false,
+  "database_seeded": false
+}
