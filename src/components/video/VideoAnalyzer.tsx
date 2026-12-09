@@ -234,7 +234,7 @@ function ResultView({ r }: { r: Result }) {
               className="aspect-video w-full"
               src={
                 platform === "youtube"
-                  ? `https://www.youtube-nocookie.com/embed/${id}?enablejsapi=1&rel=0&cc_load_policy=1`
+                  ? `https://www.youtube-nocookie.com/embed/${id}?enablejsapi=1&rel=0&cc_load_policy=1&cc_lang_pref=en`
                   : `https://player.vimeo.com/video/${id}?api=1`
               }
               title={r.title ?? "Video"}
