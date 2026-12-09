@@ -11,6 +11,7 @@ const groups: ShellGroup[] = [
       { href: "/luyen-nghe-toeic/part-4", label: "Part 4: Độc thoại", icon: "Mic", color: "bg-ui-violet-soft text-ui-violet-text" },
       { href: "/luyen-nghe-song-ngu", label: "Nghe song ngữ Anh – Việt", icon: "Languages", color: "bg-ui-pink-soft text-ui-pink-text" },
       { href: "/luyen-nghe-tieng-anh", label: "Giáo trình nghe A2 → B2", icon: "GraduationCap", color: "bg-ui-amber-soft text-ui-amber-text" },
+      { href: "/hoc-qua-video", label: "Học qua video (AI)", icon: "Clapperboard", color: "bg-ui-teal-soft text-ui-teal-text" },
     ],
   },
 ];
