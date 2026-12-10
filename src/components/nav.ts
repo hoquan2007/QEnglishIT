@@ -11,6 +11,7 @@ export const NAV: NavItem[] = [
       { label: "Luyện nghe TOEIC", href: "/luyen-nghe-toeic", desc: "Part 1–4 & nghe chép chính tả" },
       { label: "Nghe song ngữ", href: "/luyen-nghe-song-ngu", desc: "Hội thoại Anh – Việt theo câu" },
       { label: "Luyện nghe tiếng Anh", href: "/luyen-nghe-tieng-anh", desc: "Giáo trình nghe A2 → B2" },
+      { label: "Video ngắn song ngữ", href: "/video-ngan", desc: "Lướt video kiểu TikTok, phụ đề Anh – Việt" },
       { label: "Học qua video (AI)", href: "/hoc-qua-video", desc: "Dán link video, AI chọn câu & cụm từ hay" },
     ],
   },

@@ -15,7 +15,8 @@
     "content:test": "node --test scripts/validate/*.test.mjs scripts/qa/*.test.mjs scripts/audio/*.test.mjs scripts/bank-tests.test.mjs",
     "vocab:build": "node scripts/vocab/build-wordlist.mjs",
     "vocab:ipa": "node scripts/vocab/enrich-ipa.mjs",
-    "media:sw": "node --env-file-if-exists=.env.local scripts/audio/upload-sw-media.mjs"
+    "media:sw": "node --env-file-if-exists=.env.local scripts/audio/upload-sw-media.mjs",
+    "shorts": "node --no-warnings --env-file-if-exists=.env.local scripts/shorts/build.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.18.0",
