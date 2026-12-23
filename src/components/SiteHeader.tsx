@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import {
-  BookOpen, GraduationCap, Headphones, FileText, PenLine, Flame, Library, Map, Info,
+  BookOpen, GraduationCap, Headphones, FileText, PenLine, Flame, Library, Map, Info, Gamepad2,
   ChevronDown, Mail, Menu, X, User, LogOut, BarChart3, Settings, Shield,
 } from "lucide-react";
 import { Logo } from "./Logo";
@@ -14,7 +14,7 @@ import { supabaseBrowser } from "@/lib/supabase/client";
 import { cn } from "@/lib/utils";
 import { useAuthUser } from "@/lib/useAuth";
 
-const ICONS = { BookOpen, GraduationCap, Headphones, FileText, PenLine, Flame, Library, Map, Info } as const;
+const ICONS = { BookOpen, GraduationCap, Headphones, FileText, PenLine, Flame, Library, Map, Info, Gamepad2 } as const;
 
 export function SiteHeader() {
   const pathname = usePathname();
@@ -62,7 +62,7 @@ export function SiteHeader() {
                 <Link
                   href={item.href}
                   className={cn(
-                    "flex items-center gap-1.5 whitespace-nowrap rounded-lg px-1.5 py-2 text-[13.5px] font-medium text-ui-secondary hover:bg-ui-brand-tint hover:text-ui-brand-strong 2xl:px-2.5",
+                    "flex items-center gap-1.5 whitespace-nowrap rounded-lg px-1 py-2 text-[13.5px] font-medium text-ui-secondary hover:bg-ui-brand-tint hover:text-ui-brand-strong 2xl:px-2.5",
                     isActive && "bg-ui-brand-tint text-ui-brand-strong",
                   )}
                 >

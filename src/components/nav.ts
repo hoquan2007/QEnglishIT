@@ -15,6 +15,15 @@ export const NAV: NavItem[] = [
       { label: "Học qua video (AI)", href: "/hoc-qua-video", desc: "Dán link video, AI chọn câu & cụm từ hay" },
     ],
   },
+  {
+    label: "Game",
+    href: "/thanh-pho-tieng-anh",
+    icon: "Gamepad2",
+    children: [
+      { label: "Thành phố 3D nhập vai", href: "/thanh-pho-tieng-anh", desc: "Mua cà phê, phỏng vấn, trò chuyện với NPC" },
+      { label: "Đời sống hằng ngày", href: "/doi-song-hang-ngay", desc: "Nghe nhân vật kể chuyện, nhập vai nói theo" },
+    ],
+  },
   { label: "Đọc", href: "/luyen-doc-toeic", icon: "FileText" },
   {
     label: "Nói - Viết",
