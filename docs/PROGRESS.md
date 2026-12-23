@@ -1,6 +1,14 @@
 # Tiến độ clone — QEnglishIT
 
-Cập nhật: 23/12/2026 (kiểm tra toàn bộ audio, English City, Đời sống hằng ngày)
+Cập nhật: 24/12/2026 (rà soát và viết mới bài học; kiểm tra toàn bộ audio, English City, Đời sống hằng ngày)
+
+## Rà soát và viết mới bài học, ngày 24/12/2026
+
+- Đọc lại toàn bộ ngữ pháp, khóa học, luyện âm, động từ bất quy tắc, tài liệu, blog, bài đọc và bài nghe; sửa câu có hai đáp án đúng, quy tắc sai, bản dịch sai và lời khuyên thi trái quy định của ETS.
+- Viết mới 273 bài đọc và 262 bài nghe từng được sinh từ khuôn mẫu; slug giữ nguyên, tiêu đề và nội dung mới. Mỗi gói bài được một lượt kiểm tra độc lập giải lại câu hỏi và soát bản dịch.
+- 262 bài nghe mới có audio Kokoro ở đường dẫn `listening/<slug>-r2.mp3`, đã cho Whisper nghe lại; 4 bài nghe khác sửa câu và thu lại ở `-v2`.
+- Ngữ pháp: 122 chủ điểm, web và repo khớp nhau (`content/grammar/batch-j.json` chứa hai chủ điểm trước đây chỉ có trên web).
+- Chưa rà kỹ: đề thi (mới kiểm tra tự động), từ vựng, cụm từ, bài mẫu nói và viết, video ngắn.
 
 ## Kiểm tra toàn bộ audio, ngày 23/12/2026
 
