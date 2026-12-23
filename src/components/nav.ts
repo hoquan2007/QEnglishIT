@@ -11,7 +11,17 @@ export const NAV: NavItem[] = [
       { label: "Luyện nghe TOEIC", href: "/luyen-nghe-toeic", desc: "Part 1–4 & nghe chép chính tả" },
       { label: "Nghe song ngữ", href: "/luyen-nghe-song-ngu", desc: "Hội thoại Anh – Việt theo câu" },
       { label: "Luyện nghe tiếng Anh", href: "/luyen-nghe-tieng-anh", desc: "Giáo trình nghe A2 → B2" },
+      { label: "Video ngắn song ngữ", href: "/video-ngan", desc: "Lướt video kiểu TikTok, phụ đề Anh – Việt" },
       { label: "Học qua video (AI)", href: "/hoc-qua-video", desc: "Dán link video, AI chọn câu & cụm từ hay" },
+    ],
+  },
+  {
+    label: "Game",
+    href: "/thanh-pho-tieng-anh",
+    icon: "Gamepad2",
+    children: [
+      { label: "Thành phố 3D nhập vai", href: "/thanh-pho-tieng-anh", desc: "Mua cà phê, phỏng vấn, trò chuyện với NPC" },
+      { label: "Đời sống hằng ngày", href: "/doi-song-hang-ngay", desc: "Nghe nhân vật kể chuyện, nhập vai nói theo" },
     ],
   },
   { label: "Đọc", href: "/luyen-doc-toeic", icon: "FileText" },

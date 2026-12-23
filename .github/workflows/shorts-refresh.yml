@@ -1,0 +1,79 @@
+# Weekly refresh of the "Video ngắn" feed: pulls the newest Shorts from the real
+# English-teaching creators in scripts/shorts/build.mts, adds bilingual subtitles with
+# Claude, and commits content/shorts/ to main (Vercel then redeploys).
+# Needs the repository secret ANTHROPIC_API_KEY.
+name: Refresh short videos
+
+on:
+  schedule:
+    - cron: "0 1 * * 1" # Mondays 01:00 UTC (08:00 Vietnam time)
+  workflow_dispatch:
+    inputs:
+      new_per_channel:
+        description: "New clips to add per creator"
+        default: "3"
+      max_total:
+        description: "Keep at most this many clips (oldest are dropped)"
+        default: "300"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Fetch new Shorts and build subtitles
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::error::Repository secret ANTHROPIC_API_KEY is not set."
+            exit 1
+          fi
+          npm run -s shorts -- discover \
+            --new-per-channel "${{ inputs.new_per_channel || '3' }}" \
+            --max-total "${{ inputs.max_total || '300' }}" | tee shorts.log
+
+      - name: Check the catalog
+        run: |
+          node -e '
+            const v = require("./content/shorts/videos.json");
+            if (!Array.isArray(v) || v.length < 20) throw new Error("catalog too small: " + v.length);
+            for (const x of v) if (!x.key || !x.videoId || !Array.isArray(x.cues) || !x.cues.length) throw new Error("bad entry " + x.key);
+            console.log("catalog ok:", v.length, "videos");
+          '
+          npx tsc --noEmit
+
+      - name: Commit and push
+        run: |
+          {
+            echo "### Short videos refresh"
+            grep -E "^(@|Added|Dropped|Catalog)" shorts.log || true
+          } >> "$GITHUB_STEP_SUMMARY"
+          if git diff --quiet -- content/shorts; then
+            echo "No new videos this week."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content/shorts
+          git commit -m "content: weekly short-video refresh ($(grep -oE 'Added [0-9]+' shorts.log | head -1))"
+          git pull --rebase origin main
+          git push origin HEAD:main

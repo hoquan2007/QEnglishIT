@@ -1,6 +1,59 @@
 # Tiến độ clone — QEnglishIT
 
-Cập nhật: 03/12/2026 (seed nháp Full053–062 lên production; TOEIC Full 62/62 trên DB)
+Cập nhật: 23/12/2026 (kiểm tra toàn bộ audio, English City, Đời sống hằng ngày)
+
+## Kiểm tra toàn bộ audio, ngày 23/12/2026
+
+Tải về 17.040 file đang chạy trên web và cho Whisper large-v3-turbo nghe lại từng file, so với chữ.
+
+| Nhóm | Số file | Kết quả |
+|---|---|---|
+| Phát âm từ vựng | 15.966 | 14.708 đọc đúng; 1.258 nghe không ra từ, chủ yếu do bị cắt âm đầu |
+| Nhóm nghe trong đề | 483 | đúng nội dung |
+| Bài nghe | 547 | đúng nội dung |
+| Luyện âm IPA | 44 | cả 44 file quá nhanh (khoảng 2 giây) và mất gần nửa số từ mẫu; bảng này chưa có trang nào dùng |
+
+Đã sửa và bổ sung bằng Kokoro-82M bản đầy đủ trên GPU, file nào cũng nghe kiểm trước khi tải lên:
+- Tạo lại các file từ vựng lỗi (và các file quá ngắn đáng ngờ) ở đường dẫn mới `-v2`; file cũ vẫn còn trong Storage.
+- Thêm audio cho 4.252 mục từ và cụm từ chưa có: **12.244/12.244 mục có đủ giọng Mỹ và Anh**.
+- Thêm audio cho 1.637 nhóm nghe: **1.841/1.841 nhóm nghe của đề đã xuất bản có audio thật** (17,6 giờ).
+- 115/115 bài luyện âm có audio mới, nghỉ giữa các từ.
+- 34 từ máy không phân biệt được, hầu hết là từ đồng âm (medal/metal, moor/more), được giữ theo bản nghe tốt nhất.
+- 27.228 URL đều mở được. Storage khoảng 690 MB (gói miễn phí 1 GB).
+
+Phần mã: `src/lib/tts.ts` chờ giọng đọc của trình duyệt nạp xong, ưu tiên giọng tự nhiên và đọc cả chữ A/B/C/D; `AudioBar` hiện tiến độ thật, đổi tốc độ không phát lại, file lỗi thì chuyển sang giọng trình duyệt.
+
+Công cụ: `scripts/audio/` gồm `export-inventory`, `download-live`, `asr-check.py`, `plan-missing`, `synth-gpu.py`, `verify-new.py`, `retry-words`, `upload-clips`. Còn 3.883 nhóm nghe của đề nháp chưa có audio.
+
+## English City và Đời sống hằng ngày
+
+Xem `docs/ENGLISH_CITY.md`. Đã chơi thử tự động đủ 13 nhiệm vụ hội thoại, lái xe, taxi, ngày/đêm, điện thoại cảm ứng. Chưa kiểm tra: trò chuyện tự do bằng AI (máy này chưa có `ANTHROPIC_API_KEY`) và micro thật.
+
+## Xuất bản 23 đề mới, ngày 04/12/2026
+
+Chủ dự án duyệt trong chat và chọn phạm vi **23 đề**: Full045–062 và Mini026–030. Đề xuất bản trước, audio thật bổ sung sau.
+
+Ghi nhận duyệt:
+- Trước khi ghi, đã đối chiếu revision trên DB với `content/_reviews/<slug>.result.json`; 23/23 khớp.
+- `content_qa.admin_sample_review` chuyển sang `pass`, detail ghi `approved`, `approved_by: project owner (chat approval)` và `publication_ready: true`.
+- `tests.is_published=true`: 23/23.
+
+Hai đề có `independent_answer_review=fail` từ lần review gần nhất của phiên khác. Trọng tài đã đọc lại và xác nhận đáp án đúng:
+- Full049 Q131: đáp án "precisely" bổ nghĩa cho "state"; solver chọn "precise". Câu này nên được admin cân nhắc viết lại cho rõ hơn.
+- Mini028 Q85: đáp án "must be verified" (bị động); solver chọn "verify".
+
+Kiểm tra production:
+- `/de-thi/toeic_full` hiện **20 đề đã xuất bản**: 18 đề mới cộng Test 01/02.
+- `/de-thi/toeic_mini` hiện 6 đề.
+- `/luyen-de-toeic/qe-full-053` mở được bài làm; Part 1 hiện mô tả ảnh, thanh audio dùng TTS trình duyệt khi chưa có `audio_url`. Console không có lỗi.
+
+Media: chưa có ảnh Part 1, vì trên máy không có công cụ tạo ảnh, nên giao diện dùng `image_description`.
+
+Audio Kokoro thật được tạo nền theo pipeline `scripts/audio` (precedent Full009/Mini023):
+- Driver `scripts/audio/.cache/audio-20261204-tools/run-all.sh` chạy lần lượt Mini026–030 rồi Full045–062. Mỗi đề đi qua: TTS, verify local, upload thử, preflight live, upload thật và đọc lại.
+- Đề nào xong thì có `audio-live-verified.json` trong `scripts/audio/.cache/<slug>-audio-20261204/`.
+- **Mini026 xong lúc 02:01**: 30/30 track, 6.057.126 byte, nội dung khớp DB. Production phát MP3 thật từ Storage (g1.mp3, 11,5 giây).
+- Tốc độ khoảng 75 giây mỗi track, nên các đề còn lại cần khoảng một ngày CPU. Nếu tiến trình dừng, chạy lại `run-all.sh` sẽ tiếp từ checkpoint.
 
 ## Seed nháp Full053–062 lên production, ngày 03/12/2026
 

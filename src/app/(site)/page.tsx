@@ -1,7 +1,7 @@
 import Link from "next/link";
 import {
   BookOpen, Headphones, Library, Flame, FileText, Map, CheckCircle2, Sparkles, TrendingUp,
-  MessageCircleQuestion, ArrowRight, Download, Smartphone,
+  MessageCircleQuestion, ArrowRight, Download, Gamepad2, Smartphone,
 } from "lucide-react";
 import { supabasePublic } from "@/lib/supabase/public";
 import { CountUp } from "@/components/motion/CountUp";
@@ -101,6 +101,21 @@ export default async function HomePage() {
               </span>
             </SpotlightCard>
           ))}
+        </div>
+      </section>
+
+      <section className="mx-auto max-w-7xl px-4 pb-20">
+        <div className="reveal card grid overflow-hidden lg:grid-cols-[1.35fr_1fr]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/game/cover.webp" alt="Nhân vật Linh đứng trên đường phố trong English City" width={1280} height={720} loading="lazy" className="h-full min-h-64 w-full object-cover" />
+          <div className="flex flex-col justify-center p-7 md:p-10">
+            <h2 className="text-3xl font-extrabold">Bước vào English City</h2>
+            <p className="mt-3 text-ui-secondary">Chọn một nhân vật và sống trong thành phố 3D nói tiếng Anh: gọi cà phê, đi chợ, phỏng vấn, lái xe, trò chuyện với cư dân bằng chính giọng của bạn.</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link href="/thanh-pho-tieng-anh" className="btn btn-primary !px-6 !py-3"><Gamepad2 className="h-4 w-4" />Chơi ngay</Link>
+              <Link href="/doi-song-hang-ngay" className="btn btn-outline !px-6 !py-3">Nghe chuyện đời thường</Link>
+            </div>
+          </div>
         </div>
       </section>
 

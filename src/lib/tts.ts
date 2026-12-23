@@ -20,41 +20,70 @@ export function parseTranscript(t: string | null | undefined): SpeakLine[] {
 
 let cachedVoices: SpeechSynthesisVoice[] = [];
 let wordAudio: HTMLAudioElement | undefined;
+const localeOf = (v: SpeechSynthesisVoice) => v.lang.replace("_", "-"); // Android reports en_US
+
 export function getVoices(): SpeechSynthesisVoice[] {
   if (typeof window === "undefined" || !window.speechSynthesis) return [];
   const v = window.speechSynthesis.getVoices();
-  if (v.length) cachedVoices = v.filter((x) => x.lang.startsWith("en"));
+  if (v.length) cachedVoices = v.filter((x) => /^en([-_]|$)/i.test(x.lang));
   return cachedVoices;
 }
 
-function pickVoice(speaker: string): SpeechSynthesisVoice | undefined {
-  const voices = getVoices();
-  if (!voices.length) return undefined;
-  const female = voices.filter((v) => /female|zira|samantha|aria|jenny|libby|sonia|susan|karen|moira|tessa|google us english/i.test(v.name));
-  const male = voices.filter((v) => /male|david|mark|guy|ryan|daniel|alex|fred|george|google uk english male/i.test(v.name) && !/female/i.test(v.name));
-  const s = speaker.toUpperCase();
-  if (s.startsWith("W")) return female[0] ?? voices[0];
-  if (s.startsWith("M")) return (s === "M2" ? male[1] : male[0]) ?? voices[1] ?? voices[0];
-  if (s === "Q") return male[0] ?? voices[0];
-  return voices.find((v) => /en-GB|en-AU/.test(v.lang)) ?? voices[0];
+/** Chrome loads voices asynchronously; the first call would otherwise use a random system voice. */
+function whenVoicesReady(run: () => void) {
+  const synth = window.speechSynthesis;
+  if (synth.getVoices().length) return run();
+  let ran = false;
+  const once = () => {
+    if (ran) return;
+    ran = true;
+    synth.removeEventListener?.("voiceschanged", once);
+    run();
+  };
+  synth.addEventListener?.("voiceschanged", once);
+  setTimeout(once, 600);
 }
 
+const FEMALE = /female|zira|samantha|aria|jenny|ava|emma|michelle|libby|sonia|susan|hazel|karen|moira|tessa|google us english/i;
+const MALE = /\bmale|david|mark|guy|ryan|andrew|brian|christopher|eric|roger|steffan|thomas|daniel|alex|fred|george/i;
+/** Neural voices first: they pronounce single words far better than the old system voices. */
+const quality = (v: SpeechSynthesisVoice) => (/natural|neural|premium|enhanced/i.test(v.name) ? 0 : /google|online/i.test(v.name) ? 1 : /compact|espeak|novelty/i.test(v.name) ? 3 : 2);
+
+function pickVoice(speaker: string, locale?: "en-US" | "en-GB"): SpeechSynthesisVoice | undefined {
+  const voices = [...getVoices()].sort((a, b) => quality(a) - quality(b));
+  if (locale) return voices.find((v) => localeOf(v) === locale) ?? voices[0];
+  if (!voices.length) return undefined;
+  const female = voices.filter((v) => FEMALE.test(v.name));
+  const male = voices.filter((v) => MALE.test(v.name) && !/female/i.test(v.name));
+  const s = speaker.toUpperCase();
+  if (s.startsWith("W")) return (s === "W2" ? female[1] : female[0]) ?? voices[0];
+  if (s.startsWith("M")) return (s === "M2" ? male[1] : male[0]) ?? voices[1] ?? voices[0];
+  if (s === "Q") return male[0] ?? voices[0];
+  return voices.find((v) => localeOf(v) === "en-US") ?? voices[0];
+}
+
+let turn = 0;
 export function speakLines(
   lines: SpeakLine[],
   opts: { rate?: number; locale?: "en-US" | "en-GB"; onLine?: (i: number) => void; onEnd?: () => void; startAt?: number } = {},
 ) {
   if (typeof window === "undefined" || !window.speechSynthesis) return;
   stopSpeaking();
-  const start = opts.startAt ?? 0;
-  lines.slice(start).forEach((line, idx) => {
-    const u = new SpeechSynthesisUtterance(line.text);
-    const v = opts.locale ? getVoices().find((voice) => voice.lang === opts.locale) : pickVoice(line.speaker);
-    if (v) u.voice = v;
-    u.lang = opts.locale ?? v?.lang ?? "en-US";
-    u.rate = opts.rate ?? 1;
-    u.onstart = () => opts.onLine?.(start + idx);
-    if (idx === lines.length - start - 1) u.onend = () => opts.onEnd?.();
-    window.speechSynthesis.speak(u);
+  const start = opts.startAt ?? 0, mine = turn;
+  whenVoicesReady(() => {
+    if (mine !== turn) return; // something else started or stopped meanwhile
+    lines.slice(start).forEach((line, idx) => {
+      // Listening options must be heard with their letter: "(B)" is spoken as "B."
+      const letter = line.speaker.match(/^\(([A-D])\)$/)?.[1];
+      const u = new SpeechSynthesisUtterance(letter ? `${letter}. ${line.text}` : line.text);
+      const v = pickVoice(line.speaker, opts.locale);
+      if (v) u.voice = v;
+      u.lang = v ? localeOf(v) : (opts.locale ?? "en-US");
+      u.rate = opts.rate ?? 1;
+      u.onstart = () => opts.onLine?.(start + idx);
+      if (idx === lines.length - start - 1) u.onend = () => opts.onEnd?.();
+      window.speechSynthesis.speak(u);
+    });
   });
 }
 
@@ -76,12 +105,14 @@ export function speakWord(word: VocabWord, accent?: "us" | "uk") {
   stopSpeaking();
   const audio = new Audio(url);
   wordAudio = audio;
-  audio.play().catch(() => {
-    if (wordAudio === audio) fallback();
+  audio.play().catch((e: unknown) => {
+    // Autoplay blocked: stay silent instead of reading the word with a second voice.
+    if (wordAudio === audio && !(e instanceof DOMException && e.name === "NotAllowedError")) fallback();
   });
 }
 
 export function stopSpeaking() {
+  turn++;
   wordAudio?.pause();
   wordAudio = undefined;
   if (typeof window !== "undefined") window.speechSynthesis?.cancel();

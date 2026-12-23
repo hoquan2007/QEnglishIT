@@ -9,7 +9,7 @@ const RATES = [0.75, 1, 1.25];
 // TTS-based audio player that reads the group transcript; uses audio_url when available.
 export function AudioBar({
   transcript,
-  audioUrl,
+  audioUrl: src,
   autoPlay,
   onKeyboard = true,
 }: {
@@ -23,18 +23,22 @@ export function AudioBar({
   const [line, setLine] = useState(-1);
   const [rate, setRate] = useState(1);
   const audioRef = useRef<HTMLAudioElement>(null);
+  const speed = useRef(1); // read inside play() so changing the speed does not restart the audio
+  const [broken, setBroken] = useState<string | null>(null);
+  const [at, setAt] = useState(0); // played share of the real recording
+  const audioUrl = src && src !== broken ? src : null; // fall back to the browser voice when a file fails
 
   const play = useCallback(
     (from = 0) => {
       if (audioUrl && audioRef.current) {
-        audioRef.current.playbackRate = rate;
-        audioRef.current.play();
-        setPlaying(true);
+        const audio = audioRef.current;
+        audio.playbackRate = speed.current;
+        audio.play().then(() => setPlaying(true), () => setPlaying(false)); // autoplay may be blocked
         return;
       }
       setPlaying(true);
       speakLines(lines, {
-        rate,
+        rate: speed.current,
         startAt: from,
         onLine: setLine,
         onEnd: () => {
@@ -44,7 +48,7 @@ export function AudioBar({
       });
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
-    [audioUrl, rate, transcript],
+    [audioUrl, transcript],
   );
 
   const pause = useCallback(() => {
@@ -75,6 +79,7 @@ export function AudioBar({
         else play(Math.max(line, 0));
       } else if (e.key === "r" || e.key === "R") {
         pause();
+        if (audioRef.current) audioRef.current.currentTime = 0;
         play(0);
       }
     };
@@ -82,11 +87,17 @@ export function AudioBar({
     return () => window.removeEventListener("keydown", h);
   }, [onKeyboard, playing, line, play, pause]);
 
-  const progress = lines.length ? ((line + 1) / lines.length) * 100 : 0;
+  const restart = () => {
+    pause();
+    if (audioRef.current) audioRef.current.currentTime = 0;
+    play(0);
+  };
+  const progress = audioUrl ? at * 100 : lines.length ? ((line + 1) / lines.length) * 100 : 0;
 
   return (
     <div className="rounded-2xl bg-ui-surface p-3 shadow-sm ring-1 ring-ui-brand-soft">
-      {audioUrl && <audio ref={audioRef} src={audioUrl} onEnded={() => setPlaying(false)} />}
+      {audioUrl && <audio ref={audioRef} src={audioUrl} preload="metadata" onEnded={() => setPlaying(false)} onPause={() => setPlaying(false)} onError={() => setBroken(audioUrl)}
+        onTimeUpdate={(e) => setAt(e.currentTarget.duration ? e.currentTarget.currentTime / e.currentTarget.duration : 0)} />}
       <div className="flex items-center gap-3">
         <button
           onClick={() => (playing ? pause() : play(Math.max(line, 0)))}
@@ -104,11 +115,16 @@ export function AudioBar({
             />
           ))}
         </div>
-        <button onClick={() => { pause(); play(0); }} className="rounded-lg p-2 text-ui-muted hover:bg-ui-subtle" aria-label="Nghe lại">
+        <button onClick={restart} className="rounded-lg p-2 text-ui-muted hover:bg-ui-subtle" aria-label="Nghe lại">
           <RotateCcw className="h-4 w-4" />
         </button>
         <button
-          onClick={() => setRate(RATES[(RATES.indexOf(rate) + 1) % RATES.length])}
+          onClick={() => {
+            const next = RATES[(RATES.indexOf(rate) + 1) % RATES.length];
+            setRate(next);
+            speed.current = next;
+            if (audioRef.current) audioRef.current.playbackRate = next;
+          }}
           className="w-12 rounded-lg py-1 text-sm font-semibold text-ui-secondary hover:bg-ui-subtle"
         >
           {rate}x

@@ -15,12 +15,16 @@
     "content:test": "node --test scripts/validate/*.test.mjs scripts/qa/*.test.mjs scripts/audio/*.test.mjs scripts/bank-tests.test.mjs",
     "vocab:build": "node scripts/vocab/build-wordlist.mjs",
     "vocab:ipa": "node scripts/vocab/enrich-ipa.mjs",
-    "media:sw": "node --env-file-if-exists=.env.local scripts/audio/upload-sw-media.mjs"
+    "media:sw": "node --env-file-if-exists=.env.local scripts/audio/upload-sw-media.mjs",
+    "speech": "node --env-file-if-exists=.env.local scripts/audio/speech.mjs",
+    "game:test": "node --no-warnings --test scripts/game/*.test.mts",
+    "shorts": "node --no-warnings --env-file-if-exists=.env.local scripts/shorts/build.mts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.18.0",
     "@supabase/ssr": "^0.7.0",
     "@supabase/supabase-js": "^2.58.0",
+    "@types/three": "^0.188.0",
     "clsx": "^2.1.1",
     "lucide-react": "^0.544.0",
     "next": "16.3.5",
@@ -30,9 +34,13 @@
     "recharts": "^3.2.1",
     "remark-gfm": "^4.0.1",
     "tailwind-merge": "^3.5.0",
+    "three": "^0.188.0",
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
     "@tailwindcss/postcss": "^4",
     "@tailwindcss/typography": "^0.5.19",
     "@types/node": "^24",
@@ -40,6 +48,8 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.3.5",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
