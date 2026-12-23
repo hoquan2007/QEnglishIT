@@ -21,7 +21,10 @@ export default defineConfig({
     assets: {
       htmlHandling: "none",
       notFoundHandling: "none",
-      runWorkerFirst: ["/*", "!/_next/static/*", "!/*/_next/static/*"],
+      // Existing files are served directly; anything else reaches the Worker, whose 404 is not cached.
+      // Do not add "!/_next/static/*": a file missing during a deployment would then be answered as a 404
+      // with the one-year Cache-Control of public/_headers, and browsers would keep the broken page.
+      runWorkerFirst: ["/vinext-client-entry-manifest.json"],
     },
     env: {
       ...cache.env,

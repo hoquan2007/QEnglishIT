@@ -1,0 +1,7 @@
+# Files with a content hash in their name never change.
+/_next/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Models, pictures and sounds of the games: rarely changed.
+/game/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
