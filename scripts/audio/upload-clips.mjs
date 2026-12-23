@@ -1,11 +1,11 @@
 #!/usr/bin/env node
 // Uploads synthesised clips that passed verify-new.py, then points the owning rows at them.
-// Dry run by default; add --execute to write to Storage and the database.
+// Dry run by default; add --execute to write to R2 and the database.
 // Existing files are never overwritten: a replacement must use a new path.
 // Usage: node --env-file=.env.local scripts/audio/upload-clips.mjs <jobs.json> <clip-dir> <report.json> [--execute]
 import fs from 'node:fs';
 import path from 'node:path';
-import { createClient } from '@supabase/supabase-js';
+import { mediaUrl, openDb } from '../db.mjs';
 import { confined, json, retry, save } from './lib.mjs';
 
 const [jobsPath, dir, reportPath, flag] = process.argv.slice(2);
@@ -17,8 +17,8 @@ const bytes = ready.reduce((n, j) => n + fs.statSync(confined(dir, j.path)).size
 console.log(JSON.stringify({ execute, ready: ready.length, mb: +(bytes / 1e6).toFixed(1), rejected: Object.values(report).filter(r => !r.ok).length, already_done: Object.keys(receipts).length }));
 if (!execute) process.exit(0);
 
-const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SECRET_KEY, { auth: { persistSession: false, autoRefreshToken: false } });
-const media = sb.storage.from('media');
+const sb = await openDb();
+const media = sb.bucket('media');
 const ok = async q => { const r = await q; if (r.error) throw new Error(r.error.message); return r.data; };
 let done = 0;
 const failures = [], queue = [...ready];
@@ -30,7 +30,7 @@ async function one(j) {
     const old = Buffer.from(await (await ok(media.download(j.path))).arrayBuffer());
     if (!old.equals(body)) throw new Error('A different file already uses this path');
   }
-  const url = media.getPublicUrl(j.path).data.publicUrl, seconds = report[j.path].dur;
+  const url = mediaUrl(j.path), seconds = report[j.path].dur;
   if (j.owner) {
     const patch = { [j.owner.field]: url };
     if (j.owner.table === 'question_groups') patch.audio_duration_seconds = Math.round(seconds);

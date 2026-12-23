@@ -1,5 +1,5 @@
 import Anthropic from "@anthropic-ai/sdk";
-import { getUser } from "@/lib/supabase/server";
+import { getUser } from "@/lib/db/server";
 import { AnalysisError, analyzeTranscript } from "@/lib/video/analyze";
 import {
   TranscriptError,

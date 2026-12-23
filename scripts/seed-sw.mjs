@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
-import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
-import { join, resolve } from 'node:path';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { validateContent } from './validate/validate-content.mjs';
 
@@ -160,29 +160,61 @@ export function databaseSwSummary(tests, revisions, reviews, questions, groups, 
     historicalRevisions:revisions.filter(r=>!activeIds.has(r.id)).length };
 }
 
-function sqlLiteral(value) {
-  let tag = '$sw$';
-  while (value.includes(tag)) tag = tag.slice(0,-1)+'_$';
-  return tag+value+tag;
-}
-export function draftSql(drafts) {
-  return ['begin;',...drafts.map(d => `select public.seed_sw_draft(${sqlLiteral(d.taskPayload)},${sqlLiteral(d.manifestPayload)},${d.evidence ? sqlLiteral(JSON.stringify(d.evidence))+'::jsonb' : 'null'});`),'commit;',''].join('\n');
+const SECTIONS = [{ key:'speaking',title:'Speaking',count:11,minutes:20 },{ key:'writing',title:'Writing',count:8,minutes:60 }];
+const must = async query => { const { data,error } = await query; if (error) throw new Error(error.message); return data; };
+
+// Retry-safe import of one validated draft. All source fields and the rubric
+// manifest are preserved; a new revision always becomes an unpublished draft.
+export async function seedSwDraft(sb, d) {
+  const source = await must(sb.from('content_sources').select('id').eq('key','original').maybeSingle());
+  if (!source) throw new Error('Seed original content source first');
+  const difficulty = JSON.parse(d.manifestPayload).difficulty;
+  const find = () => must(sb.from('tests').select('id,exam_type,sw_revision_id,is_published').eq('slug',d.slug).maybeSingle());
+  let parent = await find();
+  if (!parent) {
+    await must(sb.from('tests').insert({ slug:d.slug,title:`TOEIC Speaking & Writing ${d.slug.slice(-3)}`,collection:'QEnglishIT 2026',exam_type:'toeic_sw',
+      difficulty,total_questions:19,duration_minutes:80,sections:SECTIONS,is_published:false,source_id:source.id }));
+    parent = await find();
+  }
+  if (parent.exam_type !== 'toeic_sw') throw new Error(`${d.slug}: slug collides with another exam`);
+  const revisions = await must(sb.from('sw_exam_revisions').select('id,revision,manifest_sha256,requires_manifest_review').eq('test_id',parent.id));
+  let revision = revisions.find(r => r.revision === d.revision && r.manifest_sha256 === d.manifestSha256);
+  // A review without a manifest hash identifies the tasks only, so a later
+  // manifest-only revision needs a review that names the new manifest.
+  if (!revision) revision = await must(sb.from('sw_exam_revisions').insert({ test_id:parent.id,revision:d.revision,manifest_sha256:d.manifestSha256,
+    task_payload:d.taskPayload,manifest_payload:d.manifestPayload,requires_manifest_review:revisions.some(r => r.revision === d.revision) }).select('id,requires_manifest_review').single());
+  const status = reviewStatus(d.slug,d.revision,JSON.parse(d.taskPayload),d.evidence,d.manifestSha256,revision.requires_manifest_review);
+  const evidence = status === 'pending' ? null : d.evidence;
+  const review = await must(sb.from('sw_exam_reviews').select('evidence').eq('id',revision.id).maybeSingle());
+  if (!review) await must(sb.from('sw_exam_reviews').insert({ id:revision.id,independent_status:status,evidence }));
+  // Stale evidence never replaces a valid review; changed evidence resets the approval.
+  else if (status !== 'pending' && !same(review.evidence,evidence)) {
+    await must(sb.from('sw_exam_reviews').update({ independent_status:status,evidence,admin_status:'pending' }).eq('id',revision.id));
+  }
+  if (parent.sw_revision_id !== revision.id) {
+    await must(sb.from('tests').update({ sw_revision_id:revision.id,is_published:false,difficulty,total_questions:19,duration_minutes:80,sections:SECTIONS }).eq('id',parent.id));
+  }
+  return { testId:parent.id,revisionId:revision.id,status };
 }
 
 async function main() {
   const args = process.argv.slice(2);
-  let only, output;
+  let only, execute = false;
   for (let i=0;i<args.length;i++) {
     const arg=args[i];
-    if (!['--only','--output'].includes(arg) || !args[i+1] || args[i+1].startsWith('--')) throw new Error('Usage: node scripts/seed-sw.mjs [--only qe-sw-NNN] [--output new-file.sql]');
-    if (arg==='--only') only=args[++i]; else output=args[++i];
+    if (arg==='--execute') execute=true;
+    else if (arg==='--only' && args[i+1] && !args[i+1].startsWith('--')) only=args[++i];
+    else throw new Error('Usage: node --env-file=.env.local scripts/seed-sw.mjs [--only qe-sw-NNN] [--execute]');
   }
   const { drafts,incomplete } = inventorySwDrafts(contentRoot,only);
   if (!drafts.length) throw new Error('No SW sets');
   const validation = await validateContent(drafts.flatMap(d=>d.paths),{strict:true});
   if (validation.errors.length) throw new Error(JSON.stringify(validation.errors,null,2));
   console.log(JSON.stringify({...swSummary(drafts),incomplete,validation:{errors:validation.errors.length,warnings:validation.warnings}},null,2));
-  if (output) writeFileSync(resolve(output),draftSql(drafts),{encoding:'utf8',flag:'wx'});
+  if (!execute) return console.log('Dry run: nothing written. Add --execute to import these drafts.');
+  const { openDb } = await import('./db.mjs');
+  const sb = await openDb();
+  for (const d of drafts) console.log(d.slug,await seedSwDraft(sb,d));
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   main().catch(error => { console.error(error.message); process.exitCode=1; });

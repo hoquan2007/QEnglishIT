@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PenLine, Image as ImageIcon, MessageCircle, Users, Mic, ArrowRight } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 import { DictationTabs } from "@/components/listening/DictationTabs";
 import { DictationProgress } from "@/components/listening/DictationProgress";
@@ -17,7 +17,7 @@ const PART_CARDS = [
 ];
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const [{ data: groups }, { data: tests }] = await Promise.all([
     sb.from("question_groups").select("id, part, test_id").lte("part", 4),
     sb.from("tests").select("id, slug, title").order("sort_order"),

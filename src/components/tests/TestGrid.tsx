@@ -9,7 +9,7 @@ import { isToeicListeningReading } from "@/lib/toeic";
 import { formatNumber } from "@/lib/utils";
 import { ModeDialog } from "./ModeDialog";
 import { useAuthUser } from "@/lib/useAuth";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 /** Cards rendered per collection before "Xem thêm" — keeps the DOM light on long lists. */
 const PAGE = 9;
@@ -20,7 +20,7 @@ export function TestGrid({ tests, fixedParts }: { tests: Test[]; fixedParts?: nu
   useEffect(() => {
     if (!user) return;
     let alive = true;
-    supabaseBrowser()
+    dbBrowser()
       .from("test_attempts")
       .select("*")
       .eq("user_id", user.id)

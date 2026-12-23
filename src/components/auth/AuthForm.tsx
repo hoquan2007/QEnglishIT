@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { authDestination } from "@/lib/auth-redirect";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 type Mode = "login" | "signup" | "forgot" | "reset";
 
@@ -24,8 +24,6 @@ export function AuthForm({ mode }: { mode: Mode }) {
   });
   const [info, setInfo] = useState<string | null>(null);
 
-  const origin = typeof window !== "undefined" ? window.location.origin : "";
-
   async function submit(e: React.FormEvent) {
     e.preventDefault();
     if (loading) return;
@@ -33,9 +31,9 @@ export function AuthForm({ mode }: { mode: Mode }) {
     setError(null);
     setInfo(null);
     try {
-      const sb = supabaseBrowser();
+      const sb = dbBrowser();
       if (mode === "login") {
-        const { error } = await sb.auth.signInWithPassword({ email, password });
+        const { error } = await sb.auth.signIn(email, password);
         if (error) throw error;
         router.push(next);
         router.refresh();
@@ -47,30 +45,16 @@ export function AuthForm({ mode }: { mode: Mode }) {
             return null;
           }
         })();
-        const { data, error } = await sb.auth.signUp({
-          email,
-          password,
-          options: {
-            data: { full_name: name, ref },
-            emailRedirectTo: `${origin}/auth/callback?next=${encodeURIComponent(next)}`,
-          },
-        });
+        const { error } = await sb.auth.signUp({ email, password, name, next });
         if (error) throw error;
         if (ref) await sb.from("referral_events").insert({ code: ref, event: "signup" });
-        if (data.session) {
-          router.push(next);
-          router.refresh();
-        } else {
-          setInfo("Đã gửi email xác nhận. Vui lòng kiểm tra hộp thư để kích hoạt tài khoản.");
-        }
+        setInfo("Đã gửi email xác nhận. Vui lòng kiểm tra hộp thư để kích hoạt tài khoản.");
       } else if (mode === "forgot") {
-        const { error } = await sb.auth.resetPasswordForEmail(email, {
-          redirectTo: `${origin}/auth/callback?next=/reset-password`,
-        });
+        const { error } = await sb.auth.requestReset(email);
         if (error) throw error;
         setInfo("Đã gửi liên kết đặt lại mật khẩu tới email của bạn.");
       } else {
-        const { error } = await sb.auth.updateUser({ password });
+        const { error } = await sb.auth.setPassword(password, params.get("token"));
         if (error) throw error;
         setInfo("Đổi mật khẩu thành công!");
         setTimeout(() => router.push("/tien-do-hoc-tap"), 800);
@@ -82,21 +66,10 @@ export function AuthForm({ mode }: { mode: Mode }) {
     }
   }
 
-  async function google() {
+  function google() {
     if (loading) return;
     setLoading("google");
-    setError(null);
-    setInfo(null);
-    try {
-      const { error } = await supabaseBrowser().auth.signInWithOAuth({
-        provider: "google",
-        options: { redirectTo: `${origin}/auth/callback?next=${encodeURIComponent(next)}` },
-      });
-      if (error) throw error;
-    } catch {
-      setError("Không thể kết nối với Google. Vui lòng thử lại.");
-      setLoading(null);
-    }
+    window.location.assign(dbBrowser().auth.googleUrl(next));
   }
 
   return (

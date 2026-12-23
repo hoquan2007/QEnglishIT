@@ -6,7 +6,7 @@ export function cn(...inputs: ClassValue[]) {
 }
 
 export const BRAND = "QEnglishIT";
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://qenglishit.vercel.app";
+export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://english.hnwuan.io.vn";
 
 export function formatNumber(n: number) {
   return new Intl.NumberFormat("vi-VN").format(n);

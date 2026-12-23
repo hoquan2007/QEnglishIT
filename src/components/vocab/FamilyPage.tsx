@@ -9,7 +9,7 @@ export async function FamilyPage({ family }: { family: string }) {
   const meta = FAMILIES[family];
   const collections = await getFamily(family);
   const totalWords = collections.reduce(
-    (s, c) => s + c.vocab_lessons.reduce((x, l) => x + ((l.vocab_lesson_words as unknown as { count: number }[])?.[0]?.count ?? 0), 0),
+    (s, c) => s + c.vocab_lessons.reduce((x: number, l: { vocab_lesson_words: unknown }) => x + ((l.vocab_lesson_words as unknown as { count: number }[])?.[0]?.count ?? 0), 0),
     0,
   );
 
@@ -41,7 +41,7 @@ export async function FamilyPage({ family }: { family: string }) {
           collections={collections.map((c) => ({
             slug: c.slug,
             title: c.title,
-            lessons: c.vocab_lessons.map((l) => ({
+            lessons: c.vocab_lessons.map((l: { id: string; slug: string; title: string; title_vi: string | null; day_number: number | null; vocab_lesson_words: unknown }) => ({
               id: l.id, slug: l.slug, title: l.title, title_vi: l.title_vi, day: l.day_number,
               count: (l.vocab_lesson_words as unknown as { count: number }[])?.[0]?.count ?? 0,
             })),

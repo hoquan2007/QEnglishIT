@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { Markdown } from "@/components/Markdown";
 import { DocActions } from "@/components/DocActions";
 
@@ -8,13 +8,13 @@ export const revalidate = 300;
 export async function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("documents").select("title").eq("slug", (await params).slug).maybeSingle();
   return { title: data?.title ?? "Tài liệu" };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: d } = await sb.from("documents").select("*").eq("slug", (await params).slug).maybeSingle();
   if (!d) notFound();
   return (

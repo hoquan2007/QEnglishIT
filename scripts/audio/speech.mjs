@@ -1,9 +1,10 @@
 #!/usr/bin/env node
 // npm run speech: gives every new line in the game and the stories its audio.
-// lines → Kokoro (GPU) → Whisper check → Supabase Storage. Lines that already have audio are skipped.
+// lines → Kokoro (GPU) → Whisper check → R2. Lines that already have audio are skipped.
 // Needs a Python environment with torch, kokoro, faster-whisper: set AUDIO_PYTHON to its interpreter.
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
+import { SITE } from '../db.mjs';
 
 const python = process.env.AUDIO_PYTHON || 'scripts/audio/.cache/audit-20261223/venv/Scripts/python.exe';
 const dir = 'scripts/audio/.cache/speech';
@@ -13,7 +14,7 @@ const run = (cmd, ...args) => {
   if (r.status !== 0) process.exit(r.status ?? 1);
 };
 run('node', '--no-warnings', 'scripts/audio/speech-lines.mts', `${dir}/all.json`);
-const base = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/media/`;
+const base = `${SITE}/media/`;
 const all = JSON.parse(fs.readFileSync(`${dir}/all.json`, 'utf8')), missing = [];
 const queue = [...all];
 await Promise.all(Array.from({ length: 16 }, async () => {

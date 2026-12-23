@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { Markdown } from "@/components/Markdown";
 import { formatDate } from "@/lib/utils";
 import { ViewPing } from "@/components/ViewPing";
@@ -9,14 +9,14 @@ export const revalidate = 300;
 export async function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("blog_posts").select("title, excerpt").eq("slug", (await params).slug).maybeSingle();
   return { title: data?.title ?? "Blog", description: data?.excerpt ?? undefined };
 }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: p } = await sb.from("blog_posts").select("*").eq("slug", slug).maybeSingle();
   if (!p) notFound();
   const { data: more } = await sb.from("blog_posts").select("slug, title").eq("category", p.category).neq("slug", slug).limit(4);

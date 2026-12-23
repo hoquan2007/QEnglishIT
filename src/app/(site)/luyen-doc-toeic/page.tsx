@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { FileText, BookOpenText } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata = { title: "Luyện đọc TOEIC — Part 5, 6, 7 & đọc song ngữ" };
@@ -9,7 +9,7 @@ export const revalidate = 300;
 const TYPE_LABEL: Record<string, string> = { email: "Email", article: "Bài báo", notice: "Thông báo", ad: "Quảng cáo", chat: "Tin nhắn", form: "Biểu mẫu", letter: "Thư", memo: "Bản ghi nhớ" };
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("reading_passages").select("slug, title, level, passage_type, questions").order("sort_order");
   const levels = [...new Set((data ?? []).map((p) => p.level))].sort();
   return (

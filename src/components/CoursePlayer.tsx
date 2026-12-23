@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { CheckCircle2, Circle, ExternalLink, FileText, Link2, PlayCircle, ListChecks, ChevronRight } from "lucide-react";
 import { Markdown } from "./Markdown";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn } from "@/lib/utils";
 
 type Lesson = { id: string; slug: string; title: string; lesson_type: string; content_md: string | null; link_href: string | null; video_url: string | null; duration_minutes: number | null };
@@ -21,7 +21,7 @@ export function CoursePlayer({ course, lessons, current, done: initialDone }: { 
   const pct = lessons.length ? Math.round((lessons.filter((x) => done.has(x.id)).length / lessons.length) * 100) : 0;
 
   async function complete() {
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (u.user) {
       await sb.from("user_progress").upsert({ user_id: u.user.id, item_type: "course_lesson", item_id: l.id, status: "completed", score: 100, updated_at: new Date().toISOString() });

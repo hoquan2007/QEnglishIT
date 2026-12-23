@@ -6,7 +6,7 @@
 import { readdir, readFile, mkdir, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { createClient } from '@supabase/supabase-js';
+import { openDb } from '../db.mjs';
 
 const scriptDir = dirname(fileURLToPath(import.meta.url));
 const root = resolve(scriptDir, '../..');
@@ -62,10 +62,7 @@ async function fetchWords(client) {
 }
 
 async function main() {
-  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.SUPABASE_SECRET_KEY;
-  if (!url || !key) throw new Error('Missing Supabase environment configuration');
-  const client = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
+  const client = await openDb();
   const [index, words] = await Promise.all([pronunciationIndex(), fetchWords(client)]);
   const changes = [];
   for (const word of words) {

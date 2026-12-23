@@ -7,7 +7,7 @@ import { advance, createAttempt, information, markInterrupted, phases, recover, 
 import { listAttempts, loadAudio, saveAttempt, loadNativeBackup, loadNativeAudio, saveNativeBackup } from "@/lib/sw-storage";
 import { decodeNativeAttempt, encodeNativeAttempt, recordingPath, type NativeSession } from "@/lib/sw-native";
 import { checkNativeMedia, startNativeAttempt, persistNativeAttempt } from "@/lib/sw-native-client";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 type Recording = { slug: string; blob: Blob };
 type Pending = { attempt: Attempt; recordings: Recording[] };
@@ -19,7 +19,7 @@ function AudioAnswer({ id, slug, userId }: { id: string; slug: string; userId?: 
   useEffect(() => {
     let active = true;
     let objectUrl = "";
-    const source = userId ? supabaseBrowser().storage.from("recordings").download(recordingPath(userId, id, slug)).then(({ data }) => data ?? loadNativeAudio(userId, id, slug)) : loadAudio(id, slug);
+    const source = userId ? dbBrowser().recordings.download(recordingPath(userId, id, slug)).then(({ data }) => data ?? loadNativeAudio(userId, id, slug)) : loadAudio(id, slug);
     source.then(blob => {
       if (!active) return;
       if (!blob) { setFailed(true); return; }

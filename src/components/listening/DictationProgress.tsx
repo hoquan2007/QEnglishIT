@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { useAuthUser } from "@/lib/useAuth";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { CountUp } from "@/components/motion/CountUp";
 
 export function DictationProgress() {
@@ -11,7 +11,7 @@ export function DictationProgress() {
   const [done, setDone] = useState<number | null>(null);
   useEffect(() => {
     if (!user) return;
-    supabaseBrowser()
+    dbBrowser()
       .from("listening_check_progress")
       .select("item_key", { count: "exact", head: true })
       .eq("correct", true)

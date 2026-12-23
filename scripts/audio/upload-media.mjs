@@ -60,22 +60,18 @@ async function main() {
     return;
   }
   if (!plan.length) throw new Error('No completed assets to upload');
-  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL, key = process.env.SUPABASE_SECRET_KEY;
-  if (!url || !key) throw new Error('Explicit environment SUPABASE_URL and SUPABASE_SECRET_KEY required; secrets are never logged');
-  if (!url.startsWith('https://')) throw new Error('SUPABASE_URL must use HTTPS');
-  const { createClient } = await import('@supabase/supabase-js'); // already a repo dependency
-  const sb = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false },
-    global: { fetch: (url, options) => fetch(url, { ...options, signal: AbortSignal.timeout(120000) }) } });
+  const { mediaUrl, openDb } = await import('../db.mjs');
+  const sb = await openDb();
   const checked = async (query, stage) => {
     const result = await query;
     if (result.error) throw new Error(`${stage} failed (${result.error.code || result.status || 'remote error'}); verify schema/permissions; no completion recorded`);
     return result.data;
   };
-  const bucket = sb.storage.from('media');
+  const bucket = sb.bucket('media');
   const upload = asset => checked(bucket.upload(asset.path, fs.readFileSync(asset.file), {
     cacheControl: '31536000', upsert: true, contentType: 'audio/mpeg',
   }), 'Storage upload');
-  const publicUrl = asset => bucket.getPublicUrl(asset.path).data.publicUrl;
+  const publicUrl = asset => mediaUrl(asset.path);
   async function processAssets(items, work) {
     for (let i = 0; i < items.length; i += 6) {
       const results = await Promise.allSettled(items.slice(i, i + 6).map(work));

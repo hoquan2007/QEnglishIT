@@ -1,6 +1,6 @@
 # Weekly refresh of the "Video ngắn" feed: pulls the newest Shorts from the real
 # English-teaching creators in scripts/shorts/build.mts, adds bilingual subtitles with
-# Claude, and commits content/shorts/ to main (Vercel then redeploys).
+# Claude, and commits content/shorts/ to main (the site shows them after the next deploy, see docs/CLOUDFLARE.md).
 # Needs the repository secret ANTHROPIC_API_KEY.
 name: Refresh short videos
 

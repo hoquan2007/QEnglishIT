@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Star } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 export function ReviewForm() {
   const [f, setF] = useState({ display_name: "", rating: 5, score_before: "", score_after: "", content: "" });
@@ -12,7 +12,7 @@ export function ReviewForm() {
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (!u.user) return setNeedLogin(true);
     const { error } = await sb.from("student_reviews").insert({

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { Copy, Save } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 export function ProfileForm({ email, profile, referralLink }: { email: string; profile: { display_name: string; target_score: number; avatar_url: string }; referralLink: string }) {
   const [p, setP] = useState(profile);
@@ -12,7 +12,7 @@ export function ProfileForm({ email, profile, referralLink }: { email: string; p
 
   async function save(e: React.FormEvent) {
     e.preventDefault();
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     const { error } = await sb.from("profiles").update({ display_name: p.display_name, target_score: p.target_score, avatar_url: p.avatar_url || null }).eq("id", u.user!.id);
     setMsg(error ? error.message : "Đã lưu thay đổi!");

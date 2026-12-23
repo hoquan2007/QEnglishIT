@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { TriangleAlert, X } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 export function ReportButton({ questionId, label = "Báo lỗi/Góp ý" }: { questionId?: string; label?: string }) {
   const [open, setOpen] = useState(false);
@@ -12,7 +12,7 @@ export function ReportButton({ questionId, label = "Báo lỗi/Góp ý" }: { que
 
   async function send() {
     setSending(true);
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     const { error } = await sb.from("user_feedback").insert({
       user_id: u.user?.id ?? null,

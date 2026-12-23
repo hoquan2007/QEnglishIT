@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { registerHooks } from "node:module";
-import { createClient } from "@supabase/supabase-js";
+import { memoryDatabase } from "../d1-local.mjs";
+import { serviceClient } from "../db.mjs";
 import { createAttempt, phases, recover } from "../../src/lib/sw-exam.ts";
 
 // Node's native TypeScript loader needs an extension. Limit this hook to app modules.
@@ -76,52 +77,26 @@ test("native preflight checks all expected media without starting an attempt", a
   await assert.rejects(checkNativeMedia({ ...exam, media: {} }, good));
 });
 
-// Exercise the real Supabase JS REST/Storage client against an in-memory fetch transport.
-// No real URL or credentials are used, including for writes and retries.
+// Exercise the real query builder and engine against in-memory SQLite, with an in-memory recording store.
 function mockClient() {
-  let row;
-  const objects = new Map();
-  const calls = [];
-  const json = (data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json" } });
-  const fakeFetch = async (input, init) => {
-    const request = new Request(input, init);
-    const url = new URL(request.url);
-    assert.equal(url.hostname, "mock.invalid");
-    calls.push([request.method, url.pathname]);
-    if (url.pathname === "/rest/v1/test_attempts") {
-      if (request.method === "POST") {
-        const payload = await request.json();
-        if (row) return json({ code: "23505", message: "duplicate" }, 409);
-        row = payload;
-        return new Response(null, { status: 201 });
-      }
-      const match = row && ["id", "user_id", "test_id", "sw_revision_id"].every(key => url.searchParams.get(key) === `eq.${row[key]}`);
-      if (request.method === "PATCH") {
-        const predicate = JSON.parse(url.searchParams.get("answers").slice(3));
-        const status = url.searchParams.get("status");
-        if (!match || !Object.entries(predicate).every(([key, value]) => row.answers[key] === value) || (status && status !== `eq.${row.status}`)) return json({ code: "PGRST116", message: "no rows" }, 406);
-        row = { ...row, ...await request.json() };
-        return json({ id: row.id });
-      }
-      if (request.method === "GET") return json(match ? [{ answers: row.answers }] : []);
-    }
-    if (url.pathname.startsWith("/storage/v1/object/")) {
-      const path = url.pathname.replace(/^\/storage\/v1\/object\/(authenticated\/)?recordings\//, "");
-      if (request.method === "POST") {
-        assert.equal(request.headers.get("x-upsert"), "false");
-        if (objects.has(path)) return json({ statusCode: "409", message: "already exists" }, 409);
-        const form = await request.formData();
-        const blob = [...form.values()].find(value => value instanceof Blob);
-        assert.ok(blob);
-        objects.set(path, blob);
-        return json({ Id: "object-1", Key: `recordings/${path}` });
-      }
-      if (request.method === "GET") return objects.has(path) ? new Response(objects.get(path)) : json({ message: "missing" }, 404);
-    }
-    throw new Error(`Unexpected mock request ${request.method} ${url.pathname}`);
+  const database = memoryDatabase(), service = serviceClient(database), objects = new Map();
+  // The publication rules have their own test in d1.test.mjs; only the attempt row matters here.
+  database.sqlite.exec(`DROP TRIGGER sw_attempt_start;
+    INSERT INTO auth_users (id, email) VALUES ('owner-1', 'owner@example.test');
+    INSERT INTO tests (id, slug, title) VALUES ('test-1', 'test-1', 'Test');`);
+  const row = () => {
+    const found = database.sqlite.prepare("SELECT * FROM test_attempts").get();
+    return { ...found, parts: JSON.parse(found.parts), answers: JSON.parse(found.answers) };
   };
-  const client = createClient("http://mock.invalid", "local-fake-key", { auth: { persistSession: false, autoRefreshToken: false }, global: { fetch: fakeFetch } });
-  return { client, objects, calls, row: () => row };
+  const recordings = {
+    async upload(path, blob) {
+      if (objects.has(path)) return { error: new Error("already exists") };
+      objects.set(path, blob);
+      return { error: null };
+    },
+    async download(path) { return { data: objects.get(path) ?? null }; },
+  };
+  return { client: { from: service.from, recordings }, objects, row };
 }
 
 test("native attempt insert, owner/revision scoped persistence, private recordings, retry and historical resume", async () => {

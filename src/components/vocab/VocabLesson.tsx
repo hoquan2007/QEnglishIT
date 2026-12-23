@@ -6,7 +6,7 @@ import { ChevronLeft, ChevronRight, Ear, Layers, List, ListChecks, PenLine, Rota
 import type { VocabWord } from "@/lib/types";
 import { speakWord } from "@/lib/tts";
 import { cn, normalizeText, shuffle } from "@/lib/utils";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { nextReview } from "@/lib/srs";
 import { CartButton } from "./CartButton";
 import { AddToSet } from "./AddToSet";
@@ -89,7 +89,7 @@ export function Flashcards({ words: initial, onRated }: { words: VocabWord[]; on
   }, [w]);
 
   async function rate(r: 0 | 1 | 2 | 3) {
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (u.user && w) {
       const { data: cur } = await sb.from("user_vocab_progress").select("ease, interval_days, reps, lapses").eq("word_id", w.id).maybeSingle();
@@ -159,7 +159,7 @@ export function Flashcards({ words: initial, onRated }: { words: VocabWord[]; on
 }
 
 async function saveLesson(lessonId: string, correct: number, total: number, activity = "vocab") {
-  const sb = supabaseBrowser();
+  const sb = dbBrowser();
   const { data: u } = await sb.auth.getUser();
   if (!u.user) return;
   await sb.rpc("record_study", { _activity: activity, _ref: lessonId, _correct: correct, _total: total, _xp: correct, _seconds: 0 });

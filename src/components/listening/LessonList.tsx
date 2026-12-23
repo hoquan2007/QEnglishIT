@@ -1,8 +1,8 @@
 import Link from "next/link";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 
 export async function ListeningLessonList({ kind, base }: { kind: "bilingual" | "syllabus"; base: string }) {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("listening_lessons").select("slug, title, level, topic, segments").eq("kind", kind).order("sort_order");
   const levels = [...new Set((data ?? []).map((l) => l.level ?? ""))];
   return (

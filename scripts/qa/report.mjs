@@ -224,10 +224,9 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     let fingerprint;
     try { ({ questionFingerprint: fingerprint } = await import('../validate/validate-content.mjs')); } catch { /* explicitly unknown in report */ }
     if (db) {
-      if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.SUPABASE_SECRET_KEY) throw new Error('Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SECRET_KEY');
       if (!fingerprint) throw new Error('Shared validator required for database fingerprint report');
-      const { createClient } = await import('@supabase/supabase-js');
-      const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SECRET_KEY,{ auth:{ persistSession:false,autoRefreshToken:false } });
+      const { openDb } = await import('../db.mjs');
+      const sb = await openDb();
       await databaseReport(sb,{ fetchAll,request,fingerprint });
     } else {
       report(entries,{ fingerprint });

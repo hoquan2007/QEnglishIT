@@ -1,12 +1,12 @@
 import { Mail } from "lucide-react";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { Inbox } from "@/components/Inbox";
 
 export const metadata = { title: "Hộp thư" };
 export const dynamic = "force-dynamic";
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: threads } = await sb
     .from("user_feedback")
     .select("id, kind, message, page_url, status, created_at, feedback_messages(id, body, from_admin, read_at, created_at)")

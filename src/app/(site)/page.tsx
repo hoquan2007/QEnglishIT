@@ -3,7 +3,7 @@ import {
   BookOpen, Headphones, Library, Flame, FileText, Map, CheckCircle2, Sparkles, TrendingUp,
   MessageCircleQuestion, ArrowRight, Download, Gamepad2, Smartphone,
 } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { CountUp } from "@/components/motion/CountUp";
 import { SpotlightCard } from "@/components/motion/SpotlightCard";
 
@@ -25,13 +25,12 @@ const STEPS = [
 ];
 
 /**
- * The stats RPC can hit the anon statement timeout while Vercel builds many pages at once.
- * Retry, and if it still fails return null so the counters are hidden instead of cached as "0+".
+ * Retry a failing count, and if it still fails return null so the counters are hidden instead of cached as "0+".
  */
 async function loadSiteStats(): Promise<Record<string, number> | null> {
-  const supabase = supabasePublic();
+  const db = dbPublic();
   for (let attempt = 0; attempt < 3; attempt++) {
-    const { data, error } = await supabase.rpc("get_site_stats");
+    const { data, error } = await db.rpc("get_site_stats");
     if (!error && data && typeof data === "object") return data as Record<string, number>;
     await new Promise((r) => setTimeout(r, 500 * (attempt + 1)));
   }

@@ -9,7 +9,7 @@ import {
 import type { Attempt, Question, QuestionGroup, Test } from "@/lib/types";
 import { getTestPartLabel, isListeningPart, isToeicListeningReading } from "@/lib/toeic";
 import { acceptedAnswers, exceedsWordLimit, hasAnswer, isCorrectAnswer, isTextQuestion, restoreAnswers, restorePracticeChecked, packPracticeAnswers } from "@/lib/test-answers";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn, formatDuration } from "@/lib/utils";
 import { stopSpeaking } from "@/lib/tts";
 import { AudioBar } from "./AudioBar";
@@ -85,7 +85,7 @@ export function TestRunner({
     const r = computeResult(questions, snapshot, parts, toeic);
     try {
       if (pendingSave.current) await pendingSave.current;
-      const sb = supabaseBrowser();
+      const sb = dbBrowser();
       const { data: u } = await sb.auth.getUser();
       if (attemptId && !u.user) throw new Error("Phiên đăng nhập đã hết hạn.");
       if (u.user) {
@@ -138,7 +138,7 @@ export function TestRunner({
     if (busyRef.current) return false;
     const save = (async () => {
       try {
-        const { error } = await supabaseBrowser().from("test_attempts")
+        const { error } = await dbBrowser().from("test_attempts")
           .update({ answers: mode === "practice" ? packPracticeAnswers(questions, answersRef.current, checkedRef.current) : answersRef.current, time_spent_seconds: elapsedRef.current })
           .eq("id", attemptId).eq("status", "in_progress").select("id").single();
         if (error) throw error;
@@ -168,7 +168,7 @@ export function TestRunner({
     setSaving(true);
     setSaveError(null);
     try {
-      const sb = supabaseBrowser();
+      const sb = dbBrowser();
       const { data: u } = await sb.auth.getUser();
       if (u.user) {
         const { data, error } = await sb.from("test_attempts")

@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { Send } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn, formatDate } from "@/lib/utils";
 
 type Msg = { id: string; body: string; from_admin: boolean; read_at: string | null; created_at: string };
@@ -18,11 +18,11 @@ export function Inbox({ threads }: { threads: Thread[] }) {
   useEffect(() => {
     const t = threads.find((x) => x.id === open);
     const unread = t?.feedback_messages.filter((m) => m.from_admin && !m.read_at).map((m) => m.id) ?? [];
-    if (unread.length) supabaseBrowser().from("feedback_messages").update({ read_at: new Date().toISOString() }).in("id", unread);
+    if (unread.length) dbBrowser().from("feedback_messages").update({ read_at: new Date().toISOString() }).in("id", unread).then(() => {});
   }, [open, threads]);
 
   async function send(t: Thread) {
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (!reply.trim() || !u.user) return;
     await sb.from("feedback_messages").insert({ user_id: u.user.id, feedback_id: t.id, body: reply.trim() });

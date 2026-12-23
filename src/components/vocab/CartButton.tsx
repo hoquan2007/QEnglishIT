@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Heart } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn } from "@/lib/utils";
 
 let cartCache: Set<string> | null = null;
@@ -12,7 +12,7 @@ async function loadCart() {
   if (cartCache) return cartCache;
   if (!loading) {
     loading = (async () => {
-      const sb = supabaseBrowser();
+      const sb = dbBrowser();
       const { data: u } = await sb.auth.getUser();
       if (!u.user) return new Set<string>();
       const { data } = await sb.from("user_vocabulary_cart").select("word_id");
@@ -31,7 +31,7 @@ export function CartButton({ wordId, className }: { wordId: string; className?: 
 
   async function toggle(e: React.MouseEvent) {
     e.stopPropagation();
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (!u.user) {
       window.location.href = `/login?next=${encodeURIComponent(window.location.pathname)}`;

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Headphones } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 import { PARTS } from "@/lib/toeic";
 
@@ -13,7 +13,7 @@ export default async function Page({ params }: { params: Promise<{ mode: string 
   const m = mode.match(/^part-([1-4])$/);
   if (!m) notFound();
   const part = Number(m[1]);
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: groups } = await sb
     .from("question_groups")
     .select("id, group_order, transcript, test_id, tests(title, sort_order)")

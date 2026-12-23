@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { FolderPlus, Check } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 type Set = { id: string; title: string };
 
@@ -13,7 +13,7 @@ export function AddToSet({ wordId }: { wordId: string }) {
   const [newTitle, setNewTitle] = useState("");
 
   async function openMenu() {
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (!u.user) {
       window.location.href = `/login?next=${encodeURIComponent(window.location.pathname)}`;
@@ -25,13 +25,13 @@ export function AddToSet({ wordId }: { wordId: string }) {
   }
 
   async function add(setId: string) {
-    await supabaseBrowser().from("vocabulary_set_items").upsert({ set_id: setId, word_id: wordId });
+    await dbBrowser().from("vocabulary_set_items").upsert({ set_id: setId, word_id: wordId });
     setAdded(setId);
     setTimeout(() => setOpen(false), 600);
   }
 
   async function create() {
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (!u.user || !newTitle.trim()) return;
     const { data } = await sb.from("vocabulary_sets").insert({ user_id: u.user.id, title: newTitle.trim() }).select("id, title").single();

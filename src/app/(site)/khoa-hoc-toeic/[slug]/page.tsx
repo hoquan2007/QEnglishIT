@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { CoursePlayer } from "@/components/CoursePlayer";
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data } = await sb.from("courses").select("title").eq("slug", (await params).slug).maybeSingle();
   return { title: data?.title ?? "Khóa học" };
 }
@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function Page({ params, searchParams }: { params: Promise<{ slug: string }>; searchParams: Promise<{ bai?: string }> }) {
   const { slug } = await params;
   const { bai } = await searchParams;
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: c } = await sb.from("courses").select("id, slug, title, description, course_lessons(*)").eq("slug", slug).maybeSingle();
   if (!c) notFound();
   const lessons = [...(c.course_lessons ?? [])].sort((a, b) => a.sort_order - b.sort_order);

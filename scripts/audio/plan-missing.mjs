@@ -5,7 +5,7 @@
 //   pron    every pronunciation lesson: ten example words with a pause after each
 // Usage: node --env-file=.env.local scripts/audio/plan-missing.mjs <groups|words|pron> <inventory.json> <jobs.json>
 import fs from 'node:fs';
-import { createClient } from '@supabase/supabase-js';
+import { openDb } from '../db.mjs';
 import { listeningJobs } from './tts-listening.mjs';
 import { json, wordMediaName } from './lib.mjs';
 import { phraseFile, speakable } from './words.mjs';
@@ -31,7 +31,7 @@ if (kind === 'words') {
   }
 } else if (kind === 'groups') {
   const cfg = json('scripts/audio/local.config.json');
-  const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
+  const sb = await openDb();
   const missing = new Set(inv.groups.filter(g => g.transcript && !g.audio_url).map(g => g.id));
   for (const test of inv.tests.filter(t => t.is_published)) {
     const mine = inv.groups.filter(g => g.test_id === test.id && missing.has(g.id));

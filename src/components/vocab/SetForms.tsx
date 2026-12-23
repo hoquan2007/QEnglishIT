@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Plus, Trash2 } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 export function NewSetForm() {
   const router = useRouter();
@@ -11,7 +11,7 @@ export function NewSetForm() {
   const [desc, setDesc] = useState("");
   async function create(e: React.FormEvent) {
     e.preventDefault();
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     if (!u.user || !title.trim()) return;
     await sb.from("vocabulary_sets").insert({ user_id: u.user.id, title: title.trim(), description: desc.trim() || null });
@@ -36,7 +36,7 @@ export function DeleteSetButton({ id }: { id: string }) {
       aria-label="Xoá bộ từ"
       onClick={async () => {
         if (!confirm("Xoá bộ từ này?")) return;
-        await supabaseBrowser().from("vocabulary_sets").delete().eq("id", id);
+        await dbBrowser().from("vocabulary_sets").delete().eq("id", id);
         router.refresh();
       }}
     >

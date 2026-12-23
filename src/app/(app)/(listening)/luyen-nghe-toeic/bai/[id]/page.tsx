@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { Dictation } from "@/components/listening/Dictation";
 import { PARTS } from "@/lib/toeic";
 
@@ -11,7 +11,7 @@ export const metadata = { title: "Nghe chép chính tả TOEIC" };
 
 export default async function Page({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: g } = await sb.from("question_groups").select("id, part, group_order, transcript, transcript_vi, test_id, tests(title)").eq("id", id).maybeSingle();
   if (!g || g.part > 4) notFound();
   const { data: sib } = await sb.from("question_groups").select("id").eq("part", g.part).eq("test_id", g.test_id).order("group_order");

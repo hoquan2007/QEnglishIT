@@ -1,12 +1,12 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { WordCollectionView } from "@/components/vocab/WordCollectionPage";
 import type { VocabWord } from "@/lib/types";
 
 export default async function Page({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: set } = await sb.from("vocabulary_sets").select("id, title, description").eq("id", id).maybeSingle();
   if (!set) notFound();
   const { data } = await sb.from("vocabulary_set_items").select("vocab_words(*)").eq("set_id", id).order("added_at");

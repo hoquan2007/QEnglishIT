@@ -1,5 +1,5 @@
 import { Star, Quote } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 import { ReviewForm } from "@/components/ReviewForm";
 import { formatDate } from "@/lib/utils";
@@ -8,7 +8,7 @@ export const metadata = { title: "Đánh giá của học viên" };
 export const revalidate = 60;
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("student_reviews").select("*").eq("is_approved", true).order("created_at", { ascending: false });
   const reviews = data ?? [];
   const avg = reviews.length ? (reviews.reduce((s, r) => s + r.rating, 0) / reviews.length).toFixed(1) : "–";

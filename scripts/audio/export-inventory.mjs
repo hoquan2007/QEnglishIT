@@ -2,9 +2,9 @@
 // Lists every audio-bearing row in the live database with the text its audio must say.
 // Read-only. Usage: node --env-file=.env.local scripts/audio/export-inventory.mjs <out.json>
 import fs from 'node:fs';
-import { createClient } from '@supabase/supabase-js';
+import { openDb } from '../db.mjs';
 
-const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL, process.env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
+const sb = await openDb();
 async function all(table, columns, order = 'id', extra = q => q) {
   const rows = [];
   for (let from = 0; ; from += 1000) {

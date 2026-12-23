@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ChartColumn } from "lucide-react";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { PageHero } from "@/components/PageHero";
 import { LoginNeeded } from "@/components/vocab/WordCollectionPage";
 
@@ -8,7 +8,7 @@ export const metadata = { title: "Tiến độ luyện từ" };
 export const dynamic = "force-dynamic";
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: u } = await sb.auth.getUser();
   if (!u.user) return <LoginNeeded next="/tien-do-tu-vung" />;
   const now = new Date().toISOString();

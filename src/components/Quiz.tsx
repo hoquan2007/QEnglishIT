@@ -4,7 +4,7 @@ import { useState } from "react";
 import { CheckCircle2, RotateCcw, Trophy, XCircle } from "lucide-react";
 import type { QuizItem } from "@/lib/types";
 import { cn } from "@/lib/utils";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 // Multiple-choice quiz. "instant" shows feedback per question; otherwise grades at the end.
 export function Quiz({
@@ -32,7 +32,7 @@ export function Quiz({
 
   async function finish() {
     setSubmitted(true);
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data } = await sb.auth.getUser();
     if (data.user) {
       await sb.rpc("record_study", {

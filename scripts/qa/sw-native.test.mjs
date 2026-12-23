@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { assembleSwDraft, loadSwDrafts, draftSql, reviewStatus, swSummary, databaseSwSummary, isNativeSwTask } from '../seed-sw.mjs';
+import { assembleSwDraft, loadSwDrafts, reviewStatus, swSummary, databaseSwSummary, isNativeSwTask } from '../seed-sw.mjs';
 import { validateContent } from '../validate/validate-content.mjs';
 
 const drafts = loadSwDrafts();
@@ -56,15 +56,6 @@ test('review must cover exact revision, unique tasks, evidence and timing', () =
     bad.tasks[0][field]=field==='prep_seconds'?99:'';
     assert.equal(check(bad),'fail');
   }
-});
-
-test('offline SQL export is deterministic, transactional and safely quotes payload', () => {
-  assert.equal(draftSql(drafts),draftSql(loadSwDrafts()));
-  assert.match(draftSql(drafts),/^begin;\n/);
-  assert.equal((draftSql(drafts).match(/select public\.seed_sw_draft\(/g)||[]).length,drafts.length);
-  assert.match(draftSql(drafts),/commit;\n$/);
-  const sql=draftSql([{...first,taskPayload:'embedded $sw$ and $sw_$'}]);
-  assert.ok(sql.includes('$sw__$embedded $sw$ and $sw_$$sw__$'));
 });
 
 test('QA counts active revisions only, identifies invalid parent and publication', () => {

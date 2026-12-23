@@ -1,12 +1,12 @@
 import { BookOpen, Target, Gift, Sparkles } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { GrammarBrowser } from "@/components/grammar/GrammarBrowser";
 
 export const metadata = { title: "Ngữ pháp TOEIC — Chinh phục Part 5" };
 export const revalidate = 300;
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: topics } = await sb
     .from("grammar_topics")
     .select("id, slug, title, title_vi, level, category, difficulty, sort_order, summary")

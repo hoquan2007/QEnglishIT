@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { BarChart3 } from "lucide-react";
 import { getMyAttempts, getTests, getTestGroups } from "@/lib/queries";
-import { getUser, supabaseServer } from "@/lib/supabase/server";
+import { getUser, dbServer } from "@/lib/db/server";
 import type { Test } from "@/lib/types";
 import { PageHero } from "@/components/PageHero";
 import { ScoreChart } from "@/components/charts/ScoreChart";
@@ -25,7 +25,7 @@ export default async function Page() {
   const testName = new Map(tests.map((t) => [t.id, t]));
   const missing = [...new Set(attempts.filter(a => a.sw_revision_id && !testName.has(a.test_id)).map(a => a.test_id))];
   if (missing.length) {
-    const sb = await supabaseServer();
+    const sb = await dbServer();
     const { data } = await sb.from("tests").select("*").in("id", missing);
     for (const t of (data ?? []) as Test[]) testName.set(t.id, t);
   }

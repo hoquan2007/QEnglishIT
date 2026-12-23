@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { FolderHeart } from "lucide-react";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { PageHero } from "@/components/PageHero";
 import { NewSetForm, DeleteSetButton } from "@/components/vocab/SetForms";
 import { formatDate } from "@/lib/utils";
@@ -8,7 +8,7 @@ import { formatDate } from "@/lib/utils";
 export const metadata = { title: "Bộ từ vựng của tôi" };
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data } = await sb.from("vocabulary_sets").select("id, title, description, created_at, vocabulary_set_items(count)").order("created_at", { ascending: false });
   return (
     <>

@@ -116,7 +116,7 @@ export function TalkPanel({
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ npc: npc.id, hero: hero.id, cash, hour: game.hour % 24, goals, history }),
       });
-      const data = await res.json();
+      const data = (await res.json()) as NpcTurn & { error?: string };
       if (!res.ok) throw new Error(data.error ?? "Có lỗi khi trò chuyện.");
       turn = data;
     } catch (e) {

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Newspaper, Eye } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 import { formatDate } from "@/lib/utils";
 
@@ -9,7 +9,7 @@ export const revalidate = 300;
 
 export default async function Page({ searchParams }: { searchParams: Promise<{ cat?: string }> }) {
   const { cat } = await searchParams;
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("blog_posts").select("slug, title, excerpt, category, tags, views, published_at").order("published_at", { ascending: false });
   const cats = [...new Set((data ?? []).map((p) => p.category))];
   const posts = (data ?? []).filter((p) => !cat || p.category === cat);

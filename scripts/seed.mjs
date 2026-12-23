@@ -26,7 +26,7 @@ const simple = {
 
 export async function batch(sb,table,rows,onConflict = 'slug',select = 'id') {
   // Keep absent fields absent: mixed enriched/legacy row shapes must never
-  // cause PostgREST to NULL omitted fields in a bulk upsert.
+  // NULL omitted fields in a bulk upsert.
   const shapes = new Map(), written = [];
   for (const row of rows) {
     const shape = Object.keys(row).sort().join('|');
@@ -197,9 +197,8 @@ export async function main(args = process.argv.slice(2)) {
   report(entries,{ fingerprint:questionFingerprint,validation,mode:dryRun ? 'dry-run; database/media not verified' : 'preflight' });
   if (validation.errors.length) throw new Error(`Validation failed: ${validation.errors.length} errors; nothing written`);
   if (dryRun) { console.log('Dry-run complete: no credentials required, no client, no database/manifest writes; diagnostics report saved.'); return; }
-  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.SUPABASE_SECRET_KEY) throw new Error('Missing NEXT_PUBLIC_SUPABASE_URL or SUPABASE_SECRET_KEY');
-  const { createClient } = await import('@supabase/supabase-js');
-  const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SECRET_KEY,{ auth:{ persistSession:false,autoRefreshToken:false } });
+  const { openDb } = await import('./db.mjs');
+  const sb = await openDb();
   // Check ALL old questions, including migration-era NULL fingerprints, before
   // any write. Same test+number is an update, every other owner is a collision.
   if (entries.some(e => e.section === 'tests')) {

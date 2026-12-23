@@ -7,7 +7,7 @@ import { HERO_VOICES, HEROES, ITEMS, MISSIONS, item, place } from "@/lib/game/da
 import { getSave, levelOf, updateSave, useSave } from "@/lib/game/save";
 import type { Effect, Hero, PlaceId } from "@/lib/game/types";
 import { playLine } from "@/lib/speech";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn } from "@/lib/utils";
 import { BaristaShift } from "./BaristaShift";
 import { MiniMap, type MapView } from "./MiniMap";
@@ -20,9 +20,9 @@ type Toast = { id: number; title: string; text?: string; big?: boolean };
 const clock = (h: number) => `${String(Math.floor(h) % 24).padStart(2, "0")}:${String(Math.floor((h % 1) * 60)).padStart(2, "0")}`;
 
 async function recordStudy(ref: string, xp: number) {
-  const sb = supabaseBrowser();
-  const { data } = await sb.auth.getSession();
-  if (data.session) await sb.rpc("record_study", { _activity: "city_game", _ref: ref, _correct: 1, _total: 1, _xp: xp, _seconds: 0 });
+  const sb = dbBrowser();
+  const { data } = await sb.auth.getUser();
+  if (data.user) await sb.rpc("record_study", { _activity: "city_game", _ref: ref, _correct: 1, _total: 1, _xp: xp, _seconds: 0 });
 }
 
 export function EnglishCity({ aiReady }: { aiReady: boolean }) {

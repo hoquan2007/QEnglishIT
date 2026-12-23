@@ -10,7 +10,7 @@ import {
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 import { NAV } from "./nav";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn } from "@/lib/utils";
 import { useAuthUser } from "@/lib/useAuth";
 
@@ -26,7 +26,7 @@ export function SiteHeader() {
 
   useEffect(() => {
     if (!user) return;
-    supabaseBrowser()
+    dbBrowser()
       .from("feedback_messages")
       .select("id", { count: "exact", head: true })
       .eq("from_admin", true)
@@ -42,7 +42,7 @@ export function SiteHeader() {
   }
 
   async function signOut() {
-    await supabaseBrowser().auth.signOut();
+    await dbBrowser().auth.signOut();
     router.push("/");
     router.refresh();
   }

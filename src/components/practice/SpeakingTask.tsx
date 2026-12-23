@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Image as ImageIcon, Mic, Play, RotateCcw, Square, Volume2 } from "lucide-react";
 import { Markdown } from "@/components/Markdown";
 import { speak } from "@/lib/tts";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn } from "@/lib/utils";
 
 type Task = {
@@ -47,11 +47,11 @@ export function SpeakingTask({ task }: { task: Task }) {
         const blob = new Blob(chunks.current, { type: rec.mimeType || "audio/webm" });
         setAudioUrl(URL.createObjectURL(blob));
         setPhase("done");
-        const sb = supabaseBrowser();
+        const sb = dbBrowser();
         const { data: u } = await sb.auth.getUser();
         if (u.user) {
           const path = `${u.user.id}/${task.id}-${Date.now()}.webm`;
-          await sb.storage.from("recordings").upload(path, blob, { contentType: blob.type });
+          await sb.recordings.upload(path, blob);
           await sb.from("practice_submissions").insert({ user_id: u.user.id, kind: "speaking", task_id: task.id, audio_path: path });
           await sb.rpc("record_study", { _activity: "speaking", _ref: task.id, _correct: 1, _total: 1, _xp: 5, _seconds: task.response_seconds ?? 0 });
         }

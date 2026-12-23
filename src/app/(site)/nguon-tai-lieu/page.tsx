@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 
 export const metadata = { title: "Nguồn tài liệu và ghi công" };
 export const revalidate = 3600;
@@ -30,13 +30,12 @@ export default async function Page() {
   let loadFailed = false;
 
   try {
-    const sb = supabasePublic();
+    const sb = dbPublic();
     const { data, error } = await sb
       .from("content_sources")
       .select("id, title, license, attribution, notes, url")
       .order("title")
-      .order("id")
-      .returns<ContentSource[]>();
+      .order("id");
     if (error) loadFailed = true;
     else sources = data ?? [];
   } catch {

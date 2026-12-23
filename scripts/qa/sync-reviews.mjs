@@ -28,9 +28,8 @@ console.table(reviews.map(r => ({slug:r.slug, status:r.status, questions:r.total
 if (args['dry-run']) {
   console.log('Dry-run: no credentials loaded and no writes.');
 } else {
-  if (!process.env.NEXT_PUBLIC_SUPABASE_URL || !process.env.SUPABASE_SECRET_KEY) throw new Error('Supabase server environment required');
-  const {createClient} = await import('@supabase/supabase-js');
-  const sb = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL,process.env.SUPABASE_SECRET_KEY,{auth:{persistSession:false,autoRefreshToken:false}});
+  const {openDb} = await import('../db.mjs');
+  const sb = await openDb();
   const tests = new Map((await fetchAll(sb,'tests','id,slug')).map(t=>[t.slug,t.id]));
   if (reviews.some(r=>!tests.has(r.slug))) throw new Error('Seed all reviewed tests before syncing QA');
   const rows = reviews.flatMap(r=>[

@@ -3,7 +3,7 @@ import { zodOutputFormat } from "@anthropic-ai/sdk/helpers/zod";
 import { z } from "zod";
 import { HEROES, ITEMS, MISSIONS, PLACES, place } from "@/lib/game/data";
 import { NPCS } from "@/lib/game/npcs";
-import { getUser } from "@/lib/supabase/server";
+import { getUser } from "@/lib/db/server";
 import { VIDEO_MODEL } from "@/lib/video/analyze";
 
 export const maxDuration = 30;

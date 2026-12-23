@@ -1,5 +1,5 @@
 import { Shield } from "lucide-react";
-import { isAdmin, supabaseServer } from "@/lib/supabase/server";
+import { isAdmin, dbServer } from "@/lib/db/server";
 import { AdminPanel } from "@/components/admin/AdminPanel";
 
 export const metadata = { title: "Quản trị" };
@@ -14,7 +14,7 @@ export default async function Page() {
       </div>
     );
   }
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const [{ data: stats }, { data: feedback }, { data: reviews }, { data: attempts }] = await Promise.all([
     sb.rpc("get_site_stats"),
     sb.from("user_feedback").select("id, user_id, kind, message, page_url, status, created_at, question_id").order("created_at", { ascending: false }).limit(100),

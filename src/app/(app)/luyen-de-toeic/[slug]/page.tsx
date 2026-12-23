@@ -3,7 +3,7 @@ import { SwExamRunner } from "@/components/practice/SwExamRunner";
 import { loadNativeSw } from "@/lib/sw-native-server";
 import { getTestBySlug, getTestGroups } from "@/lib/queries";
 import { TestRunner } from "@/components/tests/TestRunner";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import type { Attempt } from "@/lib/types";
 import { getToeicParts } from "@/lib/toeic";
 
@@ -23,7 +23,7 @@ export default async function Page({
   let initialAttempt: Attempt | undefined;
   const requestedAttemptId = sp.review ?? sp.resume;
   if (requestedAttemptId) {
-    const sb = await supabaseServer();
+    const sb = await dbServer();
     const { data: { user } } = await sb.auth.getUser();
     if (!user) notFound();
     const { data } = await sb.from("test_attempts").select("*")
@@ -39,7 +39,7 @@ export default async function Page({
   }
   if (!test) notFound();
   if (test.exam_type === "toeic_sw" && (initialAttempt?.sw_revision_id || (!initialAttempt && test.sw_revision_id))) {
-    const sb = await supabaseServer();
+    const sb = await dbServer();
     const { data: { user } } = await sb.auth.getUser();
     if (!user) redirect(`/login?next=${encodeURIComponent(`/luyen-de-toeic/${slug}`)}`);
     const revisionId = initialAttempt?.sw_revision_id ?? test.sw_revision_id!;

@@ -1,8 +1,8 @@
-import { supabaseBrowser } from "./supabase/client";
+import { dbBrowser } from "./db/client";
 import { encodeNativeAttempt, recordingPath, type NativeSession } from "./sw-native";
 import type { Attempt, SwExam } from "./sw-exam";
 
-type Client = ReturnType<typeof supabaseBrowser>;
+type Client = Pick<ReturnType<typeof dbBrowser>, "from" | "recordings">;
 type Recording = { slug: string; blob: Blob };
 
 export async function checkNativeMedia(exam: SwExam, fetcher: typeof fetch = fetch) {
@@ -16,20 +16,19 @@ export async function checkNativeMedia(exam: SwExam, fetcher: typeof fetch = fet
   }));
 }
 
-export async function startNativeAttempt(native: NativeSession, exam: SwExam, attempt: Attempt, sb: Client = supabaseBrowser()) {
+export async function startNativeAttempt(native: NativeSession, exam: SwExam, attempt: Attempt, sb: Client = dbBrowser()) {
   if (!native.canStart) throw new Error("Phiên bản này không còn mở lượt thi mới.");
   const { error } = await sb.from("test_attempts").insert({ id: attempt.id, user_id: native.userId, test_id: native.testId,
     sw_revision_id: native.revisionId, mode: "exam", parts: [], started_at: new Date(attempt.createdAt).toISOString(), ...encodeNativeAttempt(attempt, exam) });
   if (error && !await matchesState(sb, native, attempt)) throw new Error("Không tạo được lượt thi SW: " + error.message);
 }
 
-export async function persistNativeAttempt(native: NativeSession, exam: SwExam, attempt: Attempt, previous: Attempt, recordings: Recording[] = [], sb: Client = supabaseBrowser()) {
+export async function persistNativeAttempt(native: NativeSession, exam: SwExam, attempt: Attempt, previous: Attempt, recordings: Recording[] = [], sb: Client = dbBrowser()) {
   for (const recording of recordings) {
-    const bucket = sb.storage.from("recordings");
     const path = recordingPath(native.userId, attempt.id, recording.slug);
-    const { error } = await bucket.upload(path, recording.blob, { contentType: recording.blob.type, upsert: false });
+    const { error } = await sb.recordings.upload(path, recording.blob);
     if (error) {
-      const { data } = await bucket.download(path);
+      const { data } = await sb.recordings.download(path);
       if (!data || data.size !== recording.blob.size || !await equalBlob(data, recording.blob)) throw error;
     }
   }

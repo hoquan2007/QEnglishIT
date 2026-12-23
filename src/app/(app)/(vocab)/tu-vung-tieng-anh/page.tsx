@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Library, ArrowRight } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { FAMILIES } from "@/lib/vocab";
 import { PageHero } from "@/components/PageHero";
 import { WordSearch } from "@/components/vocab/WordSearch";
@@ -24,7 +24,7 @@ const COLORS: Record<string, string> = {
 };
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const [{ data }, { count: words }] = await Promise.all([
     sb.from("vocab_collections").select("family, vocab_lessons(count)"),
     sb.from("vocab_words").select("id", { count: "exact", head: true }),

@@ -1,5 +1,5 @@
 import { Repeat } from "lucide-react";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { PageHero } from "@/components/PageHero";
 import { ReviewSession } from "@/components/vocab/ReviewSession";
 import { LoginNeeded } from "@/components/vocab/WordCollectionPage";
@@ -9,7 +9,7 @@ export const metadata = { title: "Ôn tập từ vựng hôm nay" };
 export const dynamic = "force-dynamic";
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: u } = await sb.auth.getUser();
   if (!u.user) return <LoginNeeded next="/on-tap-tu-vung" />;
   const { data } = await sb

@@ -3,10 +3,9 @@
 // Plays one spoken line: a pre-generated clip when it exists, the browser voice otherwise.
 // Also wraps the browser's speech recognition for speaking practice.
 
+import { mediaUrl } from "./media";
 import { clipPath } from "./voice-clip";
 import { speakLines, stopSpeaking } from "./tts";
-
-const BASE = `${process.env.NEXT_PUBLIC_SUPABASE_URL}/storage/v1/object/public/media/`;
 
 let playing: { audio?: HTMLAudioElement; finish: () => void } | null = null;
 
@@ -46,7 +45,7 @@ export function playLine(voice: string, text: string, opts: { rate?: number; cli
       timer = window.setTimeout(me.finish, seconds * 2000 + 1500); // some browsers never fire "end"
     };
     if (opts.clip === false) return browserVoice();
-    const audio = new Audio(BASE + clipPath(voice, text));
+    const audio = new Audio(mediaUrl(clipPath(voice, text)));
     me.audio = audio;
     audio.playbackRate = rate;
     let started = false;

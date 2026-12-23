@@ -79,24 +79,20 @@ node scripts/audio/upload-media.mjs --input scripts/audio/.cache/media/words-man
 ```
 
 The uploader is **offline by default**, validates completed file hashes, and
-loads no credentials in dry-run mode. Future explicit `--execute` uses the
-repository's existing `@supabase/supabase-js`, `SUPABASE_URL` (or
-`NEXT_PUBLIC_SUPABASE_URL`) and `SUPABASE_SECRET_KEY` from the environment. It
-does not read `.env.local` implicitly. Uploads use bucket `media`,
+loads no credentials in dry-run mode. `--execute` writes to Cloudflare R2 and D1
+through `scripts/db.mjs` and needs `CLOUDFLARE_API_TOKEN` in the environment. It
+does not read `.env.local` implicitly. Uploads use the R2 bucket `qenglishit-media`,
 `cacheControl: "31536000"`, `upsert:true`; source rows are resolved before any
 write, source URL/duration updated, and `media_assets` upserted by `bucket,path`.
 Reruns safely retry partial operations; receipts record completion only after
 all stages pass. Source resolution must be unique except vocabulary, where the
 same lemma's multiple POS rows receive the same headword audio.
 
-Migration `0005_listening_media.sql` adds `audio_url` and duration to the legacy
-`listening_lessons` table; the uploader probes required columns before uploading.
-Bucket/table/schema/policy setup must already exist. Standard uploads buffer files; official Supabase guidance recommends TUS
-for files >6 MB, so very long lessons need a future resumable-upload adapter.
-Stable overwritten URLs may remain stale at CDN edges despite successful upsert.
+The uploader probes the required columns before uploading. Media is served from
+`/media/<path>` with an immutable cache header, so give a replaced file a new path.
 
 To import a new batch of listening lessons, stage its verified MP3 files in
-Storage before running the strict importer. The staging command adds the
+R2 before running the strict importer. The staging command adds the
 resulting URLs and durations to the batch JSON after every upload succeeds.
 Seed the batch, then run the uploader normally to record `media_assets`.
 For lessons already in the database, run the uploader normally.

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * Upload native TOEIC SW media (7 examiner MP3s + 7 WebP pictures per set) and
- * register them in public.media_assets so public.sw_media_ready(revision) is true.
+ * register them in media_assets so sw_media_ready(revision) is true.
  *
  * Usage (dry run is the default and makes no network requests):
  *   node scripts/audio/upload-sw-media.mjs --dry-run [--only qe-sw-001 ...]
@@ -115,13 +115,8 @@ if (!execute) {
   process.exitCode = bad.length ? 1 : 0;
 } else {
   if (bad.length) throw new Error('Refusing to upload: fix the problems above first (nothing was written).');
-  const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL;
-  const key = process.env.SUPABASE_SECRET_KEY;
-  if (!url || !key) throw new Error('Need NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SECRET_KEY (use --env-file=.env.local); secrets are never logged');
-  if (!url.startsWith('https://')) throw new Error('Supabase URL must use HTTPS');
-  const { createClient } = await import('@supabase/supabase-js');
-  const sb = createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false },
-    global: { fetch: (u, o) => fetch(u, { ...o, signal: AbortSignal.timeout(120000) }) } });
+  const { openDb } = await import('../db.mjs');
+  const sb = await openDb();
   const must = (res, stage) => {
     if (res.error) throw new Error(`${stage} failed (${res.error.code || res.error.statusCode || res.status || 'remote error'}): ${res.error.message}`);
     return res.data;
@@ -146,7 +141,7 @@ if (!execute) {
     throw new Error(`Local manifests disagree with sw_exam_media_requirements (required but not local ${missingLocal}, local but not required ${unexpected}, kind mismatch ${kindMismatch}); nothing was written`);
   }
 
-  const bucket = sb.storage.from('media');
+  const bucket = sb.bucket('media');
   let done = 0;
   for (let i = 0; i < checked.length; i += 6) {
     await Promise.all(checked.slice(i, i + 6).map(c => retry(async () => {

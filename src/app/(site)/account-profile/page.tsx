@@ -1,4 +1,4 @@
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { ProfileForm } from "@/components/ProfileForm";
 import { SITE_URL } from "@/lib/utils";
 
@@ -6,7 +6,7 @@ export const metadata = { title: "Hồ sơ cá nhân" };
 export const dynamic = "force-dynamic";
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: u } = await sb.auth.getUser();
   const { data: p } = await sb.from("profiles").select("*").eq("id", u.user!.id).single();
   return (

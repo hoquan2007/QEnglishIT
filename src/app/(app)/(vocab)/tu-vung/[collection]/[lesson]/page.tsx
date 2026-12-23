@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { VocabLesson } from "@/components/vocab/VocabLesson";
 import { NgslAttribution } from "@/components/vocab/NgslAttribution";
 import type { VocabWord } from "@/lib/types";
@@ -10,7 +10,7 @@ export const revalidate = 300;
 export async function generateStaticParams() { return []; }
 
 async function load(collection: string, lesson: string) {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: col } = await sb.from("vocab_collections").select("id, slug, title, family").eq("slug", collection).maybeSingle();
   if (!col) return null;
   const { data: les } = await sb

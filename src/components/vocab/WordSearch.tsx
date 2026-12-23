@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { Search } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import type { VocabWord } from "@/lib/types";
 import { CartButton } from "./CartButton";
 import { WordPronunciation } from "./WordPronunciation";
@@ -16,7 +16,7 @@ export function WordSearch() {
     if (term.length < 2) return;
     const t = setTimeout(async () => {
       const safe = term.replace(/[%_,()]/g, "");
-      const { data } = await supabaseBrowser()
+      const { data } = await dbBrowser()
         .from("vocab_words")
         .select("*")
         .or(`word.ilike.${safe}%,meaning_vi.ilike.%${safe}%`)

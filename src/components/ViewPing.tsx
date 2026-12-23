@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 export function ViewPing({ slug }: { slug: string }) {
   useEffect(() => {
@@ -10,7 +10,7 @@ export function ViewPing({ slug }: { slug: string }) {
       if (sessionStorage.getItem(key)) return;
       sessionStorage.setItem(key, "1");
     } catch {}
-    supabaseBrowser().rpc("increment_blog_views", { _slug: slug });
+    dbBrowser().rpc("increment_blog_views", { _slug: slug });
   }, [slug]);
   return null;
 }

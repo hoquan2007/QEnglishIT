@@ -1,5 +1,7 @@
 # QEnglishIT — Kế hoạch clone anhngu24h.com
 
+> **Từ 23/12/2026** hạ tầng đã chuyển sang Cloudflare; các đoạn nói về Supabase và Vercel bên dưới là lịch sử. Xem [CLOUDFLARE.md](CLOUDFLARE.md).
+
 > Nguồn phân tích: anhngu24h.com (React SPA trên Lovable + Supabase, ~120 route, 22 bảng dữ liệu).
 > Mục tiêu: tái tạo **toàn bộ tính năng** (trừ Nâng cấp Pro / mua gói / donate thanh toán) dưới thương hiệu **QEnglishIT**,
 > lưu dữ liệu trên Supabase `xsfapzzjzndehmqnrmef`, code trên GitHub `hoquan2007/QEnglishIT`, deploy Vercel.

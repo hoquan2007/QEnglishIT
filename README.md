@@ -1,5 +1,7 @@
 # QEnglishIT
 
+Web luyện thi TOEIC chạy trên Cloudflare: <https://english.hnwuan.io.vn>. Cách chạy, deploy và cấu trúc dữ liệu nằm trong [docs/CLOUDFLARE.md](docs/CLOUDFLARE.md).
+
 ## Công cụ trong dự án
 
 - [Anthropic Skills](https://github.com/anthropics/skills) có 19 skill trong `.agents/skills/`. Trong Codex, gọi skill bằng tên, ví dụ `$theme-factory` hoặc `$webapp-testing`.

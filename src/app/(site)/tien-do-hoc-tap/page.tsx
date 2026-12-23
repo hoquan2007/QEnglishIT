@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Flame, Zap, Trophy, Target, BookOpen, Headphones, Library, FileText } from "lucide-react";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 import { ActivityBars, ScoreChart } from "@/components/charts/ScoreChart";
 import { formatDate } from "@/lib/utils";
 import { hasAnswer, isCorrectAnswer } from "@/lib/test-answers";
@@ -21,7 +21,7 @@ function dayWindow(n: number) {
 const ACT_LABEL: Record<string, string> = { test: "Luyện đề", grammar: "Ngữ pháp", vocab: "Từ vựng", listening: "Nghe", reading: "Đọc", speaking: "Nói", writing: "Viết", course: "Khóa học" };
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: u } = await sb.auth.getUser();
   const uid = u.user!.id;
   const win = dayWindow(84);

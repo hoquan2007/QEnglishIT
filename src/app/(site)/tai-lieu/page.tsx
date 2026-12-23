@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { FolderOpen, Download, FileText } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata = { title: "Tài liệu TOEIC miễn phí" };
 export const revalidate = 300;
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("documents").select("slug, title, description, category, file_type, downloads").order("created_at");
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">

@@ -3,7 +3,7 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Check, Send } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { formatDate } from "@/lib/utils";
 
 type FB = { id: string; user_id: string | null; kind: string; message: string; page_url: string | null; status: string; created_at: string; question_id: string | null };
@@ -19,7 +19,7 @@ export function AdminPanel({ stats, feedback, reviews }: { stats: Record<string,
   async function sendReply(f: FB) {
     const body = reply[f.id]?.trim();
     if (!body || !f.user_id) return;
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     await sb.from("feedback_messages").insert({ user_id: f.user_id, feedback_id: f.id, from_admin: true, body });
     await sb.from("user_feedback").update({ status: "resolved" }).eq("id", f.id);
     setReply({ ...reply, [f.id]: "" });
@@ -27,7 +27,7 @@ export function AdminPanel({ stats, feedback, reviews }: { stats: Record<string,
   }
 
   async function approve(id: string) {
-    await supabaseBrowser().from("student_reviews").update({ is_approved: true }).eq("id", id);
+    await dbBrowser().from("student_reviews").update({ is_approved: true }).eq("id", id);
     router.refresh();
   }
 

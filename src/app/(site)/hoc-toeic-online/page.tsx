@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { GraduationCap, ArrowRight, BookOpen } from "lucide-react";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata = { title: "Khóa học TOEIC online miễn phí" };
@@ -14,7 +14,7 @@ const COURSE_COLORS = [
 ];
 
 export default async function Page() {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data } = await sb.from("courses").select("slug, title, description, target_score, course_lessons(count)").order("sort_order");
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">

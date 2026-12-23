@@ -1,11 +1,11 @@
 import Link from "next/link";
 import { CheckCircle2, Circle, Clock } from "lucide-react";
-import { supabaseServer } from "@/lib/supabase/server";
+import { dbServer } from "@/lib/db/server";
 
 export const metadata = { title: "Tiến độ ngữ pháp" };
 
 export default async function Page() {
-  const sb = await supabaseServer();
+  const sb = await dbServer();
   const { data: u } = await sb.auth.getUser();
   if (!u.user) {
     return (

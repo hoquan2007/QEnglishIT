@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { Check, Clock, Image as ImageIcon, Save, X } from "lucide-react";
 import { Markdown } from "@/components/Markdown";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 import { cn, formatDuration } from "@/lib/utils";
 
 type Task = {
@@ -31,7 +31,7 @@ export function WritingTask({ task }: { task: Task }) {
   const remaining = limit - elapsed;
 
   async function save() {
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     const feedback = { words, keywords: kw, time_seconds: elapsed, meets_length: words >= target };
     if (u.user) {

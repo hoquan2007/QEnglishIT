@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { supabasePublic } from "@/lib/supabase/public";
+import { dbPublic } from "@/lib/db/public";
 import { WritingTask } from "@/components/practice/WritingTask";
 
 export const revalidate = 300;
 export async function generateStaticParams() { return []; }
 
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
-  const sb = supabasePublic();
+  const sb = dbPublic();
   const { data: t } = await sb.from("writing_tasks").select("*").eq("slug", (await params).slug).maybeSingle();
   if (!t) notFound();
   return (

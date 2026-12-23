@@ -1,14 +1,14 @@
 "use client";
 
 import { useEffect, useState, useSyncExternalStore } from "react";
-import type { User } from "@supabase/supabase-js";
-import { supabaseBrowser } from "./supabase/client";
+import type { User } from "./auth/types";
+import { dbBrowser } from "./db/client";
 
 /**
- * Shared, client-side auth state. Reads the session locally (no network round
- * trip) and keeps one onAuthStateChange subscription for the whole app.
+ * Shared, client-side auth state: one session lookup and one subscription for the
+ * whole app (signed-out visitors cause no request).
  * `undefined` = still loading, `null` = signed out. UI-only: data access is
- * still protected by RLS on the server.
+ * still decided by src/lib/db/policy.ts on the server.
  */
 let current: User | null | undefined = undefined;
 const listeners = new Set<() => void>();
@@ -17,13 +17,13 @@ let started = false;
 function start() {
   if (started || typeof window === "undefined") return;
   started = true;
-  const sb = supabaseBrowser();
+  const sb = dbBrowser();
   const set = (u: User | null) => {
     current = u;
     listeners.forEach((l) => l());
   };
-  sb.auth.getSession().then(({ data }) => set(data.session?.user ?? null));
-  sb.auth.onAuthStateChange((_e, s) => set(s?.user ?? null));
+  sb.auth.onChange(set);
+  sb.auth.getUser().then(({ data }) => set(data.user));
 }
 
 function subscribe(cb: () => void) {
@@ -42,7 +42,7 @@ export function useUserProgress(itemType: string, onlyCompleted = false) {
   const [progress, setProgress] = useState<Record<string, { status: string; score: number | null }>>({});
   useEffect(() => {
     if (!user) return;
-    let q = supabaseBrowser().from("user_progress").select("item_id, status, score").eq("item_type", itemType);
+    let q = dbBrowser().from("user_progress").select("item_id, status, score").eq("item_type", itemType);
     if (onlyCompleted) q = q.eq("status", "completed");
     let alive = true;
     q.then(({ data }) => {

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Send } from "lucide-react";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 export function FeedbackForm() {
   const [kind, setKind] = useState("suggestion");
@@ -11,7 +11,7 @@ export function FeedbackForm() {
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();
-    const sb = supabaseBrowser();
+    const sb = dbBrowser();
     const { data: u } = await sb.auth.getUser();
     const { error } = await sb.from("user_feedback").insert({ user_id: u.user?.id ?? null, kind, message, page_url: "/gop-y-chia-se" });
     if (error) setMsg(error.message);

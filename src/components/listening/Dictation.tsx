@@ -5,7 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, ChevronRight, Eye, EyeOff, Headphones, Lightbulb, ListChecks, Pause, PenLine, Play, RotateCcw, TextCursorInput, Volume2, XCircle } from "lucide-react";
 import { parseTranscript, speakLines, stopSpeaking, type SpeakLine } from "@/lib/tts";
 import { cn, normalizeText } from "@/lib/utils";
-import { supabaseBrowser } from "@/lib/supabase/client";
+import { dbBrowser } from "@/lib/db/client";
 
 type Mode = "cloze" | "check" | "dictate" | "full";
 const MODES = [
@@ -24,7 +24,7 @@ export function linesFromTranscript(t: string, vi?: string | null): Line[] {
 }
 
 async function saveItem(key: string, correct: boolean) {
-  const sb = supabaseBrowser();
+  const sb = dbBrowser();
   const { data: u } = await sb.auth.getUser();
   if (!u.user) return;
   const { data: cur } = await sb.from("listening_check_progress").select("attempts, correct").eq("item_key", key).maybeSingle();

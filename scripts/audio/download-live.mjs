@@ -3,11 +3,12 @@
 // Usage: node scripts/audio/download-live.mjs <inventory.json> <directory>
 import fs from 'node:fs';
 import path from 'node:path';
+import { SITE } from '../db.mjs';
 
 const [inventoryPath, dir] = process.argv.slice(2);
 if (!inventoryPath || !dir) throw new Error('Usage: download-live.mjs <inventory.json> <directory>');
 const d = JSON.parse(fs.readFileSync(inventoryPath, 'utf8'));
-const MARK = '/object/public/media/';
+const MARK = '/media/';
 const urls = new Set();
 for (const w of d.words) for (const f of ['audio_us_url', 'audio_uk_url']) if (w[f]) urls.add(w[f]);
 for (const k of ['groups', 'lessons', 'pron', 'phrases']) for (const r of d[k]) if (r.audio_url) urls.add(r.audio_url);
@@ -23,7 +24,7 @@ async function worker() {
     let error;
     for (let n = 0; n < 3; n++) {
       try {
-        const res = await fetch(url, { signal: AbortSignal.timeout(60000) });
+        const res = await fetch(new URL(url, SITE), { signal: AbortSignal.timeout(60000) });
         if (!res.ok) { error = `HTTP ${res.status}`; if (res.status < 500 && res.status !== 429) break; continue; }
         const body = Buffer.from(await res.arrayBuffer());
         fs.mkdirSync(path.dirname(file), { recursive: true });

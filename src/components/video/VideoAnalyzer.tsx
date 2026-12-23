@@ -102,7 +102,7 @@ export function VideoAnalyzer() {
         headers: { "content-type": "application/json" },
         body: JSON.stringify({ url: url.trim() || undefined, transcript: (showPaste && transcript.trim()) || undefined }),
       });
-      const data = await res.json().catch(() => ({ error: "Máy chủ trả về dữ liệu không hợp lệ." }));
+      const data = (await res.json().catch(() => ({ error: "Máy chủ trả về dữ liệu không hợp lệ." }))) as Result & { error?: string; needTranscript?: boolean };
       if (!res.ok) {
         setError(data.error ?? "Có lỗi xảy ra.");
         if (data.needTranscript) setShowPaste(true);
