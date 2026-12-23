@@ -3,6 +3,7 @@
 - People and motion capture (`people/`, `motion-*.glb`, `portraits/`): Microsoft Rocketbox, MIT License, Copyright (c) Microsoft Corporation. https://github.com/microsoft/Microsoft-Rocketbox
 - Trees (`trees/`): generated with EZ-Tree by Daniel Greenheck, MIT License. https://github.com/dgreenheck/ez-tree
 - Surface textures (`tex/`): Poly Haven, CC0. https://polyhaven.com
+- Mini games (`mini/`): Fish Pack, Space Shooter Redux, Particle Pack, UI SFX Set, Digital SFX Set and Jingles by Kenney, CC0. https://kenney.nl
 - Speech: Kokoro-82M, Apache-2.0. https://huggingface.co/hexgrad/Kokoro-82M
 - Rendering: three.js, MIT License. https://threejs.org
 

@@ -18,7 +18,7 @@ function dayWindow(n: number) {
   };
 }
 
-const ACT_LABEL: Record<string, string> = { test: "Luyện đề", grammar: "Ngữ pháp", vocab: "Từ vựng", listening: "Nghe", reading: "Đọc", speaking: "Nói", writing: "Viết", course: "Khóa học" };
+const ACT_LABEL: Record<string, string> = { test: "Luyện đề", grammar: "Ngữ pháp", vocab: "Từ vựng", listening: "Nghe", reading: "Đọc", speaking: "Nói", writing: "Viết", course: "Khóa học", mini_game: "Mini game", city_game: "English City" };
 
 export default async function Page() {
   const sb = await dbServer();

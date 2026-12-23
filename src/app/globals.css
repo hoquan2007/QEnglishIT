@@ -477,3 +477,18 @@ body {
 :root[data-theme="dark"] .theme-moon { display: none; }
 :root[data-theme="dark"] .theme-sun { display: block; }
 .theme-toggle:focus-visible { outline: 2px solid var(--ui-brand-text); outline-offset: 3px; }
+
+/* Mini games */
+@keyframes mini-shake { 25% { transform: translateX(-6px); } 50% { transform: translateX(6px); } 75% { transform: translateX(-4px); } }
+@keyframes mini-spin { to { transform: rotate(360deg); } }
+@keyframes mini-boom { from { transform: scale(0.3); opacity: 1; } to { transform: scale(1.8); opacity: 0; } }
+@keyframes mini-hop { 40% { transform: translateY(-14px) rotate(-12deg); } }
+@keyframes mini-pop { from { transform: scale(1.7); opacity: 0; } }
+.mini-shake { animation: mini-shake 0.35s; }
+.mini-spin { animation: mini-spin 16s linear infinite; }
+.mini-boom { animation: mini-boom 0.35s ease-out forwards; }
+.mini-hop { animation: mini-hop 0.5s ease-in-out 2; }
+.mini-pop { animation: mini-pop 0.3s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  .mini-shake, .mini-spin, .mini-boom, .mini-hop, .mini-pop { animation: none; }
+}

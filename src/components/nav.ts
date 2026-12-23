@@ -20,6 +20,7 @@ export const NAV: NavItem[] = [
     href: "/thanh-pho-tieng-anh",
     icon: "Gamepad2",
     children: [
+      { label: "Mini game từ vựng", href: "/mini-game", desc: "Nối từ, bắn thiên thạch, câu cá nghe từ" },
       { label: "Thành phố 3D nhập vai", href: "/thanh-pho-tieng-anh", desc: "Mua cà phê, phỏng vấn, trò chuyện với NPC" },
       { label: "Đời sống hằng ngày", href: "/doi-song-hang-ngay", desc: "Nghe nhân vật kể chuyện, nhập vai nói theo" },
     ],

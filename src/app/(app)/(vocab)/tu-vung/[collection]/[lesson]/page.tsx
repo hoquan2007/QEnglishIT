@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { Gamepad2 } from "lucide-react";
 import { dbPublic } from "@/lib/db/public";
 import { VocabLesson } from "@/components/vocab/VocabLesson";
 import { NgslAttribution } from "@/components/vocab/NgslAttribution";
@@ -48,7 +49,10 @@ export default async function Page({ params }: { params: Promise<{ collection: s
         {d.les.day_number ? `Ngày ${d.les.day_number}: ` : ""}{d.les.title}
         {d.les.title_vi && <span className="ml-2 text-lg font-semibold text-ui-faint">{d.les.title_vi}</span>}
       </h1>
-      <p className="text-sm text-ui-muted">{d.words.length} từ vựng</p>
+      <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm">
+        <span className="text-ui-muted">{d.words.length} từ vựng</span>
+        <Link href={`/mini-game/noi-tu?bai=${collection}/${lesson}`} className="inline-flex items-center gap-1.5 font-semibold text-ui-brand-text hover:underline"><Gamepad2 className="h-4 w-4" />Chơi game với bài này</Link>
+      </div>
       <VocabLesson lessonId={d.les.id} words={d.words} nextHref={next ? `/tu-vung/${collection}/${next.slug}` : undefined} />
       {d.col.family === "ngsl" && <NgslAttribution />}
     </>
