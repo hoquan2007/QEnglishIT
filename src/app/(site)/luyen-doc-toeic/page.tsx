@@ -1,12 +1,11 @@
 import Link from "next/link";
 import { FileText, BookOpenText } from "lucide-react";
 import { dbPublic } from "@/lib/db/public";
+import { readingTypeLabel } from "@/lib/reading-types";
 import { PageHero } from "@/components/PageHero";
 
 export const metadata = { title: "Luyện đọc TOEIC — Part 5, 6, 7 & đọc song ngữ" };
 export const revalidate = 300;
-
-const TYPE_LABEL: Record<string, string> = { email: "Email", article: "Bài báo", notice: "Thông báo", ad: "Quảng cáo", chat: "Tin nhắn", form: "Biểu mẫu", letter: "Thư", memo: "Bản ghi nhớ" };
 
 export default async function Page() {
   const sb = dbPublic();
@@ -31,7 +30,7 @@ export default async function Page() {
             {(data ?? []).filter((p) => p.level === lv).map((p) => (
               <Link key={p.slug} href={`/luyen-doc-song-ngu/${p.slug}`} className="reveal card lift p-4">
                 <div className="flex items-center gap-2 text-xs">
-                  <span className="chip !py-0.5">{TYPE_LABEL[p.passage_type ?? ""] ?? p.passage_type}</span>
+                  <span className="chip !py-0.5">{readingTypeLabel(p.passage_type)}</span>
                   <span className="ml-auto text-ui-muted">{(p.questions as unknown[]).length} câu hỏi</span>
                 </div>
                 <div className="mt-2 font-bold">{p.title}</div>
