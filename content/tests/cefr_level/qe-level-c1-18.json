@@ -1,0 +1,1182 @@
+{
+ "slug": "qe-level-c1-18",
+ "title": "Đề C1 số 18: Nợ kỹ thuật",
+ "collection": "Đề cấp độ C1 – Nâng cao",
+ "description": "Đề C1 về những lối tắt trong phần mềm, cái giá phải trả về sau và cách thuyết phục người khác dọn dẹp.",
+ "exam_type": "cefr_level",
+ "level": "C1",
+ "cefr": "C1",
+ "difficulty": 5,
+ "duration_minutes": 45,
+ "total_questions": 30,
+ "sort_order": 98,
+ "source": "original",
+ "tags": [
+  "CEFR",
+  "C1"
+ ],
+ "sections": [
+  {
+   "key": "listening",
+   "title": "Nghe hiểu",
+   "parts": [
+    1
+   ],
+   "count": 6,
+   "minutes": 9
+  },
+  {
+   "key": "vocabulary",
+   "title": "Từ vựng",
+   "parts": [
+    2
+   ],
+   "count": 8,
+   "minutes": 9
+  },
+  {
+   "key": "grammar",
+   "title": "Ngữ pháp",
+   "parts": [
+    3
+   ],
+   "count": 8,
+   "minutes": 9
+  },
+  {
+   "key": "reading",
+   "title": "Đọc hiểu",
+   "parts": [
+    4
+   ],
+   "count": 8,
+   "minutes": 18
+  }
+ ],
+ "groups": [
+  {
+   "part": 1,
+   "section": "listening",
+   "instructions": "Nghe rồi chọn đáp án đúng nhất.",
+   "transcript": "M: Ewa, you've asked for six weeks with no new features. I have to defend that to the board, so talk to me as if I'd never written a line of code. Which I haven't.\nW: All right. You know the shop's payment page? Four years ago we needed it in ten days, so we copied the one from the old site and patched it.\nM: And it worked. We made the Christmas season on the strength of that page.\nW: It did, and I'd make the same choice again. The trouble is that we never went back. There are now three copies of it, and every time a card company changes a rule, we have to fix it three times and pray.\nM: So why haven't I heard about this before?\nW: You have, in a way. You've asked me twice this year why small changes take so long. That's what it looks like from your side of the building.\nM: Hm. The board will want to know what they get at the end of six weeks. If the answer is “the same page as before”, I'm sunk.\nW: Then don't sell them the page, sell them the speed. The new gift cards took us eleven weeks. With this done, the next thing of that size would take three or four.\nM: Now that I can put on a slide. Would you settle for four weeks, if it came to it?\nW: I'd settle for four with a promise of two in the autumn. I won't settle for four and a handshake.",
+   "transcript_vi": "M: Ewa, chị xin sáu tuần không làm tính năng mới. Tôi phải bảo vệ điều đó trước hội đồng quản trị, nên chị cứ nói như thể tôi chưa từng viết dòng mã nào. Mà đúng là chưa thật.\nW: Được. Anh biết trang thanh toán của cửa hàng chứ? Bốn năm trước ta cần nó trong mười ngày, nên bọn tôi chép trang của web cũ rồi vá lại.\nM: Và nó chạy được. Mùa Giáng sinh năm đó ta sống nhờ trang ấy.\nW: Đúng, và nếu làm lại tôi vẫn chọn thế. Khổ nỗi là ta chẳng bao giờ quay lại sửa. Giờ có ba bản sao của nó, và cứ mỗi lần một hãng thẻ đổi quy định là bọn tôi phải sửa ba lần rồi cầu trời.\nM: Thế sao trước giờ tôi chưa nghe ai nói?\nW: Theo một nghĩa nào đó thì anh nghe rồi. Năm nay anh hỏi tôi hai lần sao việc nhỏ mà làm lâu thế. Từ phía anh nhìn sang thì nó trông như vậy đấy.\nM: Hừm. Hội đồng sẽ muốn biết hết sáu tuần họ được gì. Nếu câu trả lời là “vẫn trang như cũ” thì tôi tiêu.\nW: Vậy đừng bán cho họ cái trang, hãy bán tốc độ. Thẻ quà tặng mới làm mất mười một tuần. Làm xong việc này, thứ tiếp theo cỡ đó chỉ mất ba, bốn tuần.\nM: Cái đó thì tôi đưa lên slide được. Nếu bí quá, chị chịu bốn tuần không?\nW: Tôi chịu bốn tuần nếu có cam kết thêm hai tuần vào mùa thu. Còn bốn tuần với một cái bắt tay thì không.",
+   "audio_url": "/media/speech/dialogue/1hhgupb26dy2b37js0wd7e.mp3",
+   "questions": [
+    {
+     "number": 1,
+     "question_text": "How does Ewa feel about the decision made four years ago?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It was forced on her by a manager who knew nothing."
+      },
+      {
+       "key": "B",
+       "text": "It was a mistake that she had advised everyone to avoid."
+      },
+      {
+       "key": "C",
+       "text": "It was successful enough to need no further attention."
+      },
+      {
+       "key": "D",
+       "text": "It was right then but should have been followed up."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Cô nói vẫn sẽ chọn như thế, và rắc rối là “we never went back”. Vì vậy cô không coi quyết định ban đầu là sai lầm.",
+     "translation": "Ewa nghĩ gì về quyết định bốn năm trước? – Lúc đó thì đúng nhưng đáng lẽ sau đó phải quay lại xử lý.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 2,
+     "question_text": "What does Ewa mean by “from your side of the building”?",
+     "options": [
+      {
+       "key": "A",
+       "text": "He judges projects by their cost and nothing else."
+      },
+      {
+       "key": "B",
+       "text": "He has been ignoring the messages that she sent him."
+      },
+      {
+       "key": "C",
+       "text": "He has seen the effects without knowing the cause."
+      },
+      {
+       "key": "D",
+       "text": "He works too far away to help the technical team."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Anh từng hỏi vì sao việc nhỏ mất nhiều thời gian, đó chính là biểu hiện của vấn đề. Cô không trách anh phớt lờ tin nhắn nào.",
+     "translation": "Ewa có ý gì khi nói “từ phía anh nhìn sang”? – Anh đã thấy hậu quả mà không biết nguyên nhân.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 3,
+     "question_text": "On what condition would Ewa accept four weeks?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The gift cards must be finished beforehand."
+      },
+      {
+       "key": "B",
+       "text": "More time must be firmly guaranteed later."
+      },
+      {
+       "key": "C",
+       "text": "The team must be given two extra programmers."
+      },
+      {
+       "key": "D",
+       "text": "The board must hear the case from her directly."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Cô cần cam kết hai tuần vào mùa thu, không chấp nhận “a handshake”, tức là lời hứa suông. Cô không đòi thêm người.",
+     "translation": "Ewa chấp nhận bốn tuần với điều kiện gì? – Phải được cam kết chắc chắn thêm thời gian về sau.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "section": "listening",
+   "instructions": "Nghe rồi chọn đáp án đúng nhất.",
+   "transcript": "W: Oskar, there's a function in the booking system called “do not touch”. Naturally I'd like to touch it.\nM: Everyone does, in their first month. What does it say above it?\nW: “Sorry. Ask Henrike.” And I would, only she's not in the directory.\nM: She left to run a vineyard in 2019. I did ring her once. She said it adds an hour to certain bookings and that she'd had a very good reason.\nW: Which was?\nM: That she'd forgotten. My guess is that it had to do with the clocks changing, but a guess isn't something I'd delete code on.\nW: So we leave it there for ever, like an unexploded bomb in the garden?\nM: No. We write a test that records what it does today, for every kind of booking we can think of. Then we change it, and if anything moves, we know within a minute.\nW: That sounds like a week's work for ten lines.\nM: It is, and I've been waiting for somebody with the patience. But when you've finished, do me one favour: rename it, and write down why. You'll have left by 2030 yourself.",
+   "transcript_vi": "W: Anh Oskar, trong hệ thống đặt chỗ có một hàm tên là “đừng động vào”. Dĩ nhiên là em muốn động vào.\nM: Tháng đầu ai mà chẳng muốn. Phía trên nó ghi gì?\nW: “Xin lỗi. Hỏi Henrike nhé.” Em cũng định hỏi, nhưng chị ấy không có trong danh bạ.\nM: Chị ấy nghỉ năm 2019 để đi làm vườn nho rồi. Anh từng gọi một lần. Chị ấy bảo nó cộng thêm một tiếng vào một số lượt đặt, và rằng hồi đó chị ấy có lý do rất chính đáng.\nW: Lý do gì ạ?\nM: Là chị ấy quên mất rồi. Anh đoán liên quan đến việc đổi giờ mùa hè, nhưng đoán thì không đủ để anh xóa mã.\nW: Vậy ta để nó đó mãi, như quả bom chưa nổ trong vườn ạ?\nM: Không. Ta viết một bài kiểm thử ghi lại những gì nó đang làm hôm nay, với mọi loại đặt chỗ nghĩ ra được. Rồi ta sửa nó, và nếu có gì lệch thì một phút sau là biết.\nW: Nghe như mất cả tuần cho mười dòng mã.\nM: Đúng thế, và anh chờ người đủ kiên nhẫn lâu rồi. Nhưng làm xong thì giúp anh một việc: đặt lại tên cho nó và ghi rõ lý do. Đến năm 2030 chắc em cũng nghỉ rồi.",
+   "audio_url": "/media/speech/dialogue/2fd410qcube1gyod209pi3.mp3",
+   "questions": [
+    {
+     "number": 4,
+     "question_text": "Why was Oskar's call to Henrike unhelpful?",
+     "options": [
+      {
+       "key": "A",
+       "text": "She denied that she had written the function."
+      },
+      {
+       "key": "B",
+       "text": "She could not recall why the code existed."
+      },
+      {
+       "key": "C",
+       "text": "She advised him to delete it straight away."
+      },
+      {
+       "key": "D",
+       "text": "She refused to discuss her former employer."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Henrike nói có lý do chính đáng nhưng đã quên mất lý do đó. Cô vẫn cho biết hàm làm gì, nên không phải là từ chối trả lời.",
+     "translation": "Vì sao cuộc gọi cho Henrike không giúp được Oskar? – Chị ấy không nhớ nổi vì sao có đoạn mã đó.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 5,
+     "question_text": "What is the purpose of the test Oskar describes?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To measure how patient the new engineer is"
+      },
+      {
+       "key": "B",
+       "text": "To reveal at once any unintended change"
+      },
+      {
+       "key": "C",
+       "text": "To find out who wrote the function originally"
+      },
+      {
+       "key": "D",
+       "text": "To make the booking system run more quickly"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Bài kiểm thử ghi lại hành vi hiện tại để khi sửa mà có gì lệch thì biết ngay. Nó không nhằm tăng tốc hệ thống.",
+     "translation": "Bài kiểm thử mà Oskar mô tả nhằm mục đích gì? – Để lộ ra ngay mọi thay đổi ngoài ý muốn.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 6,
+     "question_text": "What is the point of Oskar's final remark?",
+     "options": [
+      {
+       "key": "A",
+       "text": "She should spare her successors the same puzzle."
+      },
+      {
+       "key": "B",
+       "text": "She should invite Henrike to check the new name."
+      },
+      {
+       "key": "C",
+       "text": "She will need several years to complete the work."
+      },
+      {
+       "key": "D",
+       "text": "She ought to look for a better position before 2030."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Câu đùa rằng cô cũng sẽ nghỉ trước 2030 nhắc cô ghi lý do cho người đến sau. Anh không thật sự khuyên cô đổi việc.",
+     "translation": "Ý của Oskar ở câu cuối là gì? – Cô nên giúp người kế nhiệm khỏi gặp phải câu đố tương tự.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 7,
+     "question_text": "The quick fix solved the immediate problem but ------- up trouble for the following year.",
+     "options": [
+      {
+       "key": "A",
+       "text": "packed"
+      },
+      {
+       "key": "B",
+       "text": "stored"
+      },
+      {
+       "key": "C",
+       "text": "kept"
+      },
+      {
+       "key": "D",
+       "text": "locked"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Store up trouble” là thành ngữ nghĩa là để dành rắc rối về sau. “Keep up” là duy trì, theo kịp, không đi với “trouble” theo nghĩa này.",
+     "translation": "Cách sửa nhanh giải quyết được vấn đề trước mắt nhưng tích lại rắc rối cho năm sau.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 8,
+     "question_text": "With the release date looming, the team was tempted to cut ------- on testing.",
+     "options": [
+      {
+       "key": "A",
+       "text": "sides"
+      },
+      {
+       "key": "B",
+       "text": "angles"
+      },
+      {
+       "key": "C",
+       "text": "edges"
+      },
+      {
+       "key": "D",
+       "text": "corners"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Cut corners” là làm ẩu, làm tắt để tiết kiệm. “Edges” và “angles” cũng chỉ góc cạnh nhưng không dùng trong thành ngữ này.",
+     "translation": "Ngày phát hành cận kề, nhóm dễ nảy ý làm tắt khâu kiểm thử.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 9,
+     "question_text": "The old modules are so ------- that changing one of them breaks three others.",
+     "options": [
+      {
+       "key": "A",
+       "text": "interested"
+      },
+      {
+       "key": "B",
+       "text": "interim"
+      },
+      {
+       "key": "C",
+       "text": "intermittent"
+      },
+      {
+       "key": "D",
+       "text": "intertwined"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Intertwined” là đan xen, quấn vào nhau, giải thích vì sao sửa một cái hỏng ba cái. “Intermittent” là gián đoạn, không hợp nghĩa.",
+     "translation": "Các mô-đun cũ đan chằng chịt vào nhau đến mức sửa một cái là hỏng ba cái khác.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 10,
+     "question_text": "Nobody understood the code any more, and the documentation was ------- out of date.",
+     "options": [
+      {
+       "key": "A",
+       "text": "hopelessly"
+      },
+      {
+       "key": "B",
+       "text": "harmlessly"
+      },
+      {
+       "key": "C",
+       "text": "helplessly"
+      },
+      {
+       "key": "D",
+       "text": "hopefully"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Hopelessly out of date” là lỗi thời đến mức vô phương dùng được. “Helplessly” là một cách bất lực, thường tả hành động của người.",
+     "translation": "Chẳng còn ai hiểu đoạn mã nữa, còn tài liệu thì lỗi thời hết thuốc chữa.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 11,
+     "question_text": "The managers were ------- to approve a project whose benefits customers would never see.",
+     "options": [
+      {
+       "key": "A",
+       "text": "reluctant"
+      },
+      {
+       "key": "B",
+       "text": "relevant"
+      },
+      {
+       "key": "C",
+       "text": "redundant"
+      },
+      {
+       "key": "D",
+       "text": "resistant"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Reluctant to do something” là miễn cưỡng. “Resistant” đi với “to + danh từ”, ví dụ “resistant to change”, không đi với động từ.",
+     "translation": "Các quản lý miễn cưỡng duyệt một dự án mà khách hàng sẽ không bao giờ nhìn thấy lợi ích.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 12,
+     "question_text": "Each delay seemed trivial, but the ------- effect was a product nobody dared to change.",
+     "options": [
+      {
+       "key": "A",
+       "text": "collected"
+      },
+      {
+       "key": "B",
+       "text": "commutative"
+      },
+      {
+       "key": "C",
+       "text": "cumulative"
+      },
+      {
+       "key": "D",
+       "text": "communal"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“Cumulative effect” là tác động cộng dồn. “Collected” là được sưu tập lại, không đi với “effect”.",
+     "translation": "Mỗi lần trì hoãn trông có vẻ vặt vãnh, nhưng tác động cộng dồn là một sản phẩm không ai dám sửa.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 13,
+     "question_text": "Rewriting everything from ------- is rarely wise while customers are still using the old version.",
+     "options": [
+      {
+       "key": "A",
+       "text": "ground"
+      },
+      {
+       "key": "B",
+       "text": "dust"
+      },
+      {
+       "key": "C",
+       "text": "scratch"
+      },
+      {
+       "key": "D",
+       "text": "blank"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“From scratch” nghĩa là làm lại từ đầu, từ con số không. “Ground” phải dùng trong “from the ground up”.",
+     "translation": "Viết lại mọi thứ từ đầu hiếm khi là khôn ngoan khi khách hàng vẫn đang dùng phiên bản cũ.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 14,
+     "question_text": "The consultant's advice boiled ------- to a single sentence: stop adding features until the tests pass.",
+     "options": [
+      {
+       "key": "A",
+       "text": "down"
+      },
+      {
+       "key": "B",
+       "text": "up"
+      },
+      {
+       "key": "C",
+       "text": "off"
+      },
+      {
+       "key": "D",
+       "text": "over"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Boil down to” nghĩa là tóm lại chỉ còn. “Boil over” là trào ra, hoặc mất kiểm soát khi nói về cảm xúc.",
+     "translation": "Lời khuyên của người tư vấn tóm lại chỉ còn một câu: ngừng thêm tính năng cho đến khi các bài kiểm thử đều qua.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 15,
+     "question_text": "Only after the server had failed twice ------- the money to replace it.",
+     "options": [
+      {
+       "key": "A",
+       "text": "they found"
+      },
+      {
+       "key": "B",
+       "text": "had they find"
+      },
+      {
+       "key": "C",
+       "text": "they did find"
+      },
+      {
+       "key": "D",
+       "text": "did they find"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Only after …” đứng đầu câu thì mệnh đề chính đảo ngữ: “did they find”. “Had they find” sai vì sau “had” phải là V3.",
+     "translation": "Chỉ sau khi máy chủ hỏng hai lần họ mới xoay được tiền để thay.",
+     "tags": [
+      "fronting and inversion"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 16,
+     "question_text": "If we had written proper tests at the start, we ------- spending our weekends like this.",
+     "options": [
+      {
+       "key": "A",
+       "text": "wouldn't have"
+      },
+      {
+       "key": "B",
+       "text": "hadn't been"
+      },
+      {
+       "key": "C",
+       "text": "wouldn't be"
+      },
+      {
+       "key": "D",
+       "text": "won't be"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Kết quả là việc đang diễn ra ở hiện tại nên dùng “wouldn't be spending”. “Wouldn't have” không đi trực tiếp với “spending”.",
+     "translation": "Nếu ngay từ đầu ta viết kiểm thử đàng hoàng thì giờ đã không phải tốn mấy ngày cuối tuần thế này.",
+     "tags": [
+      "mixed conditional"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 17,
+     "question_text": "The original author is rumoured ------- the comments in Latin as a joke.",
+     "options": [
+      {
+       "key": "A",
+       "text": "that he wrote"
+      },
+      {
+       "key": "B",
+       "text": "to have written"
+      },
+      {
+       "key": "C",
+       "text": "to have been written"
+      },
+      {
+       "key": "D",
+       "text": "having written"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Tác giả là người viết (chủ động) và việc xảy ra trước, nên dùng “to have written”. “To have been written” là bị động, không nhận tân ngữ “the comments”.",
+     "translation": "Người ta đồn rằng tác giả ban đầu đã viết phần chú thích bằng tiếng Latin cho vui.",
+     "tags": [
+      "passive reporting with perfect infinitive"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 18,
+     "question_text": "We ought to come ------- with a plan before the vendor drops support in June.",
+     "options": [
+      {
+       "key": "A",
+       "text": "up"
+      },
+      {
+       "key": "B",
+       "text": "in"
+      },
+      {
+       "key": "C",
+       "text": "over"
+      },
+      {
+       "key": "D",
+       "text": "across"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Come up with” là nghĩ ra. “Come across” là tình cờ gặp và không đi với “with”.",
+     "translation": "Ta nên nghĩ ra một kế hoạch trước khi nhà cung cấp ngừng hỗ trợ vào tháng Sáu.",
+     "tags": [
+      "phrasal-prepositional verbs"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 19,
+     "question_text": "Ugly ------- it was, the old script had never once lost an order.",
+     "options": [
+      {
+       "key": "A",
+       "text": "whereas"
+      },
+      {
+       "key": "B",
+       "text": "but"
+      },
+      {
+       "key": "C",
+       "text": "so"
+      },
+      {
+       "key": "D",
+       "text": "as"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Tính từ + as + chủ ngữ + be” nghĩa là mặc dù. “Whereas” nối hai mệnh đề đối lập nhưng không đứng sau tính từ.",
+     "translation": "Tuy xấu xí, đoạn script cũ chưa một lần nào làm mất đơn hàng.",
+     "tags": [
+      "concession"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 20,
+     "question_text": "The new version is faster than the old -------, but it uses twice as much memory.",
+     "options": [
+      {
+       "key": "A",
+       "text": "one"
+      },
+      {
+       "key": "B",
+       "text": "that"
+      },
+      {
+       "key": "C",
+       "text": "ones"
+      },
+      {
+       "key": "D",
+       "text": "it"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“One” thay cho danh từ đếm được số ít “version”. “Ones” là số nhiều nên không khớp.",
+     "translation": "Phiên bản mới nhanh hơn bản cũ nhưng ngốn bộ nhớ gấp đôi.",
+     "tags": [
+      "substitution"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 21,
+     "question_text": "Any changes ------- directly to the live system will be reversed without notice.",
+     "options": [
+      {
+       "key": "A",
+       "text": "making"
+      },
+      {
+       "key": "B",
+       "text": "are made"
+      },
+      {
+       "key": "C",
+       "text": "made"
+      },
+      {
+       "key": "D",
+       "text": "which made"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“Made” rút gọn “which are made”, nghĩa bị động. “Which made” là chủ động và thiếu tân ngữ.",
+     "translation": "Mọi thay đổi thực hiện trực tiếp trên hệ thống đang chạy sẽ bị hoàn lại mà không báo trước.",
+     "tags": [
+      "reduced relative clause"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 22,
+     "question_text": "The engineers objected ------- being blamed for a shortcut that sales had demanded.",
+     "options": [
+      {
+       "key": "A",
+       "text": "for"
+      },
+      {
+       "key": "B",
+       "text": "to"
+      },
+      {
+       "key": "C",
+       "text": "at"
+      },
+      {
+       "key": "D",
+       "text": "with"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Object to + V-ing” là phản đối việc gì, trong đó “to” là giới từ. “For” không đi với “object” theo nghĩa này.",
+     "translation": "Các kỹ sư phản đối việc bị đổ lỗi vì một lối làm tắt mà chính bên bán hàng đã đòi.",
+     "tags": [
+      "dependent prepositions"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "section": "reading",
+   "instructions": "Đọc bài rồi chọn đáp án đúng nhất.",
+   "passage": "“Technical debt” is one of the few metaphors from software that the rest of the company understands at once, and this is precisely what is wrong with it. You borrow, you get the thing you wanted sooner, you pay a little extra. Sensible firms do it constantly. So when an engineer announces, white-faced, that the debt is out of control, the finance director nods calmly and asks about the rate of interest.\n\nThere are days when the picture fits. A small team that hard-codes a price list in order to open on Friday has borrowed in the proper sense: it knows what it owes and could tell you when it will pay. But most of the mess I have been called in to clear was never borrowed by anyone. It accumulated. Two people solved the same problem in different rooms. A library was abandoned by its author. The company grew, and what had been a good answer became an answer to a question that nobody was asking.\n\nFor this I prefer the image of a kitchen in a busy restaurant. Nobody decides to have a dirty kitchen. You cook, things get dirty, and you clean as you go, not because the inspectors are coming but because otherwise you will soon be unable to cook. A chef who asked the owner for six weeks to wash the pans would be asked, quite reasonably, what he had been doing until then.\n\nThis cuts both ways. Managers who like the kitchen better than the bank must accept that there will be some washing-up every single day, and that it will not appear on the menu. And engineers must give up a cherished dream, in which the old system is carried out into the yard and they are allowed to begin again. I have seen that done twice. Both times the new kitchen was beautiful, and both times it was dirty by spring.",
+   "passage_vi": "“Nợ kỹ thuật” là một trong số ít ẩn dụ của ngành phần mềm mà cả công ty nghe là hiểu ngay, và đó chính là chỗ không ổn của nó. Ta vay, ta có thứ mình muốn sớm hơn, ta trả thêm một ít. Công ty biết tính toán vẫn làm thế suốt. Cho nên khi một kỹ sư mặt trắng bệch thông báo rằng khoản nợ đã mất kiểm soát, giám đốc tài chính bình thản gật đầu rồi hỏi lãi suất bao nhiêu.\n\nCó những hôm hình ảnh ấy khớp. Một nhóm nhỏ gắn cứng bảng giá vào mã để kịp khai trương hôm thứ Sáu là đang vay đúng nghĩa: họ biết mình nợ gì và nói được khi nào sẽ trả. Nhưng phần lớn đống bừa bộn mà tôi được gọi đến dọn thì chưa từng có ai vay. Nó tích tụ. Hai người giải cùng một bài toán ở hai phòng khác nhau. Một thư viện bị chính tác giả bỏ rơi. Công ty lớn lên, và thứ từng là câu trả lời hay trở thành câu trả lời cho một câu hỏi không còn ai hỏi.\n\nVới chuyện này, tôi thích hình ảnh gian bếp của một nhà hàng đông khách hơn. Không ai quyết định sẽ có một gian bếp bẩn. Ta nấu, đồ đạc bẩn đi, và ta vừa làm vừa dọn, không phải vì thanh tra sắp đến mà vì nếu không thì chẳng bao lâu nữa ta hết nấu được. Một đầu bếp xin ông chủ sáu tuần để rửa chảo sẽ bị hỏi, khá là hợp lý, rằng từ trước đến giờ anh ta làm gì.\n\nĐiều này đúng với cả hai phía. Quản lý nào thích gian bếp hơn ngân hàng thì phải chấp nhận rằng ngày nào cũng có bát đĩa phải rửa, và việc đó không xuất hiện trên thực đơn. Còn kỹ sư thì phải từ bỏ một giấc mơ ấp ủ, trong đó hệ thống cũ được khiêng ra sân và họ được làm lại từ đầu. Tôi đã thấy người ta làm thế hai lần. Cả hai lần gian bếp mới đều đẹp, và cả hai lần đến mùa xuân nó đã bẩn.",
+   "questions": [
+    {
+     "number": 23,
+     "question_text": "Why does the writer object to the term “technical debt”?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It makes a serious problem sound routine."
+      },
+      {
+       "key": "B",
+       "text": "It is familiar only to people in finance."
+      },
+      {
+       "key": "C",
+       "text": "It suggests that engineers waste money."
+      },
+      {
+       "key": "D",
+       "text": "It was borrowed from another profession."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Vì ai cũng quen với nợ nên giám đốc tài chính chỉ “nods calmly”, tức là coi là chuyện thường. Tác giả nói cả công ty đều hiểu từ này, không riêng ngành tài chính.",
+     "translation": "Vì sao tác giả không thích cụm từ “nợ kỹ thuật”? – Nó khiến một vấn đề nghiêm trọng nghe như chuyện thường ngày.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 24,
+     "question_text": "What distinguishes the team with the price list from the other cases?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It paid for outside assistance."
+      },
+      {
+       "key": "B",
+       "text": "It took its shortcut knowingly."
+      },
+      {
+       "key": "C",
+       "text": "It was smaller than the others."
+      },
+      {
+       "key": "D",
+       "text": "It finished its project on time."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Nhóm này biết mình nợ gì và khi nào trả, còn các trường hợp khác tự tích tụ mà không ai chủ ý. Quy mô nhóm chỉ là chi tiết phụ.",
+     "translation": "Điều gì phân biệt nhóm làm bảng giá với các trường hợp khác? – Họ làm tắt một cách có ý thức.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 25,
+     "question_text": "What does the comparison with the chef who asks for six weeks suggest?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Restaurants are better managed than software firms."
+      },
+      {
+       "key": "B",
+       "text": "Large repairs should be completed before inspections."
+      },
+      {
+       "key": "C",
+       "text": "Maintenance should never be left to build up."
+      },
+      {
+       "key": "D",
+       "text": "Owners expect too much work from their employees."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Người đầu bếp xin nghỉ để rửa chảo thì đáng bị hỏi trước đó làm gì, vì việc dọn phải làm hằng ngày. Tác giả nói rõ dọn không phải vì sợ thanh tra.",
+     "translation": "Phép so sánh với người đầu bếp xin sáu tuần gợi ý điều gì? – Không bao giờ nên để việc bảo trì dồn lại.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 26,
+     "question_text": "What is the writer's view of complete rewrites?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They have never been attempted."
+      },
+      {
+       "key": "B",
+       "text": "They should be led by managers."
+      },
+      {
+       "key": "C",
+       "text": "They bring only temporary relief."
+      },
+      {
+       "key": "D",
+       "text": "They are worth their high cost."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Hai lần làm lại đều đẹp lúc đầu nhưng “dirty by spring”, tức là chỉ nhẹ nhõm tạm thời. Tác giả từng chứng kiến hai lần nên không thể nói chưa ai thử.",
+     "translation": "Tác giả nghĩ gì về việc viết lại toàn bộ? – Nó chỉ đem lại sự nhẹ nhõm tạm thời.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "section": "reading",
+   "instructions": "Đọc bài rồi chọn đáp án đúng nhất.",
+   "passage": "INCIDENT REVIEW: Ticket sales outage, Saturday 14 June\nPrepared by Ikaika Mahoe. This review looks for causes, not for culprits.\n\nWhat happened\nAt 10.02, two minutes after tickets for the summer season went on sale, the website stopped accepting payments. It recovered at 11.47. In between, customers could choose seats but not buy them, and 212 seats were sold twice when service returned.\n\nThe direct cause\nA small program that releases unpaid seats after ten minutes was running on a machine that nobody had listed as important. Its disk was full. When it stopped, seats stayed locked, the queue grew and the payment service gave up.\n\nThe less direct cause\nThe program was written in 2017 as a temporary measure and was labelled as such. Three separate teams have since noticed it. Each made a note recommending its replacement, and each note closed after ninety days because nobody had acted. Our system, in other words, forgot on purpose. We also learnt that the disk had sent a warning every night for five weeks to an address belonging to a colleague who retired in April.\n\nWhat went well\nPhilippa in customer care began ringing the holders of double-booked seats before anyone had asked her to, and offered them a choice instead of an apology. All but nine were satisfied by Monday. The staff on duty said early and openly that they did not know what was wrong, which saved at least half an hour of guessing.\n\nWhat we will change\nNotes that mention the word “temporary” will no longer close by themselves. Warnings will go to teams, never to individuals. Finally, on the first Thursday of each month, the engineers will choose one old thing and either repair it, replace it or write down why it can stay. We have resisted the temptation to promise more than one. A longer list would look better in this document and worse by August.",
+   "passage_vi": "XEM XÉT SỰ CỐ: Ngừng bán vé, thứ Bảy ngày 14 tháng 6\nNgười soạn: Ikaika Mahoe. Bản xem xét này tìm nguyên nhân, không tìm thủ phạm.\n\nChuyện gì đã xảy ra\nLúc 10 giờ 02, hai phút sau khi vé mùa hè mở bán, trang web ngừng nhận thanh toán. Đến 11 giờ 47 nó hoạt động lại. Trong khoảng đó, khách có thể chọn ghế nhưng không mua được, và 212 ghế bị bán hai lần khi dịch vụ trở lại.\n\nNguyên nhân trực tiếp\nMột chương trình nhỏ có nhiệm vụ nhả ghế chưa thanh toán sau mười phút chạy trên một chiếc máy không ai ghi vào danh sách quan trọng. Ổ đĩa của nó bị đầy. Khi chương trình dừng, ghế bị khóa, hàng đợi dài ra, và dịch vụ thanh toán chịu thua.\n\nNguyên nhân ít trực tiếp hơn\nChương trình được viết năm 2017 như một biện pháp tạm thời và được ghi chú đúng như thế. Từ đó đến nay ba nhóm khác nhau đã để ý thấy nó. Nhóm nào cũng ghi lại lời đề nghị thay thế, và ghi chú nào cũng bị đóng sau chín mươi ngày vì không ai làm theo. Nói cách khác, hệ thống của chúng ta cố tình quên. Chúng tôi còn biết rằng suốt năm tuần, đêm nào ổ đĩa cũng gửi cảnh báo đến địa chỉ của một đồng nghiệp đã nghỉ hưu hồi tháng Tư.\n\nĐiều đã làm tốt\nChị Philippa ở bộ phận chăm sóc khách hàng bắt đầu gọi cho những người giữ ghế bị bán trùng từ trước khi có ai yêu cầu, và đưa ra cho họ một lựa chọn thay vì một lời xin lỗi. Đến thứ Hai, tất cả đã hài lòng, chỉ trừ chín người. Nhân viên trực sớm và thẳng thắn nói rằng họ không biết hỏng ở đâu, nhờ thế tiết kiệm được ít nhất nửa tiếng đoán mò.\n\nĐiều chúng ta sẽ thay đổi\nGhi chú có chữ “tạm thời” sẽ không còn tự đóng. Cảnh báo sẽ gửi đến nhóm, không bao giờ gửi cho cá nhân. Cuối cùng, vào thứ Năm đầu tiên của mỗi tháng, các kỹ sư sẽ chọn một thứ cũ và hoặc sửa nó, hoặc thay nó, hoặc ghi rõ vì sao có thể để nguyên. Chúng tôi đã cưỡng lại ý muốn hứa nhiều hơn một thứ. Danh sách dài hơn thì trông đẹp hơn trong tài liệu này và tệ hơn khi đến tháng Tám.",
+   "questions": [
+    {
+     "number": 27,
+     "question_text": "What does the writer mean by “forgot on purpose”?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The program was designed to delete its own records."
+      },
+      {
+       "key": "B",
+       "text": "The engineers concealed the faulty program from managers."
+      },
+      {
+       "key": "C",
+       "text": "The teams agreed that the issue was not worth raising."
+      },
+      {
+       "key": "D",
+       "text": "The rules allowed known problems to vanish from view."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Ghi chú tự đóng sau chín mươi ngày nên vấn đề đã biết cứ thế biến mất theo quy định. Cả ba nhóm đều đề nghị thay thế, nên không ai giấu giếm hay coi nhẹ.",
+     "translation": "Tác giả có ý gì khi viết “cố tình quên”? – Quy định đã để những vấn đề đã biết biến khỏi tầm mắt.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 28,
+     "question_text": "Why did the nightly warnings have no effect?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They were closed automatically after a fixed period."
+      },
+      {
+       "key": "B",
+       "text": "They were written in terms that nobody could follow."
+      },
+      {
+       "key": "C",
+       "text": "They were sent only after the disk had become full."
+      },
+      {
+       "key": "D",
+       "text": "They were sent to someone who no longer worked there."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Cảnh báo gửi đến địa chỉ của đồng nghiệp đã nghỉ hưu hồi tháng Tư. Thứ tự đóng sau chín mươi ngày là các ghi chú, không phải cảnh báo.",
+     "translation": "Vì sao các cảnh báo hằng đêm không có tác dụng? – Chúng được gửi cho một người không còn làm ở đó.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 29,
+     "question_text": "What is praised about the staff on duty?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Their refusal to blame other teams"
+      },
+      {
+       "key": "B",
+       "text": "Their readiness to admit uncertainty"
+      },
+      {
+       "key": "C",
+       "text": "Their speed in finding the real cause"
+      },
+      {
+       "key": "D",
+       "text": "Their politeness to angry customers"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Họ sớm nói thẳng rằng không biết hỏng ở đâu, nhờ đó đỡ mất nửa tiếng đoán mò. Người chăm sóc khách hàng là Philippa, được khen riêng.",
+     "translation": "Nhân viên trực được khen về điều gì? – Họ sẵn sàng thừa nhận mình chưa biết.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 30,
+     "question_text": "Why does the review promise to deal with only one old thing a month?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A modest promise is more likely to be kept."
+      },
+      {
+       "key": "B",
+       "text": "Only one old program is still causing trouble."
+      },
+      {
+       "key": "C",
+       "text": "The budget does not cover any larger repairs."
+      },
+      {
+       "key": "D",
+       "text": "The engineers are on holiday until August."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Danh sách dài trông đẹp trên giấy nhưng “worse by August”, tức là sẽ không làm nổi. Tài liệu không nhắc gì đến ngân sách hay kỳ nghỉ.",
+     "translation": "Vì sao bản xem xét chỉ hứa xử lý một thứ cũ mỗi tháng? – Lời hứa khiêm tốn thì dễ giữ hơn.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    }
+   ]
+  }
+ ]
+}

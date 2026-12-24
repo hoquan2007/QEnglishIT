@@ -1,6 +1,6 @@
 export type Option = { key: string; text: string };
 
-export type ExamType = "toeic_full" | "toeic_mini" | "toeic_listening" | "toeic_reading" | "toeic_part" | "toeic_sw" | "thpt" | "vstep" | "ielts_academic_reading" | "ielts_listening" | "cefr_placement" | "grammar_test" | "vocab_test";
+export type ExamType = "cefr_level" | "toeic_full" | "toeic_mini" | "toeic_listening" | "toeic_reading" | "toeic_part" | "toeic_sw" | "thpt" | "vstep" | "ielts_academic_reading" | "ielts_listening" | "cefr_placement" | "grammar_test" | "vocab_test";
 export type QuestionType = "mcq" | "gap_fill" | "tfng" | "ynng" | "matching" | "short_answer" | "sentence_insert" | "error_identification" | "reorder";
 export type BilingualExample = { en: string; vi: string; source?: string };
 

@@ -130,7 +130,7 @@ export function SpeakingTask({ task }: { task: Task }) {
         <button className="btn btn-outline" onClick={() => setShowSample((v) => !v)}><Play className="h-4 w-4" />{showSample ? "Ẩn bài mẫu" : "Xem bài mẫu"}</button>
         {showSample && task.sample_answer && (
           <div className="mt-4 rounded-xl bg-ui-emerald-tint p-4">
-            <p className="leading-relaxed text-ui-strong">{task.sample_answer}</p>
+            <p lang="en" className="leading-relaxed text-ui-strong">{task.sample_answer}</p>
             <button onClick={() => speak(task.sample_answer!, 0.95)} className="btn btn-ghost mt-2 !py-1 text-xs"><Volume2 className="h-4 w-4" />Nghe bài mẫu</button>
           </div>
         )}

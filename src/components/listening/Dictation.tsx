@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CheckCircle2, ChevronRight, Eye, EyeOff, Headphones, Lightbulb, ListChecks, Pause, PenLine, Play, RotateCcw, TextCursorInput, Volume2, XCircle } from "lucide-react";
-import { parseTranscript, speakLines, stopSpeaking, type SpeakLine } from "@/lib/tts";
+import { sayLine, stopLine } from "@/lib/speech";
+import { parseTranscript, type SpeakLine } from "@/lib/tts";
 import { cn, normalizeText } from "@/lib/utils";
 import { dbBrowser } from "@/lib/db/client";
 
@@ -49,13 +50,13 @@ export function Dictation({
   const [mode, setMode] = useState<Mode>(defaultMode);
   const [rate, setRate] = useState(1);
 
-  useEffect(() => () => stopSpeaking(), []);
+  useEffect(() => () => stopLine(), []);
 
   return (
     <div className="mt-5">
       <div className="flex flex-wrap items-center gap-2">
         {MODES.map((m) => (
-          <button key={m.key} onClick={() => { stopSpeaking(); setMode(m.key); }} className={cn("btn !py-2", mode === m.key ? "btn-primary" : "btn-outline")}>
+          <button key={m.key} onClick={() => { stopLine(); setMode(m.key); }} className={cn("btn !py-2", mode === m.key ? "btn-primary" : "btn-outline")}>
             <m.icon className="h-4 w-4" />{m.label}
           </button>
         ))}
@@ -74,6 +75,9 @@ function FullListen({ lines, rate, audioUrl }: { lines: Line[]; rate: number; au
   const audioRef = useRef<HTMLAudioElement>(null);
   const [failedAudio, setFailedAudio] = useState(false);
   const [cur, setCur] = useState(-1);
+  const run = useRef(0); // a newer play, or a stop, ends the running loop
+  const stop = () => { run.current++; stopLine(); setPlaying(false); };
+  useEffect(() => { const r = run; return () => { r.current++; }; }, []);
   const [playing, setPlaying] = useState(false);
   const [showEn, setShowEn] = useState(true);
   const [showVi, setShowVi] = useState(false);
@@ -84,7 +88,16 @@ function FullListen({ lines, rate, audioUrl }: { lines: Line[]; rate: number; au
   const play = (from = 0) => {
     audioRef.current?.pause();
     setPlaying(true);
-    speakLines(lines, { rate, startAt: from, onLine: setCur, onEnd: () => { setPlaying(false); setCur(-1); } });
+    const mine = ++run.current;
+    void (async () => {
+      for (let i = from; i < lines.length; i++) {
+        setCur(i);
+        await sayLine(lines[i].text, lines[i].speaker, rate);
+        if (run.current !== mine) return;
+      }
+      setPlaying(false);
+      setCur(-1);
+    })();
   };
   return (
     <div className="card p-5">
@@ -92,12 +105,12 @@ function FullListen({ lines, rate, audioUrl }: { lines: Line[]; rate: number; au
         <audio
           ref={audioRef} src={audioUrl} controls preload="none" className="mb-3 w-full"
           aria-label="Phát audio toàn bài"
-          onPlay={() => { stopSpeaking(); setPlaying(false); setCur(-1); }}
+          onPlay={() => { stop(); setCur(-1); }}
           onError={() => setFailedAudio(true)}
         />
       )}
       <div className="flex flex-wrap items-center gap-2">
-        {(!audioUrl || failedAudio || playing) && <button className="btn btn-primary" onClick={() => (playing ? (stopSpeaking(), setPlaying(false)) : play(Math.max(cur, 0)))}>
+        {(!audioUrl || failedAudio || playing) && <button className="btn btn-primary" onClick={() => (playing ? stop() : play(Math.max(cur, 0)))}>
           {playing ? <Pause className="h-4 w-4" /> : <Play className="h-4 w-4" />}{playing ? "Tạm dừng" : "Phát toàn bài"}
         </button>}
         <button className="btn btn-ghost" onClick={() => setShowEn(!showEn)}>{showEn ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}Tiếng Anh</button>
@@ -107,7 +120,7 @@ function FullListen({ lines, rate, audioUrl }: { lines: Line[]; rate: number; au
         {lines.map((l, i) => (
           <button key={i} onClick={() => play(i)} className={cn("block w-full rounded-xl p-3 text-left transition", cur === i ? "bg-ui-brand-tint ring-1 ring-ui-brand-line" : "hover:bg-ui-canvas")}>
             <span className="mr-2 text-xs font-bold text-ui-brand-text">{l.speaker}</span>
-            {showEn ? <span className="text-ui-strong">{l.text}</span> : <span className="text-ui-inactive">••••••••••••</span>}
+            {showEn ? <span lang="en" className="text-ui-strong">{l.text}</span> : <span className="text-ui-inactive">••••••••••••</span>}
             {showVi && l.vi && <span className="mt-1 block text-sm text-ui-muted">{l.vi}</span>}
           </button>
         ))}
@@ -140,10 +153,10 @@ function SentenceDrill({ lines, mode, rate, keyPrefix, nextHref }: { lines: Line
   const line = lines[i];
   const mask = useMemo(() => (line ? maskIndexes(line.text) : { words: [], idx: [] }), [line]);
 
-  const play = () => line && speakLines([line], { rate });
+  const play = () => line && void sayLine(line.text, line.speaker, rate);
   useEffect(() => {
     if (line) {
-      const t = setTimeout(() => speakLines([line], { rate }), 300);
+      const t = setTimeout(() => void sayLine(line.text, line.speaker, rate), 300);
       return () => clearTimeout(t);
     }
   }, [line, rate]);
@@ -231,7 +244,7 @@ function SentenceDrill({ lines, mode, rate, keyPrefix, nextHref }: { lines: Line
 
       {(result !== null || (mode === "check" && hint)) && (
         <div className="mt-5 rounded-xl bg-ui-canvas p-4">
-          <p className="text-lg">
+          <p lang="en" className="text-lg">
             {mode === "dictate"
               ? target.map((w, k) => (
                   <span key={k} className={cn("mr-1.5", normalizeText(w) === typed[k] ? "text-ui-emerald-strong" : "rounded bg-ui-rose-soft text-ui-rose-strong")}>{w}</span>

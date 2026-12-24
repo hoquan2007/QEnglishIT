@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { CheckCircle2, RotateCcw, Trophy, XCircle } from "lucide-react";
 import type { QuizItem } from "@/lib/types";
-import { cn } from "@/lib/utils";
+import { cn, isEnglish } from "@/lib/utils";
 import { dbBrowser } from "@/lib/db/client";
 
 // Multiple-choice quiz. "instant" shows feedback per question; otherwise grades at the end.
@@ -57,7 +57,7 @@ export function Quiz({
         const reveal = showAll || (instant && sel !== undefined);
         return (
           <div key={i} className="card p-4">
-            <p className="font-medium"><span className="mr-1 font-bold text-ui-brand-text">{i + 1}.</span>{q.question_text}</p>
+            <p className="font-medium"><span className="mr-1 font-bold text-ui-brand-text">{i + 1}.</span><span lang={isEnglish(q.question_text) ? "en" : undefined}>{q.question_text}</span></p>
             <div className="mt-3 grid gap-2 sm:grid-cols-2">
               {q.options.map((o) => {
                 const isSel = sel === o.key;

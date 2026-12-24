@@ -29,7 +29,8 @@ export function getToeicParts(test: Test) {
 export function getTestPartLabel(test: Test, part: number) {
   const toeicPart = isToeicListeningReading(test) ? PARTS[part - 1] : undefined;
   if (toeicPart) return `${toeicPart.name} · ${toeicPart.title}`;
-  if (part > 0) return `Phần ${part}`;
+  const section = test.exam_type === "cefr_level" ? test.sections?.find((s) => s.parts?.includes(part)) : undefined;
+  if (part > 0) return section ? `Phần ${part} · ${section.title}` : `Phần ${part}`;
   return test.sections?.[0]?.title ?? "Câu hỏi";
 }
 

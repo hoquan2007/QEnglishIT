@@ -12,6 +12,8 @@ const COLORS: Record<string, string> = {
   toeic: "from-sky-400 to-sky-600 dark:bg-ui-sky-soft dark:text-ui-sky-strong",
   "1000-50-ngay": "from-orange-400 to-orange-600 dark:bg-ui-orange-soft dark:text-ui-orange-text",
   "3000": "from-indigo-400 to-indigo-600 dark:bg-ui-indigo-soft dark:text-ui-indigo-text",
+  "5000": "from-emerald-500 to-teal-700 dark:bg-ui-emerald-soft dark:text-ui-emerald-strong",
+  "mau-cau": "from-pink-500 to-rose-700 dark:bg-ui-pink-soft dark:text-ui-pink-text",
   ngsl: "from-cyan-500 to-cyan-700 dark:bg-ui-cyan-soft dark:text-ui-cyan-text",
   ielts: "from-rose-400 to-rose-600 dark:bg-ui-rose-soft dark:text-ui-rose-strong",
   vstep: "from-emerald-400 to-emerald-600 dark:bg-ui-emerald-soft dark:text-ui-emerald-strong",

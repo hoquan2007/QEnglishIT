@@ -42,3 +42,6 @@ export function normalizeText(s: string) {
     .replace(/\s+/g, " ")
     .trim();
 }
+
+/** True for text without Vietnamese letters. */
+export const isEnglish = (text: string | null | undefined) => !!text && !/[à-ỹđ]/i.test(text.normalize("NFC"));

@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Be_Vietnam_Pro } from "next/font/google";
 import "./globals.css";
+import "./tap.css";
 import { InstallPrompt } from "@/components/InstallPrompt";
+import { TapToHear } from "@/components/TapToHear";
 import { ThemeSync } from "@/components/ThemeToggle";
 import { THEME_BOOTSTRAP } from "@/lib/theme";
 
@@ -26,6 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head><script dangerouslySetInnerHTML={{ __html: THEME_BOOTSTRAP }} /></head>
       <body className="min-h-screen font-sans antialiased">
         <ThemeSync />
+        <TapToHear />
         {children}
         <InstallPrompt />
       </body>

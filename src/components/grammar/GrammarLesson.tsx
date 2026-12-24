@@ -5,7 +5,7 @@ import { BookOpen, Lightbulb, ListChecks, MessageSquareQuote, Trophy, Volume2 } 
 import type { GrammarTopic, QuizItem } from "@/lib/types";
 import { Quiz } from "@/components/Quiz";
 import { cn } from "@/lib/utils";
-import { speak } from "@/lib/tts";
+import { sayLine } from "@/lib/speech";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
@@ -42,11 +42,11 @@ export function GrammarLesson({ topic, exercises, quiz }: { topic: GrammarTopic;
           <div className="space-y-3">
             {topic.examples.map((e, i) => (
               <div key={i} className="card flex gap-3 p-4">
-                <button onClick={() => speak(e.en)} className="h-9 w-9 shrink-0 rounded-full bg-ui-brand-tint text-ui-brand-text hover:bg-ui-brand-soft" aria-label="Nghe">
+                <button onClick={() => sayLine(e.en)} className="h-9 w-9 shrink-0 rounded-full bg-ui-brand-tint text-ui-brand-text hover:bg-ui-brand-soft" aria-label="Nghe">
                   <Volume2 className="mx-auto h-4 w-4" />
                 </button>
                 <div>
-                  <p className="font-medium">{e.en}</p>
+                  <p lang="en" className="font-medium">{e.en}</p>
                   <p className="text-sm text-ui-muted">{e.vi}</p>
                   {e.note && <p className="mt-1 text-xs text-ui-brand-strong">💡 {e.note}</p>}
                 </div>

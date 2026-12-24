@@ -1,0 +1,4 @@
+/* English text that can be tapped to hear it (see components/TapToHear.tsx). */
+::highlight(spoken-word) { background-color: color-mix(in srgb, var(--color-brand-500) 35%, transparent); }
+[lang="en"] { cursor: pointer; }
+button [lang="en"], a [lang="en"], [data-no-tap] [lang="en"] { cursor: inherit; }

@@ -1,0 +1,1182 @@
+{
+ "slug": "qe-level-c1-19",
+ "title": "Đề C1 số 19: Bảo vệ quyền riêng tư từ khâu thiết kế",
+ "collection": "Đề cấp độ C1 – Nâng cao",
+ "description": "Đề C1 về cách làm sản phẩm chỉ thu thập đúng dữ liệu cần thiết và tôn trọng lựa chọn của người dùng.",
+ "exam_type": "cefr_level",
+ "level": "C1",
+ "cefr": "C1",
+ "difficulty": 5,
+ "duration_minutes": 45,
+ "total_questions": 30,
+ "sort_order": 99,
+ "source": "original",
+ "tags": [
+  "CEFR",
+  "C1"
+ ],
+ "sections": [
+  {
+   "key": "listening",
+   "title": "Nghe hiểu",
+   "parts": [
+    1
+   ],
+   "count": 6,
+   "minutes": 9
+  },
+  {
+   "key": "vocabulary",
+   "title": "Từ vựng",
+   "parts": [
+    2
+   ],
+   "count": 8,
+   "minutes": 9
+  },
+  {
+   "key": "grammar",
+   "title": "Ngữ pháp",
+   "parts": [
+    3
+   ],
+   "count": 8,
+   "minutes": 9
+  },
+  {
+   "key": "reading",
+   "title": "Đọc hiểu",
+   "parts": [
+    4
+   ],
+   "count": 8,
+   "minutes": 18
+  }
+ ],
+ "groups": [
+  {
+   "part": 1,
+   "section": "listening",
+   "instructions": "Nghe rồi chọn đáp án đúng nhất.",
+   "transcript": "W: I've been through the sign-up screen for the running app, Emre, and I counted eleven questions. For somebody who wants to go for a jog.\nM: They're all optional except six.\nW: Let's take one of the six. Why do we need a date of birth?\nM: For the heart-rate zones. They depend on age, so without it the training plan is guesswork.\nW: On age, yes. Not on whether you were born on the third or the fourth of May. We could ask for a year, or even a range, and the plan would come out the same.\nM: I suppose so. Marketing were rather hoping to send people a voucher on their birthday.\nW: Then marketing can ask for it, on the day they've something to give, and people can say no. What we mustn't do is collect it for one reason and quietly use it for another.\nM: And the map? By default every run is visible to other members. The founders love it; it makes the place look busy.\nW: It also shows a stranger where a woman lives and what time she leaves the house. Switch it off, and let people who want an audience switch it on.\nM: Put like that, I'm embarrassed we ever shipped it. I'll have it changed by tonight, and I'll talk to the founders after, not before.",
+   "transcript_vi": "W: Tôi xem hết màn hình đăng ký của ứng dụng chạy bộ rồi, Emre, và đếm được mười một câu hỏi. Dành cho một người chỉ muốn đi chạy.\nM: Tất cả đều không bắt buộc, trừ sáu câu.\nW: Lấy thử một trong sáu câu đó. Vì sao ta cần ngày sinh?\nM: Để tính vùng nhịp tim. Nó phụ thuộc vào tuổi, thiếu nó thì giáo án tập chỉ là đoán mò.\nW: Phụ thuộc vào tuổi thì đúng. Chứ đâu phụ thuộc bạn sinh mùng ba hay mùng bốn tháng Năm. Ta có thể hỏi năm sinh, thậm chí một khoảng tuổi, mà giáo án vẫn ra như nhau.\nM: Chắc vậy. Bên tiếp thị thì đang mong gửi phiếu quà cho người dùng vào ngày sinh nhật.\nW: Thế thì bên tiếp thị cứ hỏi, vào đúng lúc họ có gì để tặng, và người ta có thể từ chối. Điều ta không được làm là thu thập vì một lý do rồi lặng lẽ dùng cho lý do khác.\nM: Còn bản đồ thì sao? Mặc định thì buổi chạy nào cũng hiện cho các thành viên khác xem. Các nhà sáng lập mê lắm; nhìn vào thấy đông vui.\nW: Nó cũng cho người lạ biết một phụ nữ sống ở đâu và mấy giờ ra khỏi nhà. Tắt nó đi, ai muốn có khán giả thì tự bật lên.\nM: Nghe chị nói thế, tôi thấy xấu hổ vì đã từng phát hành nó. Tối nay tôi sẽ cho sửa xong, rồi mới nói với các nhà sáng lập, chứ không nói trước.",
+   "audio_url": "/media/speech/dialogue/0z4lc48k7yy0sssbt97vv2.mp3",
+   "questions": [
+    {
+     "number": 1,
+     "question_text": "What is the woman's point about the date of birth?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It is likely to be entered incorrectly by users."
+      },
+      {
+       "key": "B",
+       "text": "It is more precise than the feature requires."
+      },
+      {
+       "key": "C",
+       "text": "It is irrelevant to the user's training plan."
+      },
+      {
+       "key": "D",
+       "text": "It is already available from another source."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Giáo án cần tuổi, nhưng chỉ cần năm sinh hoặc khoảng tuổi là đủ. Cô thừa nhận tuổi có liên quan nên không thể nói dữ liệu này vô ích.",
+     "translation": "Ý của người phụ nữ về ngày sinh là gì? – Nó chi tiết hơn mức mà tính năng này cần.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 2,
+     "question_text": "What does she say about the birthday voucher?",
+     "options": [
+      {
+       "key": "A",
+       "text": "It should involve a separate request that users can refuse."
+      },
+      {
+       "key": "B",
+       "text": "It should be offered to everyone who has filled in the form."
+      },
+      {
+       "key": "C",
+       "text": "It should be handled by the founders instead of by marketing."
+      },
+      {
+       "key": "D",
+       "text": "It should be dropped, as vouchers rarely attract new members."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Bên tiếp thị phải tự hỏi vào lúc có quà và người dùng có quyền nói không. Cô không bác bỏ ý tưởng phiếu quà mà chỉ phản đối việc dùng dữ liệu sai mục đích.",
+     "translation": "Cô nói gì về phiếu quà sinh nhật? – Phải hỏi riêng một lần và người dùng có quyền từ chối.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 3,
+     "question_text": "Why does Emre plan to talk to the founders “after, not before”?",
+     "options": [
+      {
+       "key": "A",
+       "text": "He hopes they will not notice what has changed."
+      },
+      {
+       "key": "B",
+       "text": "He needs time to calculate the cost of the change."
+      },
+      {
+       "key": "C",
+       "text": "He does not want them to block the change."
+      },
+      {
+       "key": "D",
+       "text": "He expects them to be away until this evening."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Các nhà sáng lập rất thích bản đồ công khai nên nói trước có thể bị ngăn lại. Anh vẫn sẽ nói với họ, nên không phải là muốn giấu.",
+     "translation": "Vì sao Emre định nói với các nhà sáng lập “sau chứ không nói trước”? – Anh không muốn họ ngăn việc thay đổi.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "section": "listening",
+   "instructions": "Nghe rồi chọn đáp án đúng nhất.",
+   "transcript": "W2: Thank you. I was asked to talk about privacy law for twenty minutes, and I'd like to talk about my grandmother's bathroom instead.\nW2: It had a lock that stuck. So she put up a sign: “Please knock.” Guests knocked, mostly. Now and then somebody didn't, and there was a scream, and an apology, and the sign got bigger.\nW2: That is how most of our industry does privacy. The lock doesn't work, and we keep improving the sign. We call it a policy, and it is now forty pages long.\nW2: Privacy by design means mending the lock. It means that if somebody walks into the wrong room, there is simply nothing there to see.\nW2: Let me give you a case. A parking firm I worked with kept every number plate for five years. I asked what for. After a long silence, someone said, “In case we need them.”\nW2: They had needed them, in five years, twice. Both times the car had been parked the same week. Today they keep plates for thirty days, and their storage bill has shrunk as well.\nW2: People sometimes tell me that users don't care, because they click “accept” without reading. I'd put it another way. They've learnt that reading makes no difference.\nW2: So here is your homework. Go back to whatever you are building, choose one piece of information you collect, and try to write down, in a single sentence, who would miss it.\nW2: If the sentence begins with “In case”, delete the field. And my grandmother, since you're wondering, did finally call a locksmith.",
+   "transcript_vi": "W2: Cảm ơn mọi người. Tôi được mời nói về luật bảo vệ dữ liệu trong hai mươi phút, nhưng tôi xin nói về phòng tắm của bà tôi.\nW2: Ổ khóa phòng tắm bị kẹt. Thế là bà treo một tấm biển: “Xin gõ cửa.” Khách gõ cửa, phần lớn là vậy. Thỉnh thoảng có người quên, rồi có tiếng hét, có lời xin lỗi, và tấm biển lại to hơn.\nW2: Đó là cách phần lớn ngành chúng ta bảo vệ quyền riêng tư. Khóa thì hỏng, còn ta cứ mải cải tiến tấm biển. Ta gọi nó là chính sách, và giờ nó dài bốn mươi trang.\nW2: Bảo vệ quyền riêng tư từ khâu thiết kế nghĩa là sửa cái khóa. Nghĩa là nếu có ai bước nhầm phòng thì trong đó đơn giản là chẳng có gì để nhìn.\nW2: Tôi xin kể một trường hợp. Một công ty bãi đỗ xe tôi từng làm việc cùng lưu mọi biển số xe trong năm năm. Tôi hỏi để làm gì. Sau một hồi im lặng, có người nói: “Phòng khi cần đến.”\nW2: Trong năm năm họ cần đến hai lần. Cả hai lần xe đều vừa đỗ trong tuần đó. Giờ họ chỉ giữ biển số ba mươi ngày, và tiền lưu trữ cũng giảm theo.\nW2: Đôi khi người ta bảo tôi rằng người dùng chẳng quan tâm, vì họ bấm “đồng ý” mà không đọc. Tôi thì nói khác. Họ đã học được rằng đọc cũng chẳng thay đổi gì.\nW2: Vậy đây là bài tập về nhà. Hãy quay lại với thứ các bạn đang làm, chọn một thông tin mà mình thu thập, và thử viết ra, trong đúng một câu, xem ai sẽ thấy thiếu nó.\nW2: Nếu câu đó bắt đầu bằng “Phòng khi”, hãy xóa ô dữ liệu ấy đi. Còn bà tôi, vì chắc các bạn đang thắc mắc, cuối cùng cũng gọi thợ khóa.",
+   "audio_url": "/media/speech/dialogue/270k8s5secj1a1bsoflunx.mp3",
+   "questions": [
+    {
+     "number": 4,
+     "question_text": "What does the bigger sign represent?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Clearer warnings that finally solve the problem"
+      },
+      {
+       "key": "B",
+       "text": "Growing public interest in the protection of data"
+      },
+      {
+       "key": "C",
+       "text": "Stricter laws that companies are afraid of breaking"
+      },
+      {
+       "key": "D",
+       "text": "Ever longer rules that leave the real fault untouched"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Tấm biển to dần ứng với chính sách dài bốn mươi trang trong khi ổ khóa vẫn hỏng. Biển không giải quyết được gì vì vẫn có người bước nhầm.",
+     "translation": "Tấm biển ngày càng to tượng trưng cho điều gì? – Những quy định ngày càng dài mà lỗi thật thì vẫn để nguyên.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 5,
+     "question_text": "What does the parking firm's experience show?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Data kept “in case” is seldom of any use."
+      },
+      {
+       "key": "B",
+       "text": "Data storage is becoming more expensive."
+      },
+      {
+       "key": "C",
+       "text": "Data should be kept for at least five years."
+      },
+      {
+       "key": "D",
+       "text": "Data on vehicles is often stolen by staff."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Trong năm năm họ chỉ cần hai lần và đều là xe đỗ ngay tuần đó, nên lưu lâu gần như vô ích. Chi phí lưu trữ giảm vì họ giữ ít hơn, không phải vì giá thay đổi.",
+     "translation": "Kinh nghiệm của công ty bãi đỗ xe cho thấy điều gì? – Dữ liệu giữ “phòng khi cần” hiếm khi có ích.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 6,
+     "question_text": "How does the speaker interpret users who accept without reading?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They are resigned to having no real influence."
+      },
+      {
+       "key": "B",
+       "text": "They are satisfied with the protection they get."
+      },
+      {
+       "key": "C",
+       "text": "They are confused by the language of the policy."
+      },
+      {
+       "key": "D",
+       "text": "They are in too much of a hurry to be cautious."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“They've learnt that reading makes no difference” cho thấy họ đành chịu chứ không phải thờ ơ hay hài lòng. Diễn giả không nói đến ngôn ngữ khó hiểu hay vội vàng.",
+     "translation": "Diễn giả hiểu thế nào về những người bấm đồng ý mà không đọc? – Họ đành chấp nhận rằng mình không thật sự thay đổi được gì.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 7,
+     "question_text": "Users must give their explicit ------- before the app shares their location.",
+     "options": [
+      {
+       "key": "A",
+       "text": "concession"
+      },
+      {
+       "key": "B",
+       "text": "consensus"
+      },
+      {
+       "key": "C",
+       "text": "consent"
+      },
+      {
+       "key": "D",
+       "text": "content"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“Explicit consent” là sự đồng ý rõ ràng. “Consensus” là sự nhất trí của cả một nhóm, không phải của từng người dùng.",
+     "translation": "Người dùng phải đồng ý rõ ràng trước khi ứng dụng chia sẻ vị trí của họ.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 8,
+     "question_text": "Privacy should be built in from the outset, not added as an -------.",
+     "options": [
+      {
+       "key": "A",
+       "text": "aftertaste"
+      },
+      {
+       "key": "B",
+       "text": "afterthought"
+      },
+      {
+       "key": "C",
+       "text": "aftercare"
+      },
+      {
+       "key": "D",
+       "text": "aftermath"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Afterthought” là điều nghĩ đến sau cùng, thêm vào cho có. “Aftermath” là hậu quả sau một tai họa.",
+     "translation": "Quyền riêng tư phải được tính đến ngay từ đầu, không phải thêm vào sau cho có.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 9,
+     "question_text": "The survey results were ------- so that no answer could be traced back to an individual.",
+     "options": [
+      {
+       "key": "A",
+       "text": "authorised"
+      },
+      {
+       "key": "B",
+       "text": "synchronised"
+      },
+      {
+       "key": "C",
+       "text": "antagonised"
+      },
+      {
+       "key": "D",
+       "text": "anonymised"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Anonymise” là ẩn danh hóa, khớp với việc không lần ra được cá nhân. “Authorise” là cho phép, không giải thích vế sau.",
+     "translation": "Kết quả khảo sát được ẩn danh để không thể lần từ câu trả lời nào ra một cá nhân.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 10,
+     "question_text": "Confidential files had been left lying around in ------- view of every visitor.",
+     "options": [
+      {
+       "key": "A",
+       "text": "simple"
+      },
+      {
+       "key": "B",
+       "text": "plain"
+      },
+      {
+       "key": "C",
+       "text": "bare"
+      },
+      {
+       "key": "D",
+       "text": "straight"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“In plain view” nghĩa là lồ lộ, ai cũng thấy. “Simple” đồng nghĩa với “plain” ở nghĩa khác nhưng không dùng trong cụm này.",
+     "translation": "Hồ sơ mật bị vứt bừa ở chỗ mà vị khách nào cũng nhìn thấy.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 11,
+     "question_text": "The regulator fined the company for a flagrant ------- of the data protection rules.",
+     "options": [
+      {
+       "key": "A",
+       "text": "crack"
+      },
+      {
+       "key": "B",
+       "text": "split"
+      },
+      {
+       "key": "C",
+       "text": "break"
+      },
+      {
+       "key": "D",
+       "text": "breach"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“A breach of the rules” là sự vi phạm quy định. “Break” khi là danh từ nghĩa là chỗ gãy hoặc giờ nghỉ, không dùng với “of the rules”.",
+     "translation": "Cơ quan quản lý phạt công ty vì vi phạm trắng trợn quy định bảo vệ dữ liệu.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 12,
+     "question_text": "Asking for a passport number just to send a newsletter is ------- out of proportion to the purpose.",
+     "options": [
+      {
+       "key": "A",
+       "text": "wholly"
+      },
+      {
+       "key": "B",
+       "text": "closely"
+      },
+      {
+       "key": "C",
+       "text": "fiercely"
+      },
+      {
+       "key": "D",
+       "text": "deeply"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Wholly out of proportion” là hoàn toàn không tương xứng. “Deeply” chỉ mức độ cảm xúc hoặc ảnh hưởng, không đi với “out of proportion”.",
+     "translation": "Đòi số hộ chiếu chỉ để gửi bản tin là hoàn toàn không tương xứng với mục đích.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 13,
+     "question_text": "The settings were buried so deep in the menus that most people never ------- across them.",
+     "options": [
+      {
+       "key": "A",
+       "text": "got"
+      },
+      {
+       "key": "B",
+       "text": "came"
+      },
+      {
+       "key": "C",
+       "text": "passed"
+      },
+      {
+       "key": "D",
+       "text": "went"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Come across” là tình cờ bắt gặp. “Get something across” nghĩa là truyền đạt cho người khác hiểu.",
+     "translation": "Phần cài đặt nằm sâu trong các trình đơn đến mức hầu hết mọi người chẳng bao giờ thấy.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 14,
+     "question_text": "Collecting as little data as possible is the surest way to ------- the damage if a leak occurs.",
+     "options": [
+      {
+       "key": "A",
+       "text": "imitate"
+      },
+      {
+       "key": "B",
+       "text": "mitigate"
+      },
+      {
+       "key": "C",
+       "text": "migrate"
+      },
+      {
+       "key": "D",
+       "text": "meditate"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Mitigate the damage” là giảm nhẹ thiệt hại. “Migrate” trông giống nhưng nghĩa là di chuyển, di trú.",
+     "translation": "Thu thập càng ít dữ liệu càng tốt là cách chắc chắn nhất để giảm nhẹ thiệt hại khi bị rò rỉ.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 15,
+     "question_text": "At no point ------- told that the calls were being recorded.",
+     "options": [
+      {
+       "key": "A",
+       "text": "customers were"
+      },
+      {
+       "key": "B",
+       "text": "customers had"
+      },
+      {
+       "key": "C",
+       "text": "were customers"
+      },
+      {
+       "key": "D",
+       "text": "did customers"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“At no point” đứng đầu câu gây đảo ngữ, và câu bị động cần “were”: “were customers told”. “Did customers” không đi với V3 “told”.",
+     "translation": "Không lúc nào khách hàng được cho biết các cuộc gọi đang bị ghi âm.",
+     "tags": [
+      "fronting and inversion"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 16,
+     "question_text": "Personal details ------- by the clinic are deleted after seven years.",
+     "options": [
+      {
+       "key": "A",
+       "text": "holding"
+      },
+      {
+       "key": "B",
+       "text": "which held"
+      },
+      {
+       "key": "C",
+       "text": "are held"
+      },
+      {
+       "key": "D",
+       "text": "held"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Held” rút gọn “which are held”, nghĩa bị động vì có “by the clinic”. “Holding” là chủ động nên không hợp.",
+     "translation": "Thông tin cá nhân mà phòng khám lưu giữ sẽ bị xóa sau bảy năm.",
+     "tags": [
+      "reduced relative clause"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 17,
+     "question_text": "Convenient ------- it is, the feature reveals far more than most users realise.",
+     "options": [
+      {
+       "key": "A",
+       "text": "though"
+      },
+      {
+       "key": "B",
+       "text": "despite"
+      },
+      {
+       "key": "C",
+       "text": "but"
+      },
+      {
+       "key": "D",
+       "text": "yet"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Tính từ + though + chủ ngữ + be” nghĩa là mặc dù. “But” và “yet” không thể đứng giữa tính từ và “it is” trong cấu trúc này.",
+     "translation": "Tuy tiện lợi, tính năng này để lộ nhiều hơn hẳn những gì phần lớn người dùng nhận ra.",
+     "tags": [
+      "concession"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 18,
+     "question_text": "The passwords are thought ------- by a former employee last spring.",
+     "options": [
+      {
+       "key": "A",
+       "text": "to have copied"
+      },
+      {
+       "key": "B",
+       "text": "to have been copied"
+      },
+      {
+       "key": "C",
+       "text": "having been copied"
+      },
+      {
+       "key": "D",
+       "text": "that were copied"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Mật khẩu bị sao chép (có “by”) và việc đã xảy ra, nên dùng “to have been copied”. “To have copied” khiến mật khẩu thành bên sao chép.",
+     "translation": "Người ta cho rằng các mật khẩu đã bị một nhân viên cũ sao chép hồi mùa xuân năm ngoái.",
+     "tags": [
+      "passive reporting with perfect infinitive"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 19,
+     "question_text": "You may share the results with your doctor, but you are not obliged -------.",
+     "options": [
+      {
+       "key": "A",
+       "text": "to"
+      },
+      {
+       "key": "B",
+       "text": "to do"
+      },
+      {
+       "key": "C",
+       "text": "it"
+      },
+      {
+       "key": "D",
+       "text": "so"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Sau “obliged” chỉ cần giữ “to” để thay cho “to share the results”. “To do” thiếu tân ngữ; muốn dùng phải viết “to do so”.",
+     "translation": "Bạn có thể chia sẻ kết quả với bác sĩ, nhưng không bắt buộc phải làm vậy.",
+     "tags": [
+      "ellipsis"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 20,
+     "question_text": "If they had encrypted the laptop, nobody ------- about its loss now.",
+     "options": [
+      {
+       "key": "A",
+       "text": "would have worrying"
+      },
+      {
+       "key": "B",
+       "text": "had been worrying"
+      },
+      {
+       "key": "C",
+       "text": "would be worrying"
+      },
+      {
+       "key": "D",
+       "text": "will be worrying"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Giả thiết quá khứ, kết quả đang diễn ra ở hiện tại (“now”) nên dùng “would be worrying”. “Will be worrying” không hợp với giả thiết trái thực tế.",
+     "translation": "Nếu họ mã hóa chiếc máy tính xách tay thì giờ chẳng ai phải lo chuyện mất nó.",
+     "tags": [
+      "mixed conditional"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 21,
+     "question_text": "We are doing away ------- the old form, as half its questions served no purpose.",
+     "options": [
+      {
+       "key": "A",
+       "text": "to"
+      },
+      {
+       "key": "B",
+       "text": "from"
+      },
+      {
+       "key": "C",
+       "text": "of"
+      },
+      {
+       "key": "D",
+       "text": "with"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Do away with” nghĩa là bỏ hẳn, loại bỏ. Không có cụm “do away from” hay “do away of”.",
+     "translation": "Chúng tôi bỏ mẫu đơn cũ, vì một nửa số câu hỏi trong đó chẳng để làm gì.",
+     "tags": [
+      "phrasal-prepositional verbs"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 22,
+     "question_text": "In a formal notice, the most suitable wording is: “Data will be retained ------- thirty days.”",
+     "options": [
+      {
+       "key": "A",
+       "text": "not longer as"
+      },
+      {
+       "key": "B",
+       "text": "for way under"
+      },
+      {
+       "key": "C",
+       "text": "for no longer than"
+      },
+      {
+       "key": "D",
+       "text": "for like"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“For no longer than” đúng ngữ pháp và hợp văn phong trang trọng. “For like” là lối nói suồng sã, không dùng trong thông báo.",
+     "translation": "Trong thông báo trang trọng, cách viết phù hợp nhất là: “Dữ liệu sẽ được lưu giữ không quá ba mươi ngày.”",
+     "tags": [
+      "register"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "section": "reading",
+   "instructions": "Đọc bài rồi chọn đáp án đúng nhất.",
+   "passage": "There is a drawer in our kitchen in which my wife and I keep things that might come in useful. It contains eleven keys, none of which opens anything. I mention it because I design databases, and because it took me embarrassingly long to see the connection.\n\nWhen I started out, storing information was expensive, and one had to argue for every column. Then it became cheap, and we stopped arguing. If a form could ask for a telephone number, it did. “We'll find a use for it,” we said, exactly as one says of keys. It did not strike us that each of those numbers was a small piece of somebody else's life, nor that we had promised, simply by asking, to look after it.\n\nMy conversion, if that is the word, came through a hairdresser. I had built her a booking system and was showing off the customer page, with room for allergies, birthdays and children's names. She studied it politely. “I know all that,” she said. “But they told me. They didn't tell your machine.” In the end she kept two fields, a name and a time. Her customers noticed nothing, except that the booking took ten seconds.\n\nI have been putting her question to clients ever since, in one form or another: whom did they tell? It is remarkable how often the answer clears up what the lawyers cannot. A patient who tells a nurse that she lives alone has not told the hospital's fund-raising department. Nothing in the software knows the difference unless somebody troubles to put it there.\n\nI do not want to sound virtuous. Smaller systems are also easier to mend, and I am lazy. But I have come to distrust any design that cannot forget. As for the drawer, we emptied it last weekend. One of the keys turned out to be our neighbour's. She had been looking for it since 2014.",
+   "passage_vi": "Trong bếp nhà tôi có một ngăn kéo để vợ chồng tôi cất những thứ biết đâu có lúc cần. Trong đó có mười một chiếc chìa khóa, chẳng chiếc nào mở được thứ gì. Tôi nhắc đến nó vì tôi thiết kế cơ sở dữ liệu, và vì phải mất một thời gian dài đến xấu hổ tôi mới nhận ra mối liên hệ.\n\nHồi tôi mới vào nghề, lưu trữ thông tin rất tốn kém, và phải lý lẽ mới xin được từng cột dữ liệu. Rồi nó rẻ đi, và chúng tôi thôi lý lẽ. Mẫu đơn nào hỏi được số điện thoại thì cứ hỏi. “Rồi sẽ có lúc dùng đến,” chúng tôi nói, y như người ta nói về mấy chiếc chìa khóa. Chúng tôi không nghĩ ra rằng mỗi con số ấy là một mẩu nhỏ trong đời một người khác, cũng không nghĩ rằng chỉ riêng việc hỏi đã là một lời hứa sẽ giữ gìn nó.\n\nTôi giác ngộ, nếu gọi thế là đúng, nhờ một cô thợ làm tóc. Tôi làm cho cô hệ thống đặt lịch và đang khoe trang khách hàng, có chỗ ghi dị ứng, sinh nhật và tên con cái. Cô lịch sự xem xét. “Mấy thứ đó tôi biết hết,” cô nói. “Nhưng họ kể với tôi. Họ có kể với cái máy của anh đâu.” Cuối cùng cô giữ lại hai ô, tên và giờ. Khách của cô chẳng nhận ra điều gì, ngoài việc đặt lịch chỉ mất mười giây.\n\nTừ đó đến nay, tôi vẫn hỏi khách hàng của mình câu hỏi của cô, dưới dạng này hay dạng khác: người ta đã kể với ai? Đáng kinh ngạc là câu trả lời rất hay làm sáng tỏ điều mà luật sư không làm được. Một bệnh nhân kể với y tá rằng mình sống một mình thì đâu có kể với phòng gây quỹ của bệnh viện. Phần mềm không hề biết sự khác biệt đó trừ khi có người chịu khó đưa vào.\n\nTôi không muốn tỏ ra đạo đức. Hệ thống nhỏ cũng dễ sửa hơn, mà tôi thì lười. Nhưng tôi dần mất lòng tin vào mọi thiết kế không biết quên. Còn cái ngăn kéo thì cuối tuần trước chúng tôi đã dọn sạch. Hóa ra một trong những chiếc chìa khóa là của bà hàng xóm. Bà tìm nó từ năm 2014.",
+   "questions": [
+    {
+     "number": 23,
+     "question_text": "What do the keys in the drawer illustrate?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The habit of keeping things without a purpose"
+      },
+      {
+       "key": "B",
+       "text": "The way in which couples share responsibility"
+      },
+      {
+       "key": "C",
+       "text": "The importance of labelling objects correctly"
+      },
+      {
+       "key": "D",
+       "text": "The difficulty of securing valuable information"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Những chiếc chìa chẳng mở được gì ứng với dữ liệu thu thập vì “We'll find a use for it”. Ý chính là tích trữ không mục đích, không phải chuyện dán nhãn.",
+     "translation": "Những chiếc chìa khóa trong ngăn kéo minh họa cho điều gì? – Thói quen giữ đồ mà không có mục đích.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 24,
+     "question_text": "What was the hairdresser's objection to the customer page?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The page left out several details that she considered vital."
+      },
+      {
+       "key": "B",
+       "text": "Personal facts had been shared with her in confidence."
+      },
+      {
+       "key": "C",
+       "text": "Her customers would find the new form too slow to fill in."
+      },
+      {
+       "key": "D",
+       "text": "She was unable to remember so much about her customers."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“They told me. They didn't tell your machine” nghĩa là khách kể riêng cho cô, không phải cho hệ thống. Cô nói mình đã biết hết những điều đó nên không phải vì không nhớ nổi.",
+     "translation": "Cô thợ làm tóc phản đối trang khách hàng vì lý do gì? – Khách đã tin tưởng kể riêng chuyện của họ cho cô.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 25,
+     "question_text": "Why does the writer mention the fund-raising department?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To explain how charities benefit from good software"
+      },
+      {
+       "key": "B",
+       "text": "To suggest that nurses are careless with their notes"
+      },
+      {
+       "key": "C",
+       "text": "To criticise hospitals for asking patients for money"
+      },
+      {
+       "key": "D",
+       "text": "To show information escaping its original context"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Bệnh nhân chỉ kể với y tá, nên việc bộ phận gây quỹ biết được là thông tin đi ra ngoài mục đích ban đầu. Tác giả không trách y tá mà nói phần mềm không biết phân biệt.",
+     "translation": "Vì sao tác giả nhắc đến phòng gây quỹ? – Để cho thấy thông tin đi khỏi bối cảnh ban đầu của nó.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 26,
+     "question_text": "What does the detail about the neighbour's key add to the argument?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Old possessions often increase in value with time."
+      },
+      {
+       "key": "B",
+       "text": "People should ask before they enter a neighbour's home."
+      },
+      {
+       "key": "C",
+       "text": "Mistakes are easier to correct in a small household."
+      },
+      {
+       "key": "D",
+       "text": "Hoarded items may matter greatly to somebody else."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Chiếc chìa vô dụng với tác giả lại là thứ bà hàng xóm tìm nhiều năm, cũng như dữ liệu là “a small piece of somebody else's life”. Giá trị theo thời gian không được bàn tới.",
+     "translation": "Chi tiết chiếc chìa khóa của hàng xóm bổ sung gì cho lập luận? – Thứ ta tích trữ có thể rất quan trọng với người khác.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "section": "reading",
+   "instructions": "Đọc bài rồi chọn đáp án đúng nhất.",
+   "passage": "SMART WATER METERS: YOUR QUESTIONS ANSWERED\nTallow Bay Water, resident information\n\nWill the meter know when I am at home?\nIt could, and that is why we have designed it not to tell us. The meter measures your use every fifteen minutes, but those figures stay inside the device, where only you can read them, using the code on your card. We receive one total each month, which is all we need to send a bill.\n\nThen how will you find leaks?\nThe meter looks for them itself. If water runs without a break for six hours at night, it sends us a single word, “leak”, together with your account number. We do not see how much was used, or when. We shall then telephone you. If you prefer not to be called, tell us and we will write instead.\n\nCan the police or my landlord ask for my records?\nThey can ask. We can hand over only what we have, and what we have is twelve numbers a year. This was one of the reasons for building the meter as we did.\n\nWhat do I give up by choosing the simpler settings?\nVery little. If you would like advice on saving water, you may choose to share your daily figures with us for three months. They are then deleted, whether or not you remember to ask. Nobody will be charged more for saying no, and we will not keep asking.\n\nIs any of this going to change?\nWe should like to say never. What we can say is that the meter cannot be altered from a distance: a different design would require somebody to come to your door with a screwdriver, and you would be entitled to refuse. We thought you might trust that more than a promise.\n\nMeters will be fitted street by street from April. The visit takes about forty minutes, and an adult must be present.",
+   "passage_vi": "ĐỒNG HỒ NƯỚC THÔNG MINH: GIẢI ĐÁP THẮC MẮC\nCông ty nước Tallow Bay, thông tin cho cư dân\n\nĐồng hồ có biết khi nào tôi ở nhà không?\nNó có thể biết, và đó là lý do chúng tôi thiết kế để nó không báo cho chúng tôi. Đồng hồ đo lượng nước bạn dùng mỗi mười lăm phút, nhưng các con số ấy nằm lại trong thiết bị, chỉ bạn đọc được bằng mã trên thẻ của mình. Mỗi tháng chúng tôi nhận một con số tổng, vừa đủ để gửi hóa đơn.\n\nVậy làm sao phát hiện rò rỉ?\nĐồng hồ tự tìm. Nếu ban đêm nước chảy liên tục suốt sáu tiếng, nó gửi cho chúng tôi đúng một chữ, “rò rỉ”, kèm số tài khoản của bạn. Chúng tôi không thấy bạn dùng bao nhiêu hay dùng khi nào. Sau đó chúng tôi sẽ gọi điện cho bạn. Nếu không muốn nhận cuộc gọi, hãy cho biết và chúng tôi sẽ gửi thư.\n\nCảnh sát hoặc chủ nhà có thể đòi xem dữ liệu của tôi không?\nHọ có thể đòi. Chúng tôi chỉ giao được những gì mình có, mà những gì chúng tôi có là mười hai con số mỗi năm. Đó là một trong những lý do chúng tôi làm đồng hồ theo cách này.\n\nChọn cài đặt đơn giản hơn thì tôi mất gì?\nRất ít. Nếu muốn được tư vấn cách tiết kiệm nước, bạn có thể chọn chia sẻ số liệu hằng ngày với chúng tôi trong ba tháng. Sau đó số liệu bị xóa, dù bạn có nhớ yêu cầu hay không. Không ai bị tính giá cao hơn vì nói không, và chúng tôi sẽ không hỏi đi hỏi lại.\n\nNhững điều này sau này có thay đổi không?\nChúng tôi rất muốn nói là không bao giờ. Điều chúng tôi có thể nói là không thể thay đổi đồng hồ từ xa: muốn có thiết kế khác thì phải có người cầm tua vít đến tận cửa nhà bạn, và bạn có quyền từ chối. Chúng tôi nghĩ có lẽ bạn sẽ tin điều đó hơn một lời hứa.\n\nĐồng hồ sẽ được lắp theo từng con phố, bắt đầu từ tháng Tư. Mỗi lượt lắp mất khoảng bốn mươi phút và phải có người lớn ở nhà.",
+   "questions": [
+    {
+     "number": 27,
+     "question_text": "What information does the company receive routinely?",
+     "options": [
+      {
+       "key": "A",
+       "text": "A reading every fifteen minutes"
+      },
+      {
+       "key": "B",
+       "text": "A list of the hours spent at home"
+      },
+      {
+       "key": "C",
+       "text": "A single figure for each month"
+      },
+      {
+       "key": "D",
+       "text": "A nightly report on water use"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Mỗi tháng công ty nhận một con số tổng để tính hóa đơn. Số liệu mười lăm phút một lần chỉ nằm lại trong thiết bị.",
+     "translation": "Công ty thường xuyên nhận được thông tin gì? – Một con số duy nhất cho mỗi tháng.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 28,
+     "question_text": "How does the company deal with requests from the police?",
+     "options": [
+      {
+       "key": "A",
+       "text": "By warning the customer that a request has been made"
+      },
+      {
+       "key": "B",
+       "text": "By holding hardly anything that could be passed on"
+      },
+      {
+       "key": "C",
+       "text": "By refusing to answer unless a judge has approved"
+      },
+      {
+       "key": "D",
+       "text": "By directing the police to the device in the customer's home"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Họ chỉ giao được những gì có, tức là mười hai con số mỗi năm. Văn bản không nói sẽ từ chối hay đòi lệnh của tòa.",
+     "translation": "Công ty xử lý yêu cầu của cảnh sát thế nào? – Bằng cách hầu như không giữ thứ gì có thể giao ra.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 29,
+     "question_text": "What happens to daily figures that customers choose to share?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They are passed to advisers who work for other companies."
+      },
+      {
+       "key": "B",
+       "text": "They are kept until the customer asks for their removal."
+      },
+      {
+       "key": "C",
+       "text": "They are erased without a reminder from the customer."
+      },
+      {
+       "key": "D",
+       "text": "They are used to work out how much the customer owes."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Số liệu bị xóa sau ba tháng “whether or not you remember to ask”. Vì vậy không cần khách hàng yêu cầu mới xóa.",
+     "translation": "Số liệu hằng ngày mà khách chọn chia sẻ sẽ ra sao? – Chúng bị xóa mà khách không cần nhắc.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 30,
+     "question_text": "Why does the notice mention a screwdriver?",
+     "options": [
+      {
+       "key": "A",
+       "text": "To stress that changes need the resident's cooperation"
+      },
+      {
+       "key": "B",
+       "text": "To warn residents against opening the meter themselves"
+      },
+      {
+       "key": "C",
+       "text": "To reassure residents that repairs are simple and cheap"
+      },
+      {
+       "key": "D",
+       "text": "To explain why the installation takes forty minutes"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Không đổi được từ xa nên phải có người đến tận nhà và cư dân có quyền từ chối; đó là sự bảo đảm mạnh hơn lời hứa. Thời gian lắp đặt là chi tiết ở đoạn sau, không liên quan.",
+     "translation": "Vì sao thông báo nhắc đến chiếc tua vít? – Để nhấn mạnh rằng muốn thay đổi phải có sự hợp tác của cư dân.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    }
+   ]
+  }
+ ]
+}

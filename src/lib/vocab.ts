@@ -4,6 +4,8 @@ export const FAMILIES: Record<string, { route: string; title: string; highlight:
   toeic: { route: "/tu-vung-toeic", title: "Từ vựng TOEIC theo", highlight: "chủ đề", desc: "Từ vựng chọn lọc theo đề thi thực tế, học thông minh để nhớ lâu hơn.", badge: "Từ vựng TOEIC" },
   "1000-50-ngay": { route: "/1000-tu-vung-toeic-50-ngay", title: "1000 từ TOEIC trong", highlight: "50 ngày", desc: "Mỗi ngày 20 từ, sắp xếp từ dễ đến khó, kèm ôn tập lặp lại ngắt quãng.", badge: "Lộ trình 50 ngày" },
   "3000": { route: "/3000-tu-vung-tieng-anh-thong-dung", title: "3000 từ tiếng Anh", highlight: "thông dụng", desc: "Nền tảng từ vựng A1 – C1 cho người mới bắt đầu.", badge: "3000 từ" },
+  "5000": { route: "/5000-tu-vung-tieng-anh", title: "5000 từ tiếng Anh", highlight: "phổ thông", desc: "5000 từ phổ biến nhất xếp theo tần suất, và 5000 từ đời sống, công việc, công nghệ theo 100 chủ đề.", badge: "5000 từ" },
+  "mau-cau": { route: "/mau-cau-tieng-anh", title: "Mẫu câu tiếng Anh", highlight: "thông dụng", desc: "1000 câu giao tiếp hằng ngày và 500 câu IT, công nghệ. Bấm vào câu để nghe, kèm câu đáp thường gặp.", badge: "Mẫu câu" },
   ngsl: { route: "/tu-vung-ngsl", title: "NGSL Core", highlight: "2800", desc: "28 bài từ vựng tiếng Anh tổng quát theo New General Service List 1.2.", badge: "NGSL" },
   ielts: { route: "/tu-vung-ielts", title: "Từ vựng", highlight: "IELTS", desc: "Từ vựng học thuật theo các chủ đề Writing & Speaking thường gặp.", badge: "IELTS" },
   vstep: { route: "/tu-vung-vstep", title: "Từ vựng", highlight: "VSTEP", desc: "Từ vựng theo bậc năng lực VSTEP 3 – 5.", badge: "VSTEP" },

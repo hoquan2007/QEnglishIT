@@ -1,0 +1,1182 @@
+{
+ "slug": "qe-level-c1-17",
+ "title": "Đề C1 số 17: Thuật toán và sự công bằng",
+ "collection": "Đề cấp độ C1 – Nâng cao",
+ "description": "Đề C1 về việc máy tính chấm điểm, xếp hạng con người và câu hỏi thế nào là công bằng.",
+ "exam_type": "cefr_level",
+ "level": "C1",
+ "cefr": "C1",
+ "difficulty": 5,
+ "duration_minutes": 45,
+ "total_questions": 30,
+ "sort_order": 97,
+ "source": "original",
+ "tags": [
+  "CEFR",
+  "C1"
+ ],
+ "sections": [
+  {
+   "key": "listening",
+   "title": "Nghe hiểu",
+   "parts": [
+    1
+   ],
+   "count": 6,
+   "minutes": 9
+  },
+  {
+   "key": "vocabulary",
+   "title": "Từ vựng",
+   "parts": [
+    2
+   ],
+   "count": 8,
+   "minutes": 9
+  },
+  {
+   "key": "grammar",
+   "title": "Ngữ pháp",
+   "parts": [
+    3
+   ],
+   "count": 8,
+   "minutes": 9
+  },
+  {
+   "key": "reading",
+   "title": "Đọc hiểu",
+   "parts": [
+    4
+   ],
+   "count": 8,
+   "minutes": 18
+  }
+ ],
+ "groups": [
+  {
+   "part": 1,
+   "section": "listening",
+   "instructions": "Nghe rồi chọn đáp án đúng nhất.",
+   "transcript": "W: Before we ship the screening tool, can we talk about page six of Ravindra's test report? It rejects people with a gap in their work history twice as often as everybody else.\nM: But we never told it to look at gaps. We stripped out age, gender, even the postcode.\nW: We told it to find people like those we'd hired before. Hardly any of them had taken a year off, so it drew its own conclusion.\nM: And who takes a year off? Parents, people who've been ill, people looking after somebody. I see.\nW: Precisely. We took the label off the box and left the contents inside.\nM: Couldn't we just tell it to ignore gaps, then?\nW: We could, and next month it'll have found something else, the length of the last job, say. I'd sooner fix the question than chase the answers.\nM: Meaning what, in practice? The client wants it live on the first of the month.\nW: Meaning we train it on how people performed once they were in the job, not on who got through the door. And until that's done, it sorts applications but it doesn't reject any.\nM: They won't thank us for that. I'll ring them, but you're coming on the call.",
+   "transcript_vi": "W: Trước khi phát hành công cụ lọc hồ sơ, ta nói về trang sáu trong báo cáo kiểm thử của Ravindra được không? Nó loại người có khoảng trống trong quá trình làm việc nhiều gấp đôi những người khác.\nM: Nhưng ta có bảo nó xét khoảng trống đâu. Ta đã bỏ tuổi, giới tính, kể cả mã bưu chính.\nW: Ta bảo nó tìm người giống những người từng được tuyển. Trong số đó hầu như không ai nghỉ một năm, nên nó tự rút ra kết luận.\nM: Mà ai là người nghỉ một năm? Người có con nhỏ, người từng ốm nặng, người phải chăm sóc ai đó. Tôi hiểu rồi.\nW: Chính xác. Ta bóc nhãn khỏi cái hộp nhưng để nguyên thứ bên trong.\nM: Thế ta cứ bảo nó bỏ qua khoảng trống là xong chứ gì?\nW: Được, rồi tháng sau nó lại tìm ra thứ khác, chẳng hạn thời gian ở chỗ làm gần nhất. Tôi thà sửa câu hỏi còn hơn chạy theo từng câu trả lời.\nM: Cụ thể nghĩa là sao? Khách muốn chạy chính thức từ ngày mùng một.\nW: Nghĩa là huấn luyện nó bằng việc người ta làm tốt ra sao sau khi vào làm, chứ không phải ai lọt được qua cửa. Và cho đến khi xong, nó chỉ sắp xếp hồ sơ chứ không loại ai cả.\nM: Họ sẽ chẳng cảm ơn ta đâu. Tôi sẽ gọi, nhưng chị phải tham gia cuộc gọi cùng tôi.",
+   "audio_url": "/media/speech/dialogue/1pc5jc3oqch1bi1p49sofn.mp3",
+   "questions": [
+    {
+     "number": 1,
+     "question_text": "Why did the tool treat career gaps as a disadvantage?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The client had asked for uninterrupted careers."
+      },
+      {
+       "key": "B",
+       "text": "They were often linked to certain postcodes."
+      },
+      {
+       "key": "C",
+       "text": "They were rare among people hired previously."
+      },
+      {
+       "key": "D",
+       "text": "The team had marked them as a warning sign."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Công cụ được dạy tìm người giống nhân viên cũ, mà số này hầu như không ai nghỉ một năm. Nhóm không hề yêu cầu nó xét khoảng trống.",
+     "translation": "Vì sao công cụ coi khoảng trống nghề nghiệp là điểm trừ? – Vì nó hiếm gặp ở những người từng được tuyển.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 2,
+     "question_text": "What does the woman mean by “took the label off the box”?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Dropping the postcode had solved half the problem."
+      },
+      {
+       "key": "B",
+       "text": "Deleting old files had made the results less clear."
+      },
+      {
+       "key": "C",
+       "text": "Hiding personal data had not removed the bias."
+      },
+      {
+       "key": "D",
+       "text": "Removing the tool's name had confused the client."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Bỏ nhãn mà giữ nguyên ruột nghĩa là xóa tuổi, giới tính nhưng thiên lệch vẫn còn trong dữ liệu. Cô không cho rằng việc bỏ mã bưu chính giải quyết được gì.",
+     "translation": "Người phụ nữ có ý gì khi nói “bóc nhãn khỏi cái hộp”? – Che dữ liệu cá nhân đi vẫn không xóa được sự thiên lệch.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 3,
+     "question_text": "What does the woman propose for the time being?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The applications should all be read twice by two employees."
+      },
+      {
+       "key": "B",
+       "text": "The tool should rank applicants without excluding anyone."
+      },
+      {
+       "key": "C",
+       "text": "The tool should be instructed to overlook gaps in a career."
+      },
+      {
+       "key": "D",
+       "text": "The launch should be put off until the client has been trained."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Cô nói “it sorts applications but it doesn't reject any” cho đến khi huấn luyện lại xong. Việc bảo nó bỏ qua khoảng trống là ý của người đàn ông mà cô không tán thành.",
+     "translation": "Người phụ nữ đề xuất gì cho giai đoạn trước mắt? – Công cụ chỉ xếp thứ tự ứng viên mà không loại ai.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 1,
+   "section": "listening",
+   "instructions": "Nghe rồi chọn đáp án đúng nhất.",
+   "transcript": "W: With me is Professor Kwabena Asante, who has a way of explaining fairness with cakes. Professor, the cakes, please.\nM: Gladly. Suppose a baker has one loan to give and two apprentices who want it. A computer says that Anna is ninety per cent likely to repay and Ben seventy. Who gets it?\nW: Anna, surely. I sense that's a trap.\nM: A gentle one. Now I tell you that Ben's score is lower because people from his street were refused loans for thirty years, and so have never had the chance to show that they'd repay.\nW: So the number is correct, but the history behind it isn't.\nM: Beautifully put, and there you have two ideas of fairness that can't both be satisfied. Treat equal scores equally, or give every street an equal chance. The mathematics doesn't choose for you.\nW: But companies say that their systems are more objective than a bank manager in a bad mood.\nM: They often are. A tired human is inconsistent. But his bad mood affects the people he sees that afternoon, whereas a rule is in the same mood everywhere, for ever.\nW: Is there anything that listeners can do about it?\nM: Ask one thing whenever a machine turns you down: who can change this? If the answer is nobody, you don't have a fairness problem yet. You have a power problem, and that comes first.",
+   "transcript_vi": "W: Cùng tôi là giáo sư Kwabena Asante, người có cách giải thích sự công bằng bằng bánh ngọt. Mời giáo sư nói về bánh.\nM: Rất sẵn lòng. Giả sử chủ tiệm bánh có một khoản cho vay và hai người học việc cùng muốn. Máy tính nói khả năng Anna trả được là chín mươi phần trăm, còn Ben là bảy mươi. Ai được vay?\nW: Chắc chắn là Anna rồi. Tôi ngửi thấy mùi bẫy.\nM: Một cái bẫy nhẹ nhàng thôi. Giờ tôi nói thêm rằng điểm của Ben thấp hơn vì người ở phố anh ấy bị từ chối cho vay suốt ba mươi năm, nên chưa từng có cơ hội chứng minh mình sẽ trả.\nW: Vậy là con số thì đúng, nhưng lịch sử đằng sau nó thì không.\nM: Nói hay lắm, và đó chính là hai quan niệm về công bằng không thể cùng được thỏa mãn. Điểm bằng nhau thì đối xử như nhau, hay phố nào cũng có cơ hội như nhau. Toán học không chọn hộ ta.\nW: Nhưng các công ty nói hệ thống của họ khách quan hơn một ông giám đốc ngân hàng đang bực bội.\nM: Thường là đúng vậy. Người mệt thì thất thường. Nhưng cơn bực của ông ấy chỉ ảnh hưởng đến người ông gặp chiều hôm đó, còn một quy tắc thì mang cùng một tâm trạng ở khắp nơi, mãi mãi.\nW: Thính giả có thể làm được gì không?\nM: Mỗi khi bị máy từ chối, hãy hỏi đúng một điều: ai có thể thay đổi việc này? Nếu câu trả lời là không ai cả, thì đó chưa phải là vấn đề công bằng. Đó là vấn đề quyền lực, và nó phải được giải quyết trước.",
+   "audio_url": "/media/speech/dialogue/0e1azhjyj1j0t8xs627sw3.mp3",
+   "questions": [
+    {
+     "number": 4,
+     "question_text": "What does the example of Anna and Ben show?",
+     "options": [
+      {
+       "key": "A",
+       "text": "An accurate score can still reflect past injustice."
+      },
+      {
+       "key": "B",
+       "text": "Bakers should lend money to both of their apprentices."
+      },
+      {
+       "key": "C",
+       "text": "People from the same street tend to behave similarly."
+      },
+      {
+       "key": "D",
+       "text": "A computer cannot predict who will repay a loan."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Điểm của Ben đúng về số liệu nhưng thấp vì phố anh từng bị từ chối suốt ba mươi năm. Giáo sư không nói máy dự đoán sai.",
+     "translation": "Ví dụ về Anna và Ben cho thấy điều gì? – Một điểm số chính xác vẫn có thể phản ánh bất công trong quá khứ.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 5,
+     "question_text": "What concession does the professor make to the companies?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Rules are corrected more quickly than bad habits."
+      },
+      {
+       "key": "B",
+       "text": "Most systems are cheaper to run than a local branch."
+      },
+      {
+       "key": "C",
+       "text": "Bank managers usually understand their clients better."
+      },
+      {
+       "key": "D",
+       "text": "Humans are often less consistent than systems."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“They often are. A tired human is inconsistent” là chỗ ông nhượng bộ. Ngay sau đó ông cảnh báo rằng quy tắc thì áp dụng khắp nơi, mãi mãi.",
+     "translation": "Giáo sư thừa nhận điều gì với các công ty? – Con người thường thiếu nhất quán hơn hệ thống.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    },
+    {
+     "number": 6,
+     "question_text": "According to the professor, what should people find out first when a machine refuses them?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Whether their score is lower than that of their neighbours"
+      },
+      {
+       "key": "B",
+       "text": "Whether the company has made similar errors in the past"
+      },
+      {
+       "key": "C",
+       "text": "Whether anyone has the authority to alter the decision"
+      },
+      {
+       "key": "D",
+       "text": "Whether the mathematics behind the rule is really correct"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Câu hỏi ông khuyên nên hỏi là “who can change this?”, tức là quyền thay đổi quyết định. Ông đã nói con số có thể hoàn toàn chính xác nên toán học không phải trọng tâm.",
+     "translation": "Theo giáo sư, khi bị máy từ chối thì trước hết nên tìm hiểu điều gì? – Có ai đủ thẩm quyền thay đổi quyết định đó không.",
+     "tags": [
+      "nghe hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "listening"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 7,
+     "question_text": "Unless the training data are varied, the system will simply ------- the prejudices of the past.",
+     "options": [
+      {
+       "key": "A",
+       "text": "perpetuate"
+      },
+      {
+       "key": "B",
+       "text": "penetrate"
+      },
+      {
+       "key": "C",
+       "text": "persevere"
+      },
+      {
+       "key": "D",
+       "text": "persuade"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Perpetuate prejudices” là làm cho định kiến kéo dài mãi. “Persevere” nghĩa là kiên trì, không có tân ngữ trực tiếp.",
+     "translation": "Nếu dữ liệu huấn luyện không đa dạng, hệ thống sẽ chỉ duy trì mãi những định kiến của quá khứ.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 8,
+     "question_text": "Applicants have a right to know the ------- on which they are being judged.",
+     "options": [
+      {
+       "key": "A",
+       "text": "criticisms"
+      },
+      {
+       "key": "B",
+       "text": "criteria"
+      },
+      {
+       "key": "C",
+       "text": "critics"
+      },
+      {
+       "key": "D",
+       "text": "critiques"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Criteria” là các tiêu chí, dùng với “on which … judged”. “Criticisms” là lời phê bình, không phải căn cứ để đánh giá.",
+     "translation": "Ứng viên có quyền biết những tiêu chí dùng để đánh giá mình.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 9,
+     "question_text": "The software was meant to be neutral, but its results were heavily ------- towards applicants from large cities.",
+     "options": [
+      {
+       "key": "A",
+       "text": "skewed"
+      },
+      {
+       "key": "B",
+       "text": "skilled"
+      },
+      {
+       "key": "C",
+       "text": "scattered"
+      },
+      {
+       "key": "D",
+       "text": "sketched"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Skewed towards” nghĩa là lệch hẳn về phía nào. “Scattered” là phân tán, trái với việc nghiêng về một nhóm.",
+     "translation": "Phần mềm đáng lẽ phải trung lập, nhưng kết quả của nó lệch hẳn về phía ứng viên từ các thành phố lớn.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 10,
+     "question_text": "Engineers call it a black ------- because nobody can see how it reaches its conclusions.",
+     "options": [
+      {
+       "key": "A",
+       "text": "hole"
+      },
+      {
+       "key": "B",
+       "text": "box"
+      },
+      {
+       "key": "C",
+       "text": "mark"
+      },
+      {
+       "key": "D",
+       "text": "sheet"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Black box” là hệ thống mà ta không biết bên trong vận hành ra sao. “Black hole” là hố đen, chỉ nơi mọi thứ biến mất.",
+     "translation": "Các kỹ sư gọi nó là hộp đen vì không ai thấy được nó đi đến kết luận bằng cách nào.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 11,
+     "question_text": "A decision that affects someone's livelihood should always be ------- to human review.",
+     "options": [
+      {
+       "key": "A",
+       "text": "subversive"
+      },
+      {
+       "key": "B",
+       "text": "submissive"
+      },
+      {
+       "key": "C",
+       "text": "subjective"
+      },
+      {
+       "key": "D",
+       "text": "subject"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Be subject to” nghĩa là phải chịu, phải qua. “Submissive” là dễ phục tùng, chỉ tả tính người.",
+     "translation": "Một quyết định ảnh hưởng đến kế sinh nhai của ai đó thì luôn phải qua con người xem xét.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 12,
+     "question_text": "The report ------- the company for having ignored two earlier complaints about the scoring.",
+     "options": [
+      {
+       "key": "A",
+       "text": "rebuked"
+      },
+      {
+       "key": "B",
+       "text": "refuted"
+      },
+      {
+       "key": "C",
+       "text": "repelled"
+      },
+      {
+       "key": "D",
+       "text": "rebutted"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Rebuke somebody for something” là khiển trách ai vì điều gì. “Refute” và “rebut” là bác bỏ một lập luận, không phải trách một công ty.",
+     "translation": "Bản báo cáo khiển trách công ty vì đã phớt lờ hai lời phàn nàn trước đó về cách chấm điểm.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 13,
+     "question_text": "There is only a ------- link between a person's handwriting and his honesty, so the test was abandoned.",
+     "options": [
+      {
+       "key": "A",
+       "text": "tenacious"
+      },
+      {
+       "key": "B",
+       "text": "robust"
+      },
+      {
+       "key": "C",
+       "text": "tenuous"
+      },
+      {
+       "key": "D",
+       "text": "tedious"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“Tenuous link” là mối liên hệ mong manh, giải thích vì sao bài kiểm tra bị bỏ. “Robust” là chắc chắn nên ngược nghĩa.",
+     "translation": "Giữa chữ viết và sự trung thực của một người chỉ có mối liên hệ mong manh, nên bài kiểm tra đó bị bỏ.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 2,
+   "section": "vocabulary",
+   "questions": [
+    {
+     "number": 14,
+     "question_text": "We cannot ------- the possibility that the same error exists in other branches.",
+     "options": [
+      {
+       "key": "A",
+       "text": "rule over"
+      },
+      {
+       "key": "B",
+       "text": "rule out"
+      },
+      {
+       "key": "C",
+       "text": "carry out"
+      },
+      {
+       "key": "D",
+       "text": "find out"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Rule out a possibility” là loại trừ một khả năng. “Rule over” nghĩa là cai trị.",
+     "translation": "Chúng ta không thể loại trừ khả năng các chi nhánh khác cũng mắc lỗi tương tự.",
+     "tags": [
+      "từ vựng"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 15,
+     "question_text": "The system is reported ------- hundreds of valid claims before anyone noticed.",
+     "options": [
+      {
+       "key": "A",
+       "text": "that it rejected"
+      },
+      {
+       "key": "B",
+       "text": "having rejected"
+      },
+      {
+       "key": "C",
+       "text": "to be rejected"
+      },
+      {
+       "key": "D",
+       "text": "to have rejected"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Hệ thống là bên thực hiện việc từ chối và việc đó xảy ra trước, nên dùng “to have rejected”. “To be rejected” là bị động nên không nhận tân ngữ “hundreds of valid claims”.",
+     "translation": "Theo báo cáo, hệ thống đã bác hàng trăm yêu cầu hợp lệ trước khi có người để ý.",
+     "tags": [
+      "passive reporting with perfect infinitive"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 16,
+     "question_text": "However ------- the model may be, it can only learn from what it is shown.",
+     "options": [
+      {
+       "key": "A",
+       "text": "sophistication"
+      },
+      {
+       "key": "B",
+       "text": "sophisticated"
+      },
+      {
+       "key": "C",
+       "text": "much sophisticated"
+      },
+      {
+       "key": "D",
+       "text": "sophisticatedly"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“However + tính từ + chủ ngữ + may be” nghĩa là dù … đến đâu. “Sophisticatedly” là trạng từ, không đi với “be”.",
+     "translation": "Dù mô hình có tinh vi đến đâu, nó chỉ học được từ những gì người ta cho nó thấy.",
+     "tags": [
+      "concession"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 17,
+     "question_text": "Some customers were told why they had been refused; most -------.",
+     "options": [
+      {
+       "key": "A",
+       "text": "do not"
+      },
+      {
+       "key": "B",
+       "text": "were not"
+      },
+      {
+       "key": "C",
+       "text": "have not"
+      },
+      {
+       "key": "D",
+       "text": "did not"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "“Were not” là dạng rút gọn của “were not told”. “Did not” không khớp vì động từ được lược bỏ ở thể bị động.",
+     "translation": "Một số khách hàng được cho biết vì sao bị từ chối; phần lớn thì không.",
+     "tags": [
+      "ellipsis"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 18,
+     "question_text": "------- worries me most is not the error but the silence that followed it.",
+     "options": [
+      {
+       "key": "A",
+       "text": "It"
+      },
+      {
+       "key": "B",
+       "text": "Which"
+      },
+      {
+       "key": "C",
+       "text": "What"
+      },
+      {
+       "key": "D",
+       "text": "That"
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "“What worries me most” là mệnh đề danh từ làm chủ ngữ trong cấu trúc nhấn mạnh. “That worries me most” sẽ cần có vế sau khác mới đúng ngữ pháp.",
+     "translation": "Điều khiến tôi lo nhất không phải là lỗi mà là sự im lặng sau đó.",
+     "tags": [
+      "emphatic structures"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 19,
+     "question_text": "If the team had tested the tool properly, it ------- under investigation at the moment.",
+     "options": [
+      {
+       "key": "A",
+       "text": "hadn't been"
+      },
+      {
+       "key": "B",
+       "text": "won't be"
+      },
+      {
+       "key": "C",
+       "text": "wouldn't have"
+      },
+      {
+       "key": "D",
+       "text": "wouldn't be"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“At the moment” cho thấy kết quả ở hiện tại nên dùng “wouldn't be”. “Hadn't been” là thì của mệnh đề điều kiện, không phải mệnh đề kết quả.",
+     "translation": "Nếu nhóm kiểm thử công cụ đàng hoàng thì lúc này nó đã không bị điều tra.",
+     "tags": [
+      "mixed conditional"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 20,
+     "question_text": "The judge was critical ------- the way in which the scores had been calculated.",
+     "options": [
+      {
+       "key": "A",
+       "text": "of"
+      },
+      {
+       "key": "B",
+       "text": "at"
+      },
+      {
+       "key": "C",
+       "text": "for"
+      },
+      {
+       "key": "D",
+       "text": "from"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“Critical of” nghĩa là phê phán điều gì. “At” không đi với “critical” theo nghĩa này.",
+     "translation": "Thẩm phán chỉ trích cách tính các điểm số ấy.",
+     "tags": [
+      "dependent prepositions"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 21,
+     "question_text": "Not only ------- wrong, but it was also impossible to challenge.",
+     "options": [
+      {
+       "key": "A",
+       "text": "the decision it was"
+      },
+      {
+       "key": "B",
+       "text": "did the decision"
+      },
+      {
+       "key": "C",
+       "text": "the decision was"
+      },
+      {
+       "key": "D",
+       "text": "was the decision"
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "“Not only” đứng đầu câu cần đảo ngữ: “was the decision”. “Did the decision” sai vì “wrong” là tính từ, cần động từ “be”.",
+     "translation": "Quyết định đó không những sai mà còn không thể khiếu nại.",
+     "tags": [
+      "fronting and inversion"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 3,
+   "section": "grammar",
+   "questions": [
+    {
+     "number": 22,
+     "question_text": "The first person ------- the pattern was a trainee on her second day.",
+     "options": [
+      {
+       "key": "A",
+       "text": "who spotting"
+      },
+      {
+       "key": "B",
+       "text": "to spot"
+      },
+      {
+       "key": "C",
+       "text": "spot"
+      },
+      {
+       "key": "D",
+       "text": "spotted"
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Sau “the first person” dùng “to + động từ” thay cho mệnh đề “who spotted”. “Spotted” đứng một mình sẽ mang nghĩa bị động nên không nhận tân ngữ “the pattern”.",
+     "translation": "Người đầu tiên phát hiện ra quy luật đó là một thực tập sinh mới làm ngày thứ hai.",
+     "tags": [
+      "reduced relative clause"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "grammar"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "section": "reading",
+   "instructions": "Đọc bài rồi chọn đáp án đúng nhất.",
+   "passage": "When my daughter was eleven, a computer decided which secondary school she should go to. It was not a sinister computer. The council owned it, it had replaced a system in which confident parents wrote letters and got their way, and I had voted for the people who bought it.\n\nThe rules were published. Distance counted, brothers and sisters counted, and any places left over were given out by lottery. I found this admirable until the lottery sent her to a school on the far side of the ring road, two buses away. Then I discovered in myself a sudden passion for exceptions.\n\nI wrote a letter. It was a good one; I write for a living. I mentioned her asthma, which is real, and implied that it was worse than it is. A courteous reply explained that health was considered only with a doctor's certificate, submitted before a date that had passed. It added that forty-three other families on our side of town had received the same result, and that eight had written.\n\nI have thought about those thirty-five silent families more than about anything else in the affair. Under the old arrangement I would have won, and one of their children would have taken the two buses without anybody's knowing that there had been a contest. The machine had not been cruel to me. It had merely declined to notice how well I wrote.\n\nThis is not praise of machines. Whoever set that date was a human being, and must have known that some parents would hear of it too late. A rule can be blind to charm and still have favourites. But at least the date was printed where I could read it, resent it and, the following year, stand up at a meeting and get it changed. My daughter, meanwhile, loves her school. She says that the buses are the best part.",
+   "passage_vi": "Khi con gái tôi mười một tuổi, một chiếc máy tính quyết định cháu sẽ học trường cấp hai nào. Nó không phải chiếc máy tính nham hiểm gì. Nó là của hội đồng, nó thay cho một hệ thống mà phụ huynh tự tin cứ viết thư là được như ý, và tôi đã bỏ phiếu cho những người mua nó.\n\nQuy tắc được công bố. Khoảng cách được tính, có anh chị em học cùng được tính, còn chỗ dư thì bốc thăm. Tôi thấy điều này thật đáng khen, cho đến khi cuộc bốc thăm đưa cháu đến ngôi trường ở tận phía bên kia đường vành đai, phải đi hai chuyến xe buýt. Khi ấy tôi phát hiện trong mình một niềm say mê đột ngột với các trường hợp ngoại lệ.\n\nTôi viết một lá thư. Thư viết hay; tôi sống bằng nghề viết mà. Tôi nhắc đến bệnh hen của cháu, vốn có thật, và nói bóng gió rằng nó nặng hơn thực tế. Một thư trả lời lịch sự giải thích rằng sức khỏe chỉ được xét khi có giấy của bác sĩ, nộp trước một ngày đã qua. Thư nói thêm rằng bốn mươi ba gia đình khác ở phía chúng tôi cũng nhận kết quả như vậy, và tám nhà đã viết thư.\n\nTrong cả câu chuyện này, tôi nghĩ nhiều nhất đến ba mươi lăm gia đình im lặng ấy. Theo cách cũ, tôi hẳn đã thắng, và con của một nhà trong số họ sẽ phải đi hai chuyến xe buýt mà không ai biết là đã có một cuộc tranh giành. Chiếc máy không tàn nhẫn với tôi. Nó chỉ từ chối để ý xem tôi viết hay đến mức nào.\n\nTôi không kể chuyện này để ca ngợi máy móc. Người đặt ra cái hạn nộp giấy ấy là một con người, và hẳn phải biết rằng một số phụ huynh sẽ nghe tin quá muộn. Một quy tắc có thể mù trước sự khéo léo mà vẫn thiên vị. Nhưng ít ra cái hạn ấy được in ở nơi tôi có thể đọc, bực tức, và năm sau đứng lên trong một cuộc họp để đổi được nó. Trong khi đó, con gái tôi yêu ngôi trường của mình. Cháu bảo phần hay nhất là mấy chuyến xe buýt.",
+   "questions": [
+    {
+     "number": 23,
+     "question_text": "What does “a sudden passion for exceptions” suggest about the writer?",
+     "options": [
+      {
+       "key": "A",
+       "text": "He had always disliked strict school rules."
+      },
+      {
+       "key": "B",
+       "text": "He believed that lotteries were against the law."
+      },
+      {
+       "key": "C",
+       "text": "His principles weakened once he was affected."
+      },
+      {
+       "key": "D",
+       "text": "He wanted every family to be heard in person."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Trước đó người viết thấy quy tắc đáng khen, đến khi con mình bất lợi mới muốn có ngoại lệ; đây là lời tự giễu. Vì từng khen nên không thể nói “always disliked”.",
+     "translation": "Cụm “niềm say mê đột ngột với các trường hợp ngoại lệ” cho thấy điều gì về tác giả? – Nguyên tắc của ông lung lay khi chính mình bị ảnh hưởng.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 24,
+     "question_text": "Why does the writer keep thinking about the thirty-five families?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The old system would have quietly disadvantaged them."
+      },
+      {
+       "key": "B",
+       "text": "Their children had more serious health problems than his."
+      },
+      {
+       "key": "C",
+       "text": "They had written better letters than his but been refused."
+      },
+      {
+       "key": "D",
+       "text": "They had warned him about the date for the certificates."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "Theo cách cũ ông đã thắng nhờ viết hay và một đứa trẻ trong số họ chịu thiệt mà không ai hay. Ba mươi lăm nhà này là những nhà không viết thư.",
+     "translation": "Vì sao tác giả cứ nghĩ về ba mươi lăm gia đình? – Vì cách làm cũ sẽ âm thầm gây thiệt thòi cho họ.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 25,
+     "question_text": "What does “A rule can be blind to charm and still have favourites” mean?",
+     "options": [
+      {
+       "key": "A",
+       "text": "People obey rules only when they benefit."
+      },
+      {
+       "key": "B",
+       "text": "Strict rules are kinder than friendly officials."
+      },
+      {
+       "key": "C",
+       "text": "Most rules are written by charming people."
+      },
+      {
+       "key": "D",
+       "text": "Impartial procedures may contain hidden bias."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Quy tắc không bị sự khéo léo lay chuyển nhưng cái hạn nộp giấy vẫn bất lợi cho một số phụ huynh. Câu này không nói về tính cách người soạn quy tắc.",
+     "translation": "Câu “Một quy tắc có thể mù trước sự khéo léo mà vẫn thiên vị” nghĩa là gì? – Thủ tục tưởng công tâm vẫn có thể ẩn chứa thiên lệch.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 26,
+     "question_text": "What advantage of the published rules does the writer point out at the end?",
+     "options": [
+      {
+       "key": "A",
+       "text": "They could be understood by children as well."
+      },
+      {
+       "key": "B",
+       "text": "They could be ignored in exceptional cases."
+      },
+      {
+       "key": "C",
+       "text": "They could be applied without any computer."
+      },
+      {
+       "key": "D",
+       "text": "They could be openly challenged and amended."
+      }
+     ],
+     "correct_answer": "D",
+     "explanation": "Vì được in ra nên ông đọc được, bực được và năm sau đổi được. Ngoại lệ thì chính ông đã xin mà không được.",
+     "translation": "Ở cuối bài, tác giả chỉ ra ưu điểm nào của quy tắc được công bố? – Chúng có thể bị chất vấn công khai và sửa đổi.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    }
+   ]
+  },
+  {
+   "part": 4,
+   "section": "reading",
+   "instructions": "Đọc bài rồi chọn đáp án đúng nhất.",
+   "passage": "INTERNAL MEMO\nTo: All area managers\nFrom: Solveig Aune, Operations\nSubject: What the scheduling system may and may not do\n\nAfter last week's discussion in Bergen, I want to put in writing how we expect the new scheduling system to be used. Some of you have been treating its suggestions as instructions. They are not.\n\nThe system proposes shifts on the basis of past sales, the weather forecast and the hours that staff have said they can work. It does this well and has cut the time you spend on rotas from half a day to about forty minutes, and complaints about late changes have fallen.\n\nIt has also done something that we did not intend. Because it favours people who have accepted extra hours in the past, it has gradually given the busiest and best-paid shifts to a small group, most of them without children. Nobody chose this. It became visible only when Tarek in the Aalborg branch asked why he had not worked a Saturday since March and his manager, to her credit, went and looked instead of telling him that the computer had decided.\n\nThat sentence, by the way, is no longer acceptable in this company. If you approve a rota, it is your rota. You must be able to give a reason for it that does not mention the software.\n\nFrom Monday, three things will change. The system will stop counting past acceptance of extra hours. Each manager will receive a monthly page showing how weekend shifts have been shared out. And any member of staff may ask for a decision to be explained by a person, within five working days, without having to say why they are asking.\n\nI know that the last point will create work. A few of you have told me so with some force. I would only ask you to consider how much work was created by our not having it.\n\nSolveig",
+   "passage_vi": "THÔNG BÁO NỘI BỘ\nGửi: Toàn thể quản lý khu vực\nNgười gửi: Solveig Aune, bộ phận Vận hành\nChủ đề: Hệ thống xếp lịch được và không được làm gì\n\nSau buổi thảo luận ở Bergen tuần trước, tôi muốn ghi rõ bằng văn bản cách chúng ta mong đợi hệ thống xếp lịch mới được sử dụng. Một số anh chị đang coi gợi ý của nó là mệnh lệnh. Không phải vậy.\n\nHệ thống đề xuất ca làm dựa trên doanh số trước đây, dự báo thời tiết và số giờ nhân viên cho biết có thể làm. Nó làm việc này tốt và đã rút thời gian xếp lịch của anh chị từ nửa ngày xuống còn khoảng bốn mươi phút, và số lời phàn nàn về việc đổi lịch sát giờ đã giảm.\n\nNó cũng gây ra một điều ngoài ý muốn của chúng ta. Vì ưu ái những người từng nhận làm thêm giờ, dần dần nó giao những ca đông khách nhất, lương cao nhất cho một nhóm nhỏ, phần lớn là người không có con. Không ai chọn điều này. Nó chỉ lộ ra khi Tarek ở chi nhánh Aalborg hỏi vì sao từ tháng Ba đến giờ anh chưa được làm thứ Bảy nào, và quản lý của anh, thật đáng khen, đã đi tìm hiểu thay vì bảo anh rằng máy tính quyết định thế.\n\nNhân tiện, câu nói ấy từ nay không còn được chấp nhận trong công ty. Nếu anh chị duyệt lịch thì đó là lịch của anh chị. Anh chị phải đưa ra được lý do mà không nhắc đến phần mềm.\n\nTừ thứ Hai, ba điều sẽ thay đổi. Hệ thống sẽ thôi tính đến việc từng nhận làm thêm giờ. Mỗi quản lý sẽ nhận một trang báo cáo hằng tháng cho biết các ca cuối tuần được chia ra sao. Và bất kỳ nhân viên nào cũng có thể yêu cầu một người giải thích quyết định cho mình, trong vòng năm ngày làm việc, mà không phải nói vì sao mình hỏi.\n\nTôi biết điểm cuối sẽ tạo thêm việc. Vài anh chị đã nói với tôi điều đó khá gay gắt. Tôi chỉ xin anh chị nghĩ xem việc không có quy định ấy đã tạo ra bao nhiêu việc.\n\nSolveig",
+   "questions": [
+    {
+     "number": 27,
+     "question_text": "What is the main message of the memo?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Managers remain responsible for the rotas they approve."
+      },
+      {
+       "key": "B",
+       "text": "Managers must share out weekend work among themselves."
+      },
+      {
+       "key": "C",
+       "text": "Managers have been spending too much time on schedules."
+      },
+      {
+       "key": "D",
+       "text": "Managers should stop using the system to arrange shifts."
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“If you approve a rota, it is your rota” là ý trung tâm. Hệ thống vẫn được khen là làm tốt nên không có chuyện ngừng sử dụng.",
+     "translation": "Thông điệp chính của thông báo là gì? – Quản lý vẫn chịu trách nhiệm về lịch làm mà họ duyệt.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 28,
+     "question_text": "How did the unequal sharing of shifts come to light?",
+     "options": [
+      {
+       "key": "A",
+       "text": "Several parents complained at a meeting in Bergen."
+      },
+      {
+       "key": "B",
+       "text": "An employee's question was taken seriously."
+      },
+      {
+       "key": "C",
+       "text": "A manager studied the monthly report closely."
+      },
+      {
+       "key": "D",
+       "text": "The system sent a warning to the Aalborg branch."
+      }
+     ],
+     "correct_answer": "B",
+     "explanation": "Tarek hỏi và quản lý của anh đã đi tìm hiểu thay vì gạt đi. Báo cáo hằng tháng thì đến thứ Hai mới bắt đầu có.",
+     "translation": "Việc chia ca không đều được phát hiện như thế nào? – Câu hỏi của một nhân viên được xem xét nghiêm túc.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 29,
+     "question_text": "Which sentence is “no longer acceptable” in the company?",
+     "options": [
+      {
+       "key": "A",
+       "text": "“The computer decided.”"
+      },
+      {
+       "key": "B",
+       "text": "“Nobody chose this.”"
+      },
+      {
+       "key": "C",
+       "text": "“It is your own rota.”"
+      },
+      {
+       "key": "D",
+       "text": "“I can't do Saturdays.”"
+      }
+     ],
+     "correct_answer": "A",
+     "explanation": "“That sentence” chỉ câu nói rằng máy tính đã quyết định, ngay ở cuối đoạn trước. “It is your rota” trái lại là điều Solveig muốn quản lý ghi nhớ.",
+     "translation": "Câu nào “không còn được chấp nhận” trong công ty? – “Máy tính quyết định thế.”",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    },
+    {
+     "number": 30,
+     "question_text": "What does Solveig imply in her final remark?",
+     "options": [
+      {
+       "key": "A",
+       "text": "The managers who objected had worked the hardest."
+      },
+      {
+       "key": "B",
+       "text": "The new rule will be dropped if it takes too long."
+      },
+      {
+       "key": "C",
+       "text": "The absence of explanations had been costly too."
+      },
+      {
+       "key": "D",
+       "text": "The number of complaints is certain to rise again."
+      }
+     ],
+     "correct_answer": "C",
+     "explanation": "Bà hỏi việc “our not having it” đã tạo ra bao nhiêu việc, ngụ ý thiếu quy định giải thích cũng gây tốn kém. Không có dấu hiệu nào cho thấy bà sẽ bỏ quy định.",
+     "translation": "Solveig ngụ ý gì ở câu cuối? – Việc thiếu lời giải thích trước đây cũng đã gây tốn kém.",
+     "tags": [
+      "đọc hiểu"
+     ],
+     "question_type": "mcq",
+     "difficulty": 5,
+     "skill_tags": [
+      "reading"
+     ]
+    }
+   ]
+  }
+ ]
+}

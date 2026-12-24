@@ -7,7 +7,7 @@ import { useUserProgress } from "@/lib/useAuth";
 
 type L = { id: string; slug: string; title: string; title_vi: string | null; day: number | null; count: number };
 
-export function FamilyTabs({ collections }: { collections: { slug: string; title: string; lessons: L[] }[] }) {
+export function FamilyTabs({ collections, unit = "từ" }: { unit?: string; collections: { slug: string; title: string; lessons: L[] }[] }) {
   const [active, setActive] = useState(collections[0]?.slug);
   const done = useUserProgress("vocab_lesson", true);
   const col = collections.find((c) => c.slug === active) ?? collections[0];
@@ -31,7 +31,7 @@ export function FamilyTabs({ collections }: { collections: { slug: string; title
             </span>
             <div className="min-w-0 flex-1">
               <div className="truncate font-bold group-hover:text-ui-brand-strong">{l.title}</div>
-              <div className="truncate text-xs text-ui-muted">{l.title_vi ?? ""} · {l.count} từ</div>
+              <div className="truncate text-xs text-ui-muted">{l.title_vi ?? ""} · {l.count} {unit}</div>
             </div>
             {done[l.id] ? <CheckCircle2 className="h-5 w-5 text-ui-emerald-bright" /> : <ChevronRight className="h-5 w-5 text-ui-inactive" />}
           </Link>

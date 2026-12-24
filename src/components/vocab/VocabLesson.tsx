@@ -10,6 +10,7 @@ import { dbBrowser } from "@/lib/db/client";
 import { nextReview } from "@/lib/srs";
 import { CartButton } from "./CartButton";
 import { AddToSet } from "./AddToSet";
+import { SayButton } from "@/components/SayButton";
 import { WordPronunciation } from "./WordPronunciation";
 
 type Mode = "list" | "flash" | "quiz" | "spell";
@@ -49,7 +50,7 @@ export function WordList({ words }: { words: VocabWord[] }) {
           <span className="w-6 text-sm font-bold text-ui-inactive">{i + 1}</span>
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-baseline gap-2">
-              <span className="text-lg font-bold text-ui-brand-strong">{w.word}</span>
+              <button type="button" lang="en" onClick={() => speakWord(w)} title="Bấm để nghe" className="text-left text-lg font-bold text-ui-brand-strong hover:underline">{w.word}</button>
               {w.pos && <span className="rounded bg-ui-subtle px-1.5 text-xs text-ui-muted">{w.pos}</span>}
               {w.cefr && <span className="text-[10px] font-bold text-ui-violet-bright">{w.cefr}</span>}
             </div>
@@ -57,15 +58,16 @@ export function WordList({ words }: { words: VocabWord[] }) {
             <div className="font-medium text-ui-strong">{w.meaning_vi}</div>
             {(w.examples?.length ? w.examples : [{ en: w.example_en, vi: w.example_vi }]).map((example, index) => (
               <div key={index} className="mt-1">
-                {example.en && <p className="text-sm italic text-ui-secondary">{example.en}</p>}
+                {w.lists?.includes("sentence") && example.en && <p className="mt-2 text-xs font-semibold text-ui-faint">Câu đáp</p>}
+                {example.en && <p className="flex items-start gap-1 text-sm italic text-ui-secondary"><span lang="en">{example.en}</span><SayButton text={example.en} className="-my-1" /></p>}
                 {example.vi && <p className="text-sm text-ui-muted">{example.vi}</p>}
               </div>
             ))}
             {w.collocations?.map(({ en, vi }) => (
-              <p key={en} className="mt-1 text-sm text-ui-secondary"><strong>{en}</strong> · {vi}</p>
+              <p key={en} className="mt-1 text-sm text-ui-secondary"><strong lang="en">{en}</strong> · {vi}</p>
             ))}
             {!!w.word_family?.length && <p className="mt-1 text-sm text-ui-secondary">
-              <strong>Họ từ</strong> · {w.word_family.map(({ word, pos }) => `${word} (${pos})`).join(", ")}
+              <strong>Họ từ</strong> · <span lang="en">{w.word_family.map(({ word, pos }) => `${word} (${pos})`).join(", ")}</span>
             </p>}
           </div>
           <div className="flex flex-col items-center gap-1">
@@ -117,10 +119,10 @@ export function Flashcards({ words: initial, onRated }: { words: VocabWord[]; on
         <span>Thẻ {i + 1}/{words.length}</span>
         <button className="flex items-center gap-1 hover:text-ui-brand-text" onClick={() => { setWords(shuffle(words)); setI(0); }}><Shuffle className="h-4 w-4" />Trộn thẻ</button>
       </div>
-      <button key={`${i}-${flipped}`} onClick={() => setFlipped((f) => !f)} className="card flip-in grid min-h-72 w-full place-items-center p-8 text-center shadow-lg">
+      <button key={`${i}-${flipped}`} onClick={() => { setFlipped((f) => !f); speakWord(w); }} className="card flip-in grid min-h-72 w-full place-items-center p-8 text-center shadow-lg">
         {!flipped ? (
           <div>
-            <div className="text-4xl font-extrabold text-ui-brand-strong">{w.word}</div>
+            <div lang="en" className={cn("font-extrabold text-ui-brand-strong", w.word.length > 24 ? "text-2xl" : "text-4xl")}>{w.word}</div>
             <div className="mt-2 text-ui-faint">{w.ipa} {w.pos && `· ${w.pos}`}</div>
             <div className="mt-6 text-xs text-ui-faint">Nhấn để lật thẻ</div>
           </div>
@@ -219,7 +221,8 @@ function VocabQuiz({ words, lessonId, nextHref }: { words: VocabWord[]; lessonId
       <div className="h-2 rounded-full bg-ui-subtle"><div className="h-2 rounded-full bg-brand-500" style={{ width: `${(i / questions.length) * 100}%` }} /></div>
       <div className="card mt-4 p-8 text-center">
         <div className="text-xs uppercase tracking-wider text-ui-faint">{q.reverse ? "Chọn từ tiếng Anh đúng" : "Chọn nghĩa đúng"}</div>
-        <div className="mt-2 text-3xl font-extrabold text-ui-brand-strong">{q.reverse ? q.w.meaning_vi : q.w.word}</div>
+        {q.reverse ? <div className="mt-2 text-3xl font-extrabold text-ui-brand-strong">{q.w.meaning_vi}</div>
+          : <button type="button" lang="en" onClick={() => speakWord(q.w)} title="Bấm để nghe" className="mt-2 text-3xl font-extrabold text-ui-brand-strong hover:underline">{q.w.word}</button>}
       </div>
       <div className="mt-3 grid gap-2">
         {q.opts.map((o) => (

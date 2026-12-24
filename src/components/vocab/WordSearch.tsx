@@ -35,10 +35,10 @@ export function WordSearch() {
           {res.map((w) => (
             <div key={w.id} className="flex items-start gap-3 p-3">
               <div className="flex-1">
-                <div><b>{w.word}</b> <span className="text-sm text-ui-muted">{w.pos}</span></div>
+                <div><b lang="en">{w.word}</b> <span className="text-sm text-ui-muted">{w.pos}</span></div>
                 <WordPronunciation word={w} />
                 <div className="text-sm text-ui-body">{w.meaning_vi}</div>
-                {w.example_en && <div className="text-xs italic text-ui-muted">{w.example_en}</div>}
+                {w.example_en && <div lang="en" className="text-xs italic text-ui-muted">{w.example_en}</div>}
               </div>
               <CartButton wordId={w.id} />
             </div>

@@ -7,6 +7,8 @@ const groups: ShellGroup[] = [
       { href: "/tu-vung-toeic", label: "Từ vựng TOEIC", desc: "Theo chủ đề, flashcard song ngữ", icon: "BookOpen", color: "bg-ui-sky-soft text-ui-sky-text" },
       { href: "/1000-tu-vung-toeic-50-ngay", label: "1000 từ TOEIC trong 50 ngày", desc: "Lộ trình 20 từ mỗi ngày", icon: "CalendarDays", color: "bg-ui-orange-soft text-ui-orange-text" },
       { href: "/3000-tu-vung-tieng-anh-thong-dung", label: "3000 từ thông dụng", desc: "A1 – C1 cho người mới bắt đầu", icon: "Languages", color: "bg-ui-indigo-soft text-ui-indigo-text" },
+      { href: "/5000-tu-vung-tieng-anh", label: "5000 từ phổ thông", desc: "Theo tần suất và 100 chủ đề", icon: "BookOpen", color: "bg-ui-emerald-soft text-ui-emerald-text" },
+      { href: "/mau-cau-tieng-anh", label: "1500 mẫu câu", desc: "Giao tiếp hằng ngày và IT", icon: "MessagesSquare", color: "bg-ui-violet-soft text-ui-violet-text" },
       { href: "/tu-vung-ngsl", label: "NGSL Core 2800", desc: "28 bài từ vựng tổng quát", icon: "BookOpen", color: "bg-ui-cyan-soft text-ui-cyan-text" },
       { href: "/tu-vung-tieng-anh-giao-tiep", label: "Tiếng Anh giao tiếp", desc: "Cụm từ & mẫu câu theo tình huống", icon: "MessagesSquare", color: "bg-ui-pink-soft text-ui-pink-text" },
       { href: "/tu-vung-ielts", label: "Từ vựng IELTS", desc: "Học thuật theo chủ đề", icon: "GraduationCap", color: "bg-ui-rose-soft text-ui-rose-text" },

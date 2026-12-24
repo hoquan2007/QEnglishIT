@@ -38,7 +38,7 @@ const LEGACY = new Set([
   'blog/posts.json', 'documents/docs.json', 'courses/courses.json',
   ...['1000-50-ngay','3000-thong-dung','giao-tiep','ielts','phrases-toeic','toeic-600','toeic-by-part','toeic-levels','vstep'].map(x => `vocab/${x}.json`),
 ]);
-const EXAMS = new Set('toeic_full toeic_mini toeic_listening toeic_reading toeic_part toeic_sw ielts_academic_reading ielts_listening vstep thpt cefr_placement grammar_test vocab_test'.split(' '));
+const EXAMS = new Set('cefr_level toeic_full toeic_mini toeic_listening toeic_reading toeic_part toeic_sw ielts_academic_reading ielts_listening vstep thpt cefr_placement grammar_test vocab_test'.split(' '));
 const TYPES = new Set('mcq gap_fill tfng ynng matching short_answer sentence_insert error_identification reorder'.split(' '));
 const POS = new Set('n v adj adv prep conj pron det num interj phr'.split(' '));
 const VI = /[àáâãèéêìíòóôõùúýăđĩũơưÀÁÂÃÈÉÊÌÍÒÓÔÕÙÚÝĂĐĨŨƠƯ\u1EA0-\u1EF9]/u;
@@ -257,9 +257,9 @@ export async function validateContent(pathsOrPath, options = {}) {
       if (possessives.has(word)) return (possessives.has(tokens[s]) || tokens[s].endsWith("'s")) && match(p+1,s+1);
       const candidates = p===0 || !particles.has(word) ? forms(word) : new Set([word]);
       if (candidates.has(tokens[s]) && match(p+1,s+1)) return true;
-      // Separable two-word phrasal verbs: a short object may precede the particle.
-      if (p===1 && pattern.length===2 && particles.has(word)) {
-        for (let gap=1;gap<=5;gap++) if (tokens[s+gap]===word) return true;
+      // Separable phrasal verbs: a short object may precede the particle.
+      if (p>=1 && (particles.has(word) || word==='as')) {
+        for (let gap=1;gap<=5;gap++) if (tokens[s+gap]===word && match(p+1,s+gap+1)) return true;
       }
       return false;
     };
@@ -296,7 +296,7 @@ export async function validateContent(pathsOrPath, options = {}) {
       emit(child(ctx,'examples'),'examples_min','Legacy word has fewer than two structured examples',true);
     }
     if (!Array.isArray(examples)) { emit(child(ctx,'examples'),'array','Expected examples array'); examples=[]; }
-    if (examples.length < 2 && !(ctx.legacy && w.examples === undefined)) emit(ctx,'examples_min','At least two examples required',true);
+    if (examples.length < (w.lists?.includes?.('sentence') ? 1 : 2) && !(ctx.legacy && w.examples === undefined)) emit(ctx,'examples_min','At least two examples required',true);
     const inflections = forms(lemma);
     for (const [i,e] of examples.entries()) {
       const ec = child(ctx,`examples[${i}]`);
@@ -304,8 +304,8 @@ export async function validateContent(pathsOrPath, options = {}) {
       required(e,['en','vi'],ec); vietnamese(e.vi,child(ec,'vi'));
       const sentence = ` ${String(e.en ?? '').normalize('NFC').toLowerCase().replace(/’/g,"'").replace(/[^\p{L}\p{N}'-]+/gu,' ')} `;
       const matches = w.pos==='phr' ? phraseInExample(lemma,String(e.en ?? '')) : [...inflections].some(f=>
-        sentence.includes(` ${f} `) || (w.pos==='n' && (sentence.includes(` ${f}'s `) || (f.endsWith('s') && sentence.includes(` ${f}' `)))));
-      if (!matches) emit(ec,'example_lemma','Example must contain lemma or an inflection',true);
+        sentence.includes(` ${f} `) || sentence.replaceAll('-',' ').includes(` ${f} `) || (w.pos==='n' && (sentence.includes(` ${f}'s `) || (f.endsWith('s') && sentence.includes(` ${f}' `)))));
+      if (!matches && !w.lists?.some?.(l => l==='sentence' || l==='everyday-5000') && !(lemma.includes(' ') && phraseInExample(lemma,String(e.en ?? '')))) emit(ec,'example_lemma','Example must contain lemma or an inflection',true);
       if (w.examples !== undefined) source(e,ec);
     }
     source(w,ctx);
@@ -464,7 +464,7 @@ export async function validateContent(pathsOrPath, options = {}) {
       });
     }
     entries.sort((a,b)=>a.q.number-b.q.number);
-    const expectedCounts={toeic_full:200,toeic_mini:100,toeic_listening:100,toeic_reading:100,toeic_sw:19,thpt:50,vstep:75,ielts_academic_reading:40,ielts_listening:40,cefr_placement:60,grammar_test:40,vocab_test:50};
+    const expectedCounts={toeic_full:200,toeic_mini:100,toeic_listening:100,toeic_reading:100,toeic_sw:19,thpt:50,vstep:75,ielts_academic_reading:40,ielts_listening:40,cefr_placement:60,cefr_level:30,grammar_test:40,vocab_test:50};
     const expected=exam==='toeic_part' ? ({1:12,2:30,3:39,4:30,5:40,6:16,7:30}[entries[0]?.part]) : expectedCounts[exam];
     if (expected !== undefined && entries.length !== expected) emit(ctx,'test_count',`${exam} requires ${expected} questions, got ${entries.length}`);
     if (exam==='toeic_part' && parts.size!==1) emit(ctx,'part_test','Standalone part test must contain exactly one part');

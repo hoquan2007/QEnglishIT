@@ -10,7 +10,7 @@ import type { Attempt, Question, QuestionGroup, Test } from "@/lib/types";
 import { getTestPartLabel, isListeningPart, isToeicListeningReading } from "@/lib/toeic";
 import { acceptedAnswers, exceedsWordLimit, hasAnswer, isCorrectAnswer, isTextQuestion, restoreAnswers, restorePracticeChecked, packPracticeAnswers } from "@/lib/test-answers";
 import { dbBrowser } from "@/lib/db/client";
-import { cn, formatDuration } from "@/lib/utils";
+import { cn, formatDuration, isEnglish } from "@/lib/utils";
 import { stopSpeaking } from "@/lib/tts";
 import { AudioBar } from "./AudioBar";
 import { Markdown } from "@/components/Markdown";
@@ -320,7 +320,7 @@ export function TestRunner({
   const answeredCount = questions.filter((q) => hasAnswer(answers[q.id])).length;
 
   return (
-    <div className="flex h-screen flex-col bg-ui-canvas">
+    <div className="flex h-screen flex-col bg-ui-canvas" data-no-tap={mode === "exam" && !reviewing ? "" : undefined}>
       <TopBar onBack={async () => { if (phase === "running" && !await saveProgress()) return; router.push("/luyen-de-toeic"); }}>
         <span className={cn("flex items-center gap-1.5 rounded-full px-3 py-1 font-mono text-sm font-semibold",
           limit && remaining < 300 ? "bg-ui-rose-tint text-ui-rose-text" : "bg-ui-brand-tint text-ui-brand-strong")}>
@@ -366,7 +366,7 @@ export function TestRunner({
               {toeic && group.part === 1 && <PhotoCard group={group} />}
               {group.passage && (
                 <div className="card mt-4 p-5">
-                  <Markdown className="prose-sm">{group.passage}</Markdown>
+                  <div lang="en"><Markdown className="prose-sm">{group.passage}</Markdown></div>
                   {showVi && group.passage_vi && (
                     <div className="mt-4 border-t border-dashed border-ui-line pt-4">
                       <Markdown className="prose-sm text-ui-secondary">{group.passage_vi}</Markdown>
@@ -377,7 +377,7 @@ export function TestRunner({
               {isL && (reviewing || group.questions.every((q) => revealed.has(q.id))) && group.transcript && (
                 <div className="card mt-4 p-4 text-sm">
                   <div className="mb-2 font-bold text-ui-body">Transcript</div>
-                  <pre className="whitespace-pre-wrap font-sans text-ui-body">{group.transcript}</pre>
+                  <pre lang="en" className="whitespace-pre-wrap font-sans text-ui-body">{group.transcript}</pre>
                   {group.transcript_vi && <pre className="mt-3 whitespace-pre-wrap border-t border-dashed pt-3 font-sans text-ui-muted">{group.transcript_vi}</pre>}
                 </div>
               )}
@@ -515,7 +515,7 @@ function QuestionCard({
     <div onClick={onFocus} className={cn("card p-4 transition", active && "ring-2 ring-ui-brand-line")}>
       <div className="flex items-start gap-2">
         <span className="font-bold text-ui-brand-text">Câu {q.number}.</span>
-        <p className="flex-1 font-medium text-ui-strong">{q.question_text ?? (q.part === 2 ? "Mark your answer on your answer sheet." : "")}</p>
+        <p lang={isEnglish(q.question_text) ? "en" : undefined} className="flex-1 font-medium text-ui-strong">{q.question_text ?? (q.part === 2 ? "Mark your answer on your answer sheet." : "")}</p>
         <button onClick={onFlag} className={cn("rounded p-1", flagged ? "text-ui-orange-bright" : "text-ui-inactive hover:text-ui-muted")} aria-label="Đánh dấu">
           <Flag className="h-4 w-4" />
         </button>

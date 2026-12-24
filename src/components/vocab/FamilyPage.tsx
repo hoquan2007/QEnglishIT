@@ -6,7 +6,7 @@ import { FamilyTabs } from "./FamilyTabs";
 import { NgslAttribution } from "./NgslAttribution";
 
 export async function FamilyPage({ family }: { family: string }) {
-  const meta = FAMILIES[family];
+  const meta = FAMILIES[family], sentences = family === "mau-cau";
   const collections = await getFamily(family);
   const totalWords = collections.reduce(
     (s, c) => s + c.vocab_lessons.reduce((x: number, l: { vocab_lesson_words: unknown }) => x + ((l.vocab_lesson_words as unknown as { count: number }[])?.[0]?.count ?? 0), 0),
@@ -22,7 +22,7 @@ export async function FamilyPage({ family }: { family: string }) {
         desc={meta.desc}
         right={
           <div className="grid grid-cols-2 gap-2 md:w-80">
-            {[[Library, `${totalWords}+`, "Từ vựng"], [BookOpen, `${collections.reduce((s, c) => s + c.vocab_lessons.length, 0)}`, "Bài học"], [LineChart, "SRS", "Ghi nhớ lâu hơn"], [Heart, "Miễn phí", "Học mọi lúc"]].map(([I, v, l]) => {
+            {[[Library, `${totalWords}+`, sentences ? "Mẫu câu" : "Từ vựng"], [BookOpen, `${collections.reduce((s, c) => s + c.vocab_lessons.length, 0)}`, "Bài học"], [LineChart, "SRS", "Ghi nhớ lâu hơn"], [Heart, "Miễn phí", "Học mọi lúc"]].map(([I, v, l]) => {
               const Icon = I as typeof Library;
               return (
                 <div key={l as string} className="flex items-center gap-2 rounded-xl bg-ui-surface p-3 shadow-sm">
@@ -38,6 +38,7 @@ export async function FamilyPage({ family }: { family: string }) {
         <div className="card p-10 text-center text-ui-muted">Bộ từ vựng đang được cập nhật.</div>
       ) : (
         <FamilyTabs
+          unit={sentences ? "câu" : "từ"}
           collections={collections.map((c) => ({
             slug: c.slug,
             title: c.title,

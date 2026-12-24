@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { ChevronRight, Languages, Volume2 } from "lucide-react";
 import { Quiz } from "@/components/Quiz";
-import { speak } from "@/lib/tts";
+import { sayLine } from "@/lib/speech";
 import { cn } from "@/lib/utils";
 import type { Option } from "@/lib/types";
 
@@ -34,8 +34,8 @@ export function BilingualReader({
           {paragraphs.map((p, i) => (
             <div key={i} className={cn("p-5", viMode === "side" && "grid gap-4 md:grid-cols-2")}>
               <div className="flex gap-2">
-                <p className="flex-1 leading-relaxed text-ui-strong">{p.en}</p>
-                <button onClick={() => speak(p.en, 0.95)} className="h-8 w-8 shrink-0 rounded-full text-ui-brand-text hover:bg-ui-brand-tint" aria-label="Nghe đoạn"><Volume2 className="mx-auto h-4 w-4" /></button>
+                <p lang="en" className="flex-1 leading-relaxed text-ui-strong">{p.en}</p>
+                <button onClick={() => sayLine(p.en, "N", 0.95)} className="h-8 w-8 shrink-0 rounded-full text-ui-brand-text hover:bg-ui-brand-tint" aria-label="Nghe đoạn"><Volume2 className="mx-auto h-4 w-4" /></button>
               </div>
               {viMode === "side" && <p className="leading-relaxed text-ui-muted">{p.vi}</p>}
               {viMode === "below" && (
@@ -53,8 +53,8 @@ export function BilingualReader({
             <h3 className="mb-3 font-bold">Từ vựng then chốt</h3>
             <div className="grid gap-2 sm:grid-cols-2">
               {vocabulary.map((v) => (
-                <button key={v.word} onClick={() => speak(v.word)} className="flex items-center gap-2 rounded-lg bg-ui-canvas px-3 py-2 text-left text-sm hover:bg-ui-brand-tint">
-                  <Volume2 className="h-3.5 w-3.5 text-ui-brand-bright" /><b>{v.word}</b><span className="text-ui-muted">{v.meaning_vi}</span>
+                <button key={v.word} onClick={() => sayLine(v.word)} className="flex items-center gap-2 rounded-lg bg-ui-canvas px-3 py-2 text-left text-sm hover:bg-ui-brand-tint">
+                  <Volume2 className="h-3.5 w-3.5 text-ui-brand-bright" /><b lang="en">{v.word}</b><span className="text-ui-muted">{v.meaning_vi}</span>
                 </button>
               ))}
             </div>

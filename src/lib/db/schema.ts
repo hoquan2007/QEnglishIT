@@ -65,6 +65,7 @@ export const TABLES: Record<string, TableDef> = {
   referral_events: t("id code event user_id created_at:ts"),
 
   media_assets: t("id bucket path kind owner_table owner_id duration_seconds:real bytes:int voice generator created_at:ts source_id"),
+  media_clips: t("path pack start:int bytes:int", {}, ["path"]),
   content_qa: t("id item_table item_id check_name status detail created_at:ts"),
   sw_exam_revisions: t("id test_id revision manifest_sha256 task_payload manifest_payload requires_manifest_review:bool created_at:ts", { test_id: ["tests", "id"] }),
   sw_exam_reviews: t("id independent_status evidence:json admin_status"),

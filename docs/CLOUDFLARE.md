@@ -42,3 +42,13 @@ npx cf d1 migrations apply <database-id> --dir d1/migrations
 ## Quyền admin
 
 Thêm dòng `(user_id, 'admin')` vào bảng `user_roles`.
+
+## Audio từng từ và từng câu
+
+Bấm vào một từ tiếng Anh gọi `/say/<từ>`, câu thì gọi `/media/speech/<giọng>/<mã>.mp3`; mã tính từ giọng và nội dung (`src/lib/voice-clip.ts`). Hàng chục nghìn clip ngắn được nối thành vài tệp lớn `packs/*.bin` trong R2, bảng `media_clips` ghi vị trí từng clip. Câu chưa có clip được trình duyệt đọc.
+
+```powershell
+node --no-warnings scripts/audio/lesson-lines.mts jobs.json      # liệt kê mọi từ, câu
+python scripts/audio/synth-clips.py clips jobs.json              # tạo clip còn thiếu (môi trường Python có torch, kokoro)
+node scripts/audio/pack-clips.mjs clips packs jobs.json --execute # đưa lên web, dùng cf CLI đã đăng nhập
+```

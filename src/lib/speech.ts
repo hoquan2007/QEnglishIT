@@ -4,6 +4,7 @@
 // Also wraps the browser's speech recognition for speaking practice.
 
 import { mediaUrl } from "./media";
+import { lineVoice, TAP_VOICE } from "./tap";
 import { clipPath } from "./voice-clip";
 import { speakLines, stopSpeaking } from "./tts";
 
@@ -20,7 +21,7 @@ export function stopLine() {
 /** Rough speaking time, used when the browser voice reads the line. */
 const guess = (text: string, rate: number) => Math.max(0.9, text.split(/\s+/).length * 0.36) / rate;
 
-export function playLine(voice: string, text: string, opts: { rate?: number; clip?: boolean; onStart?: (seconds: number) => void } = {}): Promise<void> {
+export function playLine(voice: string, text: string, opts: { rate?: number; clip?: boolean; src?: string; onStart?: (seconds: number) => void } = {}): Promise<void> {
   stopLine();
   const rate = opts.rate ?? 1;
   return new Promise((resolve) => {
@@ -45,7 +46,7 @@ export function playLine(voice: string, text: string, opts: { rate?: number; cli
       timer = window.setTimeout(me.finish, seconds * 2000 + 1500); // some browsers never fire "end"
     };
     if (opts.clip === false) return browserVoice();
-    const audio = new Audio(mediaUrl(clipPath(voice, text)));
+    const audio = new Audio(opts.src ?? mediaUrl(clipPath(voice, text)));
     me.audio = audio;
     audio.playbackRate = rate;
     let started = false;
@@ -61,6 +62,12 @@ export function playLine(voice: string, text: string, opts: { rate?: number; cli
     audio.play().catch(browserVoice);
   });
 }
+
+/** One sentence, in the voice of its speaker. Long passages have no clip and use the browser voice. */
+export const sayLine = (text: string, speaker = "N", rate = 1) => playLine(lineVoice(speaker), text, { rate, clip: text.length <= 400 });
+
+/** One tapped word: its dictionary recording when there is one. */
+export const sayWord = (word: string) => playLine(TAP_VOICE, word, { src: `/say/${encodeURIComponent(word)}` });
 
 // ─── Recognition ─────────────────────────────────────────────────────────
 

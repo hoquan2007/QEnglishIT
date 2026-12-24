@@ -85,7 +85,7 @@ export function WritingTask({ task }: { task: Task }) {
         </div>
         <div className="card p-5">
           <button className="btn btn-outline" onClick={() => setShowSample((v) => !v)}>{showSample ? "Ẩn bài mẫu" : "Xem bài mẫu"}</button>
-          {showSample && <div className="mt-3 whitespace-pre-wrap rounded-xl bg-ui-emerald-tint p-4 text-sm leading-relaxed">{task.sample_answer}</div>}
+          {showSample && <div lang="en" className="mt-3 whitespace-pre-wrap rounded-xl bg-ui-emerald-tint p-4 text-sm leading-relaxed">{task.sample_answer}</div>}
         </div>
       </div>
     </div>
