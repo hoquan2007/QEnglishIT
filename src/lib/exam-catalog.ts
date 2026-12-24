@@ -1,7 +1,7 @@
 import type { ExamType, Test } from "./types";
 
 export const EXAM_LABELS: Record<ExamType, string> = {
-  cefr_level: "Đề theo cấp độ A1–C1",
+  cefr_level: "Theo cấp độ A1–C1",
   toeic_full: "TOEIC Full", toeic_mini: "TOEIC Mini", toeic_listening: "TOEIC Listening",
   toeic_reading: "TOEIC Reading", toeic_part: "TOEIC theo Part", toeic_sw: "TOEIC Speaking & Writing",
   thpt: "THPT", vstep: "VSTEP", ielts_academic_reading: "IELTS Academic Reading",

@@ -7,7 +7,9 @@ import type { Attempt, QuestionGroup, Test } from "./types";
 export const getTests = cache(async (): Promise<Test[]> => {
   const sb = dbPublic();
   const { data } = await sb.from("tests").select("*").eq("is_published", true).order("collection", { ascending: false }).order("sort_order").order("slug");
-  return (data ?? []) as Test[];
+  // Level exams run from A1 up to C1, after the TOEIC collections.
+  const tests = (data ?? []) as Test[], level = tests.filter((t) => t.exam_type === "cefr_level").sort((a, b) => a.sort_order - b.sort_order);
+  return [...tests.filter((t) => t.exam_type !== "cefr_level"), ...level];
 });
 
 export async function getTestBySlug(slug: string): Promise<Test | null> {

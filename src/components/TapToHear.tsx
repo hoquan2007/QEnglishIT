@@ -6,6 +6,8 @@ import { tapWord } from "@/lib/tap";
 
 const CONTROL = "a, button, input, textarea, select, label, summary, audio, video, canvas, [role=button], [contenteditable=true], [data-no-tap]";
 const VIETNAMESE = /[à-ỹđ]/i;
+/** Vietnamese words without accents that turn up between English examples in lectures. */
+const PLAIN_VIETNAMESE = /^(anh|bao|chia|cho|chung|con|danh|em|gian|ghi|hay|khi|mang|minh|nay|ngay|nghe|nhanh|nhau|qua|quan|ra|sang|sau|sinh|ta|tham|thay|theo|trong|xem)$/;
 const LETTER = /[A-Za-z'’-]/;
 
 /** The text position under the pointer. */
@@ -25,13 +27,13 @@ function wordAt(x: number, y: number): { word: string; range: Range } | null {
   if (!parent) return null;
   // Text marked lang="en" is English. In mixed lecture text only pieces without Vietnamese letters count.
   const marked = parent.closest("[lang]")?.getAttribute("lang") === "en";
-  if (!marked && (!parent.closest(".prose") || VIETNAMESE.test(parent.textContent ?? ""))) return null;
+  if (!marked && (!parent.closest(".prose") || VIETNAMESE.test(text))) return null;
   let start = caret.offset, end = caret.offset;
   while (start > 0 && LETTER.test(text[start - 1])) start--;
   while (end < text.length && LETTER.test(text[end])) end++;
-  if (/[à-ỹđ]/i.test((text[start - 1] ?? "") + (text[end] ?? ""))) return null; // part of a Vietnamese word
+  if (VIETNAMESE.test((text[start - 1] ?? "") + (text[end] ?? ""))) return null; // part of a Vietnamese word
   const word = tapWord(text.slice(start, end));
-  if (!word) return null;
+  if (!word || (!marked && PLAIN_VIETNAMESE.test(word))) return null;
   const range = document.createRange();
   range.setStart(caret.node, start);
   range.setEnd(caret.node, end);
