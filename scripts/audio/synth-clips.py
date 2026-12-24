@@ -29,6 +29,17 @@ def encode(samples, dst):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", "-", "-af", TRIM, "-codec:a", "libmp3lame", "-b:a", "48k", "-f", "mp3", str(tmp)], input=pcm, check=True)
     tmp.replace(dst)
 
+def speak(t):
+    """One turn. A full graphics card (another program is using it) is waited out, not skipped."""
+    for attempt in range(60):
+        try: return [r.audio.cpu().numpy() for r in pipe(t["voice"])(t["text"], voice=t["voice"], speed=t.get("speed", 1.0)) if r.audio is not None]
+        except RuntimeError as e:
+            if "CUDA" not in str(e) and "out of memory" not in str(e): raise
+            torch.cuda.empty_cache()
+            print("graphics card busy, waiting", flush=True)
+            time.sleep(30)
+    sys.exit("The graphics card stayed full for 30 minutes; run the same command again later.")
+
 pool, failures = ThreadPoolExecutor(4), []
 for file in files:
     jobs = json.loads(file.read_text("utf-8"))
@@ -39,7 +50,7 @@ for file in files:
         try:
             chunks = []
             for t in j["turns"]:
-                parts = [r.audio.cpu().numpy() for r in pipe(t["voice"])(t["text"], voice=t["voice"], speed=t.get("speed", 1.0)) if r.audio is not None]
+                parts = speak(t)
                 if not parts: raise ValueError("no audio")
                 chunks += parts
                 if t.get("pause"): chunks.append(np.zeros(int(t["pause"] * RATE), np.float32))
