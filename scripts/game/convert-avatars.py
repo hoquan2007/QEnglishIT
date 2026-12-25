@@ -11,7 +11,7 @@ for name in sys.argv[sys.argv.index('--')+1:]:
     texs={os.path.basename(t).lower():t for t in glob.glob(f'rb/{name}/*.*') if t.lower().endswith(('.tga','.png','.jpg'))}
     def find(*keys):
         for k,v in texs.items():
-            if all(x in k for x in keys) and ('glasses' not in k or 'glasses' in keys): return v
+            if all(x in k for x in keys) and ('glass' not in k or 'glasses' in keys): return v
     for o in list(bpy.data.objects):
         if o.type!='MESH': continue
         sk=o.data.shape_keys
@@ -28,7 +28,7 @@ for name in sys.argv[sys.argv.index('--')+1:]:
             bm.to_mesh(o.data); bm.free()
         for i,m in enumerate(o.data.materials):
             if i in drop: continue
-            part='equipment' if 'equipment' in m.name.lower() else 'opacity' if 'opacity' in m.name.lower() else 'head' if 'head' in m.name.lower() else 'body'
+            part=next((p for p in ('equipment','opacity','helmet','hat','head') if p in m.name.lower()),'body')
             m.use_nodes=True; nt=m.node_tree; nt.nodes.clear()
             outn=nt.nodes.new('ShaderNodeOutputMaterial'); b=nt.nodes.new('ShaderNodeBsdfPrincipled'); nt.links.new(b.outputs[0],outn.inputs[0])
             b.inputs['Roughness'].default_value={'opacity':.6,'head':.55}.get(part,.82); b.inputs['Metallic'].default_value=0

@@ -1,10 +1,10 @@
-import type { Beat, Choice, Npc } from "./types";
+import type { Beat, Npc } from "./types";
+import { DISTRICT_NPCS } from "./npcs-districts.ts";
+import { RUDE, c } from "./say.ts";
 
 // Every line here is spoken with a pre-generated voice (see scripts/audio/speech-lines.mts).
 // After editing any English text, run `npm run speech` so the new line gets its audio.
 
-const c = (en: string, vi: string, to: string, more: Partial<Choice> = {}): Choice => ({ en, vi, to, tone: "good", ...more });
-const RUDE = "Nghe hơi cộc lốc. Thêm “please” hoặc mở đầu bằng “Can I…”, “Could I…” sẽ lịch sự hơn nhiều.";
 
 const DRINKS: [string, string][] = [["latte", "latte"], ["cappuccino", "cappuccino"], ["americano", "americano"]];
 const drinkBeats = Object.fromEntries(DRINKS.flatMap(([id, name]): [string, Beat][] => [
@@ -36,7 +36,7 @@ const drinkBeats = Object.fromEntries(DRINKS.flatMap(([id, name]): [string, Beat
   ] }],
 ]));
 
-export const NPCS: Npc[] = [
+const DOWNTOWN: Npc[] = [
   {
     id: "emma", name: "Emma", sex: "f", role: "Nhân viên pha chế", model: "female_adult_01", voice: "af_heart", place: "cafe",
     persona: "Emma, 24, a cheerful American barista at Sunrise Coffee. She loves small talk, asks size, hot or iced, for here or to go, and a name for the cup. She sometimes needs help with a shift.",
@@ -79,7 +79,7 @@ export const NPCS: Npc[] = [
   },
   {
     id: "tom", name: "Tom", sex: "m", role: "Hàng xóm thân thiện", model: "male_adult_16", voice: "bm_fable", place: "park",
-    persona: "Tom, 28, a friendly British guy who relaxes in Central Park. He knows the city: the supermarket and the hotel are on the east side of the park; the café, the restaurant and the clothes shop are on the north side; the clinic, the police station and the library are on the south side; the station and NovaTech are on the west side.",
+    persona: "Tom, 28, a friendly British guy who relaxes in Central Park. He knows the city: the supermarket and the hotel are on the east side of the park; the café, the restaurant and the clothes shop are on the north side; the clinic, the police station and the library are on the south side; the station and NovaTech are on the west side. Further out, Old Town with its market and museum is in the north, the beach and the pier are in the south, the airport and the cinema are in the east, and the school and the sports club are in the west.",
     goals: ["directions"],
     script: {
       start: { en: "Oh, hello! You look a little lost. Are you new here?", vi: "Ồ, chào bạn! Trông bạn như đang lạc. Bạn mới tới đây à?", choices: [
@@ -434,7 +434,7 @@ export const NPCS: Npc[] = [
   },
   {
     id: "frank", name: "Frank", sex: "m", role: "Tài xế taxi", model: "male_adult_13", voice: "am_eric", place: "taxi",
-    persona: "Frank, 55, a chatty American taxi driver waiting at the taxi stand. Any ride in the city costs six dollars. He can drive to the café, hotel, supermarket, station, clinic, library, police station, restaurant or NovaTech.",
+    persona: "Frank, 55, a chatty American taxi driver waiting at the taxi stand. Any ride in the city costs six dollars. He can drive anywhere: downtown, Old Town, the campus, the airport district and the beach.",
     sells: ["taxi"], goals: ["taxi"],
     script: {
       start: { en: "Hey there! Need a ride? Where to?", vi: "Chào cháu! Cần đi xe không? Đi đâu nào?", choices: [
@@ -442,11 +442,20 @@ export const NPCS: Npc[] = [
         c("To Central Station, please. I'm in a hurry.", "Cho cháu tới Nhà ga Trung tâm. Cháu đang vội.", "station"),
         c("How much is it to NovaTech?", "Tới NovaTech bao nhiêu tiền ạ?", "price"),
         c("Take me to the café, please.", "Cho cháu tới quán cà phê ạ.", "cafe"),
+        c("I'd like to go somewhere outside downtown.", "Cháu muốn đi đâu đó ngoài trung tâm ạ.", "far"),
       ] },
       price: { en: "It's six dollars, anywhere in the city. Sound good?", vi: "Sáu đô, đi đâu trong thành phố cũng vậy. Được chứ?", choices: [
         c("That works for me. Let's go.", "Được ạ. Đi thôi.", "office", { tip: "“That works for me” = vậy là ổn với tôi." }),
         c("No, thanks. I'll walk.", "Thôi ạ. Cháu đi bộ.", "bye"),
       ] },
+      far: { en: "Good idea! It's the same six dollars. The beach, the airport or Old Town?", vi: "Ý hay đấy! Vẫn sáu đô thôi. Bãi biển, sân bay hay phố cổ?", choices: [
+        c("The beach, please. I want to see the sea.", "Bãi biển ạ. Cháu muốn ngắm biển.", "beach"),
+        c("The airport, please. My flight leaves soon.", "Sân bay ạ. Chuyến bay của cháu sắp cất cánh.", "airport"),
+        c("Old Town, please. I heard the market is great.", "Phố cổ ạ. Cháu nghe nói chợ ở đó hay lắm.", "oldtown"),
+      ] },
+      beach: { en: "Sunny Bay, coming up! Don't forget your sunscreen. Hop in!", vi: "Tới Sunny Bay ngay! Đừng quên kem chống nắng. Lên xe!", choices: [c("Thanks! Could you open the window, please?", "Cảm ơn bác! Bác mở cửa sổ giúp cháu nhé?", "end", { fx: [{ buy: "taxi" }, { goal: "taxi" }, { ride: "beach" }] })] },
+      airport: { en: "The airport? We'll be there in no time. Hop in!", vi: "Sân bay hả? Loáng cái là tới. Lên xe!", choices: [c("Great. Please drop me off at the main entrance.", "Tuyệt. Bác cho cháu xuống ở cửa chính ạ.", "end", { fx: [{ buy: "taxi" }, { goal: "taxi" }, { ride: "airport" }], tip: "“Drop me off” = cho tôi xuống xe." })] },
+      oldtown: { en: "Good taste! Say hi to Old Joe for me. Hop in!", vi: "Biết chọn đấy! Gửi lời chào ông Joe giúp bác. Lên xe!", choices: [c("I will. Thanks for the ride!", "Vâng ạ. Cảm ơn bác đã chở!", "end", { fx: [{ buy: "taxi" }, { goal: "taxi" }, { ride: "square" }] })] },
       hotel: { en: "The Parkside? Sure thing. Hop in and buckle up!", vi: "Parkside hả? Được luôn. Lên xe và thắt dây an toàn nào!", choices: [c("Thank you. Here's the fare. Keep the change.", "Cảm ơn bác. Tiền xe đây. Bác giữ tiền thừa nhé.", "end", { fx: [{ buy: "taxi" }, { goal: "taxi" }, { ride: "hotel" }] })] },
       station: { en: "No problem. I know a shortcut. Hop in!", vi: "Không thành vấn đề. Bác biết đường tắt. Lên xe!", choices: [c("Great. Could you drive carefully, please?", "Tuyệt. Bác lái cẩn thận giúp cháu nhé?", "end", { fx: [{ buy: "taxi" }, { goal: "taxi" }, { ride: "station" }] })] },
       office: { en: "NovaTech it is. Big day, huh? Hop in!", vi: "Tới NovaTech nhé. Ngày trọng đại hả? Lên xe!", choices: [c("Yes, I have an interview. Wish me luck!", "Vâng, cháu có buổi phỏng vấn. Chúc cháu may mắn đi ạ!", "end", { fx: [{ buy: "taxi" }, { goal: "taxi" }, { ride: "office" }] })] },
@@ -456,4 +465,5 @@ export const NPCS: Npc[] = [
   },
 ];
 
+export const NPCS: Npc[] = [...DOWNTOWN, ...DISTRICT_NPCS];
 export const npc = (id: string) => NPCS.find((n) => n.id === id);

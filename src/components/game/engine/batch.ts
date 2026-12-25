@@ -18,9 +18,39 @@ export function metricBox(w: number, h: number, d: number, tileU = 1, tileV = ti
   return g;
 }
 
+/** Obstacles in a grid, so walking and the camera only look at the boxes nearby. */
+export class Colliders {
+  private cells = new Map<number, Box[]>();
+  private static CELL = 14;
+  private static key = (x: number, z: number) => (Math.floor(x / Colliders.CELL) + 200) * 1000 + Math.floor(z / Colliders.CELL) + 200;
+  push(...boxes: Box[]) {
+    const C = Colliders.CELL;
+    for (const b of boxes) for (let x = Math.floor(b.x0 / C); x <= Math.floor(b.x1 / C); x++) for (let z = Math.floor(b.z0 / C); z <= Math.floor(b.z1 / C); z++) {
+      const k = (x + 200) * 1000 + z + 200, list = this.cells.get(k);
+      if (list) list.push(b);
+      else this.cells.set(k, [b]);
+    }
+  }
+  /** Boxes that may touch the square of half-width `r` around a point. A box can appear more than once. */
+  near(x: number, z: number, r: number): Box[] {
+    const out: Box[] = [], C = Colliders.CELL, seen = new Set<number>();
+    for (let px = x - r; ; px = Math.min(px + C, x + r)) {
+      for (let pz = z - r; ; pz = Math.min(pz + C, z + r)) {
+        const k = Colliders.key(px, pz);
+        if (!seen.has(k)) { seen.add(k); const list = this.cells.get(k); if (list) out.push(...list); }
+        if (pz >= z + r) break;
+      }
+      if (px >= x + r) break;
+    }
+    return out;
+  }
+}
+
 /** Collects static geometry per material and turns it into a handful of draw calls. */
 export class Batch {
   private parts = new Map<THREE.Material, THREE.BufferGeometry[]>();
+  /** Copies of each scanned prop, see props.ts. */
+  readonly props = new Map<string, THREE.Matrix4[]>();
   readonly colliders: Box[] = [];
   private frame = new THREE.Matrix4();
 
@@ -56,6 +86,17 @@ export class Batch {
     const a = new THREE.Vector3(x - w / 2, y, z - d / 2).applyMatrix4(this.frame);
     const b = new THREE.Vector3(x + w / 2, y + h, z + d / 2).applyMatrix4(this.frame);
     this.colliders.push({ x0: Math.min(a.x, b.x), x1: Math.max(a.x, b.x), y0: Math.min(a.y, b.y), y1: Math.max(a.y, b.y), z0: Math.min(a.z, b.z), z1: Math.max(a.z, b.z) });
+  }
+
+  /** Places a model from public/game/props. `solid` is the size of its obstacle box. */
+  prop(name: string, x: number, y: number, z: number, ry = 0, scale = 1, solid?: [number, number, number], rx = 0, rz = 0) {
+    const m = new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), quat.setFromEuler(euler.set(rx, ry, rz, "YXZ")), new THREE.Vector3(scale, scale, scale)).premultiply(this.frame);
+    euler.order = "XYZ";
+    const list = this.props.get(name);
+    if (list) list.push(m);
+    else this.props.set(name, [m]);
+    if (solid) this.block(solid[0], solid[1], solid[2], x, y, z);
+    return this;
   }
 
   build(parent: THREE.Object3D, noShadow: Set<THREE.Material> = new Set()) {

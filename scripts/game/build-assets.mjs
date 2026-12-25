@@ -32,7 +32,16 @@ for (const file of fs.readdirSync(`${work}/glb_raw`)) {
   console.log(path.basename(target), Math.round(fs.statSync(target).size / 1024) + ' KB');
 }
 
-for (const sex of ['f', 'm']) {
+// Animals: convert-animals.py writes animal_raw/.
+fs.mkdirSync(`${out}/animals`, { recursive: true });
+for (const file of fs.existsSync(`${work}/animal_raw`) ? fs.readdirSync(`${work}/animal_raw`) : []) {
+  const target = `${out}/animals/${file.toLowerCase()}`, doc = await io.read(`${work}/animal_raw/${file}`);
+  await doc.transform(dedup(), prune(), textureCompress({ encoder: sharp, targetFormat: 'webp', quality: 80 }), meshopt({ encoder: MeshoptEncoder, level: 'medium' }));
+  await io.write(target, doc);
+  console.log(path.basename(target), Math.round(fs.statSync(target).size / 1024) + ' KB');
+}
+
+for (const sex of fs.existsSync(`${work}/anim_raw`) ? ['f', 'm'] : []) {
   const doc = new Document(), buffer = doc.createBuffer(), scene = doc.createScene('rig'), nodes = new Map();
   const speeds = {};
   for (const file of fs.readdirSync(`${work}/anim_raw`).filter(f => f.startsWith(sex + '_')).sort()) {

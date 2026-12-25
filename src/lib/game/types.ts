@@ -14,9 +14,18 @@ export type Hero = {
 
 export type PlaceId =
   | "cafe" | "restaurant" | "clothes" | "market" | "hotel"
-  | "clinic" | "police" | "library" | "office" | "station" | "park" | "taxi";
+  | "clinic" | "police" | "library" | "office" | "station" | "park" | "taxi"
+  | "square" | "museum" | "bank" | "post" | "bakery" | "phone"
+  | "school" | "sports" | "fire"
+  | "airport" | "cinema" | "site"
+  | "beach" | "pier";
 
-export type Place = { id: PlaceId; en: string; vi: string; color: string; icon: string };
+/** Parts of the city, each with its own look, people and bus stop. */
+export type DistrictId = "center" | "oldtown" | "campus" | "airport" | "beach";
+/** `x`, `z` and `span` (half-width in metres) frame the district on the map. */
+export type District = { id: DistrictId; en: string; vi: string; icon: string; x: number; z: number; span: number };
+
+export type Place = { id: PlaceId; en: string; vi: string; color: string; icon: string; district: DistrictId };
 
 export type Item = { id: string; en: string; vi: string; price: number; energy?: number; icon: string };
 

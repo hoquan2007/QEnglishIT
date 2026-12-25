@@ -2,19 +2,20 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { ArrowLeft, Backpack, BookMarked, Car, CheckCircle2, Gamepad2, HelpCircle, ListChecks, Map as MapIcon, Maximize, RotateCcw, Smartphone, Target, Volume2, X, Zap } from "lucide-react";
-import { HERO_VOICES, HEROES, ITEMS, MISSIONS, item, place } from "@/lib/game/data";
+import { ArrowLeft, Backpack, BookMarked, Bus, Car, CheckCircle2, Contact, FerrisWheel, Gamepad2, HelpCircle, ListChecks, Map as MapIcon, Maximize, RotateCcw, Smartphone, Target, Volume2, X, Zap } from "lucide-react";
+import { BUS_FARE, BUS_LINES, DISTRICTS, HERO_VOICES, HEROES, ITEMS, MISSIONS, PLACES, item, place } from "@/lib/game/data";
+import { NPCS } from "@/lib/game/npcs";
 import { getSave, levelOf, updateSave, useSave } from "@/lib/game/save";
 import type { Effect, Hero, PlaceId } from "@/lib/game/types";
 import { playLine } from "@/lib/speech";
 import { dbBrowser } from "@/lib/db/client";
 import { cn } from "@/lib/utils";
 import { BaristaShift } from "./BaristaShift";
-import { MiniMap, type MapView } from "./MiniMap";
+import { MiniMap, WHOLE_CITY, type MapView } from "./MiniMap";
 import { TalkPanel } from "./TalkPanel";
 import type { Game, Hud, Prompt, Walker } from "./engine/game";
 
-type Tab = "missions" | "map" | "bag" | "phrases" | "help";
+type Tab = "missions" | "map" | "people" | "bag" | "phrases" | "help";
 type Toast = { id: number; title: string; text?: string; big?: boolean };
 
 const clock = (h: number) => `${String(Math.floor(h) % 24).padStart(2, "0")}:${String(Math.floor((h % 1) * 60)).padStart(2, "0")}`;
@@ -51,7 +52,7 @@ function HeroSelect({ current, onStart }: { current: string | null; onStart: (h:
       <div className="mx-auto flex min-h-dvh max-w-6xl flex-col px-4 py-5 sm:px-6">
         <Link href="/" className="inline-flex w-fit items-center gap-2 rounded-lg py-1 text-sm font-semibold text-white/75 hover:text-white"><ArrowLeft className="h-4 w-4" />Về trang học</Link>
         <h1 className="mt-4 text-4xl font-extrabold tracking-tight sm:text-5xl">English City</h1>
-        <p className="mt-2 max-w-2xl text-white/75">Sống một ngày ở thành phố nói tiếng Anh: gọi cà phê, đi chợ, phỏng vấn, lái xe và trò chuyện với cư dân. Chọn nhân vật của bạn.</p>
+        <p className="mt-2 max-w-2xl text-white/75">Sống một ngày ở thành phố nói tiếng Anh: gọi cà phê, trả giá ở chợ phố cổ, làm thủ tục sân bay, ra biển ăn kem và trò chuyện với {NPCS.length} cư dân. Chọn nhân vật của bạn.</p>
         <div className="mt-6 grid flex-1 items-start gap-6 lg:grid-cols-[1fr_340px]">
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3" role="radiogroup" aria-label="Chọn nhân vật">
             {HEROES.map((h) => (
@@ -78,7 +79,7 @@ function HeroSelect({ current, onStart }: { current: string | null; onStart: (h:
             {current && !resume && <p className="mt-2 text-xs text-white/60">Đổi nhân vật sẽ bắt đầu ván mới và xóa tiến độ cũ.</p>}
           </aside>
         </div>
-        <p className="mt-6 text-xs text-white/50">Nhân vật và chuyển động: Microsoft Rocketbox (MIT). Cây: EZ-Tree (MIT). Vật liệu: Poly Haven (CC0). Giọng đọc: Kokoro.</p>
+        <p className="mt-6 text-xs text-white/50">Nhân vật, động vật và chuyển động: Microsoft Rocketbox (MIT). Cây: EZ-Tree (MIT). Đồ vật và vật liệu: Poly Haven (CC0). Giọng đọc: Kokoro.</p>
       </div>
     </main>
   );
@@ -96,6 +97,7 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
   const view = useRef<MapView>({ x: 0, z: -26, heading: Math.PI });
   const [talk, setTalk] = useState<{ npc: string } | { walker: Walker } | null>(null);
   const [shift, setShift] = useState(false);
+  const [bus, setBus] = useState<string | null>(null); // id of the stop where the learner is waiting
   const [tab, setTab] = useState<Tab | null>(null);
   const [fade, setFade] = useState<string | null>(null);
   const [toasts, setToasts] = useState<Toast[]>([]);
@@ -142,7 +144,7 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
 
   useEffect(() => { if (engine) engine.setTarget(target ? { place: target, npc: waypoint ? undefined : mission?.npc } : null); }, [engine, target, waypoint, mission]);
   useEffect(() => { engine?.setTired(save.energy < 8); }, [engine, save.energy]);
-  useEffect(() => { engine?.setPaused(!!tab || shift || !!fade); }, [engine, tab, shift, fade]);
+  useEffect(() => { engine?.setPaused(!!tab || shift || !!fade || !!bus); }, [engine, tab, shift, fade, bus]);
 
   // Energy runs down slowly, so food and coffee matter.
   useEffect(() => {
@@ -189,7 +191,7 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
       if ("buy" in f) {
         const it = item(f.buy);
         if (!it || getSave().cash < it.price) continue;
-        const keep = !["taxi", "steak", "salmon", "pasta"].includes(it.id);
+        const keep = !["taxi", "steak", "salmon", "pasta", "parcel", "daypass"].includes(it.id);
         updateSave((s) => ({ cash: Math.round((s.cash - it.price) * 100) / 100, energy: Math.min(100, s.energy + (keep && it.icon !== "☕" ? 0 : it.energy ?? 0)), bag: keep && it.icon !== "☕" ? { ...s.bag, [it.id]: (s.bag[it.id] ?? 0) + 1 } : s.bag }));
         toast(`${it.icon} ${it.en}`, `${it.vi}, −$${it.price.toFixed(2)}`);
         if (it.icon === "☕") game.current?.holdCup();
@@ -199,8 +201,10 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
 
   const interact = useCallback(() => {
     const g = game.current, p = g?.interact();
-    if (!g || !p || talk || tab || shift || fade) return;
+    if (!g || !p || talk || tab || shift || fade || bus) return;
     if (p.kind === "car") { g.toggleCar(); return; }
+    if (p.kind === "wheel") { g.toggleWheel(); return; }
+    if (p.kind === "bus") { setBus(p.id); return; }
     if (p.kind === "npc") {
       setTalk({ npc: p.id });
       updateSave((s) => ({ met: s.met.includes(p.id) ? s.met : [...s.met, p.id] }));
@@ -210,21 +214,22 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
       setTalk({ walker: { id: w.id, name: w.name, sex: w.sex } });
     }
     g.startTalk(p.id);
-  }, [talk, tab, shift, fade]);
+  }, [talk, tab, shift, fade, bus]);
 
   // Stable identity: TouchPad releases the stick whenever this function changes.
   const steer = useCallback((x: number, y: number, run: boolean) => game.current?.setStick(x, y, run), []);
 
+  const travel = useCallback((to: PlaceId) => {
+    setFade(`Đang tới ${place(to).en}…`);
+    window.setTimeout(() => game.current?.teleport(to), 900);
+    window.setTimeout(() => setFade(null), 2100);
+  }, []);
   const endTalk = useCallback((ride?: PlaceId, startShift?: boolean) => {
     setTalk(null);
     game.current?.endTalk();
     if (startShift) setShift(true);
-    if (ride) {
-      setFade(`Đang tới ${place(ride).en}…`);
-      window.setTimeout(() => game.current?.teleport(ride), 900);
-      window.setTimeout(() => setFade(null), 2100);
-    }
-  }, []);
+    if (ride) travel(ride);
+  }, [travel]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -233,16 +238,16 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
         return;
       }
       if (e.code === "KeyE" || e.code === "KeyF") interact();
-      else if (e.key === "Escape") { if (tab) setTab(null); else if (talk) endTalk(); }
-      else if (!talk && !shift && !e.ctrlKey && !e.metaKey) {
-        const keys: Record<string, Tab> = { KeyM: "map", KeyQ: "missions", KeyI: "bag", KeyP: "phrases", KeyH: "help" };
+      else if (e.key === "Escape") { if (tab) setTab(null); else if (bus) setBus(null); else if (talk) endTalk(); }
+      else if (!talk && !shift && !bus && !e.ctrlKey && !e.metaKey) {
+        const keys: Record<string, Tab> = { KeyM: "map", KeyQ: "missions", KeyI: "bag", KeyC: "people", KeyP: "phrases", KeyH: "help" };
         const next = keys[e.code];
         if (next) setTab((t) => (t === next ? null : next));
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [interact, tab, talk, shift, endTalk]);
+  }, [interact, tab, talk, shift, bus, endTalk]);
 
   function consume(id: string) {
     const it = item(id);
@@ -256,7 +261,7 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
   }
 
   const ready = !!engine && !error;
-  const free = ready && !talk && !shift;
+  const free = ready && !talk && !shift && !bus;
 
   return (
     <div ref={shell} className="fixed inset-0 select-none overflow-hidden bg-slate-950 text-white">
@@ -302,14 +307,14 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
           </div>
 
           <nav aria-label="Menu game" className={cn("absolute right-3 top-3 z-20 flex flex-col gap-1.5 sm:right-4 sm:top-4", talk && "max-sm:hidden")}>
-            {([["missions", "Nhiệm vụ (Q)", ListChecks], ["map", "Bản đồ (M)", MapIcon], ["bag", "Túi đồ (I)", Backpack], ["phrases", "Sổ câu hay (P)", BookMarked], ["help", "Cách chơi (H)", HelpCircle]] as const).map(([k, label, Icon]) => (
+            {([["missions", "Nhiệm vụ (Q)", ListChecks], ["map", "Bản đồ (M)", MapIcon], ["people", "Danh bạ (C)", Contact], ["bag", "Túi đồ (I)", Backpack], ["phrases", "Sổ câu hay (P)", BookMarked], ["help", "Cách chơi (H)", HelpCircle]] as const).map(([k, label, Icon]) => (
               <button key={k} onClick={() => setTab(k)} aria-label={label} title={label} className="grid h-11 w-11 place-items-center rounded-xl bg-black/55 backdrop-blur hover:bg-black/75"><Icon className="h-5 w-5" /></button>
             ))}
             <button onClick={() => { if (document.fullscreenElement) void document.exitFullscreen(); else void shell.current?.requestFullscreen?.().catch(() => {}); }} aria-label="Toàn màn hình" title="Toàn màn hình" className="hidden h-11 w-11 place-items-center rounded-xl bg-black/55 backdrop-blur hover:bg-black/75 sm:grid"><Maximize className="h-5 w-5" /></button>
           </nav>
 
           {free && !tab && (
-            <button onClick={() => setTab("map")} aria-label="Mở bản đồ" className={cn("absolute z-20 overflow-hidden rounded-full border-2 border-white/70 shadow-xl", touch ? "right-3 top-[17.5rem]" : "bottom-4 left-4")}>
+            <button onClick={() => setTab("map")} aria-label="Mở bản đồ" className={cn("absolute z-20 overflow-hidden rounded-full border-2 border-white/70 shadow-xl", touch ? "right-3 top-[20.5rem]" : "bottom-4 left-4")}>
               <MiniMap view={view} target={target} radius={48} size={touch ? 92 : 164} />
             </button>
           )}
@@ -318,7 +323,7 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
           {free && prompt && !tab && (
             <button onClick={interact} className={cn("absolute left-1/2 z-20 flex -translate-x-1/2 items-center gap-2.5 rounded-2xl bg-white px-4 py-2.5 font-bold text-slate-900 shadow-2xl hover:bg-amber-100", hud?.driving ? "bottom-24" : "bottom-28 sm:bottom-20")}>
               {!touch && <kbd className="grid h-6 w-6 place-items-center rounded-md bg-slate-900 text-xs text-white">E</kbd>}
-              {prompt.kind === "car" ? <><Car className="h-4 w-4" />{prompt.name}</> : `Nói chuyện với ${prompt.name}`}
+              {prompt.kind === "car" ? <><Car className="h-4 w-4" />{prompt.name}</> : prompt.kind === "bus" ? <><Bus className="h-4 w-4" />{prompt.name}</> : prompt.kind === "wheel" ? <><FerrisWheel className="h-4 w-4" />{prompt.name}</> : `Nói chuyện với ${prompt.name}`}
             </button>
           )}
           {free && touch && !tab && <TouchPad onMove={steer} />}
@@ -338,6 +343,12 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
               game.current?.cheer();
             }} />
           )}
+          {bus && <BusPanel stop={bus} hero={hero} cash={save.cash} onClose={() => setBus(null)} onRide={(to, line) => {
+            setBus(null);
+            updateSave((s) => ({ cash: Math.round((s.cash - BUS_FARE) * 100) / 100 }));
+            addXp(3, line);
+            travel(to);
+          }} />}
           {tab && <Phone tab={tab} setTab={setTab} view={view} target={target} missionId={mission?.id ?? null} hero={hero}
             onTrack={(id) => { setChosen(id); setWaypoint(null); setTab(null); }} onWaypoint={(p) => { setWaypoint(p); setTab(null); toast("Đã đánh dấu", `Đi theo cột sáng tới ${place(p).vi}.`); }} onUse={consume} onExit={onExit} />}
         </>
@@ -352,6 +363,37 @@ function World({ hero, aiReady, onExit }: { hero: Hero; aiReady: boolean; onExit
         ))}
       </div>
       {fade && <div className="enter absolute inset-0 z-50 grid place-items-center bg-black text-xl font-bold">{fade}</div>}
+    </div>
+  );
+}
+
+/** Bus stop: the learner says where they want to go, then rides there. */
+function BusPanel({ stop, hero, cash, onClose, onRide }: { stop: string; hero: Hero; cash: number; onClose: () => void; onRide: (to: PlaceId, line: { en: string; vi: string }) => void }) {
+  const [busy, setBusy] = useState(false);
+  const poor = cash < BUS_FARE;
+  return (
+    <div className="absolute inset-0 z-40 grid place-items-center bg-black/50 p-3" onClick={(e) => { if (e.target === e.currentTarget && !busy) onClose(); }}>
+      <div role="dialog" aria-modal="true" aria-label="Xe buýt" className="flex max-h-full w-full max-w-md flex-col overflow-hidden rounded-3xl border border-white/10 bg-slate-950/95 shadow-2xl">
+        <div className="flex items-center gap-3 border-b border-white/10 px-4 py-3">
+          <Bus className="h-6 w-6 text-amber-300" />
+          <div className="flex-1"><h2 className="text-lg font-extrabold leading-tight">Xe buýt thành phố</h2><p className="text-sm text-white/70">{poor ? "Bạn chưa đủ tiền mua vé ($1)." : "Chọn câu nói với tài xế. Vé $1."}</p></div>
+          <button autoFocus aria-label="Đóng" disabled={busy} onClick={onClose} className="grid h-10 w-10 place-items-center rounded-xl text-white/70 hover:bg-white/10"><X className="h-5 w-5" /></button>
+        </div>
+        <ul className="space-y-2 overflow-y-auto p-4">
+          {DISTRICTS.filter((d) => d.id !== stop).map((d) => {
+            const line = BUS_LINES[d.id];
+            return (
+              <li key={d.id}>
+                <button disabled={busy || poor} onClick={() => { setBusy(true); void playLine(HERO_VOICES[hero.sex], line.en).then(() => onRide(line.to, line)); }} className="flex w-full items-center gap-3 rounded-2xl border border-white/10 bg-white/5 p-3 text-left hover:border-amber-300/60 hover:bg-amber-300/10 disabled:opacity-50">
+                  <span className="text-2xl" aria-hidden>{d.icon}</span>
+                  <span className="min-w-0 flex-1"><span lang="en" className="block font-semibold leading-snug">{line.en}</span><span className="block text-sm text-white/70">{line.vi}</span></span>
+                  <span className="shrink-0 rounded-lg bg-white/10 px-2 py-1 text-xs font-bold">{d.vi}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
     </div>
   );
 }
@@ -381,22 +423,24 @@ function TouchPad({ onMove }: { onMove: (x: number, y: number, run: boolean) => 
 function Phone({ tab, setTab, view, target, missionId, hero, onTrack, onWaypoint, onUse, onExit }: { tab: Tab; setTab: (t: Tab | null) => void; view: React.RefObject<MapView>; target: PlaceId | null; missionId: string | null; hero: Hero; onTrack: (id: string) => void; onWaypoint: (p: PlaceId) => void; onUse: (id: string) => void; onExit: () => void }) {
   const save = useSave();
   const [mapSize] = useState(() => (typeof window === "undefined" ? 360 : Math.min(420, window.innerWidth - 56)));
-  const titles: Record<Tab, string> = { missions: "Nhiệm vụ", map: "Bản đồ", bag: "Túi đồ", phrases: "Sổ câu hay", help: "Cách chơi" };
+  const [area, setArea] = useState<string>("all");
+  const frame = DISTRICTS.find((d) => d.id === area) ?? WHOLE_CITY;
+  const titles: Record<Tab, string> = { missions: "Nhiệm vụ", map: "Bản đồ", people: "Danh bạ", bag: "Túi đồ", phrases: "Sổ câu hay", help: "Cách chơi" };
   const bag = ITEMS.filter((i) => save.bag[i.id]);
   return (
     <div className="absolute inset-0 z-40 grid place-items-center bg-black/55 p-3 backdrop-blur-sm" onClick={(e) => { if (e.target === e.currentTarget) setTab(null); }}>
       <div role="dialog" aria-modal="true" aria-label={titles[tab]} className="flex max-h-full w-full max-w-lg flex-col overflow-hidden rounded-3xl border border-white/10 bg-slate-950/95 shadow-2xl">
         <div className="flex items-center gap-1 border-b border-white/10 p-2">
-          {([["missions", ListChecks], ["map", MapIcon], ["bag", Backpack], ["phrases", BookMarked], ["help", Smartphone]] as const).map(([k, Icon]) => (
+          {([["missions", ListChecks], ["map", MapIcon], ["people", Contact], ["bag", Backpack], ["phrases", BookMarked], ["help", Smartphone]] as const).map(([k, Icon]) => (
             <button key={k} aria-label={titles[k]} aria-pressed={tab === k} onClick={() => setTab(k)} className={cn("grid h-11 flex-1 place-items-center rounded-xl", tab === k ? "bg-amber-400 text-slate-950" : "text-white/70 hover:bg-white/10")}><Icon className="h-5 w-5" /></button>
           ))}
           <button autoFocus aria-label="Đóng" onClick={() => setTab(null)} className="grid h-11 w-11 place-items-center rounded-xl text-white/70 hover:bg-white/10"><X className="h-5 w-5" /></button>
         </div>
         <div className="overflow-y-auto p-4">
-          <h2 className="mb-3 text-xl font-extrabold">{titles[tab]}{tab === "missions" && <span className="ml-2 text-sm font-semibold text-white/60">{save.done.length}/{MISSIONS.length}</span>}</h2>
+          <h2 className="mb-3 text-xl font-extrabold">{titles[tab]}{tab === "missions" && <span className="ml-2 text-sm font-semibold text-white/60">{MISSIONS.filter((m) => save.done.includes(m.id)).length}/{MISSIONS.length}</span>}{tab === "people" && <span className="ml-2 text-sm font-semibold text-white/60">Đã gặp {NPCS.filter((n) => save.met.includes(n.id)).length}/{NPCS.length}</span>}</h2>
           {tab === "missions" && (
-            <ul className="space-y-2">
-              {MISSIONS.map((m) => {
+            <div className="space-y-5">{DISTRICTS.map((d) => <section key={d.id}><h3 className="mb-2 text-sm font-bold text-amber-200">{d.icon} {d.vi}</h3><ul className="space-y-2">
+              {MISSIONS.filter((m) => place(m.place).district === d.id).map((m) => {
                 const done = save.done.includes(m.id);
                 return (
                   <li key={m.id} className={cn("rounded-2xl border p-3", m.id === missionId ? "border-amber-300 bg-amber-300/10" : "border-white/10 bg-white/5", done && "opacity-60")}>
@@ -412,13 +456,31 @@ function Phone({ tab, setTab, view, target, missionId, hero, onTrack, onWaypoint
                   </li>
                 );
               })}
-            </ul>
+            </ul></section>)}</div>
           )}
           {tab === "map" && (
             <div className="text-center">
-              <div className="mx-auto w-fit overflow-hidden rounded-2xl"><MiniMap view={view} target={target} radius={null} size={mapSize} labels onPick={onWaypoint} /></div>
-              <p className="mt-3 text-sm text-white/70">Bấm vào một địa điểm để đánh dấu đường đi.</p>
+              <div className="mb-3 flex flex-wrap justify-center gap-1.5" role="group" aria-label="Chọn khu">
+                {[{ id: "all", icon: "🗺️", vi: "Toàn thành phố" }, ...DISTRICTS].map((d) => <button key={d.id} aria-pressed={area === d.id} onClick={() => setArea(d.id)} className={cn("h-9 rounded-xl px-3 text-sm font-semibold", area === d.id ? "bg-amber-400 text-slate-950" : "bg-white/10 hover:bg-white/20")}>{d.icon} {d.vi}</button>)}
+              </div>
+              <div className="mx-auto w-fit overflow-hidden rounded-2xl"><MiniMap view={view} target={target} radius={null} frame={frame} size={mapSize} labels onPick={onWaypoint} /></div>
+              <p className="mt-3 text-sm text-white/70">Bấm vào một địa điểm để đánh dấu đường đi. Trạm xe buýt 🚌 ở mỗi khu đưa bạn đi nhanh.</p>
+              {area !== "all" && <ul className="mt-3 grid grid-cols-2 gap-1.5 text-left">{PLACES.filter((p) => p.district === area).map((p) => <li key={p.id}><button onClick={() => onWaypoint(p.id)} className="flex w-full items-center gap-2 rounded-xl bg-white/5 px-3 py-2 text-left text-sm hover:bg-white/15"><span aria-hidden>{p.icon}</span><span className="min-w-0"><span lang="en" className="block truncate font-semibold">{p.en}</span><span className="block truncate text-xs text-white/65">{p.vi}</span></span></button></li>)}</ul>}
             </div>
+          )}
+          {tab === "people" && (
+            <div className="space-y-5">{DISTRICTS.map((d) => <section key={d.id}><h3 className="mb-2 text-sm font-bold text-amber-200">{d.icon} {d.vi}</h3><ul className="space-y-1.5">
+              {NPCS.filter((n) => place(n.place).district === d.id).map((n) => {
+                const met = save.met.includes(n.id);
+                return (
+                  <li key={n.id} className="flex items-center gap-3 rounded-2xl bg-white/5 px-3 py-2">
+                    <span className="text-xl" aria-hidden>{place(n.place).icon}</span>
+                    <div className="min-w-0 flex-1"><p className="truncate font-bold">{n.name}{met && <CheckCircle2 className="ml-1.5 inline h-4 w-4 text-emerald-400" aria-label="Đã gặp" />}</p><p className="truncate text-sm text-white/70">{n.role}, {place(n.place).vi}</p></div>
+                    <button aria-label={`Dẫn đường tới ${n.name}`} onClick={() => onWaypoint(n.place)} className="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-white/15 hover:bg-white/25"><Target className="h-4 w-4" /></button>
+                  </li>
+                );
+              })}
+            </ul></section>)}</div>
           )}
           {tab === "bag" && (bag.length ? (
             <ul className="space-y-2">{bag.map((i) => (
@@ -440,7 +502,7 @@ function Phone({ tab, setTab, view, target, missionId, hero, onTrack, onWaypoint
           {tab === "help" && (
             <div className="space-y-4 text-sm">
               <dl className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-2">
-                {[["W A S D", "Đi lại, lái xe"], ["Shift", "Chạy"], ["Space", "Nhảy, phanh xe"], ["Kéo chuột", "Nhìn quanh"], ["Con lăn", "Phóng to, thu nhỏ"], ["E", "Nói chuyện, lên xuống xe"], ["Q M I P", "Nhiệm vụ, bản đồ, túi đồ, sổ câu"]].map(([k, v]) => <div key={k} className="contents"><dt><kbd className="rounded-lg bg-white/15 px-2.5 py-1 font-bold">{k}</kbd></dt><dd className="text-white/80">{v}</dd></div>)}
+                {[["W A S D", "Đi lại, lái xe"], ["Shift", "Chạy"], ["Space", "Nhảy, phanh xe"], ["Kéo chuột", "Nhìn quanh"], ["Con lăn", "Phóng to, thu nhỏ"], ["E", "Nói chuyện, lên xuống xe, đi xe buýt, lên vòng quay"], ["Q M C I P", "Nhiệm vụ, bản đồ, danh bạ, túi đồ, sổ câu"]].map(([k, v]) => <div key={k} className="contents"><dt><kbd className="rounded-lg bg-white/15 px-2.5 py-1 font-bold">{k}</kbd></dt><dd className="text-white/80">{v}</dd></div>)}
               </dl>
               <p className="flex gap-2 rounded-2xl bg-white/5 p-3 text-white/80"><Gamepad2 className="h-5 w-5 shrink-0" />Bấm micro và nói câu trả lời để nhận thêm XP. Câu nói lịch sự được nhiều điểm hơn câu cộc lốc.</p>
               <button onClick={onExit} className="flex h-11 w-full items-center justify-center gap-2 rounded-xl bg-white/10 font-semibold hover:bg-white/20"><ArrowLeft className="h-4 w-4" />Đổi nhân vật</button>

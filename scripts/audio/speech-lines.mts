@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import { clipPath } from "../../src/lib/voice-clip.ts";
 import { NPCS } from "../../src/lib/game/npcs.ts";
-import { DIDNT_CATCH, HEROES, HERO_VOICES, ORDERS, SMALL_TALK, STREET_VOICES } from "../../src/lib/game/data.ts";
+import { BUS_LINES, DIDNT_CATCH, HEROES, HERO_VOICES, ORDERS, SMALL_TALK, STREET_VOICES } from "../../src/lib/game/data.ts";
 import { CAST, STORIES } from "../../src/lib/daily/stories.ts";
 
 const jobs = new Map<string, { path: string; text: string; turns: { voice: string; text: string }[] }>();
@@ -21,6 +21,7 @@ for (const n of NPCS) for (const beat of Object.values(n.script)) {
   add(n.voice, beat.en);
   for (const ch of beat.choices ?? []) hero(ch.en);
 }
+for (const l of Object.values(BUS_LINES)) hero(l.en);
 for (const o of ORDERS) add(o.voice, o.en);
 for (const t of SMALL_TALK) {
   for (const v of [...STREET_VOICES.f, ...STREET_VOICES.m]) { add(v, t.en); for (const r of t.replies) add(v, r.back); }

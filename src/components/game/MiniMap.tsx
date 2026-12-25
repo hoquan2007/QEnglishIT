@@ -3,16 +3,20 @@
 import { useEffect, useRef } from "react";
 import { PLACES } from "@/lib/game/data";
 import type { PlaceId } from "@/lib/game/types";
-import { HALF_BLOCK, PITCH, SHOPS, doorOf } from "./engine/layout";
+import { BLOCKS, BUS_STOPS, HALF_BLOCK, PIER, PITCH, PROMENADE, SAND, SHOPS, WHEEL, WORLD, doorOf } from "./engine/layout";
 
 export type MapView = { x: number; z: number; heading: number };
+/** Part of the city to show: centre and half-width in metres. */
+export type MapFrame = { x: number; z: number; span: number };
 
-/** Half-width in metres of the full map: the park and every shop around it. */
-const FULL = 66;
-const VISIT = PLACES.map((p) => ({ ...p, at: doorOf(p.id) }));
+export const WHOLE_CITY: MapFrame = { x: -4, z: 14, span: 206 };
+const VISIT = PLACES.map((p) => {
+  const s = SHOPS.find((q) => q.id === p.id), at = doorOf(p.id);
+  return { ...p, at, icon: p.icon, x: s ? s.x - Math.sin(s.rot) * (s.d / 2) : p.id === "pier" ? WHEEL.x : p.id === "site" ? 140 : p.id === "square" ? 0 : p.id === "beach" ? 34 : at.x, z: s ? s.z - Math.cos(s.rot) * (s.d / 2) : p.id === "pier" ? WHEEL.z : p.id === "site" ? -70 : p.id === "square" ? -129 : p.id === "beach" ? 134 : at.z, shop: s };
+});
 
-/** North-up map. `radius` is how many metres are visible from the centre; null shows the whole city. */
-export function MiniMap({ view, target, radius, size, labels = false, onPick }: { view: React.RefObject<MapView>; target: PlaceId | null; radius: number | null; size: number; labels?: boolean; onPick?: (id: PlaceId) => void }) {
+/** North-up map. `radius` follows the player and shows that many metres around them; without it `frame` stays put. */
+export function MiniMap({ view, target, radius, frame = WHOLE_CITY, size, labels = false, onPick }: { view: React.RefObject<MapView>; target: PlaceId | null; radius: number | null; frame?: MapFrame; size: number; labels?: boolean; onPick?: (id: PlaceId) => void }) {
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     const canvas = ref.current!, c = canvas.getContext("2d")!;
@@ -22,33 +26,41 @@ export function MiniMap({ view, target, radius, size, labels = false, onPick }: 
     const draw = () => {
       raf = requestAnimationFrame(draw);
       const { x, z, heading } = view.current;
-      const span = radius ?? FULL, cx = radius ? x : 0, cz = radius ? z : 0, k = size / (span * 2);
+      const span = radius ?? frame.span, cx = radius ? x : frame.x, cz = radius ? z : frame.z, k = size / (span * 2);
       c.setTransform(dpr, 0, 0, dpr, 0, 0);
-      c.fillStyle = "#3a4250"; c.fillRect(0, 0, size, size);
       const X = (v: number) => size / 2 + (v - cx) * k, Z = (v: number) => size / 2 + (v - cz) * k;
-      for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) {
-        c.fillStyle = i === 0 && j === 0 ? "#5d8a4a" : "#8b93a1";
-        c.fillRect(X(i * PITCH - HALF_BLOCK), Z(j * PITCH - HALF_BLOCK), HALF_BLOCK * 2 * k, HALF_BLOCK * 2 * k);
-        if (i || j) { c.fillStyle = "#a9b0bc"; c.fillRect(X(i * PITCH - 25), Z(j * PITCH - 25), 50 * k, 50 * k); }
+      const box = (color: string, x0: number, z0: number, x1: number, z1: number) => { c.fillStyle = color; c.fillRect(X(x0), Z(z0), (x1 - x0) * k, (z1 - z0) * k); };
+      c.fillStyle = "#59616e"; c.fillRect(0, 0, size, size);
+      box("#3a4250", WORLD.west - 8, WORLD.north - 8, WORLD.east, PROMENADE);
+      // Airfield, seafront, beach and sea
+      box("#7d9a5c", WORLD.east, -600, 700, PROMENADE); box("#a3a9b3", WORLD.east, -120, WORLD.east + 66, 70); box("#3a4250", WORLD.east + 106, -600, WORLD.east + 140, PROMENADE);
+      box("#a9b0bc", -600, PROMENADE, 700, SAND); box("#e8cf9c", -600, SAND, 700, 152); box("#4aa3c7", -600, 152, 700, 700);
+      box("#9b7b55", -PIER.w, PIER.z0, PIER.w, PIER.z1); box("#9b7b55", -PIER.wide, PIER.z1, PIER.wide, PIER.end);
+      for (const [i, j] of BLOCKS) {
+        const park = i === 0 && j === 0, old = i === 0 && j === -2;
+        box(park ? "#5d8a4a" : old ? "#cdb892" : "#8b93a1", i * PITCH - HALF_BLOCK, j * PITCH - HALF_BLOCK, i * PITCH + HALF_BLOCK, j * PITCH + HALF_BLOCK);
+        if (!park && !old) box(i === 2 && j === -1 ? "#c7a566" : "#a9b0bc", i * PITCH - 25, j * PITCH - 25, i * PITCH + 25, j * PITCH + 25);
       }
+      box("#c96f55", -165, -68, -112.5, -45); box("#5f86b8", -153, -64, -125, -49);
       c.fillStyle = "#4aa3c7"; c.beginPath(); c.arc(X(0), Z(0), 3.3 * k, 0, 7); c.fill();
-      for (const s of SHOPS) {
-        const side = Math.abs(Math.sin(s.rot)) > 0.5, w = side ? s.d : s.w, d = side ? s.w : s.d;
-        const mx = s.x - Math.sin(s.rot) * (s.d / 2), mz = s.z - Math.cos(s.rot) * (s.d / 2);
-        c.fillStyle = PLACES.find((p) => p.id === s.id)!.color;
-        c.fillRect(X(mx - w / 2), Z(mz - d / 2), w * k, d * k);
+      for (const p of VISIT) if (p.shop) {
+        const s = p.shop, side = Math.abs(Math.sin(s.rot)) > 0.5, w = side ? s.d : s.w, d = side ? s.w : s.d;
+        box(p.color, p.x - w / 2, p.z - d / 2, p.x + w / 2, p.z + d / 2);
       }
       c.textAlign = "center"; c.textBaseline = "middle";
+      if (k > 0.8) for (const b of BUS_STOPS) { c.font = `${labels ? 13 : 11}px system-ui`; c.fillText("🚌", X(b.x), Z(b.z)); }
+      const names = labels && k > 1.4;
       for (const p of VISIT) {
-        const s = SHOPS.find((q) => q.id === p.id);
-        const px = s ? s.x - Math.sin(s.rot) * 6 : p.at.x, pz = s ? s.z - Math.cos(s.rot) * 6 : p.at.z;
+        const px = X(p.x), pz = Z(p.z);
+        if (px < -20 || pz < -20 || px > size + 20 || pz > size + 20) continue;
         c.font = `${labels ? 18 : 13}px system-ui`; c.fillStyle = "#fff";
-        c.fillText(p.icon, X(px), Z(pz));
+        c.fillText(p.icon, px, pz);
         // The middle shop of a row gets its name one line lower so names do not collide.
-        if (labels) {
+        if (names) {
           const low = p.id === "cafe" || p.id === "clinic" ? 30 : 17;
-          c.font = '700 11px "Be Vietnam Pro", system-ui'; c.strokeStyle = "rgba(2,6,23,.85)"; c.lineWidth = 3; const half = c.measureText(p.vi).width / 2 + 4, tx = Math.min(size - half, Math.max(half, X(px)));
-          c.strokeText(p.vi, tx, Z(pz) + low); c.fillText(p.vi, tx, Z(pz) + low); }
+          c.font = '700 11px "Be Vietnam Pro", system-ui'; c.strokeStyle = "rgba(2,6,23,.85)"; c.lineWidth = 3; const half = c.measureText(p.vi).width / 2 + 4, tx = Math.min(size - half, Math.max(half, px));
+          c.strokeText(p.vi, tx, pz + low); c.fillText(p.vi, tx, pz + low);
+        }
       }
       if (target) {
         const t = doorOf(target), pad = 9;
@@ -64,7 +76,7 @@ export function MiniMap({ view, target, radius, size, labels = false, onPick }: 
     };
     draw();
     return () => cancelAnimationFrame(raf);
-  }, [view, target, radius, size, labels]);
+  }, [view, target, radius, frame, size, labels]);
 
   return (
     <canvas
@@ -72,9 +84,9 @@ export function MiniMap({ view, target, radius, size, labels = false, onPick }: 
       className={onPick ? "cursor-pointer" : undefined}
       onClick={(e) => {
         if (!onPick) return;
-        const r = e.currentTarget.getBoundingClientRect(), k = (FULL * 2) / r.width;
-        const x = (e.clientX - r.left) * k - FULL, z = (e.clientY - r.top) * k - FULL;
-        const near = VISIT.map((p) => ({ id: p.id, d: Math.hypot(p.at.x - x, p.at.z - z) })).sort((a, b) => a.d - b.d)[0];
+        const r = e.currentTarget.getBoundingClientRect(), m = (frame.span * 2) / r.width;
+        const x = (e.clientX - r.left) * m - frame.span + frame.x, z = (e.clientY - r.top) * m - frame.span + frame.z;
+        const near = VISIT.map((p) => ({ id: p.id, d: Math.min(Math.hypot(p.at.x - x, p.at.z - z), Math.hypot(p.x - x, p.z - z)) })).sort((a, b) => a.d - b.d)[0];
         if (near.d < 22) onPick(near.id);
       }}
     />
