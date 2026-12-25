@@ -12,6 +12,8 @@ export function parseTranscript(t: string | null | undefined): SpeakLine[] {
     .map((l) => l.trim())
     .filter(Boolean)
     .map((l) => {
+      const named = l.match(/^([A-Z]{3,}):\s+(.*)$/); // "TUTOR: …", "MAYA: …"
+      if (named) return { speaker: named[1], text: named[2] };
       const m = l.match(/^([A-Z][A-Za-z0-9]{0,3}|\([A-D]\)|Q)\s*[:.)]?\s+(.*)$/);
       if (m && /^(M\d?|W\d?|N|Q|Man|Woman|\([A-D]\))$/.test(m[1])) return { speaker: m[1], text: m[2] };
       return { speaker: "N", text: l };
@@ -56,8 +58,8 @@ function pickVoice(speaker: string, locale?: "en-US" | "en-GB"): SpeechSynthesis
   const female = voices.filter((v) => FEMALE.test(v.name));
   const male = voices.filter((v) => MALE.test(v.name) && !/female/i.test(v.name));
   const s = speaker.toUpperCase();
-  if (s.startsWith("W")) return (s === "W2" ? female[1] : female[0]) ?? voices[0];
-  if (s.startsWith("M")) return (s === "M2" ? male[1] : male[0]) ?? voices[1] ?? voices[0];
+  if (/^(W\d?|WOMAN|TUTOR|MAYA|LEA|RINA)$/.test(s)) return (s === "W2" ? female[1] : female[0]) ?? voices[0];
+  if (/^(M\d?|[A-Z]{3,})$/.test(s)) return (s === "M2" ? male[1] : male[0]) ?? voices[1] ?? voices[0];
   if (s === "Q") return male[0] ?? voices[0];
   return voices.find((v) => localeOf(v) === "en-US") ?? voices[0];
 }
